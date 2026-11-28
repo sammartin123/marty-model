@@ -1,0 +1,275 @@
+{
+ "home": "IND",
+ "away": "NYG",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "IND": "00-0039164",
+  "NYG": "00-0039923"
+ },
+ "out": [
+  "00-0038394",
+  "00-0041125"
+ ],
+ "status": {
+  "00-0037292": "Questionable",
+  "00-0038394": "Out",
+  "00-0041125": "Out"
+ },
+ "out_json": "out/NYG_IND.json",
+ "meta": {
+  "title": "Giants at Colts",
+  "home_name": "Colts",
+  "away_name": "Giants",
+  "home_city": "Indianapolis",
+  "away_city": "New York",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Lucas Oil Stadium, Indianapolis",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "retractable",
+  "lat": 39.76,
+  "lon": -86.164,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": 5.5,
+  "total": 41.5,
+  "ml_home": 220,
+  "ml_away": -270,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": 5.5,
+    "total": 41.5,
+    "ml_home": 219,
+    "ml_away": -263
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "Lucas Oil Stadium has a retractable roof; it is expected closed (rain is forecast outside), so treated as indoors.",
+  "effect": "No weather adjustment."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Cam Skattebo": {
+   "price": -150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -150
+    ]
+   ]
+  },
+  "Jonathan Taylor": {
+   "price": -110,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -110
+    ]
+   ]
+  },
+  "Malik Nabers": {
+   "price": 150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     150
+    ]
+   ]
+  },
+  "Isaiah Likely": {
+   "price": 190,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     190
+    ]
+   ]
+  },
+  "Tyler Warren": {
+   "price": 290,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     290
+    ]
+   ]
+  },
+  "Anthony Richardson": {
+   "price": 300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     300
+    ]
+   ]
+  },
+  "J.J. McCarthy": {
+   "price": 350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     350
+    ]
+   ]
+  },
+  "Devin Singletary": {
+   "price": 550,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     550
+    ]
+   ]
+  },
+  "Darnell Mooney": {
+   "price": 575,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     575
+    ]
+   ]
+  },
+  "Theo Johnson": {
+   "price": 825,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     825
+    ]
+   ]
+  },
+  "Andrew Ogletree": {
+   "price": 1150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1150
+    ]
+   ]
+  },
+  "DJ Giddens": {
+   "price": 1450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1450
+    ]
+   ]
+  },
+  "Pharaoh Brown": {
+   "price": 2500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     2500
+    ]
+   ]
+  },
+  "Nick Westbrook-Ikhine": {
+   "price": 3000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     3000
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Malik Nabers": [
+   {
+    "stat": "rec",
+    "line": 63.5,
+    "over": -114,
+    "book": "FanDuel"
+   }
+  ]
+ },
+ "injuries": [
+  "IND Andrew Ogletree (TE): Questionable, Knee",
+  "IND Will Mallory (TE): Out, Hamstring",
+  "IND Seth McGowan (RB): Out, Hamstring"
+ ],
+ "inputs": {
+  "qbs": {
+   "IND": "Anthony Richardson Sr.",
+   "NYG": "J.J. McCarthy"
+  },
+  "report_final": true,
+  "low_conf": {
+   "IND": "Anthony Richardson Sr. has 4 pass attempts for the Colts this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Colts QB Anthony Richardson Sr. starts after Indianapolis waived Daniel Jones on Nov 20. He has only a handful of attempts this season, so the Colts' numbers are low confidence and their calls and the game lines are held.",
+   "Colts TE Will Mallory and RB Seth McGowan are out and TE Andrew Ogletree (knee) is questionable; WR Alec Pierce is on injured reserve. Giants QB J.J. McCarthy starts with Jaxson Dart on injured reserve."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Giants-Colts first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/giants-colts-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "FanDuel yardage lines: FantasyLife Week 12 props (Nov 27)",
+   "url": "https://www.fantasylife.com/articles/betting/week-12-nfl-player-props-and-anytime-td-bets"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "Colts.com: Steichen explains decision to start Anthony Richardson Sr. (Nov 20)",
+   "url": "https://www.colts.com/news/shane-steichen-explains-colts-decision-to-start-anthony-richardson-sr-waive-daniel-jones"
+  },
+  {
+   "label": "DK Network Week 12 weather forecast and roof status (Nov 27)",
+   "url": "https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "home": "JAX",
+ "away": "TEN",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "JAX": "00-0036971",
+  "TEN": "00-0040676"
+ },
+ "out": [
+  "00-0038606",
+  "00-0040719"
+ ],
+ "status": {
+  "00-0038606": "Out",
+  "00-0040719": "Out"
+ },
+ "out_json": "out/TEN_JAX.json",
+ "meta": {
+  "title": "Titans at Jaguars",
+  "home_name": "Jaguars",
+  "away_name": "Titans",
+  "home_city": "Jacksonville",
+  "away_city": "Tennessee",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "EverBank Stadium, Jacksonville",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "outdoors",
+  "lat": 30.324,
+  "lon": -81.637,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": -13.5,
+  "total": 48.5,
+  "ml_home": -1100,
+  "ml_away": 700,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": -14.0,
+    "total": 48.5,
+    "ml_home": -930,
+    "ml_away": 630
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Dry",
+  "precip": 7,
+  "wind": "S 8 to 9 mph",
+  "rain_flag": false,
+  "note": "Jacksonville (EverBank Stadium, outdoors): about 65F, cloudy, south winds 8 to 9 mph and a 7% chance of rain at kickoff.",
+  "effect": "No weather adjustment."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Chris Rodriguez Jr.": {
+   "price": -165,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -165
+    ]
+   ]
+  },
+  "Tony Pollard": {
+   "price": 125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     125
+    ]
+   ]
+  },
+  "Jakobi Meyers": {
+   "price": 175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     175
+    ]
+   ]
+  },
+  "Trevor Lawrence": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     250
+    ]
+   ]
+  },
+  "Brenton Strange": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     250
+    ]
+   ]
+  },
+  "Carnell Tate": {
+   "price": 270,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     270
+    ]
+   ]
+  },
+  "Brian Thomas Jr.": {
+   "price": 360,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     360
+    ]
+   ]
+  },
+  "Chimere Dike": {
+   "price": 360,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     360
+    ]
+   ]
+  },
+  "Cam Ward": {
+   "price": 475,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     475
+    ]
+   ]
+  },
+  "Elic Ayomanor": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     525
+    ]
+   ]
+  },
+  "Travis Hunter": {
+   "price": 625,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     625
+    ]
+   ]
+  },
+  "Daniel Bellinger": {
+   "price": 775,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     775
+    ]
+   ]
+  },
+  "Calvin Ridley": {
+   "price": 1000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1000
+    ]
+   ]
+  },
+  "Josh Cameron": {
+   "price": 260,
+   "book": "BetRivers",
+   "all": [
+    [
+     "BetRivers",
+     260
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Trevor Lawrence": [
+   {
+    "stat": "rush",
+    "line": 7.5,
+    "over": -128,
+    "book": "FanDuel"
+   }
+  ],
+  "Tony Pollard": [
+   {
+    "stat": "rec",
+    "line": 14.5,
+    "over": -114,
+    "book": "FanDuel"
+   }
+  ]
+ },
+ "injuries": [
+  "JAX Parker Washington (WR): Out, Shoulder",
+  "JAX Bhayshul Tuten (RB): Out, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "JAX": "Trevor Lawrence",
+   "TEN": "Cam Ward"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Jaguars RB Bhayshul Tuten (ankle) and WR Parker Washington (shoulder) are out, so Chris Rodriguez Jr. leads the backfield. BetMGM's TD prices were posted on Nov 26, before both were ruled out, so Jacksonville prices have likely shortened since.",
+   "Titans RB Tyjae Spears went to injured reserve on Nov 21, leaving Tony Pollard as the workhorse; WR Wan'Dale Robinson is out for the season."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Titans-Jaguars first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/titans-jaguars-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "Anytime TD best prices by book: OddsShopper Titans-Jaguars (Nov 28)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/tennessee-titans-vs-jacksonville-jaguars-anytime-td-picks-2026-11-29"
+  },
+  {
+   "label": "FanDuel yardage lines: SBR Week 12 player props (Nov 27)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-12-2026/"
+  },
+  {
+   "label": "FanDuel yardage lines: FantasyLife Week 12 props (Nov 27)",
+   "url": "https://www.fantasylife.com/articles/betting/week-12-nfl-player-props-and-anytime-td-bets"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "NBC/Rotoworld: Jaguars rule out Bhayshul Tuten (Nov 27)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/jaguars-rule-out-bhayshul-tuten-foot-ankle"
+  },
+  {
+   "label": "ffbeacon game weather (NWS data, read Sat Nov 28 4 PM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "FantasyAlarm Week 12 weather report (kickoff-window hourly figures, Nov 27)",
+   "url": "https://www.fantasyalarm.com/articles/nfl/nfl-weather/nfl-week-12-weather-report-fantasy-football-dfs-impact/199376"
+  }
+ ]
+}

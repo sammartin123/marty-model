@@ -1,0 +1,305 @@
+{
+ "home": "CLE",
+ "away": "LV",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "CLE": "00-0033537",
+  "LV": "00-0041562"
+ },
+ "out": [],
+ "status": {
+  "00-0040466": "Questionable",
+  "00-0041037": "Questionable",
+  "00-0039338": "Questionable"
+ },
+ "out_json": "out/LV_CLE.json",
+ "meta": {
+  "title": "Raiders at Browns",
+  "home_name": "Browns",
+  "away_name": "Raiders",
+  "home_city": "Cleveland",
+  "away_city": "Las Vegas",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 8:20 PM ET",
+  "time": "8:20 PM",
+  "venue": "Huntington Bank Field, Cleveland",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "outdoors",
+  "lat": 41.506,
+  "lon": -81.699,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": -4.5,
+  "total": 39.5,
+  "ml_home": -235,
+  "ml_away": 190,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": -4.5,
+    "total": 38.5,
+    "ml_home": -241,
+    "ml_away": 199
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Rain, wind building",
+  "precip": 99,
+  "wind": "S 12 mph building to 21, turning W, gusts 21 to 30",
+  "rain_flag": true,
+  "note": "Cleveland (Huntington Bank Field, outdoors), mid 40s and falling: FantasyAlarm's hourly table has rain at 99% all night, with winds building from about 12 mph at the 8:20 PM kickoff to over 20 mph as a cold front passes.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim trims passing and scoring by the measured rain effect weighted by the rain chance, plus the full 15+ mph wind effect for the building wind."
+ },
+ "wx_model": {
+  "pass_mult": 0.912,
+  "cr_mult": 0.791,
+  "td_shift": -0.516,
+  "fg_shift": -0.348
+ },
+ "td_odds": {
+  "Quinshon Judkins": {
+   "price": 120,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     100
+    ],
+    [
+     "Fanatics",
+     120
+    ]
+   ]
+  },
+  "Ashton Jeanty": {
+   "price": 165,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     150
+    ],
+    [
+     "Fanatics",
+     165
+    ]
+   ]
+  },
+  "Brock Bowers": {
+   "price": 285,
+   "book": "Fanatics (Nov 28)",
+   "all": [
+    [
+     "BetMGM",
+     165
+    ],
+    [
+     "Fanatics",
+     175
+    ],
+    [
+     "Fanatics (Nov 28)",
+     285
+    ]
+   ]
+  },
+  "Denzel Boston": {
+   "price": 195,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     195
+    ]
+   ]
+  },
+  "KC Concepcion": {
+   "price": 200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     200
+    ],
+    [
+     "Fanatics",
+     190
+    ]
+   ]
+  },
+  "Harold Fannin Jr.": {
+   "price": 200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     200
+    ]
+   ]
+  },
+  "Dylan Sampson": {
+   "price": 290,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     290
+    ]
+   ]
+  },
+  "Deshaun Watson": {
+   "price": 320,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     320
+    ]
+   ]
+  },
+  "Tre Tucker": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390
+    ]
+   ]
+  },
+  "Michael Mayer": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425
+    ]
+   ]
+  },
+  "Fernando Mendoza": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     525
+    ]
+   ]
+  },
+  "Jerry Jeudy": {
+   "price": 575,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     575
+    ]
+   ]
+  },
+  "Connor Heyward": {
+   "price": 1350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1350
+    ]
+   ]
+  },
+  "Malachi Corley": {
+   "price": 1550,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1550
+    ]
+   ]
+  },
+  "Mike Washington Jr.": {
+   "price": 200,
+   "book": "Fanatics",
+   "all": [
+    [
+     "Fanatics",
+     200
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "CLE Raheim Sanders (RB): Questionable, Hip",
+  "CLE Denzel Boston (WR): Questionable, Quadricep",
+  "LV Brock Bowers (TE): Questionable, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "CLE": "Deshaun Watson",
+   "LV": "Fernando Mendoza"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Sunday Night Football, flexed from 1:00 PM. Raiders TE Brock Bowers (ankle) is questionable after missing Friday's practice and Browns WR Denzel Boston (quad) is questionable after sitting out all week; both are simulated as playing but get no calls. Check the 6:50 PM ET inactives.",
+   "Browns RB Raheim Sanders was activated from injured reserve and plays behind Quinshon Judkins and Dylan Sampson; RB Jaleel McLaughlin was waived.",
+   "Heavy rain and building wind: lean away from receiving-yard overs, toward rushing volume or unders.",
+   "The model's total (29) sits 10.5 under bet365's 39.5 (BetMGM was at 41 on Nov 24, so the market has already come down). Watson and Mendoza are confirmed starters; the gap is the weather adjustment for steady rain and wind building past 20 mph, so an under is a weather bet."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Raiders-Browns first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/raiders-browns-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "Anytime TD prices: Fanatics Raiders-Browns (Nov 27) odds blog",
+   "url": "https://betfanatics.com/blog/raiders-vs-browns-odds-spreads-and-lines"
+  },
+  {
+   "label": "Anytime TD best prices by book: OddsShopper Raiders-Browns (Nov 28)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/las-vegas-raiders-vs-cleveland-browns-anytime-td-picks-2026-11-29"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "Browns.com: Denzel Boston questionable (Nov 27)",
+   "url": "https://www.clevelandbrowns.com/news/denzel-boston-listed-as-questionable-for-week-12-against-the-raiders-injury-report"
+  },
+  {
+   "label": "NBC/Rotoworld: Raheim Sanders activated to play SNF (Nov 28)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-28/raheim-sanders-activated-from-ir-to-play-in-snf"
+  },
+  {
+   "label": "FantasyAlarm Week 12 weather report (kickoff-window hourly figures, Nov 27)",
+   "url": "https://www.fantasyalarm.com/articles/nfl/nfl-weather/nfl-week-12-weather-report-fantasy-football-dfs-impact/199376"
+  },
+  {
+   "label": "ffbeacon game weather (NWS data, read Sat Nov 28 4 PM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  }
+ ]
+}

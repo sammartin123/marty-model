@@ -1,0 +1,432 @@
+{
+ "home": "SF",
+ "away": "SEA",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "SF": "00-0036972",
+  "SEA": "00-0034869"
+ },
+ "out": [
+  "00-0037834",
+  "00-0038797",
+  "00-0040172"
+ ],
+ "status": {
+  "00-0031408": "Questionable",
+  "00-0037834": "Out",
+  "00-0040172": "Out",
+  "00-0038797": "Out"
+ },
+ "out_json": "out/SEA_SF.json",
+ "meta": {
+  "title": "Seahawks at 49ers",
+  "home_name": "49ers",
+  "away_name": "Seahawks",
+  "home_city": "San Francisco",
+  "away_city": "Seattle",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 4:25 PM ET",
+  "time": "4:25 PM",
+  "venue": "Levi's Stadium, San Francisco",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "outdoors",
+  "lat": 37.403,
+  "lon": -121.97,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": 1.5,
+  "total": 42.5,
+  "ml_home": 100,
+  "ml_away": -120,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": 1.5,
+    "total": 42.5,
+    "ml_home": 103,
+    "ml_away": -121
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Rain likely, windy",
+  "precip": 83,
+  "wind": "S 16 mph easing to 12, gusts 24 to 29",
+  "rain_flag": true,
+  "note": "Santa Clara (Levi's Stadium, outdoors), low 60s: FantasyAlarm's hourly table has an 83% chance of rain through the game window rising to 90%, with south winds around 16 mph at kickoff (NWS-based ffbeacon: 17 mph, gusts 32, 98% light rain).",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim trims passing and scoring by the measured rain effect weighted by the rain chance, plus the full 15+ mph wind effect."
+ },
+ "wx_model": {
+  "pass_mult": 0.922,
+  "cr_mult": 0.815,
+  "td_shift": -0.452,
+  "fg_shift": -0.307
+ },
+ "td_odds": {
+  "Christian McCaffrey": {
+   "price": -155,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -155
+    ],
+    [
+     "Fanatics",
+     -170
+    ]
+   ]
+  },
+  "Jaxon Smith-Njigba": {
+   "price": 125,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     110
+    ],
+    [
+     "Fanatics",
+     125
+    ],
+    [
+     "FanDuel",
+     125
+    ]
+   ]
+  },
+  "Zach Charbonnet": {
+   "price": 135,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     135
+    ],
+    [
+     "Fanatics",
+     115
+    ],
+    [
+     "Circa",
+     135
+    ]
+   ]
+  },
+  "Mike Evans": {
+   "price": 180,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     160
+    ],
+    [
+     "Fanatics",
+     180
+    ]
+   ]
+  },
+  "George Kittle": {
+   "price": 270,
+   "book": "BetMGM (Nov 28)",
+   "all": [
+    [
+     "BetMGM",
+     195
+    ],
+    [
+     "BetMGM (Nov 28)",
+     270
+    ],
+    [
+     "Fanatics",
+     180
+    ]
+   ]
+  },
+  "Jadarian Price": {
+   "price": 240,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     240
+    ]
+   ]
+  },
+  "AJ Barner": {
+   "price": 260,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     260
+    ]
+   ]
+  },
+  "Deebo Samuel Sr.": {
+   "price": 330,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     320
+    ],
+    [
+     "Fanatics",
+     330
+    ]
+   ]
+  },
+  "Keenan Allen": {
+   "price": 350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     350
+    ]
+   ]
+  },
+  "Cooper Kupp": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425
+    ]
+   ]
+  },
+  "Rashid Shaheed": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425
+    ]
+   ]
+  },
+  "Kaelon Black": {
+   "price": 500,
+   "book": "Fanatics",
+   "all": [
+    [
+     "Fanatics",
+     500
+    ]
+   ]
+  },
+  "Sam Darnold": {
+   "price": 1200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1200
+    ]
+   ]
+  },
+  "Eric Saubert": {
+   "price": 1500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1500
+    ]
+   ]
+  },
+  "Luke Farrell": {
+   "price": 1600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1600
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Jaxon Smith-Njigba": [
+   {
+    "stat": "rec",
+    "line": 97.5,
+    "over": -115,
+    "book": "BetMGM (Nov 24)",
+    "under": -115
+   }
+  ],
+  "Mike Evans": [
+   {
+    "stat": "rec",
+    "line": 57.5,
+    "over": -115,
+    "book": "BetMGM (Nov 24)",
+    "under": -115
+   }
+  ],
+  "George Kittle": [
+   {
+    "stat": "rec",
+    "line": 49.5,
+    "over": -115,
+    "book": "BetMGM (Nov 24)",
+    "under": -115
+   }
+  ],
+  "Christian McCaffrey": [
+   {
+    "stat": "rec",
+    "line": 29.5,
+    "over": -115,
+    "book": "BetMGM (Nov 24)",
+    "under": -115
+   },
+   {
+    "stat": "rush",
+    "line": 51.5,
+    "over": -120,
+    "book": "BetMGM (Nov 24)",
+    "under": -111
+   }
+  ],
+  "Keenan Allen": [
+   {
+    "stat": "rec",
+    "line": 26.5,
+    "over": -115,
+    "book": "BetMGM (Nov 24)",
+    "under": -115
+   }
+  ],
+  "Zach Charbonnet": [
+   {
+    "stat": "rush",
+    "line": 58.5,
+    "over": -120,
+    "book": "BetMGM (Nov 24)",
+    "under": -111
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -105,
+    "book": "BetMGM"
+   }
+  ],
+  "Jadarian Price": [
+   {
+    "stat": "rush",
+    "line": 26.5,
+    "over": -120,
+    "book": "BetMGM (Nov 24)",
+    "under": -111
+   }
+  ],
+  "Kaelon Black": [
+   {
+    "stat": "rush",
+    "line": 20.5,
+    "over": -120,
+    "book": "BetMGM (Nov 24)",
+    "under": -110
+   }
+  ]
+ },
+ "injuries": [
+  "SF Mike Evans (WR): Questionable, Achilles",
+  "SF Brock Purdy (QB): Out, Ankle",
+  "SF Jordan Watkins (WR): Out, Groin",
+  "SEA Emanuel Wilson: Out (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "SF": "Mac Jones",
+   "SEA": "Sam Darnold"
+  },
+  "report_final": true,
+  "low_conf": {
+   "SF": "Mac Jones has 1 pass attempts for the 49ers this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "49ers QB Brock Purdy (ankle) is out, so Mac Jones starts; he has almost no attempts for San Francisco this season, so the 49ers' player calls and the game lines are held. Seattle's player calls stay live.",
+   "Seahawks RB Emanuel Wilson is left out of the sim: he was moved to special teams once Zach Charbonnet returned and was a healthy scratch in Week 10, so the carry share the data gives him from September is stale. He may get a few touches with George Holani on injured reserve.",
+   "The 49ers' TD and yardage prices were posted Nov 24 to 26, when Purdy was still expected to play, so they may have moved. 49ers WR Mike Evans (Achilles) is questionable but expected to play; WR Jordan Watkins and RB Isaac Guerendo are out.",
+   "Rain and wind in Santa Clara: lean away from receiving-yard overs, especially secondary targets.",
+   "The model's total (30) sits 12.5 under the book's 42.5 and gives the 49ers 30% against the book's 48%. Darnold and Mac Jones are confirmed starters: the gap comes from Jones's thin record with San Francisco plus the rain and wind, and the game lines are held."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Seahawks-49ers first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/seahawks-49ers-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "BetMGM: Seahawks-49ers prediction and player props (yardage lines, Nov 24)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/seahawks-49ers-prediction-odds-player-prop-bets-picks-week-12-jaa/"
+  },
+  {
+   "label": "Anytime TD prices: Fanatics Seahawks-49ers (Nov 27) odds blog",
+   "url": "https://betfanatics.com/blog/seahawks-vs-49ers-odds-spreads-and-lines"
+  },
+  {
+   "label": "Anytime TD best prices by book: OddsShopper Seahawks-49ers (Nov 28)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/seattle-seahawks-vs-san-francisco-49ers-anytime-td-picks-2026-11-29"
+  },
+  {
+   "label": "RotoBaller: Week 12 TD props (FanDuel price for Smith-Njigba, Nov 28)",
+   "url": "https://www.rotoballer.com/week-12-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2006566"
+  },
+  {
+   "label": "BettingPros Week 12 primer (Charbonnet receptions at BetMGM, Nov 27)",
+   "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/"
+  },
+  {
+   "label": "49ers.com: Purdy out, Mac Jones to start vs Seahawks (Nov 27)",
+   "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "FantasyAlarm Week 12 weather report (kickoff-window hourly figures, Nov 27)",
+   "url": "https://www.fantasyalarm.com/articles/nfl/nfl-weather/nfl-week-12-weather-report-fantasy-football-dfs-impact/199376"
+  },
+  {
+   "label": "ffbeacon game weather (NWS data, read Sat Nov 28 4 PM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Fantasy Footballers: Emanuel Wilson healthy scratch in Week 10",
+   "url": "https://www.thefantasyfootballers.com/news/647925/emanuel-wilson-healthy-scratch-in-week-10/"
+  },
+  {
+   "label": "Fantasy Footballers: Emanuel Wilson relegated to special teams",
+   "url": "https://www.thefantasyfootballers.com/news/645766/emanuel-wilson-relegated-to-special-teams-monday/"
+  }
+ ]
+}

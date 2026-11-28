@@ -1,0 +1,291 @@
+{
+ "home": "MIN",
+ "away": "ATL",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "MIN": "00-0029604",
+  "ATL": "00-0039917"
+ },
+ "out": [
+  "00-0037741",
+  "00-0038994",
+  "00-0041044"
+ ],
+ "status": {
+  "00-0037741": "Out",
+  "00-0041044": "Out",
+  "00-0038994": "Out"
+ },
+ "out_json": "out/ATL_MIN.json",
+ "meta": {
+  "title": "Falcons at Vikings",
+  "home_name": "Vikings",
+  "away_name": "Falcons",
+  "home_city": "Minnesota",
+  "away_city": "Atlanta",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "U.S. Bank Stadium, Minnesota",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "dome",
+  "lat": 44.974,
+  "lon": -93.258,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": -6.5,
+  "total": 41.5,
+  "ml_home": -330,
+  "ml_away": 265,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": -7.0,
+    "total": 41.5,
+    "ml_home": -310,
+    "ml_away": 252
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "U.S. Bank Stadium is a fixed-roof dome.",
+  "effect": "No weather adjustment."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Bijan Robinson": {
+   "price": -125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -125
+    ],
+    [
+     "Fanatics",
+     -175
+    ]
+   ]
+  },
+  "Justin Jefferson": {
+   "price": 125,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     -110
+    ],
+    [
+     "Fanatics",
+     125
+    ],
+    [
+     "Hard Rock Bet",
+     -105
+    ]
+   ]
+  },
+  "Aaron Jones": {
+   "price": 145,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     145
+    ],
+    [
+     "Fanatics",
+     130
+    ]
+   ]
+  },
+  "Jordan Mason": {
+   "price": 150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     150
+    ],
+    [
+     "Fanatics",
+     105
+    ]
+   ]
+  },
+  "T.J. Hockenson": {
+   "price": 175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     175
+    ],
+    [
+     "Fanatics",
+     175
+    ]
+   ]
+  },
+  "Drake London": {
+   "price": 270,
+   "book": "Circa",
+   "all": [
+    [
+     "BetMGM",
+     210
+    ],
+    [
+     "Circa",
+     270
+    ]
+   ]
+  },
+  "Jauan Jennings": {
+   "price": 320,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     320
+    ]
+   ]
+  },
+  "Kyle Pitts": {
+   "price": 395,
+   "book": "Circa",
+   "all": [
+    [
+     "BetMGM",
+     380
+    ],
+    [
+     "Circa",
+     395
+    ]
+   ]
+  },
+  "Khalil Herbert": {
+   "price": 650,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     650
+    ]
+   ]
+  },
+  "Olamide Zaccheaus": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700
+    ]
+   ]
+  },
+  "Michael Penix Jr.": {
+   "price": 950,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     950
+    ]
+   ]
+  },
+  "Kirk Cousins": {
+   "price": 1200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1200
+    ]
+   ]
+  },
+  "Austin Hooper": {
+   "price": 1750,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1750
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "ATL Jahan Dotson (WR): Out, Hamstring",
+  "ATL Zachariah Branch (WR): Out, Hamstring",
+  "MIN Jordan Addison (WR): Out, Thumb"
+ ],
+ "inputs": {
+  "qbs": {
+   "MIN": "Kirk Cousins",
+   "ATL": "Michael Penix Jr."
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Vikings QB Kirk Cousins starts; Kevin O'Connell said Kyler Murray backs him up. Vikings WR Jordan Addison is out.",
+   "Falcons WRs Jahan Dotson and Zachariah Branch are out and RB Brian Robinson Jr. is on injured reserve. The books disagree on Justin Jefferson (BetMGM -110, Fanatics +125 on Nov 25): check your own price."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Falcons-Vikings first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/falcons-vikings-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "Anytime TD prices: Fanatics Falcons-Vikings (Nov 25) odds blog",
+   "url": "https://betfanatics.com/blog/falcons-vs-vikings-odds-spreads-and-lines"
+  },
+  {
+   "label": "Anytime TD best prices by book: OddsShopper Falcons-Vikings (Nov 28)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/atlanta-falcons-vs-minnesota-vikings-anytime-td-picks-2026-11-29"
+  },
+  {
+   "label": "Hard Rock Bet: Week 12 anytime TD bets (Nov 28)",
+   "url": "https://www.hardrock.bet/news/nfl-touchdown-predictions-the-best-anytime-td-bets-for-week-12"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "NBC/Rotoworld: Kyler Murray will back up Cousins in Week 12 (Nov 27)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/kyler-murray-will-back-up-cousins-in-week-12"
+  }
+ ]
+}

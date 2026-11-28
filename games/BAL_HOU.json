@@ -1,0 +1,319 @@
+{
+ "home": "HOU",
+ "away": "BAL",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "HOU": "00-0039163",
+  "BAL": "00-0033119"
+ },
+ "out": [
+  "00-0036556",
+  "00-0038608"
+ ],
+ "status": {
+  "00-0036556": "Out",
+  "00-0038608": "Out"
+ },
+ "out_json": "out/BAL_HOU.json",
+ "meta": {
+  "title": "Ravens at Texans",
+  "home_name": "Texans",
+  "away_name": "Ravens",
+  "home_city": "Houston",
+  "away_city": "Baltimore",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Reliant Stadium, Houston",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "retractable",
+  "lat": 29.685,
+  "lon": -95.411,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": -6.5,
+  "total": 47.5,
+  "ml_home": -320,
+  "ml_away": 260,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": -6.5,
+    "total": 47.5,
+    "ml_home": -335,
+    "ml_away": 268
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "NRG Stadium has a retractable roof; it is expected closed, so treated as indoors.",
+  "effect": "No weather adjustment."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Derrick Henry": {
+   "price": -155,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -155
+    ]
+   ]
+  },
+  "David Montgomery": {
+   "price": 105,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     105
+    ]
+   ]
+  },
+  "Nico Collins": {
+   "price": 125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     125
+    ]
+   ]
+  },
+  "Zay Flowers": {
+   "price": 215,
+   "book": "Circa",
+   "all": [
+    [
+     "BetMGM",
+     150
+    ],
+    [
+     "Circa",
+     215
+    ]
+   ]
+  },
+  "Woody Marks": {
+   "price": 195,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     195
+    ]
+   ]
+  },
+  "Dalton Schultz": {
+   "price": 230,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     230
+    ]
+   ]
+  },
+  "Tank Dell": {
+   "price": 230,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     230
+    ]
+   ]
+  },
+  "Xavier Hutchinson": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     250
+    ]
+   ]
+  },
+  "Rashod Bateman": {
+   "price": 350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     350
+    ]
+   ]
+  },
+  "Marvin Harrison Jr.": {
+   "price": 350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     350
+    ]
+   ]
+  },
+  "Justice Hill": {
+   "price": 360,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     360
+    ]
+   ]
+  },
+  "Mark Andrews": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390
+    ]
+   ]
+  },
+  "Ja'Kobi Lane": {
+   "price": 450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     450
+    ]
+   ]
+  },
+  "C.J. Stroud": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500
+    ]
+   ]
+  },
+  "Jacoby Brissett": {
+   "price": 850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     850
+    ]
+   ]
+  },
+  "Josh Cuevas": {
+   "price": 950,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     950
+    ]
+   ]
+  },
+  "Cade Stover": {
+   "price": 1200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1200
+    ]
+   ]
+  },
+  "Emari Demercado": {
+   "price": 1600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1600
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Nico Collins": [
+   {
+    "stat": "rec",
+    "line": 57.5,
+    "over": -114,
+    "book": "FanDuel"
+   }
+  ]
+ },
+ "injuries": [
+  "HOU Brevin Jordan (TE): Out, Finger",
+  "HOU Kayshon Boutte (WR): Out, Hip"
+ ],
+ "inputs": {
+  "qbs": {
+   "HOU": "C.J. Stroud",
+   "BAL": "Jacoby Brissett"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Ravens QB Lamar Jackson is on injured reserve after thumb surgery, so Jacoby Brissett starts again.",
+   "Texans WR Kayshon Boutte and TE Brevin Jordan are out; WR Marvin Harrison Jr. and RB Woody Marks came off the report and play."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Ravens-Texans first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/ravens-texans-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "Anytime TD best prices by book: OddsShopper Ravens-Texans (Nov 28)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/baltimore-ravens-vs-houston-texans-anytime-td-picks-2026-11-29"
+  },
+  {
+   "label": "FanDuel yardage lines: SBR Week 12 player props (Nov 27)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-12-2026/"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "Yahoo: Ravens Week 12 injury report (Nov 27)",
+   "url": "https://sports.yahoo.com/nfl/articles/ravens-week-12-injury-report-180610583.html"
+  },
+  {
+   "label": "DK Network Week 12 weather forecast and roof status (Nov 27)",
+   "url": "https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "home": "CIN",
+ "away": "NO",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "CIN": "00-0036442",
+  "NO": "00-0040743"
+ },
+ "out": [
+  "00-0036040"
+ ],
+ "status": {
+  "00-0036410": "Questionable",
+  "00-0038619": "Questionable",
+  "00-0035644": "Questionable",
+  "00-0036040": "Out"
+ },
+ "out_json": "out/NO_CIN.json",
+ "meta": {
+  "title": "Saints at Bengals",
+  "home_name": "Bengals",
+  "away_name": "Saints",
+  "home_city": "Cincinnati",
+  "away_city": "New Orleans",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Paycor Stadium, Cincinnati",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "outdoors",
+  "lat": 39.095,
+  "lon": -84.516,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": -9.5,
+  "total": 48.5,
+  "ml_home": -600,
+  "ml_away": 450,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": -9.5,
+    "total": 48.5,
+    "ml_home": -551,
+    "ml_away": 418
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Rain likely, breezy",
+  "precip": 95,
+  "wind": "S 10 to 15 mph, gusts 21 to 31",
+  "rain_flag": true,
+  "note": "Cincinnati (Paycor Stadium, outdoors), about 50F: the NWS-based forecast has a 95% chance of light rain at the 1 PM kickoff (FantasyAlarm's hourly table shows rain from 1 PM on), with south winds building toward 15 mph and gusts into the 20s.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim trims passing and scoring by the measured rain effect weighted by the rain chance; half the wind effect is added because the sustained wind sits right around 15 mph."
+ },
+ "wx_model": {
+  "pass_mult": 0.929,
+  "cr_mult": 0.823,
+  "td_shift": -0.44,
+  "fg_shift": -0.288
+ },
+ "td_odds": {
+  "Ja'Marr Chase": {
+   "price": -130,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -130
+    ]
+   ]
+  },
+  "Chase Brown": {
+   "price": -118,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -118
+    ]
+   ]
+  },
+  "Tee Higgins": {
+   "price": 110,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     110
+    ]
+   ]
+  },
+  "Samaje Perine": {
+   "price": 140,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     140
+    ]
+   ]
+  },
+  "Travis Etienne": {
+   "price": 145,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     145
+    ]
+   ]
+  },
+  "Chris Olave": {
+   "price": 170,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     170
+    ]
+   ]
+  },
+  "Mike Gesicki": {
+   "price": 200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     200
+    ]
+   ]
+  },
+  "Tyler Shough": {
+   "price": 333,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     333
+    ]
+   ]
+  },
+  "Alvin Kamara": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390
+    ]
+   ]
+  },
+  "Joe Burrow": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425
+    ]
+   ]
+  },
+  "Noah Fant": {
+   "price": 450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     450
+    ]
+   ]
+  },
+  "Drew Sample": {
+   "price": 1050,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1050
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Joe Burrow": [
+   {
+    "stat": "pass",
+    "line": 294.5,
+    "over": -114,
+    "book": "FanDuel"
+   }
+  ],
+  "Tee Higgins": [
+   {
+    "stat": "rec",
+    "line": 68.5,
+    "over": -114,
+    "book": "FanDuel"
+   }
+  ],
+  "Chris Olave": [
+   {
+    "stat": "rec",
+    "line": 70.5,
+    "over": -114,
+    "book": "FanDuel"
+   }
+  ]
+ },
+ "injuries": [
+  "CIN Tee Higgins (WR): Questionable, Hamstring",
+  "CIN Andrei Iosivas (WR): Questionable, Thumb",
+  "NO Noah Fant (TE): Questionable, Calf",
+  "NO Juwan Johnson (TE): Out, Hamstring"
+ ],
+ "inputs": {
+  "qbs": {
+   "CIN": "Joe Burrow",
+   "NO": "Tyler Shough"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Bengals WR Tee Higgins (hamstring) was added to the report Friday after waking up sore; Zac Taylor called it not a concern. He is questionable and simulated as playing.",
+   "Bengals WR Andrei Iosivas was activated from injured reserve on Saturday, his first game since Week 2. Saints TE Juwan Johnson is out and TE Noah Fant (calf) is questionable.",
+   "Rain is close to certain in Cincinnati: lean away from receiving-yard overs.",
+   "The model's total (41) sits 7.5 under the book's 48.5. Burrow and Shough are both confirmed starters, so the gap is the weather adjustment for near-certain rain and a stiff breeze; the book has seen the same forecast, so an under here is a bet that the rain arrives as forecast."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Saints-Bengals first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/saints-bengals-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "FanDuel yardage lines: FantasyLife Week 12 props (Nov 27)",
+   "url": "https://www.fantasylife.com/articles/betting/week-12-nfl-player-props-and-anytime-td-bets"
+  },
+  {
+   "label": "SI: Saints vs Bengals props (FanDuel prices, Nov 28)",
+   "url": "https://www.si.com/betting/saints-vs-bengals-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-12-01m8ca1rdyd1"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "NBC/Rotoworld: Andrei Iosivas activated from IR (Nov 28)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-28/andrei-iosivas-finally-activated-ahead-of-week-12"
+  },
+  {
+   "label": "ffbeacon game weather (NWS data, read Sat Nov 28 4 PM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "FantasyAlarm Week 12 weather report (kickoff-window hourly figures, Nov 27)",
+   "url": "https://www.fantasyalarm.com/articles/nfl/nfl-weather/nfl-week-12-weather-report-fantasy-football-dfs-impact/199376"
+  },
+  {
+   "label": "DK Network Week 12 weather forecast and roof status (Nov 27)",
+   "url": "https://dknetwork.draftkings.com/2026/11/27/nfl-week-12-weather-forecast/"
+  }
+ ]
+}

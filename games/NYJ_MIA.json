@@ -1,0 +1,291 @@
+{
+ "home": "MIA",
+ "away": "NYJ",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-29",
+ "n_sims": 100000,
+ "seed": 20261129,
+ "neutral": false,
+ "qb": {
+  "MIA": "00-0040014",
+  "NYJ": "00-0030565"
+ },
+ "out": [
+  "00-0038728",
+  "00-0041511"
+ ],
+ "status": {
+  "00-0038728": "Out",
+  "00-0041511": "Out"
+ },
+ "out_json": "out/NYJ_MIA.json",
+ "meta": {
+  "title": "Jets at Dolphins",
+  "home_name": "Dolphins",
+  "away_name": "Jets",
+  "home_city": "Miami",
+  "away_city": "New York",
+  "kickoff": "Sun Nov 29, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Hard Rock Stadium, Miami",
+  "generated": "Sat Nov 28, 2026",
+  "roof": "outdoors",
+  "lat": 25.958,
+  "lon": -80.239,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found across BetMGM, Fanatics, FanDuel, DraftKings, Hard Rock Bet, Circa and BetRivers (BetMGM per-game pages Nov 26, Fanatics blogs Nov 25 to 27, OddsShopper and RotoBaller tables Nov 28; prediction markets and offshore books are not used). Most prices are two to three days old and some were posted before late injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are FanDuel overs (Nov 27) and BetMGM's Seahawks-49ers lines (Nov 24)."
+ },
+ "market": {
+  "spread_home": 5.5,
+  "total": 40.5,
+  "ml_home": 205,
+  "ml_away": -250,
+  "book": "bet365 (Fri Nov 27, via Fox Sports)",
+  "others": [
+   {
+    "book": "DraftKings (Sat Nov 28, via CBS Sports)",
+    "spread_home": 5.5,
+    "total": 39.5,
+    "ml_home": 213,
+    "ml_away": -259
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Dry, warm",
+  "precip": 6,
+  "wind": "Light, 3 to 8 mph",
+  "rain_flag": false,
+  "note": "Miami Gardens (Hard Rock Stadium, outdoors): about 77 to 79F, light winds and a 5 to 10% chance of a shower at kickoff.",
+  "effect": "No weather adjustment."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Ollie Gordon II": {
+   "price": -111,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -111
+    ]
+   ]
+  },
+  "Breece Hall": {
+   "price": -105,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -105
+    ]
+   ]
+  },
+  "Braelon Allen": {
+   "price": 215,
+   "book": "DraftKings",
+   "all": [
+    [
+     "BetMGM",
+     150
+    ],
+    [
+     "DraftKings",
+     215
+    ]
+   ]
+  },
+  "Garrett Wilson": {
+   "price": 175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     175
+    ]
+   ]
+  },
+  "Adonai Mitchell": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     250
+    ]
+   ]
+  },
+  "Caleb Douglas": {
+   "price": 335,
+   "book": "BetRivers",
+   "all": [
+    [
+     "BetMGM",
+     280
+    ],
+    [
+     "BetRivers",
+     335
+    ]
+   ]
+  },
+  "Malik Washington": {
+   "price": 390,
+   "book": "BetMGM (Nov 28)",
+   "all": [
+    [
+     "BetMGM",
+     350
+    ],
+    [
+     "BetMGM (Nov 28)",
+     390
+    ]
+   ]
+  },
+  "Greg Dulcich": {
+   "price": 440,
+   "book": "BetRivers",
+   "all": [
+    [
+     "BetMGM",
+     400
+    ],
+    [
+     "BetRivers",
+     440
+    ]
+   ]
+  },
+  "Mason Taylor": {
+   "price": 475,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     475
+    ]
+   ]
+  },
+  "Jaylen Wright": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500
+    ]
+   ]
+  },
+  "Chris Bell": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700
+    ]
+   ]
+  },
+  "Geno Smith": {
+   "price": 1000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1000
+    ]
+   ]
+  },
+  "Jeremy Ruckert": {
+   "price": 1850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1850
+    ]
+   ]
+  },
+  "Kaytron Allen": {
+   "price": 2000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     2000
+    ]
+   ]
+  },
+  "Jalen Tolbert": {
+   "price": 2500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     2500
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "MIA Jared Wayne (WR): Out, Quadricep",
+  "NYJ Omar Cooper Jr. (WR): Out, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "MIA": "Kyle McCord",
+   "NYJ": "Geno Smith"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Dolphins QB Kyle McCord keeps the job with Malik Willis on injured reserve. Dolphins RB De'Von Achane is on injured reserve and WR Jared Wayne is out; Jets WR Omar Cooper Jr. is out."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (Fox Sports Week 12 odds, lines as of Fri Nov 27, updated 6:22 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Alternative lines: DraftKings (CBS Sports Week 12 betting lines, Sat Nov 28, 10:48 AM ET)",
+   "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/"
+  },
+  {
+   "label": "Anytime TD prices: BetMGM Jets-Dolphins first and anytime TD odds (Nov 26)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/jets-dolphins-first-anytime-td-odds-picks-week-12-gaa/"
+  },
+  {
+   "label": "Anytime TD best prices by book: OddsShopper Jets-Dolphins (Nov 28)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/new-york-jets-vs-miami-dolphins-anytime-td-picks-2026-11-29"
+  },
+  {
+   "label": "CBS Sports: NFL Week 12 final injury report (Fri Nov 27)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
+  },
+  {
+   "label": "Sharp Football: Jets-Dolphins preview, McCord stays the starter (Nov 25)",
+   "url": "https://www.sharpfootballanalysis.com/fantasy/jets-dolphins-week-12-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
+  },
+  {
+   "label": "ffbeacon game weather (NWS data, read Sat Nov 28 4 PM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "FantasyAlarm Week 12 weather report (kickoff-window hourly figures, Nov 27)",
+   "url": "https://www.fantasyalarm.com/articles/nfl/nfl-weather/nfl-week-12-weather-report-fantasy-football-dfs-impact/199376"
+  }
+ ]
+}

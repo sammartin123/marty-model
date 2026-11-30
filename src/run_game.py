@@ -8,6 +8,30 @@ import model as M
 # so a call needs the model to disagree strongly. Revisit once the tracker has a few hundred graded props.
 CALL_W = 0.4
 
+# Call rules (Dec 2026, after a 26-48 start). Must match src/template.html (tdCall) and src/ledger.py.
+# Anytime TD: Play = blended edge 5+ points and sim 15%+; Lean = 1.5+ points and sim 10%+. No fades: the
+# sportsbook Sam uses only takes bets on a player to score. A TD price only supports a call if it was quoted on
+# game day or the day before (FRESH_DAYS); older prices are shown but gated 'Old price'.
+# Yardage props and moneylines are projection only (no calls) until they are tested against real lines.
+TD_PLAY, TD_PLAY_MIN, TD_LEAN, TD_LEAN_MIN = 0.05, 0.15, 0.015, 0.10
+FRESH_DAYS = 1
+
+def td_quote(od, gameday):
+    """Best anytime TD quote, preferring prices quoted on game day or the day before.
+    td_odds entry: {"price", "book", "date"?, "all": [[book, price, "YYYY-MM-DD"?], ...]}."""
+    def fresh(d):
+        if not d:
+            return False
+        age = (gameday - pd.Timestamp(d).normalize()).days
+        return 0 <= age <= FRESH_DAYS
+    dec = lambda p: 1 + (p / 100 if p > 0 else 100 / -p)
+    quotes = [dict(book=q[0], price=q[1], date=(q[2] if len(q) > 2 else None)) for q in od.get('all', [])]
+    if not quotes:
+        quotes = [dict(book=od['book'], price=od['price'], date=od.get('date'))]
+    fq = [q for q in quotes if fresh(q['date'])]
+    best = max(fq or quotes, key=lambda q: dec(q['price']))
+    return dict(price=best['price'], book=best['book'], date=best['date'], fresh=bool(fq))
+
 
 _REAL = {}
 def REAL_SCORES():
@@ -326,11 +350,13 @@ def run(G, db=None, quiet=False, record=True):
                     d['form'] = dict(label=lab, season=float(cs[key].mean()), last3=float(cs[key].tail(3).mean()), games=int(len(cs)))
             if norm(df.name[j]) in odds:
                 od = odds[norm(df.name[j])]; matched.add(norm(df.name[j]))
-                d['td_mkt'] = dict(price=od['price'], book=od['book'], implied=implied(od['price']), all=od.get('all', []))
-                d['td_edge'] = p_td - implied(od['price'])
+                tq = td_quote(od, asof.normalize())
+                d['td_mkt'] = dict(price=tq['price'], book=tq['book'], date=tq['date'], fresh=tq['fresh'],
+                                   implied=implied(tq['price']), all=od.get('all', []))
+                d['td_edge'] = p_td - implied(tq['price'])
                 # calls use a blend of model and book (see CALL_W): the book has been the more accurate of the two
-                d['p_td_call'] = CALL_W * p_td + (1 - CALL_W) * implied(od['price'])
-                d['call_edge'] = d['p_td_call'] - implied(od['price'])
+                d['p_td_call'] = CALL_W * p_td + (1 - CALL_W) * implied(tq['price'])
+                d['call_edge'] = d['p_td_call'] - implied(tq['price'])
             if norm(df.name[j]) in ylines:
                 d['lines'] = []
                 matched.add(norm(df.name[j]))

@@ -33,7 +33,9 @@ runbook for the weekly run and the rules that always apply.
      (look ids up in `data/roster_weekly_<season>.csv`). If a starting QB is out, set `qb` to the replacement's id.
      List notable statuses in `injuries` as short strings.
    - Odds: spread, total and moneyline from a named book (bet365 or Stake preferred, then ESPN/DraftKings).
-     Anytime TD prices for every player you can find, keeping the best price and its book. Yardage lines if posted.
+     Anytime TD prices for every player you can find, keeping the best price and its book, and the date each price was
+     quoted (`all: [[book, price, "YYYY-MM-DD"], ...]`): only prices from game day or the day before can make a call.
+     Yardage lines if posted (shown as projections only; no yardage or moneyline calls, no TD fades; see README).
    - Weather: confirm outdoors, dome or retractable roof first (the schedule often leaves it blank).
      Outdoor games only: use the hourly forecast for the kickoff window, not the daily summary.
      Set `weather` (summary, precip %, wind, note, effect) and `wx_model` using the measured effects in the README.
@@ -69,7 +71,7 @@ weeks: if the model's probabilities start beating the book's on graded props, th
 Sam wants every Sunday game on the page, with calls only where the data is fully confirmed. See README
 "Run a whole slate". For a new week: copy the latest file in `slates/`, replace the games, then for each game
 fill in `market` (ESPN/DraftKings lines are fine), `td_odds` only for players whose price you actually found
-from a named book, `weather` for outdoor venues, and `sources`. The data's injury file is the Friday report, so search for Saturday downgrades and additions (one
+from a named book, with the date of each quote (Saturday quotes are fresh for Sunday; older ones show as Old price), `weather` for outdoor venues, and `sources`. The data's injury file is the Friday report, so search for Saturday downgrades and additions (one
 search like "NFL Week N injury downgrades ruled out Saturday", plus each team's questionable skill players)
 and add them to the game as `out_names` or `q_names` with a note and source. Check every low-confidence quarterback flag
 the run prints against the news and add a short `notes` line explaining it. Never add a TD price you did not

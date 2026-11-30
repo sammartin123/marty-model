@@ -1,7 +1,8 @@
 """Results tracker. Every run snapshots its calls before kickoff (ledger/pending/<game_id>.json);
 once a game is final the snapshot is graded and moved into ledger/graded.json.
 
-Call thresholds here must match the page (src/template.html, tdCall / lineCall / leans)."""
+Call thresholds here must match the page (src/template.html, tdCall / lineCall / leans) and run_game.py.
+Since Dec 2026: no TD fades, TD calls need a fresh price, yardage and moneyline are logged as 'shadow' only."""
 import os, json, glob, datetime as dt
 from zoneinfo import ZoneInfo
 import pandas as pd
@@ -33,22 +34,25 @@ def log_game(G, o):
     for p in o['players']:
         gate = 'QB unclear' if p.get('low_conf') else ('Questionable' if p.get('status') == 'Questionable' else (None if final else 'Injuries not final'))
         if p.get('td_mkt'):
+            # Rules from Dec 2026 (see run_game.TD_PLAY): bigger edge for a Play, no fades, fresh prices only.
             e = p.get('call_edge', p['td_edge'])     # model blended with the book (run_game.CALL_W)
-            base = 'play' if (e >= .03 and p['p_td'] >= .10) else 'lean' if (e >= .015 and p['p_td'] >= .10) else 'fade' if e <= -.05 else 'pass'
-            if base == 'fade' and p.get('is_qb'):
-                base = 'pass'            # same rule as the page: never fade a quarterback
+            base = 'play' if (e >= .05 and p['p_td'] >= .15) else 'lean' if (e >= .015 and p['p_td'] >= .10) else 'pass'
+            g1 = gate or ('Old price' if p['td_mkt'].get('fresh') is False and base != 'pass' else None)
             E.append(dict(kind='td', pid=p['id'], name=p['name'], team=p['team'], price=p['td_mkt']['price'], book=p['td_mkt']['book'],
-                          sim=round(p['p_td'], 4), mkt=round(p['td_mkt']['implied'], 4), p_call=round(p.get('p_td_call', p['p_td']), 4), call=base, live=gate is None and base != 'pass', gate=gate))
+                          price_date=p['td_mkt'].get('date'), sim=round(p['p_td'], 4), mkt=round(p['td_mkt']['implied'], 4),
+                          p_call=round(p.get('p_td_call', p['p_td']), 4), call=base, live=g1 is None and base != 'pass', gate=g1))
         for L in p.get('lines', []):
+            # Yardage props are projection only (no calls). The side the model would have taken is kept as
+            # 'shadow' so these lines build an archive for testing yardage calls later.
             pc = L.get('p_call_over', L['p_over'])
             side = 'over' if pc >= .5 else 'under'
             pr = max(pc, 1 - pc); price = L.get(side)
             edge = pr - (imp(price) if price is not None else .524)
-            base = 'play' if edge >= .04 else 'lean' if edge >= .02 else 'pass'
-            g2 = gate or (None if price is not None else 'No price for that side') or ('Correlated' if L.get('corr') and base != 'pass' else None)
+            shadow = 'play' if edge >= .04 else 'lean' if edge >= .02 else 'pass'
             E.append(dict(kind='yards', pid=p['id'], name=p['name'], team=p['team'], stat=L['stat'], line=L['line'], side=side, price=price,
                           book=L.get('book'), sim=round(L['p_over'] if side == 'over' else 1 - L['p_over'], 4),
-                          mkt=round(L.get('p_mkt_over', .5) if side == 'over' else 1 - L.get('p_mkt_over', .5), 4), p_call=round(pr, 4), call=base, live=g2 is None and base != 'pass', gate=g2))
+                          mkt=round(L.get('p_mkt_over', .5) if side == 'over' else 1 - L.get('p_mkt_over', .5), 4), p_call=round(pr, 4),
+                          call='pass', shadow=shadow, live=False, gate='Yardage calls paused'))
     gm, mk = o['game'], o['market']; sp = mk['spread_home']; H, A = G['home'], G['away']
     def lean(kind, ok, **kw):
         hold = I.get('hold_lines')   # game lines held for a stated reason the model cannot see (e.g. a roster sell-off)
@@ -60,7 +64,9 @@ def log_game(G, o):
     over = gm['p_over'] >= gm['p_under']
     lean('total', max(gm['p_over'], gm['p_under']) >= .54, side='over' if over else 'under', line=mk['total'], price=-110, sim=round(max(gm['p_over'], gm['p_under']), 4))
     eh, ea = gm['p_home'] - imp(mk['ml_home']), gm['p_away'] - imp(mk['ml_away'])
-    lean('ml', max(eh, ea) >= .03, team=H if eh > ea else A, price=mk['ml_home'] if eh > ea else mk['ml_away'], sim=round(gm['p_home'] if eh > ea else gm['p_away'], 4))
+    # Moneyline leans are dropped (Dec 2026); the side the model liked is kept as 'shadow' for later testing.
+    E.append(dict(kind='ml', call='pass', shadow='lean' if max(eh, ea) >= .03 else 'pass', live=False, gate='Moneyline calls dropped',
+                  team=H if eh > ea else A, price=mk['ml_home'] if eh > ea else mk['ml_away'], sim=round(gm['p_home'] if eh > ea else gm['p_away'], 4)))
     os.makedirs(PEND, exist_ok=True)
     json.dump(dict(game_id=gid, season=G['season'], week=G['week'], away=A, home=H, kickoff_utc=ko.isoformat(), book=mk.get('book'),
                    logged_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes'), entries=E),
@@ -129,8 +135,8 @@ def summary(graded=None):
             if e['kind'] == 'td' and e.get('result') in ('win', 'loss'):
                 scored = 1.0 if e.get('actual', 0) > 0 else 0.0
                 sq_m += (e['sim'] - scored) ** 2; sq_b += (e['mkt'] - scored) ** 2; n += 1
-            if not e.get('live') or e.get('result') in (None, 'void'):
-                continue
+            if not e.get('live') or e.get('result') in (None, 'void') or e.get('call') == 'fade':
+                continue   # fades (dropped Dec 2026) were never bets, so they no longer show in the record
             key = ('td_' + e['call']) if e['kind'] == 'td' else e['kind']
             if key not in rec:
                 continue

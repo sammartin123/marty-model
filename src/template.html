@@ -272,20 +272,21 @@ function tdCall(D,p){
   if(!p.td_mkt) return {cls:'pass',label:'No price',base:'none'};
   if(p.low_conf) return {cls:'flag',label:'QB unclear',base:'none'};   // only his own team's quarterback holds a player call
   if(p.status==='Questionable') return {cls:'flag',label:'Questionable',base:'none'};
+  /* Rules since Dec 2026 (match src/ledger.py and run_game.py): Play = 5+ points over the price with a sim of 15%+,
+     Lean = 1.5+ points with a sim of 10%+. No fades: Sam's book only takes bets on a player to score.
+     A call needs a price quoted on game day or the day before. */
   const e=(p.call_edge!=null?p.call_edge:p.td_edge); let base='pass';   // model blended with the book
-  if(e>=.03 && p.p_td>=.10) base='play'; else if(e>=.015 && p.p_td>=.10) base='lean'; else if(e<=-.05) base='fade';
-  if(base==='fade' && p.is_qb) base='pass';   // the model still runs low on goal-line quarterbacks, so it never fades one
+  if(e>=.05 && p.p_td>=.15) base='play'; else if(e>=.015 && p.p_td>=.10) base='lean';
+  if(base!=='pass' && p.td_mkt.fresh===false) return {cls:'flag',label:'Old price',base:'none'};
   if(!isFinal(D) && base!=='pass') return {cls:'flag',label:'Wait: injuries',base:base,pending:true};
-  return {cls:base,label:{play:'Play',lean:'Lean',fade:'Fade',pass:'Pass'}[base],base:base};
+  return {cls:base,label:{play:'Play',lean:'Lean',pass:'Pass'}[base],base:base};
 }
+/* Yardage props are projection only (no Play or Lean) until they are tested against real lines. */
 function lineCall(D,p,L){
   const pc=(L.p_call_over!=null?L.p_call_over:L.p_over), side=pc>=.5?'over':'under', pr=Math.max(pc,1-pc);
   const price = side==='over'?L.over:L.under; const be = price!=null?imp(price):.524; const e=pr-be;
-  let base = e>=.04?'play':e>=.02?'lean':'pass', gate=null;
-  if(price==null && base!=='pass') gate='No '+side+' price';
-  else if(p.low_conf) gate='QB unclear'; else if(p.status==='Questionable') gate='Questionable'; else if(!isFinal(D)&&base!=='pass') gate='Wait: injuries'; else if(L.corr&&base!=='pass') gate='Correlated';
   const raw=side==='over'?L.p_over:1-L.p_over;
-  return {side,pr,raw,price,e,base,gate,pending:gate==='Wait: injuries'};
+  return {side,pr,raw,price,e,base:'pass',gate:'No call',pending:false};
 }
 function leans(D){
   const G=D.game, mk=D.market, H=D.meta.home, A=D.meta.away, sp=mk.spread_home, n=Math.abs(sp);
@@ -296,8 +297,9 @@ function leans(D){
   const sideP=Math.max(pFav,pDog), sideT = pFav>pDog?fav+' -'+n:dog+' +'+n;
   const ou=Math.max(G.p_over,G.p_under), ouT=(G.p_over>G.p_under?'Over ':'Under ')+mk.total;
   const eH=G.p_home-imp(mk.ml_home), eA=G.p_away-imp(mk.ml_away); const mlB=eH>eA?[H,eH,mk.ml_home]:[A,eA,mk.ml_away];
-  const out={fav,dog,n,pFav,pDog,gated, ml:{ok:mlB[1]>=.03,txt:mlB[0]+' '+am(mlB[2])}, side:{ok:sideP>=.54,txt:sideT}, tot:{ok:ou>=.54,txt:ouT}};
-  out.ml.tag=tag(out.ml.ok,out.ml.txt); out.side.tag=tag(out.side.ok,out.side.txt); out.tot.tag=tag(out.tot.ok,out.tot.txt);
+  const out={fav,dog,n,pFav,pDog,gated, ml:{ok:false,txt:mlB[0]+' '+am(mlB[2])}, side:{ok:sideP>=.54,txt:sideT}, tot:{ok:ou>=.54,txt:ouT}};
+  out.ml.tag='<span class="tag pass">No call</span>';   // moneyline leans dropped Dec 2026
+  out.side.tag=tag(out.side.ok,out.side.txt); out.tot.tag=tag(out.tot.ok,out.tot.txt);
   out.list = gated?[]:[out.side,out.tot,out.ml].filter(x=>x.ok).map(x=>x.txt);
   return out;
 }
@@ -535,15 +537,13 @@ const call = p => tdCall(D,p);
   const ax=el('div','axis'); [10,20,30,40,50,60,70,80,90].filter(v=>v/100<=MAX+.001).forEach(v=>{ const sp=el('span',null,v+'%'); sp.style.left=pos(v/100)+'%'; ax.appendChild(sp); }); bd.appendChild(ax);
   const plays=P.filter(p=>['play','lean'].includes(call(p).cls)).sort((a,b)=>b.td_edge-a.td_edge);
   const pend=P.filter(p=>call(p).pending && ['play','lean'].includes(call(p).base)).sort((a,b)=>b.td_edge-a.td_edge);
-  const fades=P.filter(p=>call(p).cls==='fade' && p.td_mkt.implied>=.2).sort((a,b)=>a.td_edge-b.td_edge).slice(0,3);
   const v=$('tdVerd');
   if(!plays.length && !pend.length) v.appendChild(el('div','verdict','<div class="who">No anytime TD price clears the bar</div><div class="num">Pass on TD scorers</div>'));
   pend.forEach(p=>v.appendChild(el('div','verdict','<div class="who">'+esc(p.name)+' · on hold until the injury report is final · needs '+am(p.td_mkt.price)+' or longer</div><div class="num" style="opacity:.75"><span class="m">Market '+pct(p.td_mkt.implied,1)+'</span> → <span class="s">Sim '+pct(p.p_td,1)+'</span><small>with book '+pct(p.p_td_call!=null?p.p_td_call:p.p_td,1)+' · '+((p.call_edge!=null?p.call_edge:p.td_edge)>0?'+':'')+(100*(p.call_edge!=null?p.call_edge:p.td_edge)).toFixed(1)+' pts</small></div>')));
   plays.forEach(p=>v.appendChild(el('div','verdict','<div class="who">'+esc(p.name)+' · '+call(p).label+' at '+am(p.td_mkt.price)+' or longer ('+esc(p.td_mkt.book)+' had it) · break-even '+am(p.fair_td)+'</div><div class="num"><span class="m">Market '+pct(p.td_mkt.implied,1)+'</span> → <span class="s">Sim '+pct(p.p_td,1)+'</span><small>with book '+pct(p.p_td_call!=null?p.p_td_call:p.p_td,1)+' · '+((p.call_edge!=null?p.call_edge:p.td_edge)>0?'+':'')+(100*(p.call_edge!=null?p.call_edge:p.td_edge)).toFixed(1)+' pts</small></div>')));
-  fades.forEach(p=>v.appendChild(el('div','verdict fadev','<div class="who">'+esc(p.name)+' · Fade, the price is too short</div><div class="num"><span class="m">Market '+pct(p.td_mkt.implied,1)+'</span> → <span class="s">Sim '+pct(p.p_td,1)+'</span><small>'+(100*p.td_edge).toFixed(1)+' pts</small></div>')));
   const rows=P.filter(p=>p.p_td>=.03||p.td_mkt).sort((a,b)=>b.p_td-a.p_td);
   $('tdT').innerHTML='<tr><th>Player</th><th>Sim</th><th>Best price</th><th>Edge</th><th>Call</th></tr>'+rows.map(p=>{ const cc=call(p), c=[cc.cls,cc.label]; return '<tr><td><b style="color:'+M.colors[p.team]+'">'+p.team+'</b> '+esc(p.name)+'<br><span class="dimtxt">'+p.pos+' · fair '+am(p.fair_td)+'</span></td><td>'+pct(p.p_td,1)+'</td><td>'+(p.td_mkt?am(p.td_mkt.price)+'<br><span class="dimtxt">'+pct(p.td_mkt.implied,1)+' '+esc(p.td_mkt.book)+'</span>':'<span class="dimtxt">none found</span>')+'</td><td class="'+(p.td_edge>0?'pos':'neg')+'">'+(p.td_mkt?(p.td_edge>0?'+':'')+(100*p.td_edge).toFixed(1):'')+'</td><td><span class="tag '+c[0]+'">'+c[1]+'</span></td></tr>'; }).join('');
-  $('tdNote').innerHTML=esc(M.td_note||'Market = the implied chance from the best price found for each player.')+' Play = sim beats the price by 3 points or more, Lean = 1.5 to 3, Fade = the sim is 5 or more points under. Longshots under a 10% sim chance never get a Play. Quarterbacks never get a Fade, because the model still runs low on quarterbacks who run it in at the goal line. Players without a quoted price show the sim number only.';
+  $('tdNote').innerHTML=esc(M.td_note||'Market = the implied chance from the best price found for each player.')+' Calls only ever back a player to score. Play = the blended chance (40% sim, 60% book) beats the price by 5 points or more and the sim gives him at least 15%; Lean = 1.5 points or more with a sim of at least 10%. A price only supports a call if it was quoted on game day or the day before; older prices show as Old price. Players without a quoted price show the sim number only.';
 })();
 
 /* ---------- 6. yardage ---------- */
@@ -556,11 +556,11 @@ const call = p => tdCall(D,p);
     rows.sort((a,b)=>(k==='pass'?b.pass.mean-a.pass.mean:b[k].mean-a[k].mean));
     const head='<tr><th>Player</th><th>Median</th><th>80% range</th><th>'+(k==='rec'?'Tgt':k==='rush'?'Car':'Att')+'</th><th>Book line</th><th>Sim vs line</th><th>Opp D vs '+(k==='pass'?'QB':'pos')+'</th><th>Last vs opp</th></tr>';
     const bk=(p)=>{ const L=(p.lines||[]).find(x=>x.stat===k); if(!L) return ['<span class="dimtxt">none found</span>','']; const c=lineCall(D,p,L);
-      const lab=c.gate?c.gate:{play:'Play',lean:'Lean',pass:'Pass'}[c.base], cls=c.gate?'flag':c.base;
+      const lab=c.gate?c.gate:{play:'Play',lean:'Lean',pass:'Pass'}[c.base], cls=c.gate==='No call'?'pass':c.gate?'flag':c.base;
       return ['<b>'+L.line+'</b><br><span class="dimtxt">'+esc(L.book.split(/[ ,(]/)[0])+'</span>', (c.side==='over'?'Over ':'Under ')+pct(c.raw,0)+'<br><span class="tag '+cls+'">'+lab+'</span>']; };
     $('ydT').innerHTML=head+rows.map(p=>{ const s=p[k]; const dv = k==='rec'?p.dvp_rec:(k==='rush'?p.dvp_rush:p.dvp_pass); const B=bk(p);
       return '<tr><td><b style="color:'+M.colors[p.team]+'">'+p.team+'</b> '+esc(p.name)+'</td><td><b>'+Math.round(qv(s.q,.5))+'</b></td><td style="white-space:nowrap">'+Math.max(0,Math.round(qv(s.q,.1)))+'-'+Math.round(qv(s.q,.9))+'</td><td>'+(k==='rec'?s.tgt:k==='rush'?s.n:s.att).toFixed(1)+'</td><td style="white-space:nowrap">'+B[0]+'</td><td style="white-space:nowrap">'+B[1]+'</td><td>'+rankTxt(dv.rank)+'</td><td>'+lastH(p,k)+'</td></tr>'; }).join('');
-    $('ydNote').textContent = 'Median = the 50/50 number, so a book line above it leans under and a line below it leans over. Book line = the posted line found for this game, and Sim vs line = how often the 100,000 sims land on the more likely side of it (Play needs 4+ points over the price, Lean 2+). Opp D rank = where the opposing defence sits in yards allowed per game to that position this season (1st = stingiest). Last vs opp = the player’s line in the most recent meeting ('+(k==='rec'?'catches-yards':k==='rush'?'carries-yards':'comp/att, yards')+').';
+    $('ydNote').textContent = 'Median = the 50/50 number, so a book line above it leans under and a line below it leans over. Book line = the posted line found for this game, and Sim vs line = how often the 100,000 sims land on the more likely side of it. Yardage props are projection only: after going 6-16 in the first three weeks they get no Play or Lean until they beat real lines in testing. Opp D rank = where the opposing defence sits in yards allowed per game to that position this season (1st = stingiest). Last vs opp = the player’s line in the most recent meeting ('+(k==='rec'?'catches-yards':k==='rush'?'carries-yards':'comp/att, yards')+').';
   }
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{ document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t)); table(t.dataset.k); });
   table('rec');
@@ -572,14 +572,13 @@ const call = p => tdCall(D,p);
   function pOver(q,line){ if(line<q[0]) return 1; if(line>=q[100]) return 0; let lo=0,hi=100; while(hi-lo>1){ const m=(lo+hi)>>1; if(q[m]<=line) lo=m; else hi=m; } const f= q[hi]===q[lo]?0:(line-q[lo])/(q[hi]-q[lo]); return 1-(lo+f)/100; }
   function calc(){ const p=elig.find(x=>x.id===cP.value), q=p[cS.value].q, line=parseFloat(cL.value), od=parseFloat(cO.value)||-110; const out=$('cOut');
     if(!isFinite(line)){ out.innerHTML='<span class="dimtxt" style="font-family:var(--mono);font-size:12px">Type the line from your sportsbook.</span>'; return; }
-    const po=pOver(q,line), be=imp(od), eo=po-be, eu=(1-po)-be; let tag='<span class="tag pass">Pass</span>';
-    if(eo>=.04) tag='<span class="tag play">Play over</span>'; else if(eu>=.04) tag='<span class="tag play">Play under</span>'; else if(eo>=.02) tag='<span class="tag lean">Lean over</span>'; else if(eu>=.02) tag='<span class="tag lean">Lean under</span>';
+    const po=pOver(q,line); const tag='<span class="tag pass">Projection only</span>';   // yardage calls paused Dec 2026
     out.innerHTML='<div class="kv">Over<b>'+pct(po,1)+'</b></div><div class="kv">Under<b>'+pct(1-po,1)+'</b></div><div class="kv">Fair over<b>'+am(fairAm(po))+'</b></div><div>'+tag+'</div>'; }
   cP.onchange=stats; cS.onchange=()=>{ const p=elig.find(x=>x.id===cP.value); cL.value=(Math.round(qv(p[cS.value].q,.5))+.5)-1; calc(); }; cL.oninput=calc; cO.oninput=calc; $('calc').onsubmit=e=>e.preventDefault(); stats();
   // lines actually found
   const f=$('ydFound'); const nm={rec:'receiving yards',rush:'rushing yards',pass:'passing yards',recs:'receptions'};
-  P.filter(p=>p.lines).forEach(p=>p.lines.forEach(L=>{ const c=lineCall(D,p,L); const live=!c.gate && c.base!=='pass';
-    f.appendChild(el('div','verdict'+(live?'':' fadev'),'<div class="who">'+esc(p.name)+' '+nm[L.stat]+' '+L.line+' · '+esc(L.book)+(c.price!=null?' · '+c.side+' '+am(c.price):'')+'</div><div class="num" style="font-size:22px">Sim: '+c.side+' '+pct(c.raw,1)+' · with book '+pct(c.pr,1)+' <small style="color:'+(live?'var(--money)':'var(--dim)')+'">'+(c.gate?c.gate:{play:'Play',lean:'Lean',pass:'Pass'}[c.base])+'</small></div>')); }));
+  P.filter(p=>p.lines).forEach(p=>p.lines.forEach(L=>{ const c=lineCall(D,p,L);
+    f.appendChild(el('div','verdict','<div class="who">'+esc(p.name)+' '+nm[L.stat]+' '+L.line+' · '+esc(L.book)+(c.price!=null?' · '+c.side+' '+am(c.price):'')+'</div><div class="num" style="font-size:22px">Sim: '+c.side+' '+pct(c.raw,1)+' <small style="color:var(--dim)">Projection only</small></div>')); }));
 })();
 
 /* ---------- 7. matchup ---------- */
@@ -609,7 +608,7 @@ const call = p => tdCall(D,p);
     c.fillStyle='#cbb0aa'; c.textAlign='left'; c.fillText('scored',L+4,T+10); c.textAlign='right'; c.fillText('sim said',L+pw,T+ph-6); }
   draw(); onResize(draw);
   $('btP1').innerHTML='Read this before betting on anything above. On winners, spreads and totals the sportsbook line was more accurate than this model, and the model did not beat the spread. Where it holds up is touchdown chances: when it said 25%, players scored about 25% of the time, across '+b.td_n.toLocaleString('en-US')+' player-games.';
-  $('btP2').innerHTML='Being well calibrated is not the same as beating a price. Yardage projections are now set against the posted line for each player. The sim ranges hold up in testing: across about 9,600 past player-games, roughly 1 in 10 finished below the low end of the 80% range and 1 in 10 above the high end, and the median split close to 50/50. There is still no archive of past TD or yardage odds, so the edges against real lines are untested. The tracker has now graded the first 87 priced props, and the book\u2019s own probabilities were more accurate than the model\u2019s on both touchdowns and yardage. So from Week 11 a call is made on a blend that gives the book 60% weight and the model 40%. The model has to disagree strongly before anything is a Play, and when several bets need the same game script only the strongest counts (the rest show as Correlated). Four upgrades were tested on the same past games and kept because each one measurably helped: player props now take team scoring from the sportsbook game line, each quarterback has his own rating so a change of starter moves the numbers, snap counts track who is actually on the field, and quarterbacks get credit for scoring more rushing touchdowns than their carries alone suggest. Position-vs-defence, head-to-head history and coverage matchups were tested too and did not improve accuracy, so the first two are in at low weight as context and coverage is left out. One caution: when a team has just changed quarterback the model still runs a little hot on touchdown chances for that team, which is why that team gets no player calls and the game gets no game-line calls. Players on the other side are unaffected in testing, so their calls stay live. Roster moves and injuries after '+esc(M.generated)+' are not included.';
+  $('btP2').innerHTML='Being well calibrated is not the same as beating a price. Yardage projections are now set against the posted line for each player. The sim ranges hold up in testing: across about 9,600 past player-games, roughly 1 in 10 finished below the low end of the 80% range and 1 in 10 above the high end, and the median split close to 50/50. There is still no archive of past TD or yardage odds, so the edges against real lines are untested. The tracker has now graded the first 87 priced props, and the book\u2019s own probabilities were more accurate than the model\u2019s on both touchdowns and yardage. So from Week 11 a call is made on a blend that gives the book 60% weight and the model 40%. After a 26-48 start (yardage calls 6-16 for -10.7 units), the rules tightened on Nov 30, 2026: yardage props and moneylines are projection only, touchdown calls only ever back a player to score, a TD Play needs a 5-point edge, and only prices quoted on game day or the day before can support a call. Four upgrades were tested on the same past games and kept because each one measurably helped: player props now take team scoring from the sportsbook game line, each quarterback has his own rating so a change of starter moves the numbers, snap counts track who is actually on the field, and quarterbacks get credit for scoring more rushing touchdowns than their carries alone suggest. Position-vs-defence, head-to-head history and coverage matchups were tested too and did not improve accuracy, so the first two are in at low weight as context and coverage is left out. One caution: when a team has just changed quarterback the model still runs a little hot on touchdown chances for that team, which is why that team gets no player calls and the game gets no game-line calls. Players on the other side are unaffected in testing, so their calls stay live. Roster moves and injuries after '+esc(M.generated)+' are not included.';
   D.sources.forEach(s=>{ const li=el('li'); li.innerHTML='<a href="'+s.url+'" target="_blank" rel="noopener">'+esc(s.label)+'</a>'; $('src').appendChild(li); });
   $('foot').textContent='MartyMakesMoneyModel · '+A+' at '+H+' · model estimates, not guarantees.';
 })();
@@ -625,7 +624,7 @@ const call = p => tdCall(D,p);
     card.innerHTML='<div class="verdict" style="border-left-color:var(--gold)"><div class="who">Nothing graded yet</div><div class="num" style="font-size:23px">'+R.pending_calls+' live call'+(R.pending_calls===1?'':'s')+' logged across '+R.pending_games+' games</div></div>';
     $('recNote').textContent='The calls on this page are saved before kickoff. The next run after the games finish grades each one against what actually happened and starts the record here: wins, losses and units won or lost at one unit per call.';
     return; }
-  const st=[[wl(tot), 'All bettable calls · '+un(tot)],[wl(B.td_play),'TD plays · '+un(B.td_play)],[wl(B.td_lean),'TD leans · '+un(B.td_lean)],[wl(B.td_fade),'TD fades that were right'],[wl(B.yards),'Yardage calls · '+un(B.yards)],[wl(B.spread),'Spread leans · '+un(B.spread)],[wl(B.total),'Total leans · '+un(B.total)],[wl(B.ml),'Moneyline leans · '+un(B.ml)]];
+  const st=[[wl(tot), 'All bettable calls · '+un(tot)],[wl(B.td_play),'TD plays · '+un(B.td_play)],[wl(B.td_lean),'TD leans · '+un(B.td_lean)],[wl(B.spread),'Spread leans · '+un(B.spread)],[wl(B.total),'Total leans · '+un(B.total)],[wl(B.yards),'Yardage calls (paused) · '+un(B.yards)],[wl(B.ml),'Moneyline leans (dropped) · '+un(B.ml)]];
   card.innerHTML='<div class="two">'+st.map(x=>'<div class="stat"><b>'+x[0]+'</b><span>'+esc(x[1])+'</span></div>').join('')+'</div>';
   if(R.recent.length){ $('recList').hidden=false; $('recRows').innerHTML=R.recent.map(r=>'<div><span class="t">Wk '+r.week+'</span><span>'+esc(r.label)+' <span class="dimtxt">'+esc(r.game)+(r.price!=null&&r.call!=='fade'?' · '+am(r.price):'')+'</span></span><span class="sc '+(r.result==='win'?'pos':r.result==='loss'?'neg':'dimtxt')+'">'+r.result.toUpperCase()+(r.units?' '+(r.units>0?'+':'')+r.units.toFixed(2):'')+'</span></div>').join(''); }
   const P=R.priced; $('recNote').innerHTML='Record covers '+R.games_graded+' graded game'+(R.games_graded===1?'':'s')+' over '+R.weeks+' week'+(R.weeks===1?'':'s')+', one unit per call at the logged price. Only calls that were live before kickoff count. '+(P.n?'Across all '+P.n+' priced TD props, the sim’s error score is '+P.brier_model.toFixed(3)+' against the book’s '+P.brier_book.toFixed(3)+' (lower is better). ':'')+(R.pending_calls?R.pending_calls+' live calls are waiting on results. ':'')+(R.games_graded<40?'This is still a small sample, so treat it as a progress report.':'');

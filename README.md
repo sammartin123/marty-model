@@ -91,6 +91,14 @@ Game-line calls are capped at Lean on the page for that reason.
 
 ## Research log
 
+- **Calls tightened after a 26-48 start (Nov 30, 2026): call rules only, no model change.** After three graded weeks
+  the record was 26-48 for -8.8 units. Yardage calls were 6-16 for -10.7 units (the model expected about +1), mostly
+  against stale or placeholder-priced lines; moneyline leans 2-6 for -3.3; TD Plays and Leans 6-16 but +4.3 units
+  (plus-money); spread and total leans 12-10. On 405 graded TD props the model and book were equally accurate
+  (Brier 0.1549 vs 0.1554). Changes: yardage and moneyline calls stopped (logged as `shadow` for later testing),
+  TD fades removed (Sam's book cannot bet them), TD Play needs a 5-point blended edge and a 15% sim (was 3 and 10%),
+  and TD calls need a price quoted on game day or the day before. The thresholds were set by judgment: on the graded
+  props every threshold tested left samples of under 15 bets, too few to tune on.
 - **Projected game matches the predicted score (Nov 20, 2026): display change, no model change.** The projected game used
   the book-anchored prop sims, so its score could disagree with the model's predicted score and winner (MIN at SF showed
   SF 23-20 while the model had MIN 23.4-22.4). It now uses the model's own sims and lands on the predicted score rounded
@@ -167,8 +175,16 @@ Game-line calls are capped at Lean on the page for that reason.
 
 ## Call thresholds on the page
 
-- Anytime TD: Play = sim beats the best price by 3+ points and sim is at least 10%; Lean = 1.5 to 3; Fade = 5+ under.
-- Yardage calculator: Play = 4+ points over break-even; Lean = 2 to 4.
-- Spread, total, moneyline: Lean at most.
+Since Nov 30, 2026 (rules live in `src/run_game.py`, `src/ledger.py` and `tdCall` / `lineCall` / `leans` in `src/template.html`):
+
+- Anytime TD, backing a player to score only (no fades: Sam's book does not take "no touchdown" bets).
+  Edge = the blended chance (40% model, 60% book) minus the price's implied chance.
+  Play = edge 5+ points and sim at least 15%; Lean = edge 1.5+ points and sim at least 10%.
+- A TD price only supports a call if it was quoted on game day or the day before. Give every quote its date in the
+  config: `"td_odds": {"Player": {"price": 285, "book": "DraftKings", "all": [["DraftKings", 285, "2026-11-30"], ...]}}`.
+  The page uses the best fresh quote; a player with only older quotes shows "Old price" and gets no call.
+- Yardage props: projection only, no Play or Lean. The ledger still logs the side the model would have taken
+  (`shadow`) so the lines build an archive for testing.
+- Spread and total: Lean at most. Moneyline: no call (also logged as `shadow`).
 
 Refresh the backtest a few times a season: `cd src && python3 backtest.py 2024,2025,2026 2500`.

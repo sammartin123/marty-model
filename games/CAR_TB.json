@@ -1,0 +1,564 @@
+{
+ "home": "TB",
+ "away": "CAR",
+ "season": 2026,
+ "week": 12,
+ "asof": "2026-11-30",
+ "n_sims": 100000,
+ "seed": 20261130,
+ "neutral": false,
+ "qb": {
+  "TB": "00-0034855",
+  "CAR": "00-0039150"
+ },
+ "out": [
+  "00-0036265",
+  "00-0038951",
+  "00-0039342",
+  "00-0039344",
+  "00-0039855"
+ ],
+ "status": {
+  "00-0036825": "Questionable"
+ },
+ "out_json": "out/CAR_TB.json",
+ "meta": {
+  "title": "Panthers at Buccaneers",
+  "home_name": "Buccaneers",
+  "away_name": "Panthers",
+  "home_city": "Tampa Bay",
+  "away_city": "Carolina",
+  "kickoff": "Mon Nov 30, 2026 · 8:15 PM ET",
+  "time": "8:15 PM",
+  "venue": "Raymond James Stadium, Tampa Bay",
+  "generated": "Mon Nov 30, 2026",
+  "roof": "outdoors",
+  "lat": 27.976,
+  "lon": -82.503,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found from a named book (DraftKings via ESPN and Fanatics on Mon Nov 30, BetMGM on Nov 28 to 30, FanDuel and Circa where quoted; prediction markets are not used). Yardage lines are DraftKings (Mon Nov 30) or BetMGM (Sat Nov 28). Confirm the price in your own book first: a call only holds at the price shown or longer."
+ },
+ "market": {
+  "spread_home": -3.5,
+  "total": 43.5,
+  "ml_home": -172,
+  "ml_away": 146,
+  "book": "bet365 (Sun Nov 29, via VegasInsider)",
+  "others": [
+   {
+    "book": "DraftKings (Mon Nov 30, via ESPN)",
+    "spread_home": -3.5,
+    "total": 43.5,
+    "ml_home": -186,
+    "ml_away": 156
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Dry, mild",
+  "precip": 14,
+  "wind": "N 3 to 5 mph",
+  "rain_flag": false,
+  "note": "Tampa (Raymond James Stadium, outdoors), NWS hourly issued Monday 7 AM: 67F, mostly cloudy, north winds 3 to 5 mph and a 14% chance of rain at 8 PM, easing to 8% by 10 PM. Monday's heavy rain falls in the morning.",
+  "effect": "No weather adjustment: wind stays light and the rain chance is well under 30%."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Bucky Irving": {
+   "price": -120,
+   "book": "Fanatics",
+   "all": [
+    [
+     "DraftKings",
+     -135
+    ],
+    [
+     "BetMGM",
+     -125
+    ],
+    [
+     "Fanatics",
+     -120
+    ]
+   ]
+  },
+  "Chuba Hubbard": {
+   "price": -100,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -105
+    ],
+    [
+     "BetMGM",
+     -100
+    ],
+    [
+     "Fanatics",
+     -110
+    ]
+   ]
+  },
+  "Emeka Egbuka": {
+   "price": 185,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     185
+    ],
+    [
+     "BetMGM",
+     160
+    ],
+    [
+     "Fanatics",
+     160
+    ]
+   ]
+  },
+  "Tetairoa McMillan": {
+   "price": 180,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     180
+    ],
+    [
+     "BetMGM",
+     180
+    ],
+    [
+     "Fanatics",
+     180
+    ]
+   ]
+  },
+  "Kenny Gainwell": {
+   "price": 300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     285
+    ],
+    [
+     "BetMGM",
+     300
+    ],
+    [
+     "Fanatics",
+     210
+    ]
+   ]
+  },
+  "Jalen Coker": {
+   "price": 310,
+   "book": "Circa",
+   "all": [
+    [
+     "DraftKings",
+     285
+    ],
+    [
+     "BetMGM",
+     270
+    ],
+    [
+     "Fanatics",
+     275
+    ],
+    [
+     "Circa",
+     310
+    ]
+   ]
+  },
+  "Ted Hurst III": {
+   "price": 350,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     330
+    ],
+    [
+     "FanDuel",
+     350
+    ],
+    [
+     "BetMGM",
+     350
+    ]
+   ]
+  },
+  "Chris Godwin Jr.": {
+   "price": 380,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     350
+    ],
+    [
+     "BetMGM",
+     380
+    ]
+   ]
+  },
+  "Darren Waller": {
+   "price": 370,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     350
+    ],
+    [
+     "BetMGM",
+     370
+    ],
+    [
+     "Fanatics",
+     350
+    ]
+   ]
+  },
+  "Cade Otton": {
+   "price": 320,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     320
+    ]
+   ]
+  },
+  "Tommy Tremble": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390
+    ]
+   ]
+  },
+  "Tez Johnson": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500
+    ]
+   ]
+  },
+  "Baker Mayfield": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500
+    ]
+   ]
+  },
+  "Bryce Young": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700
+    ]
+   ]
+  },
+  "Mitchell Evans": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Bryce Young": [
+   {
+    "stat": "pass",
+    "line": 233.5,
+    "over": -112,
+    "book": "DraftKings",
+    "under": -112
+   },
+   {
+    "stat": "rush",
+    "line": 5.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Baker Mayfield": [
+   {
+    "stat": "pass",
+    "line": 204.5,
+    "over": -111,
+    "book": "DraftKings",
+    "under": -113
+   },
+   {
+    "stat": "rush",
+    "line": 15.5,
+    "over": -113,
+    "book": "DraftKings",
+    "under": -111
+   }
+  ],
+  "Bucky Irving": [
+   {
+    "stat": "rush",
+    "line": 81.5,
+    "over": -114,
+    "book": "DraftKings",
+    "under": -110
+   },
+   {
+    "stat": "rec",
+    "line": 16.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Chuba Hubbard": [
+   {
+    "stat": "rush",
+    "line": 64.5,
+    "over": -115,
+    "book": "DraftKings",
+    "under": -109
+   },
+   {
+    "stat": "rec",
+    "line": 18.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Kenny Gainwell": [
+   {
+    "stat": "rush",
+    "line": 22.5,
+    "over": -113,
+    "book": "DraftKings",
+    "under": -111
+   },
+   {
+    "stat": "rec",
+    "line": 15.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Tetairoa McMillan": [
+   {
+    "stat": "rec",
+    "line": 56.5,
+    "over": -114,
+    "book": "DraftKings",
+    "under": -110
+   },
+   {
+    "stat": "recs",
+    "line": 4.5,
+    "over": -113,
+    "book": "DraftKings"
+   }
+  ],
+  "Jalen Coker": [
+   {
+    "stat": "rec",
+    "line": 44.5,
+    "over": -110,
+    "book": "DraftKings",
+    "under": -114
+   }
+  ],
+  "Emeka Egbuka": [
+   {
+    "stat": "rec",
+    "line": 38.5,
+    "over": -109,
+    "book": "DraftKings",
+    "under": -115
+   }
+  ],
+  "Darren Waller": [
+   {
+    "stat": "rec",
+    "line": 27.5,
+    "over": -109,
+    "book": "DraftKings",
+    "under": -115
+   }
+  ],
+  "Cade Otton": [
+   {
+    "stat": "rec",
+    "line": 25.5,
+    "over": -111,
+    "book": "DraftKings",
+    "under": -113
+   }
+  ],
+  "Ted Hurst III": [
+   {
+    "stat": "rec",
+    "line": 24.5,
+    "over": -110,
+    "book": "DraftKings",
+    "under": -114
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 139,
+    "book": "DraftKings"
+   }
+  ],
+  "Tommy Tremble": [
+   {
+    "stat": "rec",
+    "line": 21.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Chris Godwin Jr.": [
+   {
+    "stat": "rec",
+    "line": 22.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Tez Johnson": [
+   {
+    "stat": "rec",
+    "line": 11.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "John Metchie III": [
+   {
+    "stat": "rec",
+    "line": 10.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ],
+  "Mitchell Evans": [
+   {
+    "stat": "rec",
+    "line": 10.5,
+    "over": -114,
+    "book": "BetMGM (Nov 28)",
+    "under": -114
+   }
+  ]
+ },
+ "injuries": [
+  "CAR Feleipe Franks (TE): Questionable, Wrist",
+  "CAR Jonathon Brooks: left out (see notes)",
+  "TB Jalen McMillan: left out (see notes)",
+  "CAR Xavier Legette: left out (see notes)"
+ ],
+ "inputs": {
+  "qbs": {
+   "TB": "Baker Mayfield",
+   "CAR": "Bryce Young"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Panthers RB Jonathon Brooks and Bucs WR Jalen McMillan are listed questionable but were still on injured reserve Monday morning with no activation announced, so both are left out. If either is activated before kickoff, he is a depth piece and adds little.",
+   "Panthers WR Xavier Legette has played 2 snaps since coming off injured reserve (0 in Week 11), so he is left out of the rotation.",
+   "Bucs RB Sean Tucker (no snaps since Week 7) and Panthers RB AJ Dillon (none since Week 4) are left out; the data still gave them a share of the carries from early in the season.",
+   "Baker Mayfield (foot, thumb) practised fully all week with no designation and starts; Bryce Young also has no designation. Panthers WR Tetairoa McMillan (foot) carries no designation and is expected to play.",
+   "Out on defence: Bucs S Antoine Winfield Jr. and CBs Josh Hayes and Benjamin Morrison; Panthers LB Bobby Okereke and OLB Patrick Jones II.",
+   "Yardage lines are DraftKings quotes from Monday morning; the BetMGM lines are Saturday quotes posted at -114 both ways."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 and other books, VegasInsider (Nov 29)",
+   "url": "https://www.vegasinsider.com/nfl/matchups/buccaneers-vs-panthers/"
+  },
+  {
+   "label": "DraftKings lines, anytime TD and yardage props: ESPN odds page (Mon Nov 30)",
+   "url": "https://www.espn.com/nfl/odds/_/gameId/401873094"
+  },
+  {
+   "label": "BetMGM TD prices and yardage lines: SportsGambler (Nov 28)",
+   "url": "https://www.sportsgambler.com/betting-tips/nfl/carolina-panthers-vs-tampa-bay-buccaneers-prediction-odds-2026-11-30/"
+  },
+  {
+   "label": "Fanatics TD prices: Fanatics blog (Nov 30)",
+   "url": "https://betfanatics.com/blog/panthers-vs-buccaneers-odds-spreads-and-lines"
+  },
+  {
+   "label": "BetMGM and Circa TD prices: OddsShopper (Nov 30)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/carolina-panthers-vs-tampa-bay-buccaneers-anytime-td-picks-2026-11-30"
+  },
+  {
+   "label": "FanDuel and DraftKings props: Yahoo Sports MNF betting preview (Nov 29)",
+   "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html"
+  },
+  {
+   "label": "DraftKings receptions line (McMillan): SI MNF prop bets (Nov 30)",
+   "url": "https://www.si.com/betting/panthers-vs-buccaneers-best-nfl-prop-bets-for-monday-night-football-in-week-12-fade-bryce-young-2026"
+  },
+  {
+   "label": "Final injury report, both teams (Buccaneers.com, Sat Nov 28)",
+   "url": "https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12"
+  },
+  {
+   "label": "Jalen McMillan practice window opened (Buccaneers.com, Nov 25)",
+   "url": "https://www.buccaneers.com/news/jalen-mcmillan-christian-rozeboom-return-practice"
+  },
+  {
+   "label": "Jonathon Brooks questionable, change-of-pace role (CBS Sports, Nov 28)",
+   "url": "https://www.cbssports.com/fantasy/football/news/panthers-jonathon-brooks-listed-as-questionable-for-monday/"
+  },
+  {
+   "label": "Carolina snap counts (parlae, Nov 28)",
+   "url": "https://parlae.io/fantasy/nfl/snap-counts/carolina-panthers"
+  },
+  {
+   "label": "NWS hourly forecast, Raymond James Stadium (issued Nov 30, 7:02 AM)",
+   "url": "https://forecast.weather.gov/MapClick.php?w0=t&w3=sfcwind&w3u=1&w4=sky&w5=pop&w7=rain&w8=thunder&AheadHour=0&Submit=Submit&FcstType=digital&textField1=27.976&textField2=-82.503&site=all"
+  }
+ ]
+}

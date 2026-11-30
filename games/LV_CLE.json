@@ -11,11 +11,16 @@
   "CLE": "00-0033537",
   "LV": "00-0041562"
  },
- "out": [],
+ "out": [
+  "00-0039338",
+  "00-0040581",
+  "00-0041037"
+ ],
  "status": {
   "00-0040466": "Questionable",
-  "00-0041037": "Questionable",
-  "00-0039338": "Questionable"
+  "00-0041037": "Out",
+  "00-0039338": "Out",
+  "00-0040581": "Out"
  },
  "out_json": "out/LV_CLE.json",
  "meta": {
@@ -27,7 +32,7 @@
   "kickoff": "Sun Nov 29, 2026 \u00b7 8:20 PM ET",
   "time": "8:20 PM",
   "venue": "Huntington Bank Field, Cleveland",
-  "generated": "Sat Nov 28, 2026",
+  "generated": "Sun Nov 29, 2026",
   "roof": "outdoors",
   "lat": 41.506,
   "lon": -81.699,
@@ -90,34 +95,6 @@
     [
      "Fanatics",
      165
-    ]
-   ]
-  },
-  "Brock Bowers": {
-   "price": 285,
-   "book": "Fanatics (Nov 28)",
-   "all": [
-    [
-     "BetMGM",
-     165
-    ],
-    [
-     "Fanatics",
-     175
-    ],
-    [
-     "Fanatics (Nov 28)",
-     285
-    ]
-   ]
-  },
-  "Denzel Boston": {
-   "price": 195,
-   "book": "BetMGM",
-   "all": [
-    [
-     "BetMGM",
-     195
     ]
    ]
   },
@@ -239,8 +216,9 @@
  "yard_lines": {},
  "injuries": [
   "CLE Raheim Sanders (RB): Questionable, Hip",
-  "CLE Denzel Boston (WR): Questionable, Quadricep",
-  "LV Brock Bowers (TE): Questionable, Ankle"
+  "CLE Denzel Boston: Out (late change, from news reports)",
+  "LV Brock Bowers: Out (late change, from news reports)",
+  "LV Dont'e Thornton Jr.: Out (late change, from news reports)"
  ],
  "inputs": {
   "qbs": {
@@ -250,7 +228,7 @@
   "report_final": true,
   "low_conf": {},
   "notes": [
-   "Sunday Night Football, flexed from 1:00 PM. Raiders TE Brock Bowers (ankle) is questionable after missing Friday's practice and Browns WR Denzel Boston (quad) is questionable after sitting out all week; both are simulated as playing but get no calls. Check the 6:50 PM ET inactives.",
+   "Sunday Night Football, flexed from 1:00 PM. Inactive tonight: Browns WR Denzel Boston (quad), Raiders TE Brock Bowers (ankle) and Raiders WR Dont'e Thornton Jr., so all three are removed from the sim and Michael Mayer starts at tight end for Las Vegas.",
    "Browns RB Raheim Sanders was activated from injured reserve and plays behind Quinshon Judkins and Dylan Sampson; RB Jaleel McLaughlin was waived.",
    "Heavy rain and building wind: lean away from receiving-yard overs, toward rushing volume or unders.",
    "The model's total (29) sits 10.5 under bet365's 39.5 (BetMGM was at 41 on Nov 24, so the market has already come down). Watson and Mendoza are confirmed starters; the gap is the weather adjustment for steady rain and wind building past 20 mph, so an under is a weather bet."
@@ -300,6 +278,14 @@
   {
    "label": "ffbeacon game weather (NWS data, read Sat Nov 28 4 PM ET)",
    "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "TSN/AP: Raiders TE Brock Bowers, Browns WR Denzel Boston inactive for Sunday night (Nov 29, 7:39 PM ET)",
+   "url": "https://www.tsn.ca/nfl/article/raiders-te-brock-bowers-browns-wr-boston-inactive-for-sunday-night-clash/"
+  },
+  {
+   "label": "Yahoo/PFT: Brock Bowers, Denzel Boston inactive for Raiders-Browns (Nov 29)",
+   "url": "https://sports.yahoo.com/nfl/articles/sunday-night-football-brock-bowers-000205866.html"
   }
  ]
 }

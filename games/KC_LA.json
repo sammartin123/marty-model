@@ -1,0 +1,433 @@
+{
+ "home": "LA",
+ "away": "KC",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-03",
+ "n_sims": 100000,
+ "seed": 20261203,
+ "neutral": false,
+ "qb": {
+  "LA": "00-0026498",
+  "KC": "00-0033873"
+ },
+ "out": [],
+ "status": {},
+ "out_json": "out/KC_LA.json",
+ "meta": {
+  "title": "Chiefs at Rams",
+  "home_name": "Rams",
+  "away_name": "Chiefs",
+  "home_city": "Los Angeles",
+  "away_city": "Kansas City",
+  "kickoff": "Thu Dec 3, 2026 · 8:15 PM ET",
+  "time": "8:15 PM",
+  "venue": "SoFi Stadium, Los Angeles",
+  "generated": "Wed Dec 2, 2026",
+  "roof": "dome",
+  "lat": 33.953,
+  "lon": -118.339,
+  "data_through": "Week 12",
+  "td_note": "Market = the best anytime TD price found from a named book (DraftKings via ESPN, BetMGM and Fanatics, Dec 1 to 2; prediction markets and PointsBet not used). Only prices quoted on game day or the day before can support a call. Confirm the price in your own book first: a call only holds at the price shown or longer."
+ },
+ "market": {
+  "spread_home": 2.5,
+  "total": 42.5,
+  "ml_home": 111,
+  "ml_away": -131,
+  "book": "bet365 (Wed Dec 2, via optimal-bet)",
+  "others": [
+   {
+    "book": "DraftKings (Wed Dec 2, via SI/ESPN)",
+    "spread_home": 2.5,
+    "total": 42.5,
+    "ml_home": 110,
+    "ml_away": -130
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "SoFi Stadium is covered; treated as indoors.",
+  "effect": "No weather adjustment."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Kenneth Walker III": {
+   "price": -110,
+   "book": "Fanatics",
+   "date": "2026-12-01",
+   "all": [
+    [
+     "DraftKings",
+     -125,
+     "2026-12-02"
+    ],
+    [
+     "BetMGM",
+     -125,
+     "2026-12-01"
+    ],
+    [
+     "Fanatics",
+     -110,
+     "2026-12-01"
+    ]
+   ]
+  },
+  "Blake Corum": {
+   "price": -110,
+   "book": "BetMGM",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "DraftKings",
+     -115,
+     "2026-12-02"
+    ],
+    [
+     "BetMGM",
+     -110,
+     "2026-12-02"
+    ],
+    [
+     "Fanatics",
+     -110,
+     "2026-12-01"
+    ]
+   ]
+  },
+  "Kyren Williams": {
+   "price": 155,
+   "book": "DraftKings",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "DraftKings",
+     155,
+     "2026-12-02"
+    ],
+    [
+     "BetMGM",
+     135,
+     "2026-12-01"
+    ],
+    [
+     "Fanatics",
+     125,
+     "2026-12-01"
+    ]
+   ]
+  },
+  "Travis Kelce": {
+   "price": 240,
+   "book": "Fanatics",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "Fanatics",
+     240,
+     "2026-12-02"
+    ],
+    [
+     "DraftKings",
+     210,
+     "2026-12-02"
+    ],
+    [
+     "BetMGM",
+     185,
+     "2026-12-01"
+    ]
+   ]
+  },
+  "Rashee Rice": {
+   "price": 275,
+   "book": "BetMGM",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "BetMGM",
+     275,
+     "2026-12-02"
+    ],
+    [
+     "DraftKings",
+     245,
+     "2026-12-02"
+    ]
+   ]
+  },
+  "Emmett Johnson": {
+   "price": 260,
+   "book": "DraftKings",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "DraftKings",
+     260,
+     "2026-12-02"
+    ],
+    [
+     "BetMGM",
+     188,
+     "2026-12-01"
+    ],
+    [
+     "Fanatics",
+     -115,
+     "2026-12-01"
+    ]
+   ]
+  },
+  "Konata Mumpfield": {
+   "price": 285,
+   "book": "DraftKings",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "DraftKings",
+     285,
+     "2026-12-02"
+    ]
+   ]
+  },
+  "Josh Downs": {
+   "price": 325,
+   "book": "BetMGM",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "BetMGM",
+     325,
+     "2026-12-02"
+    ],
+    [
+     "DraftKings",
+     290,
+     "2026-12-02"
+    ]
+   ]
+  },
+  "Patrick Mahomes": {
+   "price": 750,
+   "book": "BetMGM",
+   "date": "2026-12-02",
+   "all": [
+    [
+     "BetMGM",
+     750,
+     "2026-12-02"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Blake Corum": [
+   {
+    "stat": "rush",
+    "line": 74.5,
+    "over": -112,
+    "book": "DraftKings",
+    "under": -112
+   }
+  ],
+  "Kenneth Walker III": [
+   {
+    "stat": "rush",
+    "line": 66.5,
+    "over": -112,
+    "book": "DraftKings",
+    "under": -112
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": -105,
+    "book": "BetMGM",
+    "under": -125
+   }
+  ],
+  "Kyren Williams": [
+   {
+    "stat": "rush",
+    "line": 38.5,
+    "over": -109,
+    "book": "DraftKings",
+    "under": -115
+   },
+   {
+    "stat": "rec",
+    "line": 18.5,
+    "over": -113,
+    "book": "DraftKings",
+    "under": -111
+   }
+  ],
+  "Emmett Johnson": [
+   {
+    "stat": "rush",
+    "line": 21.5,
+    "over": -117,
+    "book": "DraftKings",
+    "under": -107
+   }
+  ],
+  "Konata Mumpfield": [
+   {
+    "stat": "rec",
+    "line": 51.5,
+    "over": -115,
+    "book": "DraftKings",
+    "under": -109
+   }
+  ],
+  "Travis Kelce": [
+   {
+    "stat": "rec",
+    "line": 49.5,
+    "over": -111,
+    "book": "DraftKings",
+    "under": -113
+   }
+  ],
+  "Rashee Rice": [
+   {
+    "stat": "rec",
+    "line": 44.5,
+    "over": -115,
+    "book": "DraftKings",
+    "under": -109
+   }
+  ],
+  "Josh Downs": [
+   {
+    "stat": "rec",
+    "line": 34.5,
+    "over": -114,
+    "book": "DraftKings",
+    "under": -110
+   }
+  ],
+  "Xavier Worthy": [
+   {
+    "stat": "rec",
+    "line": 18.5,
+    "over": -115,
+    "book": "DraftKings",
+    "under": -109
+   }
+  ],
+  "Matthew Stafford": [
+   {
+    "stat": "pass",
+    "line": 210.5,
+    "over": -113,
+    "book": "DraftKings",
+    "under": -111
+   }
+  ],
+  "Patrick Mahomes": [
+   {
+    "stat": "pass",
+    "line": 245.5,
+    "over": -114,
+    "book": "BetMGM",
+    "under": -114
+   },
+   {
+    "stat": "rush",
+    "line": 10.5,
+    "over": -120,
+    "book": "BetMGM (Dec 1)",
+    "under": -110
+   }
+  ]
+ },
+ "injuries": [],
+ "inputs": {
+  "qbs": {
+   "LA": "Matthew Stafford",
+   "KC": "Patrick Mahomes"
+  },
+  "report_final": false,
+  "low_conf": {},
+  "notes": [
+   "Run Wednesday before the final injury report (due Wednesday evening), so every call waits on it; the Thursday morning run picks up the final statuses.",
+   "Chiefs RB Kenneth Walker III (groin) practised fully Monday and Tuesday and is expected back after missing Weeks 10 to 12; Emmett Johnson returns to RB2. Chiefs WR Jalen Royals (ankle) has not practised and is unlikely to play.",
+   "The sim splits Kansas City's carries almost evenly between Walker and Emmett Johnson because Johnson started the last three games; before his injury Walker averaged 23 touches a game and Johnson about 5 alongside him. So the sim's Walker numbers (39% to score against the book's 56%) are too low and its Johnson numbers too high: neither gets a call.",
+   "Rams WRs Puka Nacua and Davante Adams and TEs Davis Allen and Terrance Ferguson are on injured reserve. Kyren Williams (toe) and Tyler Higbee (chest) were limited but McVay expects both to play. Blake Corum has taken over as the lead back (32 carries in Week 12).",
+   "TD prices from Dec 1 are shown but only Dec 2 and 3 quotes can support a call."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "bet365, Caesars and other lines: optimal-bet odds comparison (Dec 2, 7:08 AM ET)",
+   "url": "https://www.optimal-bet.com/nfl/games/d4dac686-4c36-4829-aeae-487eed22be7c/chiefs-at-rams-2026-12-03"
+  },
+  {
+   "label": "DraftKings lines: SI, Chiefs vs Rams odds (Dec 2)",
+   "url": "https://www.si.com/betting/chiefs-vs-rams-odds-total-drops-ahead-of-thursday-night-football-in-nfl-week-13-2026"
+  },
+  {
+   "label": "DraftKings anytime TD and yardage props: ESPN odds page (read Dec 2)",
+   "url": "https://www.espn.com/nfl/odds/_/gameId/401873096"
+  },
+  {
+   "label": "BetMGM TD prices and yardage lines: BetMGM blog (Dec 1)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/chiefs-rams-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+  },
+  {
+   "label": "BetMGM player props (Dec 2)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/best-nfl-player-prop-bets-rams-vs-chiefs-tnf-week-13-bm16/"
+  },
+  {
+   "label": "BetMGM lines: SportsGambler (Dec 2)",
+   "url": "https://www.sportsgambler.com/betting-tips/nfl/kansas-city-chiefs-vs-los-angeles-rams-prediction-odds-2026-12-03/"
+  },
+  {
+   "label": "Fanatics TD prices: Fanatics blog (Dec 1)",
+   "url": "https://betfanatics.com/blog/chiefs-vs-rams-odds-spreads-and-lines"
+  },
+  {
+   "label": "Best TD price by book: OddsShopper (Dec 2)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/kansas-city-chiefs-vs-los-angeles-rams-anytime-td-picks-2026-12-03"
+  },
+  {
+   "label": "DraftKings Kyren Williams TD price: SportsBettingDime (Dec 2)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/week-13-anytime-touchdown-scorer-picks/"
+  },
+  {
+   "label": "Chiefs Tuesday injury report (Yardbarker/A to Z, Dec 1)",
+   "url": "https://www.yardbarker.com/nfl/articles/kansas_city_chiefs_second_injury_report_for_week_13_vs_los_angeles_rams_confirms_kenneth_walker_suspicions_but_adds_new_questions/s1_17313_44649308"
+  },
+  {
+   "label": "McVay: Kyren Williams expected to play (NBC/Rotoworld, Dec 1)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/mcvay-kyren-williams-toe-expected-to-play-thurs"
+  },
+  {
+   "label": "Rams Monday injury report (Yahoo/Rams Wire)",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-chiefs-injury-report-one-001625644.html"
+  },
+  {
+   "label": "McVay on the Corum and Williams split (Yahoo/Rams Wire, Nov 30)",
+   "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-shares-insight-blake-170825575.html"
+  },
+  {
+   "label": "Jalen Royals absent again Tuesday (RotoWire, Dec 1)",
+   "url": "https://www.rotowire.com/football/headlines/jalen-royals-injury-remains-absent-tuesday-650885"
+  }
+ ]
+}

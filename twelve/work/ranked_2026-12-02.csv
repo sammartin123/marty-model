@@ -1,0 +1,105 @@
+sport,player,game,stat,side,line,price,book,quote_date,name_data,team,proj,minutes,games,p_model,p_book,p_call,breakeven,edge,decimal,gate
+nba,Darius Garland,MIN at LAC,ast,under,6.5,-104,FanDuel,2026-12-02,Darius Garland,LAC,6.72,32.7,60.0,0.511,0.488,0.497,0.51,-0.013,1.96,
+nba,Darius Garland,MIN at LAC,reb,over,2.5,-110,Fanatics,2026-12-02,Darius Garland,LAC,2.2,32.7,60.0,0.379,0.502,0.453,0.524,-0.071,1.91,Model below break-even
+nba,Brandon Ingram,MIN at LAC,ast,under,3.5,102,FanDuel,2026-12-02,Brandon Ingram,LAC,3.7,30.3,60.0,0.508,0.473,0.487,0.495,-0.008,2.02,
+nba,John Collins,MIN at LAC,reb,over,5.5,112,BetRivers,2026-12-02,John Collins,DET,5.46,25.6,60.0,0.45,0.45,0.45,0.472,-0.022,2.12,Outside 1.80-2.10
+nba,Rui Hachimura,MIN at LAC,reb,under,5.5,-112,bet365,2026-12-02,Rui Hachimura,LAC,5.7,31.9,60.0,0.516,0.506,0.51,0.528,-0.018,1.89,Model below break-even
+nba,Rui Hachimura,MIN at LAC,ast,under,1.5,104,DraftKings,2026-12-02,Rui Hachimura,LAC,1.9,31.9,60.0,0.446,0.468,0.459,0.49,-0.031,2.04,Model below break-even
+nba,Brook Lopez,MIN at LAC,ast,over,1.5,100,DraftKings,2026-12-02,Brook Lopez,LAC,1.77,23.4,60.0,0.521,0.478,0.495,0.5,-0.005,2.0,
+nba,Brook Lopez,MIN at LAC,reb,over,4.5,-115,Fanatics,2026-12-02,Brook Lopez,LAC,4.84,23.4,60.0,0.508,0.513,0.511,0.535,-0.024,1.87,Model below break-even
+nba,Derrick Jones Jr.,MIN at LAC,reb,over,3.5,100,Fanatics,2026-12-02,Derrick Jones Jr.,LAC,4.07,26.8,60.0,0.554,0.478,0.508,0.5,0.008,2.0,
+nba,Devin Booker,SAC at PHX,ast,over,5.5,-102,DraftKings,2026-12-02,Devin Booker,PHX,5.5,35.8,60.0,0.459,0.483,0.473,0.505,-0.032,1.98,Model below break-even
+nba,Darius Acuff Jr.,SAC at PHX,3pm,over,2.5,-125,Fanatics,2026-12-02,Darius Acuff Jr.,SAC,2.81,37.2,20.0,0.498,0.534,0.519,0.556,-0.036,1.8,Model below break-even
+nba,Domantas Sabonis,SAC at PHX,reb,over,11.5,102,bet365,2026-12-02,Domantas Sabonis,SAC,12.05,29.6,60.0,0.508,0.473,0.487,0.495,-0.008,2.02,
+nba,Domantas Sabonis,SAC at PHX,ast,over,4.5,-120,Fanatics,2026-12-02,Domantas Sabonis,SAC,4.61,29.6,60.0,0.476,0.523,0.504,0.545,-0.041,1.83,Model below break-even
+nba,Mikal Bridges,SAC at PHX,reb,under,6.5,-112,bet365,2026-12-02,Miles Bridges,PHX,6.81,29.3,60.0,0.503,0.506,0.505,0.528,-0.023,1.89,Model below break-even
+nba,Mikal Bridges,SAC at PHX,3pm,over,1.5,-105,bet365,2026-12-02,Miles Bridges,PHX,1.55,29.3,60.0,0.437,0.49,0.469,0.512,-0.043,1.95,Model below break-even
+nba,Dillon Brooks,SAC at PHX,reb,over,3.5,-110,bet365,2026-12-02,Dillon Brooks,PHX,3.78,29.2,60.0,0.504,0.502,0.503,0.524,-0.021,1.91,Model below break-even
+nba,Collin Gillespie,SAC at PHX,ast,over,3.5,-112,bet365,2026-12-02,Collin Gillespie,PHX,3.41,24.7,60.0,0.439,0.506,0.479,0.528,-0.049,1.89,Model below break-even
+nba,Oso Ighodaro,SAC at PHX,ast,over,2.5,-110,BetRivers,2026-12-02,Oso Ighodaro,PHX,3.34,26.0,60.0,0.62,0.502,0.549,0.524,0.025,1.91,
+nba,Keegan Murray,SAC at PHX,ast,under,1.5,-112,bet365,2026-12-02,Keegan Murray,SAC,1.5,32.3,60.0,0.553,0.506,0.525,0.528,-0.003,1.89,
+nba,Kyrie Irving,ORL at DAL,reb,over,3.5,-105,bet365,2026-12-02,Kyrie Irving,DAL,3.9,31.2,60.0,0.525,0.49,0.504,0.512,-0.008,1.95,
+nba,Franz Wagner,ORL at DAL,ast,under,6.5,110,Hard Rock Bet,2026-12-02,Franz Wagner,ORL,7.02,35.5,60.0,0.473,0.454,0.462,0.476,-0.014,2.1,Model below break-even
+nba,Desmond Bane,ORL at DAL,ast,under,3.5,-135,Fanatics,2026-12-02,Desmond Bane,ORL,3.19,33.8,60.0,0.605,0.552,0.574,0.574,-0.001,1.74,Outside 1.80-2.10
+nba,Naji Marshall,ORL at DAL,reb,over,2.5,-110,DraftKings,2026-12-02,Naji Marshall,DAL,2.7,23.8,60.0,0.493,0.502,0.498,0.524,-0.025,1.91,Model below break-even
+nba,Jalen Suggs,ORL at DAL,3pm,over,1.5,-115,Fanatics,2026-12-02,Jalen Suggs,ORL,1.8,29.8,60.0,0.506,0.513,0.51,0.535,-0.025,1.87,Model below break-even
+nba,Goga Bitadze,ORL at DAL,reb,under,6.5,105,bet365,2026-12-02,Goga Bitadze,ORL,6.24,19.0,60.0,0.577,0.466,0.51,0.488,0.023,2.05,
+nba,Anthony Black,ORL at DAL,ast,over,3.5,102,BetRivers,2026-12-02,Anthony Black,ORL,4.38,31.0,60.0,0.606,0.473,0.526,0.495,0.031,2.02,
+nba,Cooper Flagg,ORL at DAL,3pm,over,1.5,-115,Fanatics,2026-12-02,Cooper Flagg,DAL,1.55,33.7,60.0,0.437,0.513,0.482,0.535,-0.052,1.87,Model below break-even
+nba,Karl-Anthony Towns,NY at MIL,3pm,over,1.5,-125,Fanatics,2026-12-02,Karl-Anthony Towns,NY,1.88,33.0,60.0,0.527,0.534,0.531,0.556,-0.024,1.8,Model below break-even
+nba,Mikal Bridges,NY at MIL,reb,over,3.5,-110,bet365,2026-12-02,Mikal Bridges,NY,3.94,31.1,60.0,0.532,0.502,0.514,0.524,-0.01,1.91,
+nba,OG Anunoby,NY at MIL,reb,under,5.5,-122,DraftKings,2026-12-02,OG Anunoby,NY,5.24,34.6,60.0,0.581,0.528,0.549,0.55,-0.0,1.82,
+nba,Kyle Kuzma,NY at MIL,reb,over,4.5,100,bet365,2026-12-02,Kyle Kuzma,MIL,5.0,28.7,60.0,0.533,0.478,0.5,0.5,-0.0,2.0,
+nba,Tyler Herro,NY at MIL,reb,over,3.5,-130,bet365,2026-12-02,Tyler Herro,MIL,4.52,33.0,60.0,0.622,0.543,0.575,0.565,0.01,1.77,Outside 1.80-2.10
+nba,Luka Doncic,LAL at NO,ast,over,7.5,-105,Fanatics,2026-12-02,Luka Doncic,LAL,7.76,36.6,60.0,0.491,0.49,0.491,0.512,-0.022,1.95,Model below break-even
+nba,Austin Reaves,LAL at NO,ast,over,4.5,-105,bet365,2026-12-02,Austin Reaves,LAL,4.65,36.0,60.0,0.482,0.49,0.487,0.512,-0.025,1.95,Model below break-even
+nba,Quentin Grimes,LAL at NO,reb,over,2.5,-105,bet365,2026-12-02,Quentin Grimes,LAL,2.99,28.2,60.0,0.553,0.49,0.515,0.512,0.003,1.95,
+nba,Julius Randle,BKN at OKC,ast,under,4.5,-112,FanDuel,2026-12-02,Julius Randle,BKN,4.24,34.0,60.0,0.586,0.506,0.538,0.528,0.01,1.89,
+nba,Julius Randle,BKN at OKC,3pm,over,1.5,-105,BetMGM,2026-12-02,Julius Randle,BKN,1.67,34.0,60.0,0.47,0.49,0.482,0.512,-0.03,1.95,Model below break-even
+nba,Michael Porter Jr.,BKN at OKC,reb,under,6.5,-105,DraftKings,2026-12-02,,,,,,,,,,,,No match in data
+nba,Alex Caruso,BKN at OKC,ast,over,2.5,105,bet365,2026-12-02,Alex Caruso,OKC,2.47,21.5,60.0,0.446,0.466,0.458,0.488,-0.03,2.05,Model below break-even
+nba,Day'Ron Sharpe,BKN at OKC,reb,under,8.5,-103,BetRivers,2026-12-02,Day'Ron Sharpe,BKN,8.22,25.7,60.0,0.572,0.485,0.52,0.507,0.013,1.97,
+nba,Day'Ron Sharpe,BKN at OKC,ast,over,3.5,-112,bet365,2026-12-02,Day'Ron Sharpe,BKN,3.88,25.7,60.0,0.525,0.506,0.514,0.528,-0.014,1.89,Model below break-even
+nba,Bruce Brown,BKN at OKC,reb,over,2.5,105,Fanatics,2026-12-02,,,,,,,,,,,,No match in data
+nba,Bruce Brown,BKN at OKC,ast,under,4.5,-120,bet365,2026-12-02,,,,,,,,,,,,No match in data
+nba,Kenrich Williams,BKN at OKC,ast,over,1.5,102,FanDuel,2026-12-02,Kenrich Williams,OKC,1.65,23.5,60.0,0.489,0.473,0.48,0.495,-0.015,2.02,Model below break-even
+nba,Isaiah Hartenstein,BKN at OKC,ast,over,3.5,-130,BetMGM,2026-12-02,Isaiah Hartenstein,OKC,4.11,28.6,60.0,0.564,0.543,0.552,0.565,-0.014,1.77,Outside 1.80-2.10
+nba,Nickeil Alexander-Walker,IND at ATL,ast,over,2.5,-113,BetRivers,2026-12-02,Nickeil Alexander-Walker,ATL,2.89,31.2,60.0,0.536,0.509,0.52,0.531,-0.011,1.88,
+nba,Pascal Siakam,IND at ATL,ast,over,3.5,-115,bet365,2026-12-02,Pascal Siakam,IND,3.53,31.5,60.0,0.462,0.513,0.493,0.535,-0.042,1.87,Model below break-even
+nba,Pascal Siakam,IND at ATL,reb,under,6.5,-126,DraftKings,2026-12-02,Pascal Siakam,IND,5.56,31.5,60.0,0.668,0.536,0.588,0.558,0.031,1.79,Outside 1.80-2.10
+nba,Aaron Nesmith,IND at ATL,3pm,over,1.5,-120,Fanatics,2026-12-02,Aaron Nesmith,IND,1.57,30.4,60.0,0.444,0.523,0.492,0.545,-0.054,1.83,Model below break-even
+nba,Onyeka Okongwu,IND at ATL,ast,over,2.5,-125,bet365,2026-12-02,Onyeka Okongwu,ATL,2.49,31.9,60.0,0.45,0.534,0.5,0.556,-0.056,1.8,Model below break-even
+nba,Luguentz Dort,IND at ATL,3pm,over,1.5,-135,Fanatics,2026-12-02,Luguentz Dort,ATL,1.8,27.1,60.0,0.507,0.552,0.534,0.574,-0.04,1.74,Outside 1.80-2.10
+nba,Victor Wembanyama,TOR at SA,reb,under,11.5,105,bet365,2026-12-02,Victor Wembanyama,SA,12.58,31.9,60.0,0.447,0.466,0.458,0.488,-0.03,2.05,Model below break-even
+nba,Victor Wembanyama,TOR at SA,ast,over,2.5,-122,DraftKings,2026-12-02,Victor Wembanyama,SA,3.09,31.9,60.0,0.575,0.528,0.547,0.55,-0.003,1.82,
+nba,Scottie Barnes,TOR at SA,reb,under,6.5,-112,bet365,2026-12-02,Scottie Barnes,TOR,6.63,36.3,60.0,0.526,0.506,0.514,0.528,-0.014,1.89,Model below break-even
+nba,Scottie Barnes,TOR at SA,ast,over,4.5,-125,bet365,2026-12-02,Scottie Barnes,TOR,6.22,36.3,60.0,0.693,0.534,0.597,0.556,0.042,1.8,
+nba,Immanuel Quickley,TOR at SA,reb,over,3.5,-115,Fanatics,2026-12-02,Immanuel Quickley,TOR,3.78,33.3,60.0,0.503,0.513,0.509,0.535,-0.026,1.87,Model below break-even
+nba,Immanuel Quickley,TOR at SA,ast,under,6.5,112,BetRivers,2026-12-02,Immanuel Quickley,TOR,7.23,33.3,60.0,0.448,0.45,0.449,0.472,-0.023,2.12,Outside 1.80-2.10
+nba,De'Aaron Fox,TOR at SA,reb,over,3.5,-110,Fanatics,2026-12-02,De'Aaron Fox,SA,3.56,29.2,60.0,0.464,0.502,0.487,0.524,-0.037,1.91,Model below break-even
+nba,Dylan Harper,TOR at SA,reb,over,4.5,-110,BetMGM,2026-12-02,Dylan Harper,SA,5.28,29.7,60.0,0.573,0.502,0.53,0.524,0.007,1.91,
+nba,Dylan Harper,TOR at SA,ast,over,4.5,-115,BetMGM,2026-12-02,Dylan Harper,SA,4.17,29.7,60.0,0.402,0.513,0.469,0.535,-0.066,1.87,Model below break-even
+nba,Devin Vassell,TOR at SA,ast,over,2.5,101,DraftKings,2026-12-02,Devin Vassell,SA,3.07,31.6,60.0,0.571,0.476,0.514,0.498,0.016,2.01,
+nba,Jakob Poeltl,TOR at SA,reb,over,7.5,100,BetMGM,2026-12-02,Jakob Poeltl,TOR,7.72,27.3,60.0,0.484,0.478,0.48,0.5,-0.02,2.0,Model below break-even
+nba,Keldon Johnson,TOR at SA,reb,under,4.5,-109,Caesars,2026-12-02,Keldon Johnson,SA,5.1,23.6,60.0,0.452,0.5,0.481,0.522,-0.041,1.92,Model below break-even
+nba,Collin Murray-Boyles,TOR at SA,reb,over,4.5,-134,DraftKings,2026-12-02,Collin Murray-Boyles,TOR,5.47,25.0,60.0,0.598,0.551,0.57,0.573,-0.003,1.75,Outside 1.80-2.10
+nba,Jayson Tatum,CHA at BOS,reb,under,7.5,-112,bet365,2026-12-02,Jayson Tatum,BOS,7.83,34.6,60.0,0.503,0.506,0.505,0.528,-0.023,1.89,Model below break-even
+nba,Jayson Tatum,CHA at BOS,3pm,over,2.5,-110,Fanatics,2026-12-02,Jayson Tatum,BOS,2.83,34.6,60.0,0.501,0.502,0.502,0.524,-0.022,1.91,Model below break-even
+nba,Brandon Miller,CHA at BOS,ast,over,2.5,-118,BetRivers,2026-12-02,Brandon Miller,CHA,3.07,31.4,60.0,0.572,0.519,0.54,0.541,-0.001,1.85,
+nba,Paul George,CHA at BOS,reb,over,4.5,100,bet365,2026-12-02,Paul George,BOS,4.83,29.8,60.0,0.507,0.478,0.49,0.5,-0.01,2.0,
+nba,Paul George,CHA at BOS,3pm,over,2.5,-110,Fanatics,2026-12-02,Paul George,BOS,3.0,29.8,60.0,0.534,0.502,0.515,0.524,-0.009,1.91,
+nba,Paul George,CHA at BOS,ast,over,3.5,110,bet365,2026-12-02,Paul George,BOS,3.63,29.8,60.0,0.48,0.454,0.464,0.476,-0.012,2.1,
+nba,Derrick White,CHA at BOS,ast,under,4.5,-115,bet365,2026-12-02,Derrick White,BOS,4.56,29.7,60.0,0.533,0.513,0.521,0.535,-0.014,1.87,Model below break-even
+nba,Naji Reid,CHA at BOS,reb,under,7.5,-120,BetMGM,2026-12-02,Naz Reid,CHA,8.35,33.8,60.0,0.446,0.523,0.492,0.545,-0.053,1.83,Model below break-even
+nba,Grayson Allen,CHA at BOS,reb,over,2.5,-115,bet365,2026-12-02,Grayson Allen,CHA,2.97,26.9,60.0,0.549,0.513,0.527,0.535,-0.008,1.87,
+nba,Moussa Diabate,CHA at BOS,reb,under,9.5,-110,bet365,2026-12-02,Moussa Diabate,CHA,10.85,31.8,60.0,0.412,0.502,0.466,0.524,-0.058,1.91,Model below break-even
+nba,Neemias Queta,CHA at BOS,reb,under,7.5,-120,bet365,2026-12-02,Neemias Queta,BOS,8.24,24.8,60.0,0.457,0.523,0.497,0.545,-0.049,1.83,Model below break-even
+nba,Jaren Jackson Jr.,MEM at DET,reb,over,5.5,112,BetRivers,2026-12-02,Jaren Jackson Jr.,UTAH,4.95,26.1,60.0,0.376,0.45,0.42,0.472,-0.052,2.12,Outside 1.80-2.10
+nba,Nikola Jokic,DEN at PHI,reb,under,12.5,-125,bet365,2026-12-02,Nikola Jokic,DEN,11.83,37.1,60.0,0.597,0.534,0.559,0.556,0.004,1.8,
+nba,Jamal Murray,DEN at PHI,reb,under,4.5,-125,BetMGM,2026-12-02,Jamal Murray,DEN,4.56,36.5,60.0,0.536,0.534,0.534,0.556,-0.021,1.8,Model below break-even
+nba,Jamal Murray,DEN at PHI,3pm,over,2.5,115,bet365,2026-12-02,Jamal Murray,DEN,2.88,36.5,60.0,0.512,0.443,0.47,0.465,0.005,2.15,Outside 1.80-2.10
+nba,Kentavious Caldwell-Pope,DEN at PHI,reb,over,2.5,-105,Fanatics,2026-12-02,Kentavious Caldwell-Pope,PHI,2.72,24.0,60.0,0.498,0.49,0.493,0.512,-0.019,1.95,Model below break-even
+nba,Kentavious Caldwell-Pope,DEN at PHI,ast,under,2.5,-110,bet365,2026-12-02,Kentavious Caldwell-Pope,PHI,1.9,24.0,60.0,0.692,0.502,0.578,0.524,0.054,1.91,
+nba,Cameron Johnson,DEN at PHI,reb,over,3.5,-115,Fanatics,2026-12-02,Cameron Johnson,DEN,3.56,30.8,60.0,0.464,0.513,0.493,0.535,-0.042,1.87,Model below break-even
+nhl,Jake Guentzel,TBL at MTL,sog,over,2.5,-125,Fanatics,2026-12-02,J. Guentzel,TBL,2.64,21.1,60.0,0.48,0.534,0.512,0.556,-0.043,1.8,Model below break-even
+nhl,Jake Guentzel,TBL at MTL,sog,under,2.5,-105,Fanatics,2026-12-02,J. Guentzel,TBL,2.64,21.1,60.0,0.52,0.49,0.502,0.512,-0.01,1.95,
+nhl,Jake Guentzel,TBL at MTL,ast,over,0.5,100,Fanatics,2026-12-02,J. Guentzel,TBL,0.68,21.1,60.0,0.441,0.478,0.463,0.5,-0.037,2.0,Model below break-even
+nhl,Lane Hutson,TBL at MTL,sog,under,1.5,105,DraftKings,2026-12-02,L. Hutson,MTL,2.07,25.9,60.0,0.401,0.466,0.44,0.488,-0.048,2.05,Model below break-even
+nhl,Sidney Crosby,PIT at STL,ast,over,0.5,-104,Caesars,2026-12-02,S. Crosby,PIT,0.51,19.7,60.0,0.363,0.488,0.438,0.51,-0.072,1.96,Model below break-even
+nhl,Evgeni Malkin,PIT at STL,ast,over,0.5,105,DraftKings,2026-12-02,E. Malkin,PIT,0.66,19.0,60.0,0.432,0.466,0.452,0.488,-0.035,2.05,Model below break-even
+nhl,Rickard Rakell,PIT at STL,sog,over,2.5,-102,FanDuel,2026-12-02,R. Rakell,PIT,2.63,19.5,60.0,0.478,0.483,0.481,0.505,-0.024,1.98,Model below break-even
+nhl,Rickard Rakell,PIT at STL,sog,under,2.5,-110,DraftKings,2026-12-02,R. Rakell,PIT,2.63,19.5,60.0,0.522,0.502,0.51,0.524,-0.014,1.91,Model below break-even
+nhl,Rickard Rakell,PIT at STL,pts,over,0.5,-120,Hard Rock Bet,2026-12-02,R. Rakell,PIT,0.65,19.5,60.0,0.457,0.523,0.497,0.545,-0.049,1.83,Model below break-even
+nhl,Robert Thomas,PIT at STL,sog,under,1.5,105,DraftKings,2026-12-02,R. Thomas,STL,1.5,20.1,60.0,0.558,0.466,0.503,0.488,0.015,2.05,
+nhl,Jordan Holloway,PIT at STL,sog,over,2.5,110,FanDuel,2026-12-02,D. Holloway,STL,2.54,17.7,60.0,0.457,0.454,0.455,0.476,-0.021,2.1,Model below break-even
+nhl,Jordan Holloway,PIT at STL,sog,under,2.5,-125,Hard Rock Bet,2026-12-02,D. Holloway,STL,2.54,17.7,60.0,0.543,0.534,0.537,0.556,-0.018,1.8,Model below break-even
+nhl,Kyle Connor,WPG at UTA,sog,over,3.5,105,Hard Rock Bet,2026-12-02,K. Connor,WPG,3.95,21.8,60.0,0.539,0.466,0.495,0.488,0.007,2.05,
+nhl,Kyle Connor,WPG at UTA,sog,under,3.5,-125,Fanatics,2026-12-02,K. Connor,WPG,3.95,21.8,60.0,0.461,0.534,0.504,0.556,-0.051,1.8,Model below break-even
+nhl,Kyle Connor,WPG at UTA,ast,over,0.5,105,Caesars,2026-12-02,K. Connor,WPG,0.59,21.8,60.0,0.404,0.466,0.441,0.488,-0.047,2.05,Model below break-even
+nhl,Mark Scheifele,WPG at UTA,ast,over,0.5,-115,Hard Rock Bet,2026-12-02,M. Scheifele,WPG,0.94,21.6,60.0,0.549,0.513,0.527,0.535,-0.008,1.87,
+nhl,Gabriel Vilardi,WPG at UTA,sog,under,1.5,106,Caesars,2026-12-02,G. Vilardi,WPG,2.05,20.0,60.0,0.405,0.463,0.44,0.485,-0.046,2.06,Model below break-even
+nhl,Clayton Keller,WPG at UTA,sog,over,2.5,-125,Fanatics,2026-12-02,C. Keller,UTA,2.65,19.8,60.0,0.484,0.534,0.514,0.556,-0.042,1.8,Model below break-even
+nhl,Clayton Keller,WPG at UTA,sog,under,2.5,-105,DraftKings,2026-12-02,C. Keller,UTA,2.65,19.8,60.0,0.516,0.49,0.501,0.512,-0.012,1.95,
+nhl,Dylan Guenther,WPG at UTA,ast,over,0.5,110,Hard Rock Bet,2026-12-02,D. Guenther,UTA,0.46,18.1,60.0,0.34,0.454,0.408,0.476,-0.068,2.1,Model below break-even
+nhl,Vincent Trocheck,WPG at UTA,sog,over,2.5,110,DraftKings,2026-12-02,V. Trocheck,UTA,2.14,20.5,60.0,0.353,0.454,0.414,0.476,-0.062,2.1,Model below break-even
+nhl,Vincent Trocheck,WPG at UTA,pts,over,0.5,-160,DraftKings,2026-12-02,V. Trocheck,UTA,0.69,20.5,60.0,0.472,0.593,0.545,0.615,-0.071,1.62,Outside 1.80-2.10

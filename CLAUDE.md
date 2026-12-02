@@ -76,3 +76,9 @@ search like "NFL Week N injury downgrades ruled out Saturday", plus each team's 
 and add them to the game as `out_names` or `q_names` with a note and source. Check every low-confidence quarterback flag
 the run prints against the news and add a short `notes` line explaining it. Never add a TD price you did not
 see quoted. Publish to the same artifact and push.
+
+## 12 Days of Picks (Dec 2 to 13, 2026)
+
+A separate daily pick for Sam lives in `twelve/` with its own page. Follow `twelve/README.md`: one bet a day at
+1.80 to 2.10, NFL on Thu/Sun/Mon, NBA or NHL otherwise, never an under on goals, TDs or baskets. Commit
+`twelve/picks.json` and `twelve/days/` every run.

@@ -1,0 +1,185 @@
+{
+ "title": "12 Days of Picks",
+ "rules": "One pick a day for 12 days, each its own flat-stake bet, priced 1.80 to 2.10 (-125 to +110) on bet365. NFL on Thursday, Sunday and Monday; NBA or NHL on the other days. Never an under on goals, touchdowns or baskets.",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-12-02",
+   "sport": "NBA/NHL",
+   "pick": {
+    "sport": "nba",
+    "player": "Scottie Barnes",
+    "team": "TOR",
+    "game": "Raptors at Spurs, 8:00 PM ET",
+    "stat": "ast",
+    "side": "over",
+    "line": 4.5,
+    "price": -125,
+    "decimal": 1.8,
+    "book": "bet365",
+    "proj": 6.2,
+    "minutes": 36.3,
+    "p_model": 0.693,
+    "p_book": 0.534,
+    "p_call": 0.597,
+    "hits": "10 of 15 games this season with 5 or more assists",
+    "why": "Barnes is Toronto's main playmaker with RJ Barrett and Kawhi Leonard out. He is averaging 5.2 assists in 35 minutes a game this season and had 9 last night. The model projects 6.2 assists and gives the over 69%; blended with the book's price that is 60%, the highest of the 104 priced props checked today.",
+    "risk": "Toronto played last night, so this is the second game of a back-to-back, and the Spurs have Wembanyama and Harper back. At -125 the bet needs a 55.6% hit rate to break even.",
+    "date": "2026-12-02"
+   },
+   "runners": [
+    {
+     "sport": "nba",
+     "player": "Kentavious Caldwell-Pope",
+     "team": "PHI",
+     "stat": "ast",
+     "side": "under",
+     "line": 2.5,
+     "price": -110,
+     "book": "bet365",
+     "proj": 1.9,
+     "p_model": 0.692,
+     "p_call": 0.578
+    },
+    {
+     "sport": "nba",
+     "player": "Nikola Jokic",
+     "team": "DEN",
+     "stat": "reb",
+     "side": "under",
+     "line": 12.5,
+     "price": -125,
+     "book": "bet365",
+     "proj": 11.83,
+     "p_model": 0.597,
+     "p_call": 0.559
+    },
+    {
+     "sport": "nba",
+     "player": "Oso Ighodaro",
+     "team": "PHX",
+     "stat": "ast",
+     "side": "over",
+     "line": 2.5,
+     "price": -110,
+     "book": "BetRivers",
+     "proj": 3.34,
+     "p_model": 0.62,
+     "p_call": 0.549
+    },
+    {
+     "sport": "nba",
+     "player": "OG Anunoby",
+     "team": "NY",
+     "stat": "reb",
+     "side": "under",
+     "line": 5.5,
+     "price": -122,
+     "book": "DraftKings",
+     "proj": 5.24,
+     "p_model": 0.581,
+     "p_call": 0.549
+    },
+    {
+     "sport": "nba",
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "stat": "ast",
+     "side": "over",
+     "line": 2.5,
+     "price": -122,
+     "book": "DraftKings",
+     "proj": 3.09,
+     "p_model": 0.575,
+     "p_call": 0.547
+    }
+   ],
+   "result": null
+  },
+  {
+   "day": 2,
+   "date": "2026-12-03",
+   "sport": "NFL"
+  },
+  {
+   "day": 3,
+   "date": "2026-12-04",
+   "sport": "NBA/NHL"
+  },
+  {
+   "day": 4,
+   "date": "2026-12-05",
+   "sport": "NBA/NHL"
+  },
+  {
+   "day": 5,
+   "date": "2026-12-06",
+   "sport": "NFL"
+  },
+  {
+   "day": 6,
+   "date": "2026-12-07",
+   "sport": "NFL"
+  },
+  {
+   "day": 7,
+   "date": "2026-12-08",
+   "sport": "NBA/NHL"
+  },
+  {
+   "day": 8,
+   "date": "2026-12-09",
+   "sport": "NBA/NHL"
+  },
+  {
+   "day": 9,
+   "date": "2026-12-10",
+   "sport": "NFL"
+  },
+  {
+   "day": 10,
+   "date": "2026-12-11",
+   "sport": "NBA/NHL"
+  },
+  {
+   "day": 11,
+   "date": "2026-12-12",
+   "sport": "NBA/NHL"
+  },
+  {
+   "day": 12,
+   "date": "2026-12-13",
+   "sport": "NFL"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NBA player props by game, best named book (Covers, Dec 2)",
+   "url": "https://www.covers.com/sport/basketball/nba/player-props"
+  },
+  {
+   "label": "NBA injury reports (ESPN, Dec 2)",
+   "url": "https://www.espn.com/nba/injuries"
+  },
+  {
+   "label": "NHL player props by book (ScoresAndOdds, Dec 2)",
+   "url": "https://www.scoresandodds.com/nhl"
+  },
+  {
+   "label": "NHL status report (NHL.com, Dec 2)",
+   "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026"
+  },
+  {
+   "label": "Box scores: sportsdataverse (ESPN/NHL data, through Dec 1)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Scottie Barnes assists line, bet365 -125 (Covers Raptors-Spurs props, Dec 2)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388825/picks"
+  },
+  {
+   "label": "Raptors injuries: Kawhi Leonard and RJ Barrett out (ESPN, Dec 2)",
+   "url": "https://www.espn.com/nba/injuries"
+  }
+ ]
+}

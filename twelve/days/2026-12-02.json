@@ -1,0 +1,1239 @@
+{
+ "date": "2026-12-02",
+ "games": {
+  "nba": [
+   [
+    "MIN",
+    "LAC"
+   ],
+   [
+    "SAC",
+    "PHX"
+   ],
+   [
+    "ORL",
+    "DAL"
+   ],
+   [
+    "NY",
+    "MIL"
+   ],
+   [
+    "LAL",
+    "NO"
+   ],
+   [
+    "BKN",
+    "OKC"
+   ],
+   [
+    "IND",
+    "ATL"
+   ],
+   [
+    "TOR",
+    "SA"
+   ],
+   [
+    "CHA",
+    "BOS"
+   ],
+   [
+    "MEM",
+    "DET"
+   ],
+   [
+    "DEN",
+    "PHI"
+   ]
+  ],
+  "nhl": [
+   [
+    "TBL",
+    "MTL"
+   ],
+   [
+    "PIT",
+    "STL"
+   ],
+   [
+    "WPG",
+    "UTA"
+   ]
+  ]
+ },
+ "skip": [
+  "Christian Braun",
+  "Josh Hart",
+  "Julian Champagnie",
+  "Cade Cunningham"
+ ],
+ "cands": [
+  [
+   "nba",
+   "Darius Garland",
+   0,
+   "ast",
+   "under",
+   6.5,
+   -104,
+   "FanDuel",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Darius Garland",
+   0,
+   "reb",
+   "over",
+   2.5,
+   -110,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Brandon Ingram",
+   0,
+   "ast",
+   "under",
+   3.5,
+   102,
+   "FanDuel",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "John Collins",
+   0,
+   "reb",
+   "over",
+   5.5,
+   112,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Rui Hachimura",
+   0,
+   "reb",
+   "under",
+   5.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Rui Hachimura",
+   0,
+   "ast",
+   "under",
+   1.5,
+   104,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Brook Lopez",
+   0,
+   "ast",
+   "over",
+   1.5,
+   100,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Brook Lopez",
+   0,
+   "reb",
+   "over",
+   4.5,
+   -115,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Derrick Jones Jr.",
+   0,
+   "reb",
+   "over",
+   3.5,
+   100,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Devin Booker",
+   1,
+   "ast",
+   "over",
+   5.5,
+   -102,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Darius Acuff Jr.",
+   1,
+   "3pm",
+   "over",
+   2.5,
+   -125,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Domantas Sabonis",
+   1,
+   "reb",
+   "over",
+   11.5,
+   102,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Domantas Sabonis",
+   1,
+   "ast",
+   "over",
+   4.5,
+   -120,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Mikal Bridges",
+   1,
+   "reb",
+   "under",
+   6.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Mikal Bridges",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   -105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Dillon Brooks",
+   1,
+   "reb",
+   "over",
+   3.5,
+   -110,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Collin Gillespie",
+   1,
+   "ast",
+   "over",
+   3.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Oso Ighodaro",
+   1,
+   "ast",
+   "over",
+   2.5,
+   -110,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Keegan Murray",
+   1,
+   "ast",
+   "under",
+   1.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Kyrie Irving",
+   2,
+   "reb",
+   "over",
+   3.5,
+   -105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Franz Wagner",
+   2,
+   "ast",
+   "under",
+   6.5,
+   110,
+   "Hard Rock Bet",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Desmond Bane",
+   2,
+   "ast",
+   "under",
+   3.5,
+   -135,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Naji Marshall",
+   2,
+   "reb",
+   "over",
+   2.5,
+   -110,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jalen Suggs",
+   2,
+   "3pm",
+   "over",
+   1.5,
+   -115,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Goga Bitadze",
+   2,
+   "reb",
+   "under",
+   6.5,
+   105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Anthony Black",
+   2,
+   "ast",
+   "over",
+   3.5,
+   102,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Cooper Flagg",
+   2,
+   "3pm",
+   "over",
+   1.5,
+   -115,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Karl-Anthony Towns",
+   3,
+   "3pm",
+   "over",
+   1.5,
+   -125,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Mikal Bridges",
+   3,
+   "reb",
+   "over",
+   3.5,
+   -110,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "OG Anunoby",
+   3,
+   "reb",
+   "under",
+   5.5,
+   -122,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Kyle Kuzma",
+   3,
+   "reb",
+   "over",
+   4.5,
+   100,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Tyler Herro",
+   3,
+   "reb",
+   "over",
+   3.5,
+   -130,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Luka Doncic",
+   4,
+   "ast",
+   "over",
+   7.5,
+   -105,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Austin Reaves",
+   4,
+   "ast",
+   "over",
+   4.5,
+   -105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Quentin Grimes",
+   4,
+   "reb",
+   "over",
+   2.5,
+   -105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Julius Randle",
+   5,
+   "ast",
+   "under",
+   4.5,
+   -112,
+   "FanDuel",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Julius Randle",
+   5,
+   "3pm",
+   "over",
+   1.5,
+   -105,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Michael Porter Jr.",
+   5,
+   "reb",
+   "under",
+   6.5,
+   -105,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Alex Caruso",
+   5,
+   "ast",
+   "over",
+   2.5,
+   105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Day'Ron Sharpe",
+   5,
+   "reb",
+   "under",
+   8.5,
+   -103,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Day'Ron Sharpe",
+   5,
+   "ast",
+   "over",
+   3.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Bruce Brown",
+   5,
+   "reb",
+   "over",
+   2.5,
+   105,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Bruce Brown",
+   5,
+   "ast",
+   "under",
+   4.5,
+   -120,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Kenrich Williams",
+   5,
+   "ast",
+   "over",
+   1.5,
+   102,
+   "FanDuel",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Isaiah Hartenstein",
+   5,
+   "ast",
+   "over",
+   3.5,
+   -130,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Nickeil Alexander-Walker",
+   6,
+   "ast",
+   "over",
+   2.5,
+   -113,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Pascal Siakam",
+   6,
+   "ast",
+   "over",
+   3.5,
+   -115,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Pascal Siakam",
+   6,
+   "reb",
+   "under",
+   6.5,
+   -126,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Aaron Nesmith",
+   6,
+   "3pm",
+   "over",
+   1.5,
+   -120,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Onyeka Okongwu",
+   6,
+   "ast",
+   "over",
+   2.5,
+   -125,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Luguentz Dort",
+   6,
+   "3pm",
+   "over",
+   1.5,
+   -135,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Victor Wembanyama",
+   7,
+   "reb",
+   "under",
+   11.5,
+   105,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Victor Wembanyama",
+   7,
+   "ast",
+   "over",
+   2.5,
+   -122,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Scottie Barnes",
+   7,
+   "reb",
+   "under",
+   6.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Scottie Barnes",
+   7,
+   "ast",
+   "over",
+   4.5,
+   -125,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Immanuel Quickley",
+   7,
+   "reb",
+   "over",
+   3.5,
+   -115,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Immanuel Quickley",
+   7,
+   "ast",
+   "under",
+   6.5,
+   112,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "De'Aaron Fox",
+   7,
+   "reb",
+   "over",
+   3.5,
+   -110,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Dylan Harper",
+   7,
+   "reb",
+   "over",
+   4.5,
+   -110,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Dylan Harper",
+   7,
+   "ast",
+   "over",
+   4.5,
+   -115,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Devin Vassell",
+   7,
+   "ast",
+   "over",
+   2.5,
+   101,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jakob Poeltl",
+   7,
+   "reb",
+   "over",
+   7.5,
+   100,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Keldon Johnson",
+   7,
+   "reb",
+   "under",
+   4.5,
+   -109,
+   "Caesars",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Collin Murray-Boyles",
+   7,
+   "reb",
+   "over",
+   4.5,
+   -134,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   8,
+   "reb",
+   "under",
+   7.5,
+   -112,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   8,
+   "3pm",
+   "over",
+   2.5,
+   -110,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Brandon Miller",
+   8,
+   "ast",
+   "over",
+   2.5,
+   -118,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Paul George",
+   8,
+   "reb",
+   "over",
+   4.5,
+   100,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Paul George",
+   8,
+   "3pm",
+   "over",
+   2.5,
+   -110,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Paul George",
+   8,
+   "ast",
+   "over",
+   3.5,
+   110,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Derrick White",
+   8,
+   "ast",
+   "under",
+   4.5,
+   -115,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Naji Reid",
+   8,
+   "reb",
+   "under",
+   7.5,
+   -120,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Grayson Allen",
+   8,
+   "reb",
+   "over",
+   2.5,
+   -115,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Moussa Diabate",
+   8,
+   "reb",
+   "under",
+   9.5,
+   -110,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Neemias Queta",
+   8,
+   "reb",
+   "under",
+   7.5,
+   -120,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jaren Jackson Jr.",
+   9,
+   "reb",
+   "over",
+   5.5,
+   112,
+   "BetRivers",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Nikola Jokic",
+   10,
+   "reb",
+   "under",
+   12.5,
+   -125,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jamal Murray",
+   10,
+   "reb",
+   "under",
+   4.5,
+   -125,
+   "BetMGM",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Jamal Murray",
+   10,
+   "3pm",
+   "over",
+   2.5,
+   115,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Kentavious Caldwell-Pope",
+   10,
+   "reb",
+   "over",
+   2.5,
+   -105,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Kentavious Caldwell-Pope",
+   10,
+   "ast",
+   "under",
+   2.5,
+   -110,
+   "bet365",
+   "2026-12-02"
+  ],
+  [
+   "nba",
+   "Cameron Johnson",
+   10,
+   "reb",
+   "over",
+   3.5,
+   -115,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Jake Guentzel",
+   0,
+   "sog",
+   "over",
+   2.5,
+   -125,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Jake Guentzel",
+   0,
+   "sog",
+   "under",
+   2.5,
+   -105,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Jake Guentzel",
+   0,
+   "ast",
+   "over",
+   0.5,
+   100,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Lane Hutson",
+   0,
+   "sog",
+   "under",
+   1.5,
+   105,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Sidney Crosby",
+   1,
+   "ast",
+   "over",
+   0.5,
+   -104,
+   "Caesars",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Evgeni Malkin",
+   1,
+   "ast",
+   "over",
+   0.5,
+   105,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Rickard Rakell",
+   1,
+   "sog",
+   "over",
+   2.5,
+   -102,
+   "FanDuel",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Rickard Rakell",
+   1,
+   "sog",
+   "under",
+   2.5,
+   -110,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Rickard Rakell",
+   1,
+   "pts",
+   "over",
+   0.5,
+   -120,
+   "Hard Rock Bet",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Robert Thomas",
+   1,
+   "sog",
+   "under",
+   1.5,
+   105,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Jordan Holloway",
+   1,
+   "sog",
+   "over",
+   2.5,
+   110,
+   "FanDuel",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Jordan Holloway",
+   1,
+   "sog",
+   "under",
+   2.5,
+   -125,
+   "Hard Rock Bet",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Kyle Connor",
+   2,
+   "sog",
+   "over",
+   3.5,
+   105,
+   "Hard Rock Bet",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Kyle Connor",
+   2,
+   "sog",
+   "under",
+   3.5,
+   -125,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Kyle Connor",
+   2,
+   "ast",
+   "over",
+   0.5,
+   105,
+   "Caesars",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Mark Scheifele",
+   2,
+   "ast",
+   "over",
+   0.5,
+   -115,
+   "Hard Rock Bet",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Gabriel Vilardi",
+   2,
+   "sog",
+   "under",
+   1.5,
+   106,
+   "Caesars",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Clayton Keller",
+   2,
+   "sog",
+   "over",
+   2.5,
+   -125,
+   "Fanatics",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Clayton Keller",
+   2,
+   "sog",
+   "under",
+   2.5,
+   -105,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Dylan Guenther",
+   2,
+   "ast",
+   "over",
+   0.5,
+   110,
+   "Hard Rock Bet",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Vincent Trocheck",
+   2,
+   "sog",
+   "over",
+   2.5,
+   110,
+   "DraftKings",
+   "2026-12-02"
+  ],
+  [
+   "nhl",
+   "Vincent Trocheck",
+   2,
+   "pts",
+   "over",
+   0.5,
+   -160,
+   "DraftKings",
+   "2026-12-02"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "NBA player props by game, best named book (Covers, Dec 2)",
+   "url": "https://www.covers.com/sport/basketball/nba/player-props"
+  },
+  {
+   "label": "NBA injury reports (ESPN, Dec 2)",
+   "url": "https://www.espn.com/nba/injuries"
+  },
+  {
+   "label": "NHL player props by book (ScoresAndOdds, Dec 2)",
+   "url": "https://www.scoresandodds.com/nhl"
+  },
+  {
+   "label": "NHL status report (NHL.com, Dec 2)",
+   "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026"
+  },
+  {
+   "label": "Box scores: sportsdataverse (ESPN/NHL data, through Dec 1)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  }
+ ]
+}

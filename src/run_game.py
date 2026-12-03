@@ -348,6 +348,10 @@ def run(G, db=None, quiet=False, record=True):
                 cs = cur.sort_values('game_date')
                 if cs[key].mean() >= 15:
                     d['form'] = dict(label=lab, season=float(cs[key].mean()), last3=float(cs[key].tail(3).mean()), games=int(len(cs)))
+            # a player whose sim usage is known to be wrong (e.g. a starter just back from injury) gets no call
+            hp = G.get('inputs', {}).get('hold_players', {})
+            if df.name[j] in hp:
+                d['held'] = hp[df.name[j]]
             if norm(df.name[j]) in odds:
                 od = odds[norm(df.name[j])]; matched.add(norm(df.name[j]))
                 tq = td_quote(od, asof.normalize())

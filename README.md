@@ -51,6 +51,8 @@ listed spread, total and moneyline. Before running, complete these by hand or by
   Weight the rain effect by its probability. If rain chance is 30% or more, set `precip` accordingly: the page
   then warns off receiving-yard overs (especially secondary targets) toward rushing volume, receptions or unders.
   Domes: leave `wx_model` neutral.
+- `inputs.hold_players`: `{"Player Name": "reason"}` for players whose sim usage is known to be wrong (for example a
+  starter back from injury while the data still splits his carries with his stand-in). Their TD calls show as Held.
 - `sources`: a label and URL for every place a price or forecast came from.
 
 ## How the model works

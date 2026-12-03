@@ -88,7 +88,7 @@ if __name__ == '__main__':
         if old.get('asof') == cfg['asof']:
             for k in ('market', 'td_odds', 'yard_lines', 'weather', 'wx_model', 'sources'):
                 if old.get(k): cfg[k] = old[k]
-            for k in ('notes', 'hold_lines'):
+            for k in ('notes', 'hold_lines', 'hold_players'):
                 if old.get('inputs', {}).get(k): cfg['inputs'][k] = old['inputs'][k]
             print('kept earlier research from', p, '(lines, TD prices, weather, notes, sources); recheck them')
     json.dump(cfg, open(p, 'w'), indent=1)

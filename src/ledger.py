@@ -32,7 +32,7 @@ def log_game(G, o):
     final = I.get('report_final', True); lowc = bool(I.get('low_conf'))
     E = []
     for p in o['players']:
-        gate = 'QB unclear' if p.get('low_conf') else ('Questionable' if p.get('status') == 'Questionable' else (None if final else 'Injuries not final'))
+        gate = 'QB unclear' if p.get('low_conf') else ('Held' if p.get('held') else None) or ('Questionable' if p.get('status') == 'Questionable' else (None if final else 'Injuries not final'))
         if p.get('td_mkt'):
             # Rules from Dec 2026 (see run_game.TD_PLAY): bigger edge for a Play, no fades, fresh prices only.
             e = p.get('call_edge', p['td_edge'])     # model blended with the book (run_game.CALL_W)

@@ -23,6 +23,19 @@ def bet_text(p):
         return f"{p['player']} anytime TD"
     return f"{p['player']} {p['side']} {p['line']} {STAT.get(p['stat'], p['stat'])}"
 
+def proj_text(p):
+    # NBA/NHL props carry minutes; NFL picks carry a plain projection string and minutes 'n/a'
+    if isinstance(p.get('minutes'), (int, float)):
+        return f"{p['proj']} {e(STAT.get(p['stat'], p['stat']))} in about {p['minutes']:.0f} minutes"
+    return e(p['proj'])
+
+def runner_bet(r):
+    if r['stat'] in ('spread', 'ml', 'total'):
+        return r.get('bet', r.get('label', ''))
+    if r['stat'] == 'td':
+        return 'anytime TD'
+    return f"{r['side']} {r['line']} {STAT.get(r['stat'], r['stat'])}"
+
 def main():
     P = json.load(open(os.path.join(HERE, 'picks.json')))
     bt = json.load(open(os.path.join(HERE, 'work', 'bt_report.json')))
@@ -44,15 +57,15 @@ def main():
     <div class="legend"><span>Blended chance <b>{pct(p['p_call'])}</b></span><span>Model {pct(p['p_model'])}</span><span>Book {pct(p['p_book'])}</span><span>Break-even {pct(1/p['decimal'])}</span></div>
   </div>
   <p>{e(p['why'])}</p>
-  <p class="dim"><b>Projection:</b> {p['proj']} {e(STAT.get(p['stat'], p['stat']))} in about {p['minutes']:.0f} minutes. <b>Season:</b> {e(p['hits'])}.</p>
+  <p class="dim"><b>Projection:</b> {proj_text(p)}. <b>Season:</b> {e(p['hits'])}.</p>
   <p class="dim"><b>What could sink it:</b> {e(p['risk'])}</p>
 </section>'''
-        runners = ''.join(f"<tr><td>{e(r['player'])} <span class='dim'>{e(r['team'])}</span></td><td>{e(r['side'])} {r['line']} {e(STAT.get(r['stat'], r['stat']))}</td>"
+        runners = ''.join(f"<tr><td>{e(r.get('player') or r.get('label', ''))} <span class='dim'>{e(r['team'])}</span></td><td>{e(runner_bet(r))}</td>"
                           f"<td>{am(int(r['price']))} <span class='dim'>{e(r['book'])}</span></td><td>{pct(r['p_model'])}</td><td><b>{pct(r['p_call'])}</b></td></tr>"
                           for r in cur.get('runners', []))
         runners_html = f'''<section aria-labelledby="runH"><h2 id="runH">Next best today</h2>
   <div class="scroll"><table><thead><tr><th>Player</th><th>Bet</th><th>Price</th><th>Model</th><th>Blended</th></tr></thead><tbody>{runners}</tbody></table></div>
-  <p class="dim">Only bets priced -125 to +110 where the model also clears the break-even price. Blended = 40% model, 60% book, the same weighting the NFL page uses.</p></section>''' if runners else ''
+  <p class="dim">Only bets priced -125 to +110, ranked by blended chance. Blended = 40% model, 60% book, the same weighting the NFL page uses.</p></section>''' if runners else ''
     else:
         today = '<section class="today"><h1>Next pick posts at noon ET</h1></section>'; runners_html = ''
 
@@ -78,6 +91,9 @@ def main():
   <p class="dim">Rebounds, assists, threes and NHL shots and points held up. NBA points and points+rebounds+assists overs came in about 3 points less often than predicted this season, and NHL goals had no skill, so those are never the pick. These tests use lines placed near the projection, not real sportsbook lines, so the edge against bet365 itself is untested. Each day is a separate bet: at a true 58% chance per pick, winning at least 7 of 12 happens about 60% of the time, and all 12 about 1 time in 700.</p>
 </section>'''
 
+    if cur and cur['pick']['sport'] == 'nfl':
+        trust = trust.replace('</section>', '''  <p class="dim">NFL days use the main MartyMakesMoneyModel game simulator instead (100,000 sims of the game). Over 694 backtest games it picked 66% of winners (the book favourite won 68%) and went 337-346 against the closing spread, so a game-line pick leans mostly on the book: the blended chance is 40% model, 60% book.</p>
+</section>''')
     rec = f"{w}-{l}" if done else '0-0'
     page = f'''<title>12 Days of Picks</title>
 <meta name="claude:viewport-fit-sides" content="cover">

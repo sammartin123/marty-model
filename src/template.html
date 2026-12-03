@@ -271,6 +271,7 @@ const isFinal = D => !D.inputs || D.inputs.report_final!==false;
 function tdCall(D,p){
   if(!p.td_mkt) return {cls:'pass',label:'No price',base:'none'};
   if(p.low_conf) return {cls:'flag',label:'QB unclear',base:'none'};   // only his own team's quarterback holds a player call
+  if(p.held) return {cls:'flag',label:'Held',base:'none'};   // sim usage known to be wrong (inputs.hold_players)
   if(p.status==='Questionable') return {cls:'flag',label:'Questionable',base:'none'};
   /* Rules since Dec 2026 (match src/ledger.py and run_game.py): Play = 5+ points over the price with a sim of 15%+,
      Lean = 1.5+ points with a sim of 10%+. No fades: Sam's book only takes bets on a player to score.

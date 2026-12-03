@@ -93,6 +93,19 @@ Game-line calls are capped at Lean on the page for that reason.
 
 ## Research log
 
+- **Projected game and box score rebuilt (Dec 3, 2026): display change, no change to any probability or call.**
+  The old box score showed each player's median yards across all sims. Medians compress everyone toward the
+  middle (every Chiefs receiver between 25 and 40 yards) and do not add up to the team's passing yards. Now:
+  the scoring plays still come from a simulated game that lands on the projected final score (chosen for likely
+  scorers, the usual passing/rushing TD mix and usual interceptions). The box score is built from the
+  projections: team passing and rushing yards, completions, attempts and carries are the model's averages across
+  sims that end near that score (passing blended 60/40 toward the book's QB line). Each player is placed at a
+  different percentile of his own simulated range (evenly spaced low to high, handed out roughly in projected
+  order with some shuffling, ranges moved 60% toward his book line), then scaled so catches sum to completions,
+  receiving yards to passing yards and carries to team rushes. TD scorers use the sims where they scored that
+  many times, and TD play lengths never exceed the scorer's yards. First tried picking the single sim game that
+  best matched all of this at once; with only about 250 games per 100,000 landing on the exact score, no game
+  met every check, so the box is built from the projections instead.
 - **Calls tightened after a 26-48 start (Nov 30, 2026): call rules only, no model change.** After three graded weeks
   the record was 26-48 for -8.8 units. Yardage calls were 6-16 for -10.7 units (the model expected about +1), mostly
   against stale or placeholder-priced lines; moneyline leans 2-6 for -3.3; TD Plays and Leans 6-16 but +4.3 units

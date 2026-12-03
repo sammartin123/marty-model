@@ -138,24 +138,58 @@ def run(G, db=None, quiet=False, record=True):
     cost = np.where(ok, dist_s + 1.5 * rare, 1e9)
     best = pairs[int(cost.argmin())]
 
-    # projections every replay is measured against (from the full first batch)
+    # ---- what a realistic projected game has to match (Dec 2026 rework, display only: no probability changes)
+    # Old version: the replay sat as close as possible to every player's median, so the box score showed a flat
+    # game (every receiver near 30-40 yards) that almost never happens. Now the chosen game must
+    #   1. land on the projected final score with the usual number of TDs (as before),
+    #   2. hit each team's projected passing and rushing totals closely (team numbers are what the model is
+    #      most sure of), centred between the model and the book's QB passing line,
+    #   3. spread individual players the way a real game does: each player's result is turned into a percentile
+    #      of his own simulated range (shifted toward his book line, 60% book like the calls), and the set of
+    #      percentiles must look like an even spread from low to high (Cramer-von Mises distance to uniform),
+    #      so some players beat their projection and some fall short, without extreme outliers,
+    #   4. keep the projected pecking order loosely (rank correlation with the projections), and
+    #   5. give the TDs to likely scorers.
+    def line_for(name, stat):
+        for L in (G.get('yard_lines') or {}).get(name, []) if isinstance(G.get('yard_lines'), dict) else []:
+            if L.get('stat') == stat: return L.get('line')
+        return None
+    BOOK_W = 1 - CALL_W
+    # every target is conditional on the projected final score: a team that loses 20-23 throws more than its
+    # season-average game, so its passing target is the average across sims that end near this score
+    near = (np.abs(TP[:, 0] - best[0]) <= 3) & (np.abs(TP[:, 1] - best[1]) <= 3)
+    if near.sum() < 2000: near = (np.abs(TP[:, 0] - best[0]) <= 7) & (np.abs(TP[:, 1] - best[1]) <= 7)
+    NEAR = np.where(near)[0][:40000]
     ref = []
     for t in (0, 1):
-        s = T0['stats'][t]; df = tabs[t]
+        s0 = T0['stats'][t]; df = tabs[t]
+        s = {k_: (v_[NEAR] if getattr(v_, 'ndim', 0) >= 1 else v_) for k_, v_ in s0.items()}
+        SUB = slice(None)
         tdj = np.minimum(s['rtd'] + s['ctd'], 4).astype(int)
         pk = np.stack([(tdj == k).mean(0) for k in range(5)])
         lp = -np.log(np.clip(pk, 1e-4, 1))
-        items = [('pass_yds', None, s['pass_yds'])]
+        qbj = int(np.where(df.is_qb.values)[0][0])  # (TD likelihoods above are also conditional on the near score)
+        Lp = line_for(df.name[qbj], 'pass')
+        p_sh = BOOK_W * (Lp - float(np.median(s['pass_yds']))) if Lp is not None else 0.0
+        items, rush_sh, recv, rush = [], 0.0, [], []
         for j in range(len(df)):
-            if s['ryds'][:, j].mean() >= 8: items.append(('ryds', j, s['ryds'][:, j])); items.append(('recs', j, s['recs'][:, j]))
-            if s['uyds'][:, j].mean() >= 8: items.append(('uyds', j, s['uyds'][:, j])); items.append(('cars', j, s['cars'][:, j]))
-        sc_ = []
-        for key, j, arr in items:
-            q25, q50, q75 = np.quantile(arr, [.25, .5, .75])
-            sc_.append((key, j, q50, max(q75 - q25, 3.0 if key in ('recs', 'cars') else 15.0)))
-        ntd = (s['rtd'] + s['ctd']).sum(1)
+            if s['ryds'][:, j].mean() >= 10:
+                L = line_for(df.name[j], 'rec'); sh = BOOK_W * (L - float(np.median(s['ryds'][:, j]))) if L is not None else 0.0
+                items.append(('ryds', j, np.sort(s['ryds'][SUB, j]), sh)); items.append(('recs', j, np.sort(s['recs'][SUB, j]), 0.0))
+                recv.append((j, float(np.median(s['ryds'][:, j])) + sh))
+            if s['uyds'][:, j].mean() >= 10:
+                L = line_for(df.name[j], 'rush'); sh = BOOK_W * (L - float(np.median(s['uyds'][:, j]))) if L is not None else 0.0
+                items.append(('uyds', j, np.sort(s['uyds'][SUB, j]), sh)); items.append(('cars', j, np.sort(s['cars'][SUB, j]), 0.0))
+                rush_sh += sh
+                if not df.is_qb.values[j]: rush.append((j, float(np.median(s['uyds'][:, j])) + sh))
+        rt = s['uyds'].sum(1)
+        ntd = (s0['rtd'] + s0['ctd']).sum(1)
         vals, cts = np.unique(ntd[(TP[:, 0] == best[0]) & (TP[:, 1] == best[1]) & clean0], return_counts=True)
-        ref.append(dict(items=sc_, lp=lp, ntd=int(vals[cts.argmax()]) if len(vals) else None))
+        recv.sort(key=lambda x: -x[1]); rush.sort(key=lambda x: -x[1])
+        ref.append(dict(items=items, lp=lp, ntd=int(vals[cts.argmax()]) if len(vals) else None,
+                        pass_c=float(s['pass_yds'].mean()) + p_sh, pass_sd=float(s['pass_yds'].std()) + 1e-6,
+                        rush_c=float(rt.mean()) + rush_sh, rush_sd=float(rt.std()) + 1e-6,
+                        recv=[j for j, _ in recv[:6]], rush=[j for j, _ in rush[:3]], S=s, p_sh=p_sh))
 
     def pick(T):
         P_ = T['pts']
@@ -163,7 +197,7 @@ def run(G, db=None, quiet=False, record=True):
         # realism: the replay never hinges on a missed extra point or a two-point try
         kd = T['ev']['kind'][idx]; pt = T['ev']['pat'][idx]
         odd = (((kd == 1) | (kd == 3)) & (pt != 1)).sum(1)
-        if (odd == 0).any(): idx = idx[odd == 0]; odd = odd[odd == 0]
+        if (odd == 0).any(): idx = idx[odd == 0]
         for t in (0, 1):
             s = T['stats'][t]
             if ref[t]['ntd'] is not None:
@@ -171,19 +205,19 @@ def run(G, db=None, quiet=False, record=True):
                 if keep_.any(): idx = idx[keep_]
         if not len(idx):
             return np.inf, None
-        dist = np.zeros(len(idx))
-        kd = T['ev']['kind'][idx]; pt = T['ev']['pat'][idx]
-        dist += 1000.0 * (((kd == 1) | (kd == 3)) & (pt != 1)).sum(1)
+        # the replay only supplies the scoring timeline (who scores, when, how): TDs to likely scorers, every
+        # extra point made, defensive scores only if unavoidable; the box score is built from the projections below
+        tdc = np.zeros(len(idx)); bad = np.zeros(len(idx))
         for t in (0, 1):
             s = T['stats'][t]
-            for key, j, med, scale in ref[t]['items']:
-                x = s[key][idx] if j is None else s[key][idx, j]
-                dist += np.abs(x - med) / scale
             tdj = np.minimum(s['rtd'][idx] + s['ctd'][idx], 4).astype(int)
             lp = ref[t]['lp']
-            dist += 2.5 * (lp[tdj, np.arange(tdj.shape[1])] - lp.min(0)).sum(1)
-            dist += 50 * ((s['ctd'][idx] > s['recs'][idx]).any(1) | (s['rtd'][idx] > s['cars'][idx]).any(1))
-        dist += 3.0 * (T['ev']['kind'][idx] == 3).sum(1)
+            tdc += (lp[tdj, np.arange(tdj.shape[1])] - lp.min(0)).sum(1)
+            bad += ((s['ctd'][idx] > s['recs'][idx]).any(1) | (s['rtd'][idx] > s['cars'][idx]).any(1))
+            # the usual passing/rushing TD mix for this score, and no more interceptions than usual
+            ptd_c = float(ref[t]['S']['pass_td'].mean()); int_c = float(ref[t]['S']['ints'].mean())
+            tdc += 2.0 * np.abs(s['pass_td'][idx] - ptd_c) + 1.5 * np.maximum(0, s['ints'][idx] - np.ceil(int_c))
+        dist = tdc + 50.0 * bad + 3.0 * (T['ev']['kind'][idx] == 3).sum(1)
         k = int(dist.argmin())
         return float(dist[k]), int(idx[k])
 
@@ -215,7 +249,99 @@ def run(G, db=None, quiet=False, record=True):
             lst += [('rush', j)] * int(s['rtd'][i, j]) + [('rec', j)] * int(s['ctd'][i, j])
         trng.shuffle(lst)
         scorers.append(lst)
+    # ---- projected box score (Dec 2026 rework). Every line is what the model projects for this game, set so
+    # the game is realistic and adds up exactly:
+    #  * team totals = the model's average across sims that end near this final score (passing yards blended
+    #    60/40 toward the book's QB line), so a team chasing late throws more; receiving yards sum to passing
+    #    yards, catches to completions, carries to team rushes;
+    #  * players are spread the way real games spread: each player is placed at a different percentile of his
+    #    own simulated range (evenly spaced from low to high, handed out roughly in projected order with some
+    #    shuffling), so some go off and some have quiet nights instead of everyone sitting at his median;
+    #  * each player's range is moved toward his book line (60% book, like the calls);
+    #  * TD scorers come from the replay, and their ranges are the sims where they scored that many times.
+    def lrr(x, total):
+        """Round to integers that sum exactly to total (largest remainder)."""
+        x = np.maximum(np.asarray(x, float), 0); total = int(round(total))
+        if x.sum() <= 0 or total <= 0: return np.zeros(len(x), int)
+        y = x * total / x.sum(); f = np.floor(y).astype(int)
+        for k_ in np.argsort(-(y - f))[:total - f.sum()]: f[k_] += 1
+        return f
+    def game_box(t):
+        R = ref[t]; S = R['S']; df = tabs[t]; Tg = T['stats'][t]
+        rng_ = np.random.default_rng(int(G.get('seed', 20261115)) + 101 + t)
+        qbj = int(np.where(df.is_qb.values)[0][0]); nmq = df.name[qbj]
+        ctd = Tg['ctd'][i].astype(int); rtd = Tg['rtd'][i].astype(int)
+        def spread(js, centers, sd_frac):
+            n = len(js)
+            if not n: return {}
+            rank = np.argsort(np.argsort(-np.asarray(centers)))
+            key = rank + rng_.normal(0, sd_frac * n + 0.3, n)
+            u = np.empty(n); u[np.argsort(key)] = 1 - (np.arange(n) + 0.5) / n
+            return dict(zip(js, u))
+        def qv(arr, mask, u):
+            a_ = arr[mask] if mask is not None and mask.sum() >= 200 else arr
+            return float(np.quantile(a_, u))
+        # receiving
+        rj = [j for j in range(len(df)) if S['tgts'][:, j].mean() >= 0.7 or ctd[j] > 0]
+        cen, shf = [], {}
+        for j in rj:
+            L = line_for(df.name[j], 'rec'); m_ = float(np.median(S['ryds'][:, j]))
+            shf[j] = BOOK_W * (L - m_) if L is not None else 0.0; cen.append(m_ + shf[j])
+        u = spread(rj, cen, 0.22)
+        y, rc, tg = [], [], []
+        for j in rj:
+            mk_ = (S['ctd'][:, j] == ctd[j]) if ctd[j] > 0 else None
+            y.append(max(qv(S['ryds'][:, j], mk_, u[j]) + shf[j], 0.0))
+            rc.append(qv(S['recs'][:, j], mk_, u[j])); tg.append(qv(S['tgts'][:, j], mk_, u[j]))
+        comp = int(round(float(S['comp'].mean())))
+        rcI = lrr(np.maximum(rc, 0.4), comp)
+        rcI = np.maximum(rcI, ctd[rj])
+        yI = lrr(y, R['pass_c'])
+        yI = np.where(rcI == 0, 0, np.maximum(yI, ctd[rj]))
+        tgI = np.maximum(np.round(tg).astype(int), rcI)
+        att = max(int(round(float(S['PA'].mean()))), int(tgI.sum()))
+        receiving = sorted([dict(name=df.name[j], rec=int(rcI[k_]), tgt=int(tgI[k_]), yds=int(yI[k_]), td=int(ctd[j]),
+                                 line=line_for(df.name[j], 'rec')) for k_, j in enumerate(rj) if tgI[k_] > 0],
+                           key=lambda r: (-r['yds'], -r['rec']))
+        passing = [dict(name=nmq, comp=int(rcI.sum()), att=att, yds=int(yI.sum()), td=int(ctd.sum()), ints=int(Tg['ints'][i]),
+                        line=line_for(nmq, 'pass'))]
+        # rushing
+        uj = [j for j in range(len(df)) if S['cars'][:, j].mean() >= 0.7 or rtd[j] > 0]
+        cen, shf = [], {}
+        for j in uj:
+            L = line_for(df.name[j], 'rush'); m_ = float(np.median(S['uyds'][:, j]))
+            shf[j] = BOOK_W * (L - m_) if L is not None else 0.0; cen.append(m_ + shf[j])
+        u = spread(uj, cen, 0.15)
+        y, ca = [], []
+        for j in uj:
+            mk_ = (S['rtd'][:, j] == rtd[j]) if rtd[j] > 0 else None
+            y.append(qv(S['uyds'][:, j], mk_, u[j]) + shf[j]); ca.append(qv(S['cars'][:, j], mk_, u[j]))
+        caI = np.maximum(lrr(np.maximum(ca, 0.4), float(S['RA'].mean())), rtd[uj])
+        y = np.asarray(y, float); neg = np.minimum(y, 0)                    # quarterback kneels can go negative
+        yI = lrr(np.maximum(y, 0), R['rush_c'] - neg.sum()) + np.round(neg).astype(int)
+        yI = np.where(caI == 0, 0, np.maximum(yI, rtd[uj]))
+        rushing = sorted([dict(name=df.name[j], car=int(caI[k_]), yds=int(yI[k_]), td=int(rtd[j]), line=line_for(df.name[j], 'rush'))
+                          for k_, j in enumerate(uj) if caI[k_] > 0], key=lambda r: (-r['yds'], -r['car']))
+        return dict(kind='game', passing=passing, rushing=rushing, receiving=receiving, pts=int(pts_t[i, t]),
+                    proj_pass=round(R['pass_c']), proj_rush=round(R['rush_c']))
+    box = {home: game_box(0), away: game_box(1)}
+
     events = []; score = [0, 0]
+    # TD play lengths are drawn from real TDs but can never exceed the scorer's yards in this game's box score,
+    # and a defensive score is an interception return only if the other quarterback actually threw one
+    left = {}
+    for t in (0, 1):
+        nmj = {nm_: j for j, nm_ in enumerate(tabs[t].name)}
+        for r in box[teams[t]]['receiving']: left[(t, 'rec', nmj[r['name']])] = r['yds']
+        for r in box[teams[t]]['rushing']: left[(t, 'rush', nmj[r['name']])] = r['yds']
+    ints_left = [int(T['stats'][0]['ints'][i]), int(T['stats'][1]['ints'][i])]
+    def td_len(t, typ, j, ntd_left):
+        cap = left.get((t, typ, j), 1) - (ntd_left - 1)       # leave at least a yard for each later TD by him
+        pool_ = rush_len if typ == 'rush' else pass_len
+        ok_ = pool_[(pool_ >= 1) & (pool_ <= max(cap, 1))]
+        yd = int(trng.choice(ok_)) if len(ok_) else 1
+        left[(t, typ, j)] = left.get((t, typ, j), 1) - yd
+        return yd
     for k in range(ev['team'].shape[1]):
         t = int(ev['team'][i, k]); kind = int(ev['kind'][i, k])
         if t < 0 or kind == 0:
@@ -227,7 +353,7 @@ def run(G, db=None, quiet=False, record=True):
         if kind == 1:
             typ, j = scorers[t].pop()
             df = tabs[t]; nm = df.name[j]
-            yd = int(trng.choice(rush_len if typ == 'rush' else pass_len)); yd = max(1, min(yd, 80))
+            yd = td_len(t, typ, j, 1 + sum(1 for x in scorers[t] if x == (typ, j)))
             score[t] += 6 + pat
             qbn = df.name[df.is_qb.values].iloc[0] if df.is_qb.any() else 'QB'
             e.update(team=teams[t], type='TD', how=typ, player=nm, yards=yd, passer=qbn if typ == 'rec' else None,
@@ -237,49 +363,17 @@ def run(G, db=None, quiet=False, record=True):
             e.update(team=teams[t], type='FG', yards=int(trng.choice(fg_len)))
         else:
             score[1 - t] += 6 + min(pat, 1)
-            e.update(team=teams[1 - t], type='DTD', how=str(trng.choice(['Interception return', 'Fumble return', 'Punt return'], p=[.55, .3, .15])),
-                     yards=int(trng.integers(18, 70)), pat='PAT good' if pat >= 1 else 'PAT no good')
+            if ints_left[t] > 0:
+                how = 'Interception return'; ints_left[t] -= 1
+            else:
+                how = str(trng.choice(['Fumble return', 'Punt return'], p=[.65, .35]))
+            e.update(team=teams[1 - t], type='DTD', how=how, yards=int(trng.integers(18, 70)), pat='PAT good' if pat >= 1 else 'PAT no good')
         e['score'] = {home: score[0], away: score[1]}
         events.append(e)
     assert score[0] == pts_t[i, 0] and score[1] == pts_t[i, 1], (score, pts_t[i])
 
-    # projected box score: every number is from all of the first batch's simulations
-    def line_for(name, stat):
-        for L in (G.get('yard_lines') or {}).get(name, []) if isinstance(G.get('yard_lines'), dict) else []:
-            if L.get('stat') == stat: return L.get('line')
-        return None
-    def proj_box(t):
-        s = T0['stats'][t]; df = tabs[t]
-        qbj = int(np.where(df.is_qb.values)[0][0]); nmq = df.name[qbj]
-        md = lambda a: int(round(float(np.median(a))))
-        passing = [dict(name=nmq, comp=round(float(s['comp'].mean()), 1), att=round(float(s['PA'].mean()), 1), yds=md(s['pass_yds']),
-                        td=round(float(s['pass_td'].mean()), 1), ints=round(float(s['ints'].mean()), 1), line=line_for(nmq, 'pass'))]
-        rushing, receiving = [], []
-        for j in np.argsort(-s['cars'].mean(0)):
-            if s['cars'][:, j].mean() >= 1.5:
-                rushing.append(dict(name=df.name[j], car=round(float(s['cars'][:, j].mean()), 1), yds=md(s['uyds'][:, j]),
-                                    td=round(float((s['rtd'][:, j] > 0).mean()), 3), line=line_for(df.name[j], 'rush')))
-        for j in np.argsort(-np.median(s['ryds'], 0) - 0.01 * s['ryds'].mean(0)):
-            if s['tgts'][:, j].mean() >= 1.5:
-                receiving.append(dict(name=df.name[j], rec=round(float(s['recs'][:, j].mean()), 1), tgt=round(float(s['tgts'][:, j].mean()), 1),
-                                      yds=md(s['ryds'][:, j]), td=round(float((s['ctd'][:, j] > 0).mean()), 3), line=line_for(df.name[j], 'rec')))
-        # anyone who scores in the replay is always listed, so the TD badge has a row to sit on
-        sc_r = {e['player'] for e in events if e.get('team') == teams[t] and e['type'] == 'TD' and e.get('how') == 'rush'}
-        sc_c = {e['player'] for e in events if e.get('team') == teams[t] and e['type'] == 'TD' and e.get('how') == 'rec'}
-        rush_out = rushing[:4] + [r for r in rushing[4:] if r['name'] in sc_r]
-        rec_out = receiving[:6] + [r for r in receiving[6:] if r['name'] in sc_c]
-        for nm_ in sc_r - {r['name'] for r in rush_out}:
-            j = int(np.where(df.name.values == nm_)[0][0])
-            rush_out.append(dict(name=nm_, car=round(float(s['cars'][:, j].mean()), 1), yds=md(s['uyds'][:, j]),
-                                 td=round(float((s['rtd'][:, j] > 0).mean()), 3), line=line_for(nm_, 'rush')))
-        for nm_ in sc_c - {r['name'] for r in rec_out}:
-            j = int(np.where(df.name.values == nm_)[0][0])
-            rec_out.append(dict(name=nm_, rec=round(float(s['recs'][:, j].mean()), 1), tgt=round(float(s['tgts'][:, j].mean()), 1),
-                                yds=md(s['ryds'][:, j]), td=round(float((s['ctd'][:, j] > 0).mean()), 3), line=line_for(nm_, 'rec')))
-        return dict(passing=passing, rushing=rush_out, receiving=rec_out,
-                    pts=round(float(TP[:, t].mean()), 1))
     typical = dict(score={home: int(pts_t[i, 0]), away: int(pts_t[i, 1])}, events=events,
-                   box={home: proj_box(0), away: proj_box(1)},
+                   box=box,
                    share=float((TP == best).all(1).mean()), pool=pool, n_searched=int(N * (1 + extra)),
                    anchored=False, target={home: round(th_, 1), away: round(ta_, 1)}, proj_margin=float(np.median(tmg)), proj_total=float(np.median(ttot)))
 

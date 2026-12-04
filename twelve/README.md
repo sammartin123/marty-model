@@ -37,3 +37,17 @@ recalibration. `backtest.py` tunes on 2025-26 and tests blind on 2026-27 to date
 Out of sample (2026-27 to Dec 1): rebounds, assists, threes and NHL shots on goal and points beat a coin flip at
 lines near the projection. NBA points and PRA overs came in about 3 points less often than predicted, and NHL goals
 had no skill, so `pick.py` never picks those. None of this is tested against real bet365 lines (no archive).
+
+## Matchup sheet (added Dec 4, 2026, at Sam's request)
+
+Instead of the model's ranking, Sam asked for the raw matchup view: each opponent's defense vs position and what
+each player has averaged against that team and against defenses like it.
+
+```bash
+# save tonight's Hashtag Basketball DvP table, the Steezanomics/xEP cross-check and player positions, and the
+# posted lines with book and date, in twelve/dvp/ (copy the latest files there)
+python3 twelve/dvp.py <date> AWAY@HOME AWAY@HOME     # -> twelve/work/dvp_<date>.json
+python3 twelve/build_dvp_page.py <date>              # -> twelve/site/matchups.html
+```
+
+Page (private artifact): https://claude.ai/artifact/HfcHTjvTAw4ChpJ62W9d7Y. Republish to that same artifact.

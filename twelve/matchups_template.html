@@ -1,0 +1,83 @@
+<title>Tonight's Matchups</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a pre-game matchup sheet for one bettor
+   IDEA the broadcast stat sheet a TV desk hands the analyst before tip-off, in the MartyMakesMoney red and gold
+   PICTURE heat grids of each defense by position (red = stingy, green = generous), then a card per player
+   COLOUR deep oxblood ground, warm ink, red/green heat, gold for tonight's lines
+   TYPE Barlow Condensed italic display + Barlow text
+   LAYOUT red title band, finding, the agree list, then each game: two defense grids side by side, player cards in two columns; one column on phones */
+:root{color-scheme:dark;--bg:#150506;--panel:#220a0c;--line:#4a1c1f;--ink:#fbf3ea;--dim:#cbb0aa;--red:#b41614;--gold:#f0bf23;--tough:#9e1f2b;--soft:#1f7a52;
+--display:'Barlow Condensed','Arial Narrow',sans-serif;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);overflow-x:clip;padding-bottom:48px}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.top{background:var(--red);border-bottom:3px solid var(--gold);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-bottom:20px}
+.top .in{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.brand{font:italic 800 30px/1 var(--display);text-transform:uppercase}.brand b{color:var(--gold)}
+.when{font-weight:600;color:#fff3d6;font-size:15px}
+h1,h2,h3{font-family:var(--display);font-style:italic;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,46px);max-width:24em;letter-spacing:-.01em}
+h2{font-size:clamp(26px,3vw,34px);text-transform:uppercase;margin-bottom:14px}
+h3{font-size:22px}h3 span{font:500 15px var(--body);font-style:normal;color:var(--dim);margin-left:6px}
+.dek{color:#e6d2cc;max-width:62em;margin:12px 0 0}
+.legend{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--dim);flex-wrap:wrap}
+.ramp{width:220px;height:12px;border-radius:2px;background:linear-gradient(90deg,#9e1f2b,#3a2628,#1f7a52)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-weight:600;text-align:left;color:var(--dim);font-size:13px}
+td,th{padding:7px 8px;border-bottom:1px solid #331214;vertical-align:top}
+.n{white-space:nowrap}
+.mut{color:var(--dim);font-size:13px}
+.agree td{font-size:15px}.agree tr.dim td{color:var(--dim)}.agree tr.dim b{font-weight:500}
+.agree thead th{border-bottom:1px solid var(--line)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:14px}
+.box p{margin:10px 0 0;color:var(--dim);font-size:14px}
+.game{border-top:1px solid var(--line)}
+.grids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:26px}
+.dv h3{margin-bottom:8px}
+.heat th,.heat td{border:2px solid var(--bg);text-align:center}
+.heat thead th{text-align:center;background:none}
+.heat tbody th{color:var(--ink);font:italic 700 18px var(--display);width:44px}
+.heat td{color:#fff;line-height:1.15;padding:8px 4px}
+.heat td b{display:block;font-size:17px}.heat td span{font-size:13px;opacity:.9}
+.heat small{display:block;font-size:12px;opacity:.75;margin-top:2px}.heat small.ag{opacity:1;font-weight:600}
+.tm{margin:22px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px 12px 6px}
+.card header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.card h4{margin:0;font:italic 800 22px/1.1 var(--display);text-transform:uppercase}
+.card header span{font-size:14px;color:var(--dim)}
+.st{margin:0 0 6px;color:var(--gold);font-size:14px;font-weight:600}
+.pl td,.pl th{padding:6px 6px;font-size:14px}.pl tbody th{color:var(--ink)}
+.pl td:nth-child(2){color:#fff;text-align:center;border-radius:2px}
+.ln b{color:var(--gold);font-size:15px}.ln{white-space:normal}
+details{margin:6px 0 4px;font-size:14px}summary{cursor:pointer;color:var(--gold);padding:4px 0}
+.log td,.log th{font-size:13px;padding:4px 6px}
+a{color:var(--gold)}ul{color:var(--dim);font-size:14px;padding-left:18px;margin:6px 0 0}li{margin:3px 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px}
+.how p{color:#e6d2cc;margin:0 0 10px;font-size:15px}
+@media(max-width:600px){.card{padding:10px 8px 4px}.pl td,.pl th{font-size:13px;padding:5px 3px}.agree td{font-size:14px}}
+</style>
+<header class="band top"><div class="in"><div class="brand">Tonight's <b>Matchups</b></div><div class="when">NBA · {{DAY}} · box scores through {{THROUGH}}</div></div></header>
+<section class="band"><div class="in">
+<h1>{{HEADLINE}}</h1>
+<p class="dek">{{DEK}}</p>
+<div class="legend"><span>Defense rank at that position:</span><span>#1 allows the least</span><div class="ramp" role="img" aria-label="red is a tough defense, green is a soft one"></div><span>#30 allows the most</span></div>
+</div></section>
+<section class="band"><div class="in">
+<h2>Where every split points the same way</h2>
+<div class="box"><div class="scroll"><table class="agree"><thead><tr><th>Player</th><th>Bet</th><th>Price</th><th>Season / L10 / vs opp / similar D</th><th>Season hits</th><th>Opp D rank</th><th>Rules</th></tr></thead><tbody>{{AGREE}}</tbody></table></div>
+<p>A line makes this list only when his season average, last-10 average, average against tonight's opponent (3+ games) and average against similar defenses (3+ games) all sit on the same side of it. That is agreement, not a probability: the samples against one team are small, and a book already prices most of this in. Prices are BetMGM unless marked; confirm in bet365.</p></div>
+</div></section>
+{{GAMES}}
+<section class="band"><div class="in how">
+<div><h2>How to read it</h2>
+<p><b>Defense grids.</b> Each cell is what that defense allows per game to players at the position (Hashtag Basketball, whole season, per 48 minutes at the position), with its rank from #1 (allows the least) to #30. The small numbers are the same rank on Steezanomics, and for points also xEP. A tick means every site puts the team in the same third.</p>
+<p><b>Player cards.</b> Opp D (red tough, green soft) is tonight's defense rank against his position for that stat. Szn and L10 are his averages this season and over his last 10 games. vs opp is every game he has played against tonight's opponent since 2024-25, for any team. Sim D is this season's games against the defenses ranked in the same third as tonight's (tough #1-10, mid #11-20, soft #21-30) for that stat. Line is tonight's posted line with its over (o) and under (u) prices, and how often he went over it this season (e.g. 13/21 over).</p></div>
+<div><h2>Caveats</h2><ul>{{NOTES}}<li>Against-opponent samples are 2 to 10 games, often from earlier seasons or other teams, and similar-defense samples are 3 to 13 games. Big gaps in a small sample are mostly noise.</li></ul>
+<h2 style="margin-top:20px">Sources</h2><ul>{{SOURCES}}</ul></div>
+</div></section>

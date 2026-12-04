@@ -1,0 +1,378 @@
+{
+ "games": {
+  "PHI@ATL": "76ers at Hawks, 7:00 PM ET (NBA Cup quarterfinal)",
+  "SA@DAL": "Spurs at Mavericks, 9:30 PM ET (NBA Cup quarterfinal)"
+ },
+ "lines": {
+  "Dyson Daniels": {
+   "pts": {
+    "line": 10.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -105,
+    "u": -125
+   },
+   "reb": {
+    "line": 8.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 105,
+    "u": -140
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 105,
+    "u": -140
+   }
+  },
+  "Tyrese Maxey": {
+   "pts": {
+    "line": 24.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 100,
+    "u": -135
+   }
+  },
+  "Onyeka Okongwu": {
+   "pts": {
+    "line": 14.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -105,
+    "u": -125
+   }
+  },
+  "Nickeil Alexander-Walker": {
+   "pts": {
+    "line": 21.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -105,
+    "u": -125
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 115,
+    "u": -155
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -140,
+    "u": 105
+   },
+   "fg3": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 105,
+    "u": -140
+   }
+  },
+  "Aaron Wiggins": {
+   "pts": {
+    "line": 10.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -150,
+    "u": 110
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -190,
+    "u": 140
+   }
+  },
+  "Joel Embiid": {
+   "reb": {
+    "line": 9.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -120,
+    "u": -110
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   }
+  },
+  "LeBron James": {
+   "pts": {
+    "line": 18.5,
+    "book": "DraftKings (Dec 4)",
+    "o": -106,
+    "u": null
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -105,
+    "u": -125
+   },
+   "ast": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -120,
+    "u": -111
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 105,
+    "u": -140
+   }
+  },
+  "VJ Edgecombe": {
+   "ast": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 4)",
+    "o": 118,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   }
+  },
+  "Jalen Johnson": {
+   "ast": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 106,
+    "u": null
+   }
+  },
+  "De'Aaron Fox": {
+   "pts": {
+    "line": 12.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -105,
+    "u": -125
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -120,
+    "u": -111
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 105,
+    "u": -140
+   }
+  },
+  "Daniel Gafford": {
+   "pts": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -110,
+    "u": -120
+   }
+  },
+  "Zaccharie Risacher": {
+   "pts": {
+    "line": 8.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -105,
+    "u": -130
+   }
+  },
+  "Devin Vassell": {
+   "pts": {
+    "line": 11.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 105,
+    "u": -140
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -160,
+    "u": 120
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -135,
+    "u": 100
+   }
+  },
+  "Kyrie Irving": {
+   "pts": {
+    "line": 22.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -115,
+    "u": -115
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -150,
+    "u": 110
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 4)",
+    "o": null,
+    "u": 120
+   }
+  },
+  "Cooper Flagg": {
+   "reb": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -135,
+    "u": 100
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -125,
+    "u": -105
+   }
+  },
+  "Stephon Castle": {
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -155,
+    "u": 115
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -185,
+    "u": 135
+   }
+  },
+  "P.J. Washington": {
+   "ast": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 125,
+    "u": -165
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -165,
+    "u": 125
+   }
+  },
+  "Victor Wembanyama": {
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -185,
+    "u": 135
+   }
+  },
+  "Dylan Harper": {
+   "pts": {
+    "line": 16.5,
+    "book": "DraftKings (Dec 4)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 4)",
+    "o": -110,
+    "u": -120
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 4)",
+    "o": 165,
+    "u": -220
+   }
+  }
+ },
+ "status": {
+  "Jaylen Brown": "Out (hamstring)",
+  "Dean Wade": "Out (hamstring)",
+  "C.J. McCollum": "Out (calf)",
+  "CJ McCollum": "Out (calf)",
+  "Tobias Harris": "Out (calf)",
+  "Caleb Martin": "Doubtful (ankle)",
+  "Marcus Sasser": "Doubtful (leg)",
+  "Joel Embiid": "Not on the official report; sat Wednesday (foot management)",
+  "LeBron James": "Not on the official report; sat Wednesday (back)",
+  "Stephon Castle": "Day-to-day (hip) per one preview; not confirmed"
+ },
+ "notes": [
+  "Jaylen Brown, Dean Wade (PHI), CJ McCollum (ATL), Tobias Harris (SA) and Dereck Lively II (DAL) are out and left off. Caleb Martin and Marcus Sasser (DAL) are doubtful.",
+  "Embiid and LeBron sat Wednesday's game against Denver but were not on Thursday's or Friday morning's official 76ers report, so they are expected to play. Check before betting anything on Philadelphia.",
+  "Box scores run through Dec 1, so Wednesday's games for all four teams are not in the player averages yet.",
+  "Positions decide which defense row a player is compared with, and sites disagree on them. Positions here follow xEP's labels for tonight; four wings xEP did not label are treated as small forwards (marked *)."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position, all 30 teams, PG to C (Hashtag Basketball, updated Dec 4)",
+   "url": "https://hashtagbasketball.com/nba-defense-vs-position"
+  },
+  {
+   "label": "Defense vs position cross-check (Steezanomics, games through Dec 2)",
+   "url": "https://steezanomics.com/lab/nba/defense-vs-position/"
+  },
+  {
+   "label": "Defense vs position cross-check and player positions (xEP)",
+   "url": "https://xep.ai/nba/defense"
+  },
+  {
+   "label": "Box scores 2024-25 to Dec 1, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Lines: BetMGM 76ers-Hawks props (Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/76ers-hawks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "Lines: BetMGM Spurs-Mavericks props (Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/spurs-mavericks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "Lines: DraftKings props (SI Betting, Dec 4)",
+   "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-lebron-james-vj-edgecombe-stephon-castle-01m8zjfexbsf"
+  },
+  {
+   "label": "76ers-Hawks official injury report (ClutchPoints via Yahoo, Dec 4)",
+   "url": "https://sports.yahoo.com/nba/articles/76ers-vs-hawks-injury-report-152500339.html"
+  },
+  {
+   "label": "Spurs-Mavericks injury report (Air Alamo, NBA report of Dec 3)",
+   "url": "https://airalamo.com/spurs-mavs-injury-report-wemby-and-flagg-meet-again-with-a-cup-semifinal-on-the-line"
+  },
+  {
+   "label": "Castle day-to-day note (SportsBettingDime, Dec 4)",
+   "url": "https://www.sportsbettingdime.com/news/nba/nba-picks-injury-reports-today-best-bets-nba-cup-quarterfinals-friday-dec-4/"
+  }
+ ],
+ "headline": "Atlanta is the hardest draw in the league for point guards and one of the easiest for big men. San Antonio shuts down forwards.",
+ "dek": "All three defense-vs-position sites agree on those. Most other matchups tonight sit mid-pack, or the sites disagree because they sort players into positions differently, so treat a single site's rank lightly."
+}

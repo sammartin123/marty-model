@@ -1,0 +1,711 @@
+{
+ "date": "2026-12-04",
+ "games": {
+  "nba": [
+   [
+    "PHI",
+    "ATL"
+   ],
+   [
+    "SA",
+    "DAL"
+   ]
+  ],
+  "nhl": [
+   [
+    "SJS",
+    "NYI"
+   ],
+   [
+    "CHI",
+    "STL"
+   ],
+   [
+    "BUF",
+    "VAN"
+   ],
+   [
+    "SEA",
+    "ANA"
+   ]
+  ]
+ },
+ "skip": [
+  "Joel Embiid",
+  "LeBron James",
+  "Dominick Barlow",
+  "Elias Pettersson"
+ ],
+ "cands": [
+  [
+   "nba",
+   "Nickeil Alexander-Walker",
+   0,
+   "reb",
+   "over",
+   3.5,
+   115,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Nickeil Alexander-Walker",
+   0,
+   "reb",
+   "under",
+   3.5,
+   -155,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dyson Daniels",
+   0,
+   "reb",
+   "over",
+   8.5,
+   105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dyson Daniels",
+   0,
+   "reb",
+   "under",
+   8.5,
+   -140,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Tyrese Maxey",
+   0,
+   "reb",
+   "over",
+   3.5,
+   -125,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Tyrese Maxey",
+   0,
+   "reb",
+   "under",
+   3.5,
+   -105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Aaron Wiggins",
+   0,
+   "ast",
+   "over",
+   1.5,
+   -150,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Aaron Wiggins",
+   0,
+   "ast",
+   "under",
+   1.5,
+   110,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Nickeil Alexander-Walker",
+   0,
+   "ast",
+   "over",
+   2.5,
+   -140,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Nickeil Alexander-Walker",
+   0,
+   "ast",
+   "under",
+   2.5,
+   105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dyson Daniels",
+   0,
+   "ast",
+   "over",
+   6.5,
+   105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dyson Daniels",
+   0,
+   "ast",
+   "under",
+   6.5,
+   -140,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Nickeil Alexander-Walker",
+   0,
+   "3pm",
+   "over",
+   3.5,
+   105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Aaron Wiggins",
+   0,
+   "3pm",
+   "over",
+   1.5,
+   -188,
+   "DraftKings",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "VJ Edgecombe",
+   0,
+   "3pm",
+   "over",
+   1.5,
+   -125,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "VJ Edgecombe",
+   0,
+   "3pm",
+   "under",
+   1.5,
+   -105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Tyrese Maxey",
+   0,
+   "3pm",
+   "over",
+   2.5,
+   100,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "VJ Edgecombe",
+   0,
+   "ast",
+   "over",
+   4.5,
+   118,
+   "DraftKings",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Jalen Johnson",
+   0,
+   "ast",
+   "over",
+   7.5,
+   106,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Joel Embiid",
+   0,
+   "reb",
+   "over",
+   9.5,
+   -120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Joel Embiid",
+   0,
+   "ast",
+   "over",
+   4.5,
+   -125,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "LeBron James",
+   0,
+   "reb",
+   "over",
+   7.5,
+   -105,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "LeBron James",
+   0,
+   "reb",
+   "under",
+   7.5,
+   -125,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "LeBron James",
+   0,
+   "ast",
+   "over",
+   7.5,
+   -120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "LeBron James",
+   0,
+   "ast",
+   "under",
+   7.5,
+   -111,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Kyrie Irving",
+   1,
+   "reb",
+   "over",
+   3.5,
+   -150,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Kyrie Irving",
+   1,
+   "reb",
+   "under",
+   3.5,
+   110,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "De'Aaron Fox",
+   1,
+   "reb",
+   "over",
+   3.5,
+   -120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "De'Aaron Fox",
+   1,
+   "reb",
+   "under",
+   3.5,
+   -111,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Daniel Gafford",
+   1,
+   "reb",
+   "over",
+   6.5,
+   -110,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Daniel Gafford",
+   1,
+   "reb",
+   "under",
+   6.5,
+   -120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Cooper Flagg",
+   1,
+   "reb",
+   "over",
+   6.5,
+   -135,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Cooper Flagg",
+   1,
+   "reb",
+   "under",
+   6.5,
+   100,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Devin Vassell",
+   1,
+   "reb",
+   "over",
+   3.5,
+   -160,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Devin Vassell",
+   1,
+   "reb",
+   "under",
+   3.5,
+   120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Stephon Castle",
+   1,
+   "ast",
+   "over",
+   5.5,
+   -155,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Stephon Castle",
+   1,
+   "ast",
+   "under",
+   5.5,
+   115,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "De'Aaron Fox",
+   1,
+   "ast",
+   "over",
+   5.5,
+   120,
+   "Fanatics",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "De'Aaron Fox",
+   1,
+   "ast",
+   "under",
+   5.5,
+   -140,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "PJ Washington",
+   1,
+   "ast",
+   "over",
+   1.5,
+   125,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "PJ Washington",
+   1,
+   "ast",
+   "under",
+   1.5,
+   -165,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Victor Wembanyama",
+   1,
+   "ast",
+   "over",
+   2.5,
+   -185,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Victor Wembanyama",
+   1,
+   "ast",
+   "under",
+   2.5,
+   135,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dylan Harper",
+   1,
+   "ast",
+   "over",
+   4.5,
+   -110,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dylan Harper",
+   1,
+   "ast",
+   "under",
+   4.5,
+   -120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Devin Vassell",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   -130,
+   "FanDuel",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Dylan Harper",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   165,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Stephon Castle",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   -185,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "PJ Washington",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   -165,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Cooper Flagg",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   -125,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Kyrie Irving",
+   1,
+   "ast",
+   "under",
+   4.5,
+   120,
+   "BetMGM",
+   "2026-12-04"
+  ],
+  [
+   "nba",
+   "Morez Johnson",
+   1,
+   "reb",
+   "over",
+   4.5,
+   128,
+   "BetRivers",
+   "2026-12-04"
+  ],
+  [
+   "nhl",
+   "Brock Boeser",
+   2,
+   "ast",
+   "over",
+   0.5,
+   105,
+   "DraftKings",
+   "2026-12-04"
+  ],
+  [
+   "nhl",
+   "Pavel Buchnevich",
+   1,
+   "pts",
+   "over",
+   0.5,
+   125,
+   "DraftKings",
+   "2026-12-04"
+  ],
+  [
+   "nhl",
+   "Jack Quinn",
+   2,
+   "sog",
+   "over",
+   2.5,
+   -148,
+   "FanDuel",
+   "2026-12-04"
+  ],
+  [
+   "nhl",
+   "Tage Thompson",
+   2,
+   "sog",
+   "under",
+   3.5,
+   -140,
+   "Sports Interaction",
+   "2026-12-04"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "NBA props, BetMGM (BetMGM blog 76ers-Hawks, Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/76ers-hawks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "NBA props, BetMGM (BetMGM blog Spurs-Mavericks, Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/spurs-mavericks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "NBA props with named books (TheLines, Dec 4)",
+   "url": "https://www.thelines.com/nba/player-props/best-nba-player-props-today-12-04-nba-cup-quarterfinal-picks/"
+  },
+  {
+   "label": "FanDuel prices (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4"
+  },
+  {
+   "label": "DraftKings prices (SI Betting, Dec 4)",
+   "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-lebron-james-vj-edgecombe-stephon-castle-01m8zjfexbsf"
+  },
+  {
+   "label": "Named-book props (Dimers, Dec 4)",
+   "url": "https://www.dimers.com/nba/news/nba-player-props-12-04-2026-ac"
+  },
+  {
+   "label": "76ers-Hawks injury report (Fox Sports The Gambler, Dec 4)",
+   "url": "https://foxphlgambler.iheart.com/content/2026-12-04-76ers-vs-hawks-injury-report-dec-4/"
+  },
+  {
+   "label": "Embiid out vs Hawks (FanDuel Research, Dec 3)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/joel-embiid-out-december-4-2026-against-hawks-foot"
+  },
+  {
+   "label": "Spurs-Mavericks injury report (Air Alamo, NBA report Dec 3)",
+   "url": "https://airalamo.com/spurs-mavs-injury-report-wemby-and-flagg-meet-again-with-a-cup-semifinal-on-the-line"
+  },
+  {
+   "label": "NHL props, DraftKings (DK Network, Dec 4)",
+   "url": "https://dknetwork.draftkings.com/2026/12/04/best-nhl-player-props-today-for-friday-december-4/"
+  },
+  {
+   "label": "NHL props, FanDuel (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nhl-picks-today-predictions-props-friday-dec-4"
+  },
+  {
+   "label": "Sabres-Canucks odds and injuries (CanadaSportsBetting, Dec 4)",
+   "url": "https://www.canadasportsbetting.ca/news/nhl/sabres-vs-canucks-prediction-picks-odds-dec-4/"
+  },
+  {
+   "label": "Box scores: sportsdataverse (NBA through Dec 1, NHL through Dec 3)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  }
+ ]
+}

@@ -94,7 +94,9 @@
      "p_call": 0.547
     }
    ],
-   "result": null
+   "result": "void",
+   "units": 0.0,
+   "note": "Barnes was ruled out before tip with a bruised right elbow (ESPN recap), so the prop is void and the stake returned."
   },
   {
    "day": 2,
@@ -194,12 +196,103 @@
      "p_model": 0.423,
      "p_call": 0.483
     }
-   ]
+   ],
+   "actual": -7.0,
+   "result": "loss",
+   "units": -1.0
   },
   {
    "day": 3,
    "date": "2026-12-04",
-   "sport": "NBA/NHL"
+   "sport": "NBA/NHL",
+   "pick": {
+    "sport": "nba",
+    "player": "Daniel Gafford",
+    "team": "DAL",
+    "game": "Spurs at Mavericks (NBA Cup quarterfinal), 9:30 PM ET",
+    "stat": "reb",
+    "side": "under",
+    "line": 6.5,
+    "price": -120,
+    "decimal": 1.83,
+    "book": "BetMGM (Dec 4); confirm in bet365",
+    "proj": 5.73,
+    "minutes": 22.5,
+    "p_model": 0.645,
+    "p_book": 0.523,
+    "p_call": 0.572,
+    "hits": "6 or fewer rebounds in 13 of 20 games this season, and in 8 of his last 10",
+    "why": "Gafford starts at centre for Dallas but plays only about 22 minutes a night and is averaging 5.3 rebounds. The model projects 5.7 rebounds and gives the under 64%; blended with BetMGM's price that is 57%, the highest of the 56 priced props checked today. San Antonio is a big favourite (8.5 points) with Wembanyama and the full front line available, so Gafford faces a tough glass and Dallas could trail late, which tends to cut a starting centre's minutes.",
+    "risk": "Dallas is thin up front (Lively out, Caleb Martin doubtful, Tobi Lawal questionable), so a bigger minutes load is the way this loses; the box-score data also misses his Dec 2 game against Orlando.",
+    "date": "2026-12-04"
+   },
+   "runners": [
+    {
+     "sport": "nba",
+     "player": "Tyrese Maxey",
+     "team": "PHI",
+     "stat": "reb",
+     "side": "under",
+     "line": 3.5,
+     "price": -105,
+     "book": "BetMGM",
+     "proj": 2.97,
+     "p_model": 0.651,
+     "p_call": 0.554
+    },
+    {
+     "sport": "nba",
+     "player": "Dylan Harper",
+     "team": "SA",
+     "stat": "ast",
+     "side": "under",
+     "line": 4.5,
+     "price": -120,
+     "book": "BetMGM",
+     "proj": 4.17,
+     "p_model": 0.598,
+     "p_call": 0.553
+    },
+    {
+     "sport": "nba",
+     "player": "De'Aaron Fox",
+     "team": "SA",
+     "stat": "reb",
+     "side": "under",
+     "line": 3.5,
+     "price": -111,
+     "book": "BetMGM",
+     "proj": 3.56,
+     "p_model": 0.536,
+     "p_call": 0.517
+    },
+    {
+     "sport": "nba",
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "stat": "reb",
+     "side": "under",
+     "line": 6.5,
+     "price": 100,
+     "book": "BetMGM",
+     "proj": 6.52,
+     "p_model": 0.54,
+     "p_call": 0.503
+    },
+    {
+     "sport": "nba",
+     "player": "De'Aaron Fox",
+     "team": "SA",
+     "stat": "reb",
+     "side": "over",
+     "line": 3.5,
+     "price": -120,
+     "book": "BetMGM",
+     "proj": 3.56,
+     "p_model": 0.464,
+     "p_call": 0.5
+    }
+   ]
   },
   {
    "day": 4,
@@ -295,6 +388,62 @@
   {
    "label": "MartyMakesMoneyModel: Chiefs at Rams, 100,000 sims (Dec 3)",
    "url": "https://claude.ai/artifact/G1Lc9453gKaZtNvn6oUVg7"
+  },
+  {
+   "label": "NBA props, BetMGM (BetMGM blog 76ers-Hawks, Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/76ers-hawks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "NBA props, BetMGM (BetMGM blog Spurs-Mavericks, Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/spurs-mavericks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "NBA props with named books (TheLines, Dec 4)",
+   "url": "https://www.thelines.com/nba/player-props/best-nba-player-props-today-12-04-nba-cup-quarterfinal-picks/"
+  },
+  {
+   "label": "FanDuel prices (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4"
+  },
+  {
+   "label": "DraftKings prices (SI Betting, Dec 4)",
+   "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-lebron-james-vj-edgecombe-stephon-castle-01m8zjfexbsf"
+  },
+  {
+   "label": "Named-book props (Dimers, Dec 4)",
+   "url": "https://www.dimers.com/nba/news/nba-player-props-12-04-2026-ac"
+  },
+  {
+   "label": "76ers-Hawks injury report (Fox Sports The Gambler, Dec 4)",
+   "url": "https://foxphlgambler.iheart.com/content/2026-12-04-76ers-vs-hawks-injury-report-dec-4/"
+  },
+  {
+   "label": "Embiid out vs Hawks (FanDuel Research, Dec 3)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/joel-embiid-out-december-4-2026-against-hawks-foot"
+  },
+  {
+   "label": "Spurs-Mavericks injury report (Air Alamo, NBA report Dec 3)",
+   "url": "https://airalamo.com/spurs-mavs-injury-report-wemby-and-flagg-meet-again-with-a-cup-semifinal-on-the-line"
+  },
+  {
+   "label": "NHL props, DraftKings (DK Network, Dec 4)",
+   "url": "https://dknetwork.draftkings.com/2026/12/04/best-nhl-player-props-today-for-friday-december-4/"
+  },
+  {
+   "label": "NHL props, FanDuel (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nhl-picks-today-predictions-props-friday-dec-4"
+  },
+  {
+   "label": "Sabres-Canucks odds and injuries (CanadaSportsBetting, Dec 4)",
+   "url": "https://www.canadasportsbetting.ca/news/nhl/sabres-vs-canucks-prediction-picks-odds-dec-4/"
+  },
+  {
+   "label": "Raptors at Spurs recap: Barnes ruled out, bruised right elbow (ESPN, Dec 2)",
+   "url": "https://www.espn.com/nba/recap?gameId=401910088"
+  },
+  {
+   "label": "Daniel Gafford rebounds under 6.5 -120, BetMGM (BetMGM blog, Dec 4)",
+   "url": "https://sports.betmgm.com/en/blog/nba/spurs-mavericks-player-prop-bets-picks-nba-dec-4-jaa/"
   }
  ]
 }

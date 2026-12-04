@@ -1,0 +1,57 @@
+sport,player,game,stat,side,line,price,book,quote_date,name_data,team,proj,minutes,games,p_model,p_book,p_call,breakeven,edge,decimal,gate
+nba,Nickeil Alexander-Walker,PHI at ATL,reb,over,3.5,115,BetMGM,2026-12-04,Nickeil Alexander-Walker,ATL,3.19,31.2,60.0,0.394,0.443,0.423,0.465,-0.042,2.15,Outside 1.80-2.10
+nba,Nickeil Alexander-Walker,PHI at ATL,reb,under,3.5,-155,BetMGM,2026-12-04,Nickeil Alexander-Walker,ATL,3.19,31.2,60.0,0.606,0.586,0.594,0.608,-0.014,1.65,Outside 1.80-2.10
+nba,Dyson Daniels,PHI at ATL,reb,over,8.5,105,BetMGM,2026-12-04,Dyson Daniels,ATL,8.5,33.5,60.0,0.459,0.466,0.463,0.488,-0.025,2.05,Model below break-even
+nba,Dyson Daniels,PHI at ATL,reb,under,8.5,-140,BetMGM,2026-12-04,Dyson Daniels,ATL,8.5,33.5,60.0,0.541,0.561,0.553,0.583,-0.03,1.71,Outside 1.80-2.10
+nba,Tyrese Maxey,PHI at ATL,reb,over,3.5,-125,BetMGM,2026-12-04,Tyrese Maxey,PHI,2.97,34.0,60.0,0.349,0.534,0.46,0.556,-0.096,1.8,Model below break-even
+nba,Tyrese Maxey,PHI at ATL,reb,under,3.5,-105,BetMGM,2026-12-04,Tyrese Maxey,PHI,2.97,34.0,60.0,0.651,0.49,0.554,0.512,0.042,1.95,
+nba,Aaron Wiggins,PHI at ATL,ast,over,1.5,-150,BetMGM,2026-12-04,Aaron Wiggins,ATL,2.2,23.6,60.0,0.623,0.578,0.596,0.6,-0.004,1.67,Outside 1.80-2.10
+nba,Aaron Wiggins,PHI at ATL,ast,under,1.5,110,BetMGM,2026-12-04,Aaron Wiggins,ATL,2.2,23.6,60.0,0.377,0.454,0.423,0.476,-0.053,2.1,Model below break-even
+nba,Nickeil Alexander-Walker,PHI at ATL,ast,over,2.5,-140,BetMGM,2026-12-04,Nickeil Alexander-Walker,ATL,2.89,31.2,60.0,0.536,0.561,0.551,0.583,-0.032,1.71,Outside 1.80-2.10
+nba,Nickeil Alexander-Walker,PHI at ATL,ast,under,2.5,105,BetMGM,2026-12-04,Nickeil Alexander-Walker,ATL,2.89,31.2,60.0,0.464,0.466,0.465,0.488,-0.023,2.05,Model below break-even
+nba,Dyson Daniels,PHI at ATL,ast,over,6.5,105,BetMGM,2026-12-04,Dyson Daniels,ATL,6.09,33.5,60.0,0.405,0.466,0.441,0.488,-0.046,2.05,Model below break-even
+nba,Dyson Daniels,PHI at ATL,ast,under,6.5,-140,BetMGM,2026-12-04,Dyson Daniels,ATL,6.09,33.5,60.0,0.595,0.561,0.575,0.583,-0.008,1.71,Outside 1.80-2.10
+nba,Nickeil Alexander-Walker,PHI at ATL,3pm,over,3.5,105,BetMGM,2026-12-04,Nickeil Alexander-Walker,ATL,3.22,31.2,60.0,0.396,0.466,0.438,0.488,-0.05,2.05,Model below break-even
+nba,Aaron Wiggins,PHI at ATL,3pm,over,1.5,-188,DraftKings,2026-12-04,Aaron Wiggins,ATL,2.39,23.6,60.0,0.638,0.631,0.634,0.653,-0.019,1.53,Outside 1.80-2.10
+nba,VJ Edgecombe,PHI at ATL,3pm,over,1.5,-125,BetMGM,2026-12-04,VJ Edgecombe,PHI,1.54,34.3,60.0,0.435,0.534,0.494,0.556,-0.061,1.8,Model below break-even
+nba,VJ Edgecombe,PHI at ATL,3pm,under,1.5,-105,BetMGM,2026-12-04,VJ Edgecombe,PHI,1.54,34.3,60.0,0.565,0.49,0.52,0.512,0.008,1.95,Under not allowed
+nba,Tyrese Maxey,PHI at ATL,3pm,over,2.5,100,BetMGM,2026-12-04,Tyrese Maxey,PHI,2.22,34.0,60.0,0.376,0.478,0.437,0.5,-0.063,2.0,Model below break-even
+nba,VJ Edgecombe,PHI at ATL,ast,over,4.5,118,DraftKings,2026-12-04,VJ Edgecombe,PHI,4.76,34.3,60.0,0.5,0.437,0.462,0.459,0.003,2.18,Outside 1.80-2.10
+nba,Jalen Johnson,PHI at ATL,ast,over,7.5,106,BetMGM,2026-12-04,Jalen Johnson,ATL,6.47,34.2,60.0,0.332,0.463,0.411,0.485,-0.075,2.06,Model below break-even
+nba,Joel Embiid,PHI at ATL,reb,over,9.5,-120,BetMGM,2026-12-04,,,,,,,,,,,,Status unclear
+nba,Joel Embiid,PHI at ATL,ast,over,4.5,-125,BetMGM,2026-12-04,,,,,,,,,,,,Status unclear
+nba,LeBron James,PHI at ATL,reb,over,7.5,-105,BetMGM,2026-12-04,,,,,,,,,,,,Status unclear
+nba,LeBron James,PHI at ATL,reb,under,7.5,-125,BetMGM,2026-12-04,,,,,,,,,,,,Status unclear
+nba,LeBron James,PHI at ATL,ast,over,7.5,-120,BetMGM,2026-12-04,,,,,,,,,,,,Status unclear
+nba,LeBron James,PHI at ATL,ast,under,7.5,-111,BetMGM,2026-12-04,,,,,,,,,,,,Status unclear
+nba,Kyrie Irving,SA at DAL,reb,over,3.5,-150,BetMGM,2026-12-04,Kyrie Irving,DAL,3.9,31.2,60.0,0.525,0.578,0.557,0.6,-0.043,1.67,Outside 1.80-2.10
+nba,Kyrie Irving,SA at DAL,reb,under,3.5,110,BetMGM,2026-12-04,Kyrie Irving,DAL,3.9,31.2,60.0,0.475,0.454,0.463,0.476,-0.014,2.1,Model below break-even
+nba,De'Aaron Fox,SA at DAL,reb,over,3.5,-120,BetMGM,2026-12-04,De'Aaron Fox,SA,3.56,29.2,60.0,0.464,0.523,0.5,0.545,-0.046,1.83,Model below break-even
+nba,De'Aaron Fox,SA at DAL,reb,under,3.5,-111,BetMGM,2026-12-04,De'Aaron Fox,SA,3.56,29.2,60.0,0.536,0.504,0.517,0.526,-0.009,1.9,
+nba,Daniel Gafford,SA at DAL,reb,over,6.5,-110,BetMGM,2026-12-04,Daniel Gafford,DAL,5.73,22.5,60.0,0.355,0.502,0.443,0.524,-0.081,1.91,Model below break-even
+nba,Daniel Gafford,SA at DAL,reb,under,6.5,-120,BetMGM,2026-12-04,Daniel Gafford,DAL,5.73,22.5,60.0,0.645,0.523,0.572,0.545,0.027,1.83,
+nba,Cooper Flagg,SA at DAL,reb,over,6.5,-135,BetMGM,2026-12-04,Cooper Flagg,DAL,6.52,33.7,60.0,0.46,0.552,0.516,0.574,-0.059,1.74,Outside 1.80-2.10
+nba,Cooper Flagg,SA at DAL,reb,under,6.5,100,BetMGM,2026-12-04,Cooper Flagg,DAL,6.52,33.7,60.0,0.54,0.478,0.503,0.5,0.003,2.0,
+nba,Devin Vassell,SA at DAL,reb,over,3.5,-160,BetMGM,2026-12-04,Devin Vassell,SA,4.21,31.6,60.0,0.576,0.593,0.586,0.615,-0.029,1.62,Outside 1.80-2.10
+nba,Devin Vassell,SA at DAL,reb,under,3.5,120,BetMGM,2026-12-04,Devin Vassell,SA,4.21,31.6,60.0,0.424,0.433,0.429,0.455,-0.025,2.2,Outside 1.80-2.10
+nba,Stephon Castle,SA at DAL,ast,over,5.5,-155,BetMGM,2026-12-04,Stephon Castle,SA,7.3,32.7,60.0,0.683,0.586,0.625,0.608,0.017,1.65,Outside 1.80-2.10
+nba,Stephon Castle,SA at DAL,ast,under,5.5,115,BetMGM,2026-12-04,Stephon Castle,SA,7.3,32.7,60.0,0.317,0.443,0.393,0.465,-0.073,2.15,Outside 1.80-2.10
+nba,De'Aaron Fox,SA at DAL,ast,over,5.5,120,Fanatics,2026-12-04,De'Aaron Fox,SA,5.22,29.2,60.0,0.417,0.433,0.426,0.455,-0.028,2.2,Outside 1.80-2.10
+nba,De'Aaron Fox,SA at DAL,ast,under,5.5,-140,BetMGM,2026-12-04,De'Aaron Fox,SA,5.22,29.2,60.0,0.583,0.561,0.57,0.583,-0.013,1.71,Outside 1.80-2.10
+nba,PJ Washington,SA at DAL,ast,over,1.5,125,BetMGM,2026-12-04,P.J. Washington,DAL,1.2,26.2,60.0,0.35,0.422,0.394,0.444,-0.051,2.25,Outside 1.80-2.10
+nba,PJ Washington,SA at DAL,ast,under,1.5,-165,BetMGM,2026-12-04,P.J. Washington,DAL,1.2,26.2,60.0,0.65,0.601,0.62,0.623,-0.002,1.61,Outside 1.80-2.10
+nba,Victor Wembanyama,SA at DAL,ast,over,2.5,-185,BetMGM,2026-12-04,Victor Wembanyama,SA,3.09,31.9,60.0,0.575,0.627,0.606,0.649,-0.043,1.54,Outside 1.80-2.10
+nba,Victor Wembanyama,SA at DAL,ast,under,2.5,135,BetMGM,2026-12-04,Victor Wembanyama,SA,3.09,31.9,60.0,0.425,0.404,0.412,0.426,-0.013,2.35,Outside 1.80-2.10
+nba,Dylan Harper,SA at DAL,ast,over,4.5,-110,BetMGM,2026-12-04,Dylan Harper,SA,4.17,29.7,60.0,0.402,0.502,0.462,0.524,-0.062,1.91,Model below break-even
+nba,Dylan Harper,SA at DAL,ast,under,4.5,-120,BetMGM,2026-12-04,Dylan Harper,SA,4.17,29.7,60.0,0.598,0.523,0.553,0.545,0.008,1.83,
+nba,Devin Vassell,SA at DAL,3pm,over,1.5,-130,FanDuel,2026-12-04,Devin Vassell,SA,2.06,31.6,60.0,0.568,0.543,0.553,0.565,-0.012,1.77,Outside 1.80-2.10
+nba,Dylan Harper,SA at DAL,3pm,over,1.5,165,BetMGM,2026-12-04,Dylan Harper,SA,1.19,29.7,60.0,0.326,0.355,0.344,0.377,-0.034,2.65,Outside 1.80-2.10
+nba,Stephon Castle,SA at DAL,3pm,over,1.5,-185,BetMGM,2026-12-04,Stephon Castle,SA,2.51,32.7,60.0,0.662,0.627,0.641,0.649,-0.008,1.54,Outside 1.80-2.10
+nba,PJ Washington,SA at DAL,3pm,over,1.5,-165,BetMGM,2026-12-04,P.J. Washington,DAL,1.68,26.2,60.0,0.474,0.601,0.55,0.623,-0.073,1.61,Outside 1.80-2.10
+nba,Cooper Flagg,SA at DAL,3pm,over,1.5,-125,BetMGM,2026-12-04,Cooper Flagg,DAL,1.55,33.7,60.0,0.437,0.534,0.495,0.556,-0.061,1.8,Model below break-even
+nba,Kyrie Irving,SA at DAL,ast,under,4.5,120,BetMGM,2026-12-04,Kyrie Irving,DAL,4.48,31.2,60.0,0.545,0.433,0.477,0.455,0.023,2.2,Outside 1.80-2.10
+nba,Morez Johnson,SA at DAL,reb,over,4.5,128,BetRivers,2026-12-04,,,,,,,,,,,,No match in data
+nhl,Brock Boeser,BUF at VAN,ast,over,0.5,105,DraftKings,2026-12-04,B. Boeser,VAN,0.73,21.0,60.0,0.466,0.466,0.466,0.488,-0.022,2.05,Model below break-even
+nhl,Pavel Buchnevich,CHI at STL,pts,over,0.5,125,DraftKings,2026-12-04,P. Buchnevich,STL,0.59,16.3,60.0,0.43,0.422,0.425,0.444,-0.019,2.25,Outside 1.80-2.10
+nhl,Jack Quinn,BUF at VAN,sog,over,2.5,-148,FanDuel,2026-12-04,J. Quinn,BUF,2.99,18.5,60.0,0.561,0.575,0.569,0.597,-0.028,1.68,Outside 1.80-2.10
+nhl,Tage Thompson,BUF at VAN,sog,under,3.5,-140,Sports Interaction,2026-12-04,T. Thompson,BUF,3.46,20.2,60.0,0.559,0.561,0.561,0.583,-0.023,1.71,Outside 1.80-2.10

@@ -292,12 +292,103 @@
      "p_model": 0.464,
      "p_call": 0.5
     }
-   ]
+   ],
+   "actual": 11.0,
+   "result": "loss",
+   "units": -1.0
   },
   {
    "day": 4,
    "date": "2026-12-05",
-   "sport": "NBA/NHL"
+   "sport": "NBA/NHL",
+   "pick": {
+    "sport": "nba",
+    "player": "Payton Pritchard",
+    "team": "BOS",
+    "game": "Celtics at Pistons (NBA Cup quarterfinal), 7:30 PM ET",
+    "stat": "ast",
+    "side": "over",
+    "line": 3.5,
+    "price": -115,
+    "decimal": 1.87,
+    "book": "BetMGM (Dec 5); confirm in bet365",
+    "proj": 4.32,
+    "minutes": 28.4,
+    "p_model": 0.597,
+    "p_book": 0.513,
+    "p_call": 0.547,
+    "hits": "4 or more assists in 14 of 22 games this season, and in 4 of his last 6",
+    "why": "Pritchard plays a steady 26 to 35 minutes off Boston's bench and runs the second unit, averaging 4.1 assists this season. The model projects 4.3 assists and gives the over 60%; blended with BetMGM's price that is 55%, the best bet of the 87 priced props checked today that also clears its break-even price. The model rated Kris Murray's rebounds under higher, but Murray became a 30-minute starter on Nov 23 and has gone over 4.5 in three of his six starts, a role change it is still catching up on; Duncan Robinson's threes over blends to slightly below its break-even and he is still on reduced minutes after injury. Boston has a completely clean injury report and Detroit is without Cade Cunningham and Jalen Duren.",
+    "risk": "With Tatum, George and White all healthy the ball is spread around and Pritchard has two-assist games in 4 of his last 12; at -115 the bet needs 53.5% to break even.",
+    "date": "2026-12-05"
+   },
+   "runners": [
+    {
+     "sport": "nba",
+     "player": "Kris Murray",
+     "team": "MEM",
+     "stat": "reb",
+     "side": "under",
+     "line": 4.5,
+     "price": -125,
+     "book": "BetMGM",
+     "proj": 3.4,
+     "p_model": 0.731,
+     "p_call": 0.613
+    },
+    {
+     "sport": "nba",
+     "player": "Duncan Robinson",
+     "team": "DET",
+     "stat": "3pm",
+     "side": "over",
+     "line": 2.5,
+     "price": -125,
+     "book": "BetMGM",
+     "proj": 3.23,
+     "p_model": 0.573,
+     "p_call": 0.549
+    },
+    {
+     "sport": "nba",
+     "player": "Cedric Coward",
+     "team": "MEM",
+     "stat": "ast",
+     "side": "under",
+     "line": 3.5,
+     "price": -111,
+     "book": "BetMGM",
+     "proj": 3.33,
+     "p_model": 0.577,
+     "p_call": 0.533
+    },
+    {
+     "sport": "nhl",
+     "player": "Porter Martone",
+     "team": "PHI",
+     "stat": "sog",
+     "side": "over",
+     "line": 1.5,
+     "price": -110,
+     "book": "BetMGM",
+     "proj": 1.84,
+     "p_model": 0.541,
+     "p_call": 0.518
+    },
+    {
+     "sport": "nba",
+     "player": "Deni Avdija",
+     "team": "POR",
+     "stat": "ast",
+     "side": "over",
+     "line": 5.5,
+     "price": 110,
+     "book": "BetRivers",
+     "proj": 6.0,
+     "p_model": 0.53,
+     "p_call": 0.484
+    }
+   ]
   },
   {
    "day": 5,
@@ -444,6 +535,54 @@
   {
    "label": "Daniel Gafford rebounds under 6.5 -120, BetMGM (BetMGM blog, Dec 4)",
    "url": "https://sports.betmgm.com/en/blog/nba/spurs-mavericks-player-prop-bets-picks-nba-dec-4-jaa/"
+  },
+  {
+   "label": "NBA props and lines, BetMGM (BetMGM blog Celtics-Pistons, Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/celtics-pistons-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "NBA props and lines, BetMGM (BetMGM blog Grizzlies-Trail Blazers, Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/grizzlies-trail-blazers-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "Celtics-Pistons odds, DraftKings, and Pistons injury list (SI, Dec 5)",
+   "url": "https://www.si.com/betting/celtics-vs-pistons-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m91stsx4eq"
+  },
+  {
+   "label": "Grizzlies-Trail Blazers odds, DraftKings (SI, Dec 5)",
+   "url": "https://www.si.com/betting/grizzlies-vs-trail-blazers-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m91szjv9k4"
+  },
+  {
+   "label": "NBA Cup props, FanDuel (FanDuel Research, Dec 5)",
+   "url": "https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5"
+  },
+  {
+   "label": "Avdija assists BetRivers price (Dimers, Dec 5)",
+   "url": "https://www.dimers.com/nba/news/nba-player-props-12-05-2026-ac"
+  },
+  {
+   "label": "Jrue Holiday day-to-day, shoulder (FanDuel Research, Dec 5)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/jrue-holiday-dtd-december-5-2026-against-grizzlies-shoulder"
+  },
+  {
+   "label": "Damian Lillard day-to-day, calf (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/damian-lillard-dtd-december-5-2026-against-grizzlies-calf"
+  },
+  {
+   "label": "NHL props, DraftKings and BetMGM (Dimers, Dec 5)",
+   "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-05-2026-ac"
+  },
+  {
+   "label": "NHL starting goalies (Daily Faceoff, Dec 5)",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-05"
+  },
+  {
+   "label": "Celtics clean injury report, Pistons out list (Boston.com, Dec 4)",
+   "url": "https://www.boston.com/sports/boston-celtics/2026/12/04/nba-cup-celtics-pistons-injury-report-updates/"
+  },
+  {
+   "label": "Pistons injury report vs Celtics (Yahoo Sports/Heavy, Dec 5)",
+   "url": "https://sports.yahoo.com/nba/articles/pistons-announce-loaded-injury-report-033515424.html"
   }
  ]
 }

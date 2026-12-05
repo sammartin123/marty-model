@@ -1,0 +1,1046 @@
+{
+ "date": "2026-12-05",
+ "games": {
+  "nba": [
+   [
+    "BOS",
+    "DET"
+   ],
+   [
+    "MEM",
+    "POR"
+   ]
+  ],
+  "nhl": [
+   [
+    "UTA",
+    "LAK"
+   ],
+   [
+    "COL",
+    "NYR"
+   ],
+   [
+    "PHI",
+    "MIN"
+   ],
+   [
+    "DAL",
+    "VAN"
+   ],
+   [
+    "WSH",
+    "CGY"
+   ],
+   [
+    "WPG",
+    "VGK"
+   ]
+  ]
+ },
+ "skip": [
+  "Jrue Holiday",
+  "Damian Lillard"
+ ],
+ "cands": [
+  [
+   "nba",
+   "John Collins",
+   0,
+   "pts",
+   "over",
+   10.5,
+   -120,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "John Collins",
+   0,
+   "pts",
+   "under",
+   10.5,
+   -110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   0,
+   "pts",
+   "over",
+   26.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   0,
+   "pts",
+   "under",
+   26.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ausar Thompson",
+   0,
+   "pts",
+   "over",
+   10.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ausar Thompson",
+   0,
+   "pts",
+   "under",
+   10.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Paul George",
+   0,
+   "pts",
+   "over",
+   17.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Paul George",
+   0,
+   "pts",
+   "under",
+   17.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Derrick White",
+   0,
+   "pts",
+   "over",
+   11.5,
+   -125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Derrick White",
+   0,
+   "pts",
+   "under",
+   11.5,
+   -105,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Payton Pritchard",
+   0,
+   "reb",
+   "over",
+   2.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Payton Pritchard",
+   0,
+   "reb",
+   "under",
+   2.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Neemias Queta",
+   0,
+   "reb",
+   "over",
+   6.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Neemias Queta",
+   0,
+   "reb",
+   "under",
+   6.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Daniss Jenkins",
+   0,
+   "reb",
+   "over",
+   3.5,
+   -155,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Daniss Jenkins",
+   0,
+   "reb",
+   "under",
+   3.5,
+   115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "John Collins",
+   0,
+   "reb",
+   "over",
+   5.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "John Collins",
+   0,
+   "reb",
+   "under",
+   5.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ausar Thompson",
+   0,
+   "reb",
+   "over",
+   7.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ausar Thompson",
+   0,
+   "reb",
+   "under",
+   7.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Payton Pritchard",
+   0,
+   "ast",
+   "over",
+   3.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Payton Pritchard",
+   0,
+   "ast",
+   "under",
+   3.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Paul George",
+   0,
+   "ast",
+   "over",
+   3.5,
+   110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Paul George",
+   0,
+   "ast",
+   "under",
+   3.5,
+   -150,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Duncan Robinson",
+   0,
+   "ast",
+   "over",
+   1.5,
+   -155,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Duncan Robinson",
+   0,
+   "ast",
+   "under",
+   1.5,
+   115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Neemias Queta",
+   0,
+   "ast",
+   "over",
+   1.5,
+   -160,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Neemias Queta",
+   0,
+   "ast",
+   "under",
+   1.5,
+   120,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   0,
+   "ast",
+   "over",
+   6.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   0,
+   "ast",
+   "under",
+   6.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   0,
+   "3pm",
+   "over",
+   2.5,
+   -150,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jayson Tatum",
+   0,
+   "3pm",
+   "under",
+   2.5,
+   110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Duncan Robinson",
+   0,
+   "3pm",
+   "over",
+   2.5,
+   -125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Duncan Robinson",
+   0,
+   "3pm",
+   "under",
+   2.5,
+   -105,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Daniss Jenkins",
+   0,
+   "3pm",
+   "over",
+   1.5,
+   -150,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Daniss Jenkins",
+   0,
+   "3pm",
+   "under",
+   1.5,
+   110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Payton Pritchard",
+   0,
+   "3pm",
+   "over",
+   2.5,
+   130,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Payton Pritchard",
+   0,
+   "3pm",
+   "under",
+   2.5,
+   -175,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Paul George",
+   0,
+   "3pm",
+   "over",
+   2.5,
+   -120,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Paul George",
+   0,
+   "3pm",
+   "under",
+   2.5,
+   -110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "pts",
+   "over",
+   17.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "pts",
+   "under",
+   17.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Kris Murray",
+   1,
+   "pts",
+   "over",
+   7.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Kris Murray",
+   1,
+   "pts",
+   "under",
+   7.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ty Jerome",
+   1,
+   "pts",
+   "over",
+   20.5,
+   -120,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ty Jerome",
+   1,
+   "pts",
+   "under",
+   20.5,
+   -110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "pts",
+   "over",
+   25.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "pts",
+   "under",
+   25.5,
+   -115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Zach Edey",
+   1,
+   "pts",
+   "over",
+   7.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Zach Edey",
+   1,
+   "pts",
+   "under",
+   7.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "reb",
+   "over",
+   7.5,
+   105,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "reb",
+   "under",
+   7.5,
+   -140,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jaylen Wells",
+   1,
+   "reb",
+   "over",
+   3.5,
+   125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jaylen Wells",
+   1,
+   "reb",
+   "under",
+   3.5,
+   -165,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Kris Murray",
+   1,
+   "reb",
+   "over",
+   4.5,
+   -105,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Kris Murray",
+   1,
+   "reb",
+   "under",
+   4.5,
+   -125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "reb",
+   "over",
+   7.5,
+   105,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "reb",
+   "under",
+   7.5,
+   -145,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Toumani Camara",
+   1,
+   "reb",
+   "over",
+   4.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Toumani Camara",
+   1,
+   "reb",
+   "under",
+   4.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "ast",
+   "over",
+   3.5,
+   -120,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "ast",
+   "under",
+   3.5,
+   -111,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ty Jerome",
+   1,
+   "ast",
+   "over",
+   4.5,
+   110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ty Jerome",
+   1,
+   "ast",
+   "under",
+   4.5,
+   -150,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "ast",
+   "over",
+   5.5,
+   -125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "ast",
+   "under",
+   5.5,
+   -105,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jrue Holiday",
+   1,
+   "ast",
+   "over",
+   3.5,
+   -160,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Jrue Holiday",
+   1,
+   "ast",
+   "under",
+   3.5,
+   120,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cam Spencer",
+   1,
+   "ast",
+   "over",
+   4.5,
+   -185,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cam Spencer",
+   1,
+   "ast",
+   "under",
+   4.5,
+   135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "3pm",
+   "over",
+   2.5,
+   125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Cedric Coward",
+   1,
+   "3pm",
+   "under",
+   2.5,
+   -165,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ty Jerome",
+   1,
+   "3pm",
+   "over",
+   2.5,
+   115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ty Jerome",
+   1,
+   "3pm",
+   "under",
+   2.5,
+   -155,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   -165,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "3pm",
+   "under",
+   1.5,
+   125,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ja Morant",
+   1,
+   "3pm",
+   "over",
+   1.5,
+   115,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ja Morant",
+   1,
+   "3pm",
+   "under",
+   1.5,
+   -155,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Toumani Camara",
+   1,
+   "3pm",
+   "over",
+   2.5,
+   100,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Toumani Camara",
+   1,
+   "3pm",
+   "under",
+   2.5,
+   -135,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Deni Avdija",
+   1,
+   "ast",
+   "over",
+   5.5,
+   110,
+   "BetRivers",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Derrick White",
+   0,
+   "pts",
+   "over",
+   11.5,
+   -126,
+   "DraftKings",
+   "2026-12-05"
+  ],
+  [
+   "nba",
+   "Ausar Thompson",
+   0,
+   "reb",
+   "over",
+   7.5,
+   -104,
+   "FanDuel",
+   "2026-12-05"
+  ],
+  [
+   "nhl",
+   "Porter Martone",
+   2,
+   "sog",
+   "over",
+   1.5,
+   -110,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nhl",
+   "Jason Robertson",
+   3,
+   "sog",
+   "over",
+   2.5,
+   -165,
+   "BetMGM",
+   "2026-12-05"
+  ],
+  [
+   "nhl",
+   "Ilya Protas",
+   4,
+   "sog",
+   "over",
+   0.5,
+   -155,
+   "DraftKings",
+   "2026-12-05"
+  ],
+  [
+   "nhl",
+   "Trevor Connelly",
+   5,
+   "sog",
+   "over",
+   2.5,
+   140,
+   "DraftKings",
+   "2026-12-05"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "NBA props and lines, BetMGM (BetMGM blog Celtics-Pistons, Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/celtics-pistons-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "NBA props and lines, BetMGM (BetMGM blog Grizzlies-Trail Blazers, Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/grizzlies-trail-blazers-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "Celtics-Pistons odds, DraftKings, and Pistons injury list (SI, Dec 5)",
+   "url": "https://www.si.com/betting/celtics-vs-pistons-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m91stsx4eq"
+  },
+  {
+   "label": "Grizzlies-Trail Blazers odds, DraftKings (SI, Dec 5)",
+   "url": "https://www.si.com/betting/grizzlies-vs-trail-blazers-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m91szjv9k4"
+  },
+  {
+   "label": "NBA Cup props, FanDuel (FanDuel Research, Dec 5)",
+   "url": "https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5"
+  },
+  {
+   "label": "Avdija assists BetRivers price (Dimers, Dec 5)",
+   "url": "https://www.dimers.com/nba/news/nba-player-props-12-05-2026-ac"
+  },
+  {
+   "label": "Jrue Holiday day-to-day, shoulder (FanDuel Research, Dec 5)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/jrue-holiday-dtd-december-5-2026-against-grizzlies-shoulder"
+  },
+  {
+   "label": "Damian Lillard day-to-day, calf (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/damian-lillard-dtd-december-5-2026-against-grizzlies-calf"
+  },
+  {
+   "label": "NHL props, DraftKings and BetMGM (Dimers, Dec 5)",
+   "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-05-2026-ac"
+  },
+  {
+   "label": "NHL starting goalies (Daily Faceoff, Dec 5)",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-05"
+  }
+ ]
+}

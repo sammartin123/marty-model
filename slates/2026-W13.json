@@ -1,0 +1,3534 @@
+{
+ "label": "NFL Week 13 \u00b7 Sunday Dec 6, 2026",
+ "week": 13,
+ "season": 2026,
+ "date": "2026-12-06",
+ "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only.",
+ "games": {
+  "DET_ATL": {
+   "market": {
+    "spread_home": 4.5,
+    "total": 54.5,
+    "ml_home": 200,
+    "ml_away": -245,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 6.5,
+      "total": 53.5,
+      "ml_home": 265,
+      "ml_away": -330
+     }
+    ]
+   },
+   "td_odds": {
+    "Jahmyr Gibbs": {
+     "price": -350,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -350,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Bijan Robinson": {
+     "price": -235,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -235,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Amon-Ra St. Brown": {
+     "price": -150,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -150,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Drake London": {
+     "price": 150,
+     "book": "DraftKings",
+     "all": [
+      [
+       "BetMGM",
+       115,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       150,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jameson Williams": {
+     "price": 145,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       145,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       135,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Sam LaPorta": {
+     "price": 185,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       185,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kyle Pitts": {
+     "price": 240,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       200,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       230,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       240,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Isaac TeSlaa": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Michael Penix Jr.": {
+     "price": 475,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       475,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Olamide Zaccheaus": {
+     "price": 550,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       550,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Charlie Woerner": {
+     "price": 650,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       650,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jared Goff": {
+     "price": 850,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       850,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Brock Wright": {
+     "price": 850,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       850,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Austin Hooper": {
+     "price": 950,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       950,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tyler Conklin": {
+     "price": 1000,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1000,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Khalil Herbert": {
+     "price": 1050,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1050,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Drake London": [
+     {
+      "stat": "rec",
+      "line": 87.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Amon-Ra St. Brown": [
+     {
+      "stat": "rec",
+      "line": 77.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Jameson Williams": [
+     {
+      "stat": "rec",
+      "line": 55.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Sam LaPorta": [
+     {
+      "stat": "rec",
+      "line": 40.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Kyle Pitts": [
+     {
+      "stat": "rec",
+      "line": 38.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     },
+     {
+      "stat": "recs",
+      "line": 3.5,
+      "over": -127,
+      "book": "FanDuel (12-05)"
+     }
+    ],
+    "Jahmyr Gibbs": [
+     {
+      "stat": "rush",
+      "line": 103.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Bijan Robinson": [
+     {
+      "stat": "rush",
+      "line": 90.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Indoors (roof closed)",
+    "precip": null,
+    "wind": null,
+    "rain_flag": false,
+    "note": "Mercedes-Benz Stadium: the stadium's gameday page lists the roof as closed.",
+    "effect": "None: indoor conditions."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "out_names": [
+    [
+     "Isiah Pacheco",
+     "DET"
+    ]
+   ],
+   "low_conf": {
+    "ATL": "Michael Penix Jr. practised fully Wednesday and Thursday, then hurt his back Friday and had an MRI; he is questionable and Andy Dalton starts if he cannot go, so the Falcons quarterback is not certain."
+   },
+   "notes": [
+    "Falcons QB Michael Penix Jr. (back) is a true game-time call: he felt back pain Friday morning, was shut down and had an MRI, and no result had been reported by Saturday. Andy Dalton took the first-team reps Friday. Game lines and Falcons player calls are held until his status is known (Lions player calls stay live).",
+    "Lions RB Isiah Pacheco was not activated and is out, so Jahmyr Gibbs carries the load. Falcons WR Jahan Dotson is out.",
+    "Books disagree on the spread: bet365 had Detroit -4.5 on Thursday, FanDuel -6.5."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Lions-Falcons anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/lions-falcons-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "BetMGM Lions-Falcons player props (Dec 1)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/lions-falcons-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+    },
+    {
+     "label": "OddsShopper Lions-Falcons TD picks (DraftKings, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/detroit-lions-vs-atlanta-falcons-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "SI Lions-Falcons props (FanDuel, Dec 5)",
+     "url": "https://www.si.com/betting/lions-vs-falcons-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8zfq13548"
+    },
+    {
+     "label": "FanDuel Research TD picks (Dec 5)",
+     "url": "https://fanduel.com/research/touchdown-picks-this-week-td-predictions-week-13"
+    },
+    {
+     "label": "RotoBaller Week 13 TD props (Fanatics, Dec 5)",
+     "url": "https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068"
+    },
+    {
+     "label": "Falcons: what we know about Penix's back injury (Dec 4)",
+     "url": "https://www.atlantafalcons.com/news/what-we-know-about-michael-penix-jr-s-back-injury"
+    },
+    {
+     "label": "Heavy: Pacheco ruled out (Dec 5)",
+     "url": "https://heavy.com/sports/nfl/detroit-lions/isiah-pacheco-nfl-news-rumors-injury-update-falcons/"
+    },
+    {
+     "label": "Mercedes-Benz Stadium gameday page (roof status)",
+     "url": "https://mercedesbenzstadium.com/falcons-gameday/detroit-lions"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    }
+   ]
+  },
+  "JAX_CHI": {
+   "market": {
+    "spread_home": -2.5,
+    "total": 44.5,
+    "ml_home": -167,
+    "ml_away": 142,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": -3.0,
+      "total": 43.5,
+      "ml_home": -166,
+      "ml_away": 140
+     }
+    ]
+   },
+   "td_odds": {
+    "D'Andre Swift": {
+     "price": -125,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -125,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       -110,
+       "2026-12-04"
+      ]
+     ]
+    },
+    "Chris Rodriguez Jr.": {
+     "price": 115,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       115,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Luther Burden III": {
+     "price": 230,
+     "book": "FanDuel",
+     "all": [
+      [
+       "BetMGM",
+       175,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       230,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kyle Monangai": {
+     "price": 185,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       185,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jakobi Meyers": {
+     "price": 210,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       210,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Rome Odunze": {
+     "price": 250,
+     "book": "Circa",
+     "all": [
+      [
+       "BetMGM",
+       210,
+       "2026-12-05"
+      ],
+      [
+       "Circa",
+       250,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Caleb Williams": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kalif Raymond": {
+     "price": 400,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       400,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Brian Thomas Jr.": {
+     "price": 400,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       400,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Trevor Lawrence": {
+     "price": 450,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       450,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Travis Hunter": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Josh Cameron": {
+     "price": 300,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       300,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Rain, near certain",
+    "precip": 95,
+    "wind": "NE 8 to 15 mph, gusts to 23",
+    "rain_flag": true,
+    "temp_f": 51,
+    "note": "Chicago (Soldier Field, outdoors), about 51 to 53F. Hourly forecasts for the noon CT kickoff window show 90 to 100% rain every hour (medium rain), with northeast wind around 10 mph and gusts near 23.",
+    "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim trims passing and scoring by the measured rain effect weighted by a 95% rain chance; sustained wind stays under 15 mph, so no wind effect."
+   },
+   "wx_model": {
+    "pass_mult": 0.943,
+    "cr_mult": 0.848,
+    "td_shift": -0.38,
+    "fg_shift": -0.237
+   },
+   "notes": [
+    "Jaguars RB Bhayshul Tuten, WR Parker Washington and TE Brenton Strange are out, so Chris Rodriguez Jr. leads the backfield. Bears TE Colston Loveland is out.",
+    "Caleb Williams (finger on his throwing hand) practised all week and was taken off the report.",
+    "Rain is close to certain in Chicago: lean away from receiving-yard overs."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Jaguars-Bears anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/jaguars-bears-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "OddsShopper Jaguars-Bears TD picks (FanDuel, Circa, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/jacksonville-jaguars-vs-chicago-bears-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "SI Jaguars-Bears props (FanDuel, Dec 5)",
+     "url": "https://www.si.com/betting/jaguars-vs-bears-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z4fytpxp"
+    },
+    {
+     "label": "SportsbookReview anytime TD predictions (Dec 4)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-13-2026/"
+    },
+    {
+     "label": "TSN: Bears clear Caleb Williams (Dec 4)",
+     "url": "https://www.tsn.ca/nfl/article/bears-clear-qb-williams-to-play-vs-jags-after-minor-finger-injury/"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  },
+  "CIN_CLE": {
+   "market": {
+    "spread_home": 7.5,
+    "total": 42.5,
+    "ml_home": 280,
+    "ml_away": -360,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 7.0,
+      "total": 40.5,
+      "ml_home": 280,
+      "ml_away": -350
+     }
+    ]
+   },
+   "td_odds": {
+    "Ja'Marr Chase": {
+     "price": 120,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       120,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       100,
+       "2026-12-04"
+      ]
+     ]
+    },
+    "Chase Brown": {
+     "price": 120,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       120,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Quinshon Judkins": {
+     "price": 150,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       150,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Samaje Perine": {
+     "price": 235,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       165,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       210,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       235,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tee Higgins": {
+     "price": 175,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       175,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Mike Gesicki": {
+     "price": 280,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       280,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Harold Fannin Jr.": {
+     "price": 280,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       280,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "KC Concepcion": {
+     "price": 310,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       310,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Shedeur Sanders": {
+     "price": 360,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       360,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Dylan Sampson": {
+     "price": 375,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       375,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Joe Burrow": {
+     "price": 525,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       525,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Andrei Iosivas": {
+     "price": 525,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       525,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jerry Jeudy": {
+     "price": 600,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       600,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Drew Sample": {
+     "price": 1050,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1050,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Rain arriving mid-game, windy",
+    "precip": 77,
+    "wind": "SE 14 mph building to 20, gusts 23 to 40",
+    "rain_flag": true,
+    "temp_f": 60,
+    "note": "Cleveland (Huntington Bank Field, outdoors), about 58 to 61F. Hourly forecasts have rain chances around 20 to 35% at kickoff jumping to 93 to 97% from about 3 PM, so the second half is likely wet; CBS gives 77% for the game. Southeast wind builds from about 14 to 20 mph with gusts reported anywhere from 23 to 40.",
+    "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim uses the 77% game rain chance plus the full measured wind effect, since sustained wind sits at 15 mph or more for most of the game."
+   },
+   "wx_model": {
+    "pass_mult": 0.925,
+    "cr_mult": 0.824,
+    "td_shift": -0.428,
+    "fg_shift": -0.292
+   },
+   "notes": [
+    "Shedeur Sanders starts for Cleveland after Deshaun Watson's season-ending knee injury in Week 12. It is his second start of the season, so the Browns numbers are low confidence: game lines and Browns player calls are held (Bengals player calls stay live).",
+    "Joe Burrow (ankle) is questionable but practised fully Thursday and was limited Friday; Zac Taylor feels good about him playing. Tee Higgins (hamstring) is questionable and likely to play.",
+    "Browns TE Harold Fannin Jr. cleared the concussion protocol. WR Malachi Corley is out and WR Denzel Boston is questionable.",
+    "Rain likely from around the second half with wind building: lean away from receiving-yard overs.",
+    "The model's total (36) sits 6.5 under the book's 42.5. Both quarterbacks are confirmed, so the gap comes from the weather adjustment (rain likely for the second half, wind 15 to 20 mph) and Sanders' thin record; the book has seen the same forecast, and the game lines are held anyway."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Bengals-Browns anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/bengals-browns-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "SI Bengals-Browns props (FanDuel, Dec 5)",
+     "url": "https://www.si.com/betting/bengals-vs-browns-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8zgns3waf"
+    },
+    {
+     "label": "OddsShopper Bengals-Browns TD picks (Fanatics, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/cincinnati-bengals-vs-cleveland-browns-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "SportsbookReview anytime TD predictions (Dec 4)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-13-2026/"
+    },
+    {
+     "label": "Browns: Shedeur Sanders 2nd start (Dec 2)",
+     "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-strives-to-use-his-preparation-to-fuel-2nd-start-and-lead-the-browns"
+    },
+    {
+     "label": "Bengals Week 13 injury report (Dec 4)",
+     "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
+    },
+    {
+     "label": "CBS Sports Week 13 weather (via SportsNewsReport, Dec 5)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-13-weather-report-rain-snow-and-windy-conditions-could-impact-key-games"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  },
+  "GB_NO": {
+   "market": {
+    "spread_home": 5.5,
+    "total": 43.5,
+    "ml_home": 225,
+    "ml_away": -275,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 6.5,
+      "total": 43.5,
+      "ml_home": 220,
+      "ml_away": -270
+     }
+    ]
+   },
+   "td_odds": {
+    "Josh Jacobs": {
+     "price": -145,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -145,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Christian Watson": {
+     "price": 125,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       125,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Matthew Golden": {
+     "price": 130,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       130,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       125,
+       "2026-12-04"
+      ]
+     ]
+    },
+    "Travis Etienne": {
+     "price": 185,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       185,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Chris Olave": {
+     "price": 230,
+     "book": "FanDuel",
+     "all": [
+      [
+       "BetMGM",
+       195,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       230,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tucker Kraft": {
+     "price": 220,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       210,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       220,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jordyn Tyson": {
+     "price": 370,
+     "book": "BetRivers",
+     "all": [
+      [
+       "BetMGM",
+       325,
+       "2026-12-05"
+      ],
+      [
+       "BetRivers",
+       370,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Devaughn Vele": {
+     "price": 380,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       380,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Alvin Kamara": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Audric Estime": {
+     "price": 425,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       425,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Juwan Johnson": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kaleb Johnson": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Spencer Rattler": {
+     "price": 600,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       600,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jordan Love": {
+     "price": 800,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       800,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jonnu Smith": {
+     "price": 1700,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1700,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Matthew Golden": [
+     {
+      "stat": "rec",
+      "line": 72.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Christian Watson": [
+     {
+      "stat": "rec",
+      "line": 67.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Chris Olave": [
+     {
+      "stat": "rec",
+      "line": 65.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Tucker Kraft": [
+     {
+      "stat": "rec",
+      "line": 36.5,
+      "over": -111,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Jordyn Tyson": [
+     {
+      "stat": "rec",
+      "line": 36.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Spencer Rattler": [
+     {
+      "stat": "rush",
+      "line": 15.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Indoors",
+    "precip": null,
+    "wind": null,
+    "rain_flag": false,
+    "note": "Caesars Superdome, fixed roof.",
+    "effect": "None: dome."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Spencer Rattler starts for the Saints with Tyler Shough out (AC joint in his shoulder), so the Saints numbers are low confidence: game lines and Saints player calls are held (Packers player calls stay live).",
+    "Packers WR Christian Watson cleared the concussion protocol and is set to play. Josh Jacobs (finger) is trending toward playing but was not officially confirmed; Golden and Jonnu Smith are also questionable."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Packers-Saints anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/packers-saints-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "BetMGM Packers-Saints player props (Dec 1)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/packers-saints-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+    },
+    {
+     "label": "OddsShopper Packers-Saints TD picks (Fanatics, BetRivers, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/green-bay-packers-vs-new-orleans-saints-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "SI Packers-Saints props (FanDuel, Dec 5)",
+     "url": "https://www.si.com/betting/packers-vs-saints-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z6v3nc1a"
+    },
+    {
+     "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+     "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+    },
+    {
+     "label": "CBS: Rattler to replace Shough (Dec 1)",
+     "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-set-to-replace-injured-shough-as-starter/"
+    },
+    {
+     "label": "PFT: Christian Watson clears concussion protocol (Dec 5)",
+     "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-watson-clears-concussion-protocol-set-to-play-vs-saints"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    }
+   ]
+  },
+  "SF_NYG": {
+   "market": {
+    "spread_home": 6.5,
+    "total": 46.5,
+    "ml_home": 250,
+    "ml_away": -310,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 6.5,
+      "total": 45.5,
+      "ml_home": 240,
+      "ml_away": -295
+     }
+    ]
+   },
+   "td_odds": {
+    "Christian McCaffrey": {
+     "price": -210,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -210,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Devin Singletary": {
+     "price": 105,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       105,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Mike Evans": {
+     "price": 150,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       150,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "George Kittle": {
+     "price": 165,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       165,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       155,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Malik Nabers": {
+     "price": 185,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       185,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Isaiah Likely": {
+     "price": 220,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       220,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       240,
+       "2026-12-04"
+      ]
+     ]
+    },
+    "Keenan Allen": {
+     "price": 340,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       340,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Brock Purdy": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Darnell Mooney": {
+     "price": 425,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       425,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kaelon Black": {
+     "price": 475,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       475,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "J.J. McCarthy": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Demarcus Robinson": {
+     "price": 775,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       775,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Theo Johnson": {
+     "price": 1300,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1300,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jalin Hyatt": {
+     "price": 1350,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1350,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Luke Farrell": {
+     "price": 1500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1500,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Christian McCaffrey": [
+     {
+      "stat": "rush",
+      "line": 60.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ],
+    "Kaelon Black": [
+     {
+      "stat": "rush",
+      "line": 30.5,
+      "over": -115,
+      "book": "BetMGM (12-01)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Cool, mostly dry",
+    "precip": 15,
+    "wind": "E 7 to 9 mph, gusts to 18",
+    "rain_flag": false,
+    "temp_f": 49,
+    "note": "East Rutherford (MetLife, outdoors), about 48 to 50F at the 1 PM kickoff, rain chance 1 to 16% by hour, light east wind.",
+    "effect": "None: rain chance under the 30% line, above the 40F cold line, light wind."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Brock Purdy did not travel with the team Friday because his wife is due with their second child, and was listed questionable for personal reasons. Saturday reports say he is flying to New Jersey and will play; his ankle was declared good to go Thursday. If he does not play, Mac Jones (ankle, questionable) or Kurtis Rourke starts and this game's numbers are wrong.",
+    "J.J. McCarthy makes his sixth start for the Giants. RB Cam Skattebo is out and RB Tyrone Tracy Jr. will not play, so Devin Singletary starts.",
+    "Malik Nabers (heel) is a real game-time call. 49ers WR Mike Evans (Achilles) did not practise and is not expected to play; Deebo Samuel is out."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM 49ers-Giants anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/49ers-giants-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "BetMGM 49ers-Giants player props (Dec 1)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/49ers-giants-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+    },
+    {
+     "label": "SI 49ers-Giants props (DraftKings, Dec 5)",
+     "url": "https://www.si.com/betting/49ers-vs-giants-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-count-on-kittle-01m8za94dh1g"
+    },
+    {
+     "label": "RotoBaller Week 13 TD props (DraftKings, Dec 5)",
+     "url": "https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068"
+    },
+    {
+     "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+     "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+    },
+    {
+     "label": "49ers Webzone: Purdy flying in, will play (Dec 5)",
+     "url": "https://www.49erswebzone.com/news/205858-report-brock-new-jersey-sunday/"
+    },
+    {
+     "label": "ESPN: Purdy ankle good to go (Dec 4)",
+     "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
+    },
+    {
+     "label": "ESPN: Giants rule out Skattebo, Nabers questionable (Dec 4)",
+     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
+    },
+    {
+     "label": "FantasyAlarm Week 13 injury report (Dec 4)",
+     "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-sunday-week-13-games-michael-penix-malik-nabers/199663"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  },
+  "LAC_TB": {
+   "market": {
+    "spread_home": -6.5,
+    "total": 41.5,
+    "ml_home": -300,
+    "ml_away": 240,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": -5.5,
+      "total": 41.5,
+      "ml_home": -295,
+      "ml_away": 240
+     }
+    ]
+   },
+   "td_odds": {
+    "Bucky Irving": {
+     "price": -200,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -200,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       -220,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Omarion Hampton": {
+     "price": 125,
+     "book": "DraftKings",
+     "all": [
+      [
+       "BetMGM",
+       120,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       125,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       130,
+       "2026-12-04"
+      ]
+     ]
+    },
+    "Emeka Egbuka": {
+     "price": 210,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       210,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       200,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Sean Tucker": {
+     "price": 280,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       280,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Ladd McConkey": {
+     "price": 290,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       290,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Cade Otton": {
+     "price": 350,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       350,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tre Harris": {
+     "price": 360,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       360,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Justin Herbert": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Chris Godwin": {
+     "price": 400,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       400,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Keaton Mitchell": {
+     "price": 400,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       400,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Quentin Johnston": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Baker Mayfield": {
+     "price": 550,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       550,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tez Johnson": {
+     "price": 700,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       700,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "David Njoku": {
+     "price": 750,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       750,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Oronde Gadsden II": {
+     "price": 775,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       775,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Payne Durham": {
+     "price": 3000,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       3000,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Bucky Irving": [
+     {
+      "stat": "rush",
+      "line": 89.5,
+      "over": -122,
+      "book": "DraftKings (12-05)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Warm and sunny",
+    "precip": 0,
+    "wind": "S 4 to 8 mph",
+    "rain_flag": false,
+    "temp_f": 82,
+    "note": "Tampa (Raymond James, outdoors), about 81 to 83F, 0 to 1% rain, light south wind.",
+    "effect": "None."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Justin Herbert cleared the concussion protocol Saturday and will start.",
+    "Chargers RB Kimani Vidal and WRs Derius Davis and Brenen Thompson are out; WR Tre Harris and TE David Njoku are questionable."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Chargers-Buccaneers anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/chargers-buccaneers-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "SI Chargers-Buccaneers props (DraftKings, Dec 5)",
+     "url": "https://www.si.com/betting/chargers-vs-buccaneers-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-bet-on-bucky-01m8za40m4ww"
+    },
+    {
+     "label": "FanDuel Research TD picks (Dec 5)",
+     "url": "https://fanduel.com/research/touchdown-picks-this-week-td-predictions-week-13"
+    },
+    {
+     "label": "SportsbookReview anytime TD predictions (Dec 4)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-13-2026/"
+    },
+    {
+     "label": "NFL.com: Herbert clears concussion protocol (Dec 5)",
+     "url": "https://www.nfl.com/news/justin-herbert-clears-concussion-protocol-will-start-for-chargers-vs-buccaneers"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  },
+  "WAS_TEN": {
+   "market": {
+    "spread_home": 3.5,
+    "total": 42.5,
+    "ml_home": 175,
+    "ml_away": -210,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 3.5,
+      "total": 42.5,
+      "ml_home": 166,
+      "ml_away": -198
+     }
+    ]
+   },
+   "td_odds": {
+    "Tony Pollard": {
+     "price": -125,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -125,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jacory Croskey-Merritt": {
+     "price": -118,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -118,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Stefon Diggs": {
+     "price": 175,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       175,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Chig Okonkwo": {
+     "price": 240,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       240,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Carnell Tate": {
+     "price": 240,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       240,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jayden Daniels": {
+     "price": 260,
+     "book": "FanDuel",
+     "all": [
+      [
+       "BetMGM",
+       250,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       260,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Austin Ekeler": {
+     "price": 300,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       300,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Rachaad White": {
+     "price": 300,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       300,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Elic Ayomanor": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Cam Ward": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Gunnar Helm": {
+     "price": 525,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       525,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Calvin Ridley": {
+     "price": 600,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       600,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Daniel Bellinger": {
+     "price": 700,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       700,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Van Jefferson": {
+     "price": 850,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       850,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Ben Sinnott": {
+     "price": 1450,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1450,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kylen Granson": {
+     "price": 3500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       3500,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Tony Pollard": [
+     {
+      "stat": "rush",
+      "line": 72.5,
+      "over": -114,
+      "book": "FanDuel (12-05)"
+     }
+    ],
+    "Cam Ward": [
+     {
+      "stat": "rush",
+      "line": 14.5,
+      "over": -114,
+      "book": "FanDuel (12-04)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Thunderstorms, windy",
+    "precip": 95,
+    "wind": "S/SW 14 to 20 mph, gusts 29 to 35",
+    "rain_flag": true,
+    "temp_f": 71,
+    "note": "Nashville (Nissan Stadium, outdoors), about 69 to 73F. Hourly forecasts show 93 to 100% chance of showers and thunderstorms through most of the noon CT window, with a flood watch reported; south-southwest wind 14 to 20 mph, gusts near 30. Lightning could bring a weather delay.",
+    "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The worst conditions on the slate: the sim applies the rain effect at 95% plus the full wind effect."
+   },
+   "wx_model": {
+    "pass_mult": 0.915,
+    "cr_mult": 0.797,
+    "td_shift": -0.5,
+    "fg_shift": -0.338
+   },
+   "notes": [
+    "Thunderstorms and strong wind are forecast in Nashville, with a flood watch and a possible lightning delay: lean away from receiving-yard overs.",
+    "Commanders WRs Luke McCaffrey and Antonio Williams are out and Brandon Aiyuk will not play; WR Dyami Brown is on track to come off injured reserve. Titans WR Chimere Dike is out (season-ending surgery).",
+    "The model's total (36) sits 6.5 under the book's 42.5. Daniels and Ward are both confirmed starters with no designation, so the gap is the weather adjustment for near-certain thunderstorms and 15 to 20 mph wind. The book has seen the same forecast, so the Under lean is a bet that the storms arrive as forecast; check for a lightning delay or a changed forecast before kickoff."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Commanders-Titans anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/commanders-titans-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "SI Commanders-Titans props (FanDuel, Dec 5)",
+     "url": "https://www.si.com/betting/commanders-vs-titans-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z27tvpa0"
+    },
+    {
+     "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+     "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  },
+  "PHI_ARI": {
+   "market": {
+    "spread_home": 4.5,
+    "total": 38.5,
+    "ml_home": 180,
+    "ml_away": -220,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 3.5,
+      "total": 38.5,
+      "ml_home": 168,
+      "ml_away": -200
+     }
+    ]
+   },
+   "td_odds": {
+    "Saquon Barkley": {
+     "price": 100,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       100,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       105,
+       "2026-12-03"
+      ],
+      [
+       "DraftKings",
+       105,
+       "2026-12-03"
+      ]
+     ]
+    },
+    "Tyler Allgeier": {
+     "price": 110,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       110,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       125,
+       "2026-12-03"
+      ],
+      [
+       "DraftKings",
+       130,
+       "2026-12-03"
+      ]
+     ]
+    },
+    "DeVonta Smith": {
+     "price": 165,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       165,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       155,
+       "2026-12-03"
+      ],
+      [
+       "DraftKings",
+       150,
+       "2026-12-03"
+      ]
+     ]
+    },
+    "Trey McBride": {
+     "price": 200,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       200,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       180,
+       "2026-12-03"
+      ]
+     ]
+    },
+    "Makai Lemon": {
+     "price": 360,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       260,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       360,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       250,
+       "2026-12-03"
+      ]
+     ]
+    },
+    "Joe Milton III": {
+     "price": 280,
+     "book": "Circa",
+     "all": [
+      [
+       "BetMGM",
+       270,
+       "2026-12-05"
+      ],
+      [
+       "Circa",
+       280,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Simi Fehoko": {
+     "price": 380,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       380,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Zach Ertz": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Elijah Moore": {
+     "price": 900,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       900,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Elijah Higgins": {
+     "price": 950,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       950,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Hunter Long": {
+     "price": 1350,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1350,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Reggie Virgil": {
+     "price": 2000,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       2000,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Johnny Mundt": {
+     "price": 2200,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       2200,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Grant Calcaterra": {
+     "price": 2500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       2500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Teagan Quitoriano": {
+     "price": 4000,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       4000,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Joe Milton III": [
+     {
+      "stat": "pass",
+      "line": 209.5,
+      "over": -114,
+      "book": "FanDuel (12-03)"
+     },
+     {
+      "stat": "pass",
+      "line": 220.5,
+      "over": -111,
+      "book": "DraftKings (12-03)"
+     },
+     {
+      "stat": "rush",
+      "line": 25.5,
+      "over": -117,
+      "book": "DraftKings (12-03)"
+     }
+    ],
+    "Kedon Slovis": [
+     {
+      "stat": "pass",
+      "line": 171.5,
+      "over": -114,
+      "book": "FanDuel (12-03)"
+     },
+     {
+      "stat": "pass",
+      "line": 167.5,
+      "over": -112,
+      "book": "DraftKings (12-03)"
+     }
+    ],
+    "DeVonta Smith": [
+     {
+      "stat": "rec",
+      "line": 72.5,
+      "over": -114,
+      "book": "DraftKings (12-03)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Mild and dry (roof call not announced)",
+    "precip": 0,
+    "wind": "3 mph",
+    "rain_flag": false,
+    "temp_f": 63,
+    "note": "State Farm Stadium (retractable roof): no roof decision had been reported by Saturday afternoon. The kickoff forecast outside is about 62 to 63F, wind 3 mph, 0% rain, so conditions are benign either way.",
+    "effect": "None: neutral whether the roof is open or closed."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "out_names": [
+    [
+     "Tank Bigsby",
+     "PHI"
+    ]
+   ],
+   "notes": [
+    "Kedon Slovis makes his first NFL start for Arizona with Carson Beck (back) out, so the Cardinals numbers are low confidence: game lines and Cardinals player calls are held (Eagles player calls stay live).",
+    "Joe Milton III makes his fourth straight start for Philadelphia (Jalen Hurts is on injured reserve). Eagles RB Tank Bigsby was downgraded to out Saturday and AJ Dillon was elevated; TE Dallas Goedert is out and DeVonta Smith is questionable.",
+    "Cardinals RBs Jeremiyah Love and Bam Knight are out."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Eagles-Cardinals anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/eagles-cardinals-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "Philadelphia Inquirer Eagles-Cardinals odds (FanDuel and DraftKings, Dec 3)",
+     "url": "https://www.inquirer.com/eagles/eagles-cardinals-odds-nfl-week-13-joe-milton-20261203.html"
+    },
+    {
+     "label": "OddsShopper Eagles-Cardinals TD picks (Fanatics, Circa, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/philadelphia-eagles-vs-arizona-cardinals-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "Yahoo: Cardinals Week 13 QB announcement (Dec 4)",
+     "url": "https://sports.yahoo.com/nfl/articles/cardinals-official-announcement-week-13-211839341.html"
+    },
+    {
+     "label": "Yahoo: Eagles elevate AJ Dillon, rule out Bigsby (Dec 5)",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-elevate-j-dillon-rule-213126157.html"
+    },
+    {
+     "label": "Field Level Media: Joe Milton III vs Cardinals (Dec 3)",
+     "url": "https://fieldlevelmedia.com/nfl/joe-milton-iii-eagles-eager-to-continue-ascent-vs-cardinals/"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  },
+  "MIA_DEN": {
+   "market": {
+    "spread_home": -16.5,
+    "total": 36.5,
+    "ml_home": -1800,
+    "ml_away": 975,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": -16.5,
+      "total": 36.5,
+      "ml_home": -2500,
+      "ml_away": 1200
+     }
+    ]
+   },
+   "td_odds": {
+    "Jonah Coleman": {
+     "price": -185,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -185,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Ollie Gordon II": {
+     "price": 210,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       210,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jaylen Waddle": {
+     "price": 220,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       220,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Courtland Sutton": {
+     "price": 310,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       310,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Pat Bryant": {
+     "price": 360,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       360,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "RJ Harvey": {
+     "price": 360,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       360,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Evan Engram": {
+     "price": 450,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       450,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Caleb Douglas": {
+     "price": 550,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       450,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       550,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Bo Nix": {
+     "price": 475,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       475,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Marvin Mims Jr.": {
+     "price": 575,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       575,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Greg Dulcich": {
+     "price": 650,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       650,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Chris Bell": {
+     "price": 825,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       825,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Adam Trautman": {
+     "price": 850,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       850,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Troy Franklin": {
+     "price": 1000,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1000,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jaylen Wright": {
+     "price": 1200,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1200,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kyle McCord": {
+     "price": 1350,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1350,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jalen Tolbert": {
+     "price": 1850,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1850,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kaytron Allen": {
+     "price": 3300,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       3300,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Cold, chance of light snow",
+    "precip": 54,
+    "wind": "N 3 to 5 mph",
+    "rain_flag": true,
+    "temp_f": 33,
+    "note": "Denver (Empower Field, outdoors), about 31 to 33F for the 2:05 PM MT kickoff with a 54% chance of light snow (hourly 54 to 71% through the afternoon), light north wind.",
+    "effect": "Real precipitation risk: steer away from receiving-yard overs toward rushing volume, receptions or unders. Snow has no separately measured effect in the model, so the rain effect is applied weighted by the 54% chance, plus the full cold effect (under 40F)."
+   },
+   "wx_model": {
+    "pass_mult": 0.944,
+    "cr_mult": 0.855,
+    "td_shift": -0.302,
+    "fg_shift": -0.189
+   },
+   "out_names": [
+    [
+     "J.K. Dobbins",
+     "DEN"
+    ]
+   ],
+   "notes": [
+    "Broncos activated RB RJ Harvey from injured reserve Saturday and released J.K. Dobbins. Jonah Coleman is expected to keep most of the carries, with Harvey at roughly 30% at most.",
+    "Kyle McCord starts for Miami with Malik Willis still on injured reserve.",
+    "About a 54% chance of light snow at 33F: lean away from receiving-yard overs."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Dolphins-Broncos anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/dolphins-broncos-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "OddsShopper Dolphins-Broncos TD picks (Fanatics, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/miami-dolphins-vs-denver-broncos-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "NBC/Rotoworld: Broncos activate RJ Harvey (Dec 5)",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/broncos-activate-rb-rj-harvey-knee-from-ir"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ],
+   "add_names": [
+    [
+     "RJ Harvey",
+     "DEN"
+    ]
+   ]
+  },
+  "CAR_MIN": {
+   "market": {
+    "spread_home": -6.5,
+    "total": 44.5,
+    "ml_home": -330,
+    "ml_away": 265,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": -6.5,
+      "total": 44.5,
+      "ml_home": -330,
+      "ml_away": 265
+     }
+    ]
+   },
+   "td_odds": {
+    "Chuba Hubbard": {
+     "price": -118,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -118,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Justin Jefferson": {
+     "price": -105,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -105,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       -120,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Aaron Jones Sr.": {
+     "price": 135,
+     "book": "Circa",
+     "all": [
+      [
+       "BetMGM",
+       115,
+       "2026-12-05"
+      ],
+      [
+       "Circa",
+       135,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jordan Mason": {
+     "price": 155,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       155,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "T.J. Hockenson": {
+     "price": 195,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       195,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jordan Addison": {
+     "price": 205,
+     "book": "DraftKings",
+     "all": [
+      [
+       "BetMGM",
+       195,
+       "2026-12-05"
+      ],
+      [
+       "DraftKings",
+       205,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tetairoa McMillan": {
+     "price": 230,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       230,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jalen Coker": {
+     "price": 350,
+     "book": "Circa",
+     "all": [
+      [
+       "BetMGM",
+       275,
+       "2026-12-05"
+      ],
+      [
+       "Circa",
+       350,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Darren Waller": {
+     "price": 425,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       425,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tommy Tremble": {
+     "price": 625,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       625,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Jonathon Brooks": {
+     "price": 625,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       625,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Bryce Young": {
+     "price": 775,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       775,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Kirk Cousins": {
+     "price": 1050,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1050,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "John Metchie III": {
+     "price": 1050,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1050,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Justin Jefferson": [
+     {
+      "stat": "rec",
+      "line": 81.5,
+      "over": -114,
+      "book": "FanDuel (12-04)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Indoors",
+    "precip": null,
+    "wind": null,
+    "rain_flag": false,
+    "note": "U.S. Bank Stadium, fixed roof.",
+    "effect": "None: dome."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Kirk Cousins starts for Minnesota. Jordan Addison (thumb) is questionable and called himself \"not a definite yes\".",
+    "Panthers RB Jonathon Brooks returns with no designation, his first game since Week 2."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Panthers-Vikings anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/panthers-vikings-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "FanDuel Research TD picks (Dec 5)",
+     "url": "https://fanduel.com/research/touchdown-picks-this-week-td-predictions-week-13"
+    },
+    {
+     "label": "OddsShopper Panthers-Vikings TD picks (DraftKings, Circa, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/carolina-panthers-vs-minnesota-vikings-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+     "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+    },
+    {
+     "label": "Minnesota Sports Fan: Addison on his status (Dec 4)",
+     "url": "https://www.minnesotasportsfan.com/minnesota-vikings/jordan-addison-comments-his-injury-status-panthers/"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    }
+   ]
+  },
+  "BUF_NE": {
+   "market": {
+    "spread_home": 8.5,
+    "total": 43.5,
+    "ml_home": 375,
+    "ml_away": -500,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 9.5,
+      "total": 43.5,
+      "ml_home": 370,
+      "ml_away": -480
+     }
+    ]
+   },
+   "td_odds": {
+    "James Cook": {
+     "price": -165,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -165,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Josh Allen": {
+     "price": -150,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -150,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Rhamondre Stevenson": {
+     "price": -110,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -110,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "DJ Moore": {
+     "price": 175,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       175,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Dalton Kincaid": {
+     "price": 250,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       250,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Khalil Shakir": {
+     "price": 290,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       290,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Keon Coleman": {
+     "price": 425,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       425,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Hunter Henry": {
+     "price": 450,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       450,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Mack Hollins": {
+     "price": 500,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       475,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Demario Douglas": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Eli Raridon": {
+     "price": 500,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tommy DeVito": {
+     "price": 600,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       600,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Dawson Knox": {
+     "price": 650,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       650,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Chilly and dry",
+    "precip": 2,
+    "wind": "E 3 to 6 mph",
+    "rain_flag": false,
+    "temp_f": 41,
+    "note": "Foxborough (Gillette, outdoors), about 42F at the 4:25 PM kickoff falling to 40F by 6 PM, 0 to 4% rain, light wind.",
+    "effect": "Rain chance under the 30% line. Half the measured cold effect is applied because temperatures sit right on the 40F line and fall through the game."
+   },
+   "wx_model": {
+    "pass_mult": 0.988,
+    "cr_mult": 0.968,
+    "td_shift": -0.043,
+    "fg_shift": -0.027
+   },
+   "notes": [
+    "Tommy DeVito makes his second straight start for New England with Drake Maye out (fractured fibula), so the Patriots numbers are low confidence: game lines and Patriots player calls are held (Bills player calls stay live).",
+    "Patriots WR Romeo Doubs is expected to be activated from injured reserve and WR Mack Hollins is cleared. The Bills have no skill players on the report."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Bills-Patriots anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/bills-patriots-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "OddsShopper Bills-Patriots TD picks (Fanatics, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/buffalo-bills-vs-new-england-patriots-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "Boston Report: DeVito starts, Maye out (Dec 5)",
+     "url": "https://thebostonreport.com/2026/12/05/patriots-bills-preview-devito-maye-out-december-6-2026"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    },
+    {
+     "label": "NFL.com news roundup Dec 5 (Doubs expected to be activated)",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    }
+   ],
+   "add_names": [
+    [
+     "Romeo Doubs",
+     "NE"
+    ]
+   ]
+  },
+  "HOU_PIT": {
+   "market": {
+    "spread_home": 2.5,
+    "total": 38.5,
+    "ml_home": 113,
+    "ml_away": -133,
+    "book": "bet365 (Dec 4, via SportsbookReview)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 3, via FanDuel Research)",
+      "spread_home": 2.5,
+      "total": 37.5,
+      "ml_home": 108,
+      "ml_away": -126
+     }
+    ]
+   },
+   "td_odds": {
+    "Jaylen Warren": {
+     "price": 130,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       130,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "David Montgomery": {
+     "price": 165,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       165,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Nico Collins": {
+     "price": 210,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       210,
+       "2026-12-05"
+      ],
+      [
+       "FanDuel",
+       200,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Rico Dowdle": {
+     "price": 220,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       220,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Woody Marks": {
+     "price": 370,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       310,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       370,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "DK Metcalf": {
+     "price": 360,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       360,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Tank Dell": {
+     "price": 380,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       380,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Dalton Schultz": {
+     "price": 390,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Xavier Hutchinson": {
+     "price": 500,
+     "book": "Fanatics",
+     "all": [
+      [
+       "BetMGM",
+       390,
+       "2026-12-05"
+      ],
+      [
+       "Fanatics",
+       500,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Marvin Harrison Jr.": {
+     "price": 475,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       475,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Darnell Washington": {
+     "price": 525,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       525,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Pat Freiermuth": {
+     "price": 575,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       575,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Michael Pittman": {
+     "price": 700,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       700,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "C.J. Stroud": {
+     "price": 700,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       700,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Roman Wilson": {
+     "price": 1050,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1050,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Mason Rudolph": {
+     "price": 1200,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1200,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Cade Stover": {
+     "price": 1900,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       1900,
+       "2026-12-05"
+      ]
+     ]
+    },
+    "Emari Demercado": {
+     "price": 2000,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       2000,
+       "2026-12-05"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Rain, breezy",
+    "precip": 95,
+    "wind": "S 13 to 17 mph, gusts 24 to 30",
+    "rain_flag": true,
+    "temp_f": 58,
+    "note": "Pittsburgh (Acrisure, outdoors), about 58 to 60F for the 8:20 PM kickoff. Hourly forecasts show 90 to 100% light rain from 6 PM to midnight (CBS gives 77%), with south wind 13 to 17 mph and gusts up to about 30.",
+    "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the rain effect at 95% plus half the wind effect, since sustained wind sits around 15 mph."
+   },
+   "wx_model": {
+    "pass_mult": 0.929,
+    "cr_mult": 0.823,
+    "td_shift": -0.44,
+    "fg_shift": -0.287
+   },
+   "notes": [
+    "Mason Rudolph makes his second start for Pittsburgh after Aaron Rodgers was benched and released, so the Steelers numbers are low confidence: game lines and Steelers player calls are held (Texans player calls stay live). The model rates Pittsburgh well below the market (Houston about 74% against the book's 55%) because its Steelers numbers lean on Rudolph's thin record; treat the model side here with caution.",
+    "Texans WRs Kayshon Boutte and Nikko Remigio are out; Tank Dell and Marvin Harrison Jr. are questionable. Steelers WR Michael Pittman and TE Pat Freiermuth are questionable.",
+    "Rain is near certain for the night game with a breeze: lean away from receiving-yard overs.",
+    "The model's total (30) sits 8.5 under the book's 38.5: near-certain rain and a breeze on top of a low-scoring Rudolph-led offence. Stroud and Rudolph are both confirmed, but the Steelers numbers are thin, so treat the model's view of this game as rough."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+    },
+    {
+     "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+     "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+    },
+    {
+     "label": "BetMGM Texans-Steelers anytime TD odds (Dec 5)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/texans-steelers-first-anytime-td-odds-picks-week-13-gaa/"
+    },
+    {
+     "label": "FanDuel Research TD picks (Dec 5)",
+     "url": "https://fanduel.com/research/touchdown-picks-this-week-td-predictions-week-13"
+    },
+    {
+     "label": "OddsShopper Texans-Steelers TD picks (Fanatics, Dec 5)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/houston-texans-vs-pittsburgh-steelers-anytime-td-picks-2026-12-06"
+    },
+    {
+     "label": "Athlon: Mason Rudolph vs Texans (Dec 3)",
+     "url": "https://athlonsports.com/nfl/pittsburgh-steelers/pittsburgh-steelers-quarterback-mason-rudolph-houston-texans-will-anderson-jr-danielle-hunter"
+    },
+    {
+     "label": "ESPN: Steelers bench Rodgers for Rudolph (Nov 24)",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph"
+    },
+    {
+     "label": "Covers Texans-Steelers weather note (Dec 5)",
+     "url": "https://www.covers.com/nfl/texans-vs-steelers-prediction-picks-dec-6-2026"
+    },
+    {
+     "label": "NFL.com official Week 13 injury report (2026)",
+     "url": "https://www.nfl.com/injuries/league/2026/REG13"
+    },
+    {
+     "label": "NFL.com news roundup, Saturday Dec 5",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+    },
+    {
+     "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+     "url": "https://ffbeacon.com/season/weather"
+    },
+    {
+     "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+     "url": "https://fantasyinfocentral.com/nfl/weather/"
+    },
+    {
+     "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+     "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+    }
+   ]
+  }
+ }
+}

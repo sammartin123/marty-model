@@ -1,0 +1,412 @@
+{
+ "home": "ATL",
+ "away": "DET",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "ATL": "00-0039917",
+  "DET": "00-0033106"
+ },
+ "out": [
+  "00-0037197",
+  "00-0037741"
+ ],
+ "status": {
+  "00-0037741": "Out",
+  "00-0039917": "Questionable",
+  "00-0041044": "Questionable",
+  "00-0037197": "Out"
+ },
+ "out_json": "out/DET_ATL.json",
+ "meta": {
+  "title": "Lions at Falcons",
+  "home_name": "Falcons",
+  "away_name": "Lions",
+  "home_city": "Atlanta",
+  "away_city": "Detroit",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Mercedes-Benz Stadium, Atlanta",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "retractable",
+  "lat": 33.755,
+  "lon": -84.401,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 4.5,
+  "total": 54.5,
+  "ml_home": 200,
+  "ml_away": -245,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 6.5,
+    "total": 53.5,
+    "ml_home": 265,
+    "ml_away": -330
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors (roof closed)",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "Mercedes-Benz Stadium: the stadium's gameday page lists the roof as closed.",
+  "effect": "None: indoor conditions."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Jahmyr Gibbs": {
+   "price": -350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -350,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Bijan Robinson": {
+   "price": -235,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -235,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Amon-Ra St. Brown": {
+   "price": -150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -150,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Drake London": {
+   "price": 150,
+   "book": "DraftKings",
+   "all": [
+    [
+     "BetMGM",
+     115,
+     "2026-12-05"
+    ],
+    [
+     "DraftKings",
+     150,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jameson Williams": {
+   "price": 145,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     145,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     135,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Sam LaPorta": {
+   "price": 185,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     185,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kyle Pitts": {
+   "price": 240,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     200,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     230,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     240,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Isaac TeSlaa": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Michael Penix Jr.": {
+   "price": 475,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     475,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Olamide Zaccheaus": {
+   "price": 550,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     550,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Charlie Woerner": {
+   "price": 650,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     650,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jared Goff": {
+   "price": 850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     850,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Brock Wright": {
+   "price": 850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     850,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Austin Hooper": {
+   "price": 950,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     950,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Tyler Conklin": {
+   "price": 1000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1000,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Khalil Herbert": {
+   "price": 1050,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1050,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Drake London": [
+   {
+    "stat": "rec",
+    "line": 87.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Amon-Ra St. Brown": [
+   {
+    "stat": "rec",
+    "line": 77.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Jameson Williams": [
+   {
+    "stat": "rec",
+    "line": 55.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Sam LaPorta": [
+   {
+    "stat": "rec",
+    "line": 40.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Kyle Pitts": [
+   {
+    "stat": "rec",
+    "line": 38.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": -127,
+    "book": "FanDuel (12-05)"
+   }
+  ],
+  "Jahmyr Gibbs": [
+   {
+    "stat": "rush",
+    "line": 103.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Bijan Robinson": [
+   {
+    "stat": "rush",
+    "line": 90.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ]
+ },
+ "injuries": [
+  "ATL Jahan Dotson (WR): Out, Hamstring",
+  "ATL Michael Penix Jr. (QB): Questionable, Back",
+  "ATL Zachariah Branch (WR): Questionable, Hamstring",
+  "DET Isiah Pacheco: Out (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "ATL": "Michael Penix Jr.",
+   "DET": "Jared Goff"
+  },
+  "report_final": true,
+  "low_conf": {
+   "ATL": "Michael Penix Jr. practised fully Wednesday and Thursday, then hurt his back Friday and had an MRI; he is questionable and Andy Dalton starts if he cannot go, so the Falcons quarterback is not certain."
+  },
+  "notes": [
+   "Falcons QB Michael Penix Jr. (back) is a true game-time call: he felt back pain Friday morning, was shut down and had an MRI, and no result had been reported by Saturday. Andy Dalton took the first-team reps Friday. Game lines and Falcons player calls are held until his status is known (Lions player calls stay live).",
+   "Lions RB Isiah Pacheco was not activated and is out, so Jahmyr Gibbs carries the load. Falcons WR Jahan Dotson is out.",
+   "Books disagree on the spread: bet365 had Detroit -4.5 on Thursday, FanDuel -6.5."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Lions-Falcons anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/lions-falcons-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "BetMGM Lions-Falcons player props (Dec 1)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/lions-falcons-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+  },
+  {
+   "label": "OddsShopper Lions-Falcons TD picks (DraftKings, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/detroit-lions-vs-atlanta-falcons-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "SI Lions-Falcons props (FanDuel, Dec 5)",
+   "url": "https://www.si.com/betting/lions-vs-falcons-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8zfq13548"
+  },
+  {
+   "label": "FanDuel Research TD picks (Dec 5)",
+   "url": "https://fanduel.com/research/touchdown-picks-this-week-td-predictions-week-13"
+  },
+  {
+   "label": "RotoBaller Week 13 TD props (Fanatics, Dec 5)",
+   "url": "https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068"
+  },
+  {
+   "label": "Falcons: what we know about Penix's back injury (Dec 4)",
+   "url": "https://www.atlantafalcons.com/news/what-we-know-about-michael-penix-jr-s-back-injury"
+  },
+  {
+   "label": "Heavy: Pacheco ruled out (Dec 5)",
+   "url": "https://heavy.com/sports/nfl/detroit-lions/isiah-pacheco-nfl-news-rumors-injury-update-falcons/"
+  },
+  {
+   "label": "Mercedes-Benz Stadium gameday page (roof status)",
+   "url": "https://mercedesbenzstadium.com/falcons-gameday/detroit-lions"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  }
+ ]
+}

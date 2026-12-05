@@ -1,0 +1,294 @@
+{
+ "home": "NE",
+ "away": "BUF",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "NE": "00-0038476",
+  "BUF": "00-0034857"
+ },
+ "out": [
+  "00-0039851"
+ ],
+ "status": {
+  "00-0037816": "Questionable",
+  "00-0039851": "Out"
+ },
+ "out_json": "out/BUF_NE.json",
+ "meta": {
+  "title": "Bills at Patriots",
+  "home_name": "Patriots",
+  "away_name": "Bills",
+  "home_city": "New England",
+  "away_city": "Buffalo",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 4:25 PM ET",
+  "time": "4:25 PM",
+  "venue": "Gillette Stadium, New England",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 42.091,
+  "lon": -71.264,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 8.5,
+  "total": 43.5,
+  "ml_home": 375,
+  "ml_away": -500,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 9.5,
+    "total": 43.5,
+    "ml_home": 370,
+    "ml_away": -480
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Chilly and dry",
+  "precip": 2,
+  "wind": "E 3 to 6 mph",
+  "rain_flag": false,
+  "temp_f": 41,
+  "note": "Foxborough (Gillette, outdoors), about 42F at the 4:25 PM kickoff falling to 40F by 6 PM, 0 to 4% rain, light wind.",
+  "effect": "Rain chance under the 30% line. Half the measured cold effect is applied because temperatures sit right on the 40F line and fall through the game."
+ },
+ "wx_model": {
+  "pass_mult": 0.988,
+  "cr_mult": 0.968,
+  "td_shift": -0.043,
+  "fg_shift": -0.027
+ },
+ "td_odds": {
+  "James Cook": {
+   "price": -165,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -165,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Josh Allen": {
+   "price": -150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -150,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Rhamondre Stevenson": {
+   "price": -110,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -110,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "DJ Moore": {
+   "price": 175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     175,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Dalton Kincaid": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     250,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Khalil Shakir": {
+   "price": 290,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     290,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Keon Coleman": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Hunter Henry": {
+   "price": 450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     450,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Mack Hollins": {
+   "price": 500,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     475,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Demario Douglas": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Eli Raridon": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Tommy DeVito": {
+   "price": 600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     600,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Dawson Knox": {
+   "price": 650,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     650,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "NE Romeo Doubs (WR): Questionable, Shoulder",
+  "NE Drake Maye (QB): Out, Fibula"
+ ],
+ "inputs": {
+  "qbs": {
+   "NE": "Tommy DeVito",
+   "BUF": "Josh Allen"
+  },
+  "report_final": true,
+  "low_conf": {
+   "NE": "Tommy DeVito has 54 pass attempts for the Patriots this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Tommy DeVito makes his second straight start for New England with Drake Maye out (fractured fibula), so the Patriots numbers are low confidence: game lines and Patriots player calls are held (Bills player calls stay live).",
+   "Patriots WR Romeo Doubs is expected to be activated from injured reserve and WR Mack Hollins is cleared. The Bills have no skill players on the report."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Bills-Patriots anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/bills-patriots-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "OddsShopper Bills-Patriots TD picks (Fanatics, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/buffalo-bills-vs-new-england-patriots-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "Boston Report: DeVito starts, Maye out (Dec 5)",
+   "url": "https://thebostonreport.com/2026/12/05/patriots-bills-preview-devito-maye-out-december-6-2026"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  },
+  {
+   "label": "NFL.com news roundup Dec 5 (Doubs expected to be activated)",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  }
+ ],
+ "add": [
+  [
+   "00-0037816",
+   "NE"
+  ]
+ ]
+}

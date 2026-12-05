@@ -1,0 +1,379 @@
+{
+ "home": "NO",
+ "away": "GB",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "NO": "00-0039376",
+  "GB": "00-0036264"
+ },
+ "out": [
+  "00-0040743"
+ ],
+ "status": {
+  "00-0033858": "Questionable",
+  "00-0035700": "Questionable",
+  "00-0038124": "Questionable",
+  "00-0040667": "Questionable",
+  "00-0040743": "Out"
+ },
+ "out_json": "out/GB_NO.json",
+ "meta": {
+  "title": "Packers at Saints",
+  "home_name": "Saints",
+  "away_name": "Packers",
+  "home_city": "New Orleans",
+  "away_city": "Green Bay",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Caesars Superdome, New Orleans",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "dome",
+  "lat": 29.951,
+  "lon": -90.081,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 5.5,
+  "total": 43.5,
+  "ml_home": 225,
+  "ml_away": -275,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 6.5,
+    "total": 43.5,
+    "ml_home": 220,
+    "ml_away": -270
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "Caesars Superdome, fixed roof.",
+  "effect": "None: dome."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Josh Jacobs": {
+   "price": -145,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -145,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Christian Watson": {
+   "price": 125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     125,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Matthew Golden": {
+   "price": 130,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     130,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     125,
+     "2026-12-04"
+    ]
+   ]
+  },
+  "Travis Etienne": {
+   "price": 185,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     185,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Chris Olave": {
+   "price": 230,
+   "book": "FanDuel",
+   "all": [
+    [
+     "BetMGM",
+     195,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     230,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Tucker Kraft": {
+   "price": 220,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     210,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     220,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jordyn Tyson": {
+   "price": 370,
+   "book": "BetRivers",
+   "all": [
+    [
+     "BetMGM",
+     325,
+     "2026-12-05"
+    ],
+    [
+     "BetRivers",
+     370,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Devaughn Vele": {
+   "price": 380,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     380,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Alvin Kamara": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Audric Estime": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Juwan Johnson": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kaleb Johnson": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Spencer Rattler": {
+   "price": 600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     600,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jordan Love": {
+   "price": 800,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     800,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jonnu Smith": {
+   "price": 1700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1700,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Matthew Golden": [
+   {
+    "stat": "rec",
+    "line": 72.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Christian Watson": [
+   {
+    "stat": "rec",
+    "line": 67.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Chris Olave": [
+   {
+    "stat": "rec",
+    "line": 65.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Tucker Kraft": [
+   {
+    "stat": "rec",
+    "line": 36.5,
+    "over": -111,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Jordyn Tyson": [
+   {
+    "stat": "rec",
+    "line": 36.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Spencer Rattler": [
+   {
+    "stat": "rush",
+    "line": 15.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ]
+ },
+ "injuries": [
+  "GB Jonnu Smith (TE): Questionable, Glute",
+  "GB Josh Jacobs (RB): Questionable, Finger",
+  "GB Christian Watson (WR): Questionable, Concussion",
+  "GB Matthew Golden (WR): Questionable, Ankle",
+  "NO Tyler Shough (QB): Out, Shoulder"
+ ],
+ "inputs": {
+  "qbs": {
+   "NO": "Spencer Rattler",
+   "GB": "Jordan Love"
+  },
+  "report_final": true,
+  "low_conf": {
+   "NO": "Spencer Rattler has 1 pass attempts for the Saints this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Spencer Rattler starts for the Saints with Tyler Shough out (AC joint in his shoulder), so the Saints numbers are low confidence: game lines and Saints player calls are held (Packers player calls stay live).",
+   "Packers WR Christian Watson cleared the concussion protocol and is set to play. Josh Jacobs (finger) is trending toward playing but was not officially confirmed; Golden and Jonnu Smith are also questionable."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Packers-Saints anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/packers-saints-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "BetMGM Packers-Saints player props (Dec 1)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/packers-saints-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+  },
+  {
+   "label": "OddsShopper Packers-Saints TD picks (Fanatics, BetRivers, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/green-bay-packers-vs-new-orleans-saints-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "SI Packers-Saints props (FanDuel, Dec 5)",
+   "url": "https://www.si.com/betting/packers-vs-saints-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z6v3nc1a"
+  },
+  {
+   "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+   "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+  },
+  {
+   "label": "CBS: Rattler to replace Shough (Dec 1)",
+   "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-set-to-replace-injured-shough-as-starter/"
+  },
+  {
+   "label": "PFT: Christian Watson clears concussion protocol (Dec 5)",
+   "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-watson-clears-concussion-protocol-set-to-play-vs-saints"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  }
+ ]
+}

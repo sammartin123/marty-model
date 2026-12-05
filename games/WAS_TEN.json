@@ -1,0 +1,341 @@
+{
+ "home": "TEN",
+ "away": "WAS",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "TEN": "00-0040676",
+  "WAS": "00-0039910"
+ },
+ "out": [
+  "00-0039355",
+  "00-0040705",
+  "00-0041040"
+ ],
+ "status": {
+  "00-0040705": "Out",
+  "00-0041438": "Questionable",
+  "00-0036626": "Questionable",
+  "00-0039355": "Out",
+  "00-0041040": "Out"
+ },
+ "out_json": "out/WAS_TEN.json",
+ "meta": {
+  "title": "Commanders at Titans",
+  "home_name": "Titans",
+  "away_name": "Commanders",
+  "home_city": "Tennessee",
+  "away_city": "Washington",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Nissan Stadium, Tennessee",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 36.166,
+  "lon": -86.771,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 3.5,
+  "total": 42.5,
+  "ml_home": 175,
+  "ml_away": -210,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 3.5,
+    "total": 42.5,
+    "ml_home": 166,
+    "ml_away": -198
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Thunderstorms, windy",
+  "precip": 95,
+  "wind": "S/SW 14 to 20 mph, gusts 29 to 35",
+  "rain_flag": true,
+  "temp_f": 71,
+  "note": "Nashville (Nissan Stadium, outdoors), about 69 to 73F. Hourly forecasts show 93 to 100% chance of showers and thunderstorms through most of the noon CT window, with a flood watch reported; south-southwest wind 14 to 20 mph, gusts near 30. Lightning could bring a weather delay.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The worst conditions on the slate: the sim applies the rain effect at 95% plus the full wind effect."
+ },
+ "wx_model": {
+  "pass_mult": 0.915,
+  "cr_mult": 0.797,
+  "td_shift": -0.5,
+  "fg_shift": -0.338
+ },
+ "td_odds": {
+  "Tony Pollard": {
+   "price": -125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -125,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jacory Croskey-Merritt": {
+   "price": -118,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -118,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Stefon Diggs": {
+   "price": 175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     175,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Chig Okonkwo": {
+   "price": 240,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     240,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Carnell Tate": {
+   "price": 240,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     240,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jayden Daniels": {
+   "price": 260,
+   "book": "FanDuel",
+   "all": [
+    [
+     "BetMGM",
+     250,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     260,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Austin Ekeler": {
+   "price": 300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     300,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Rachaad White": {
+   "price": 300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     300,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Elic Ayomanor": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Cam Ward": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Gunnar Helm": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     525,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Calvin Ridley": {
+   "price": 600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     600,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Daniel Bellinger": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Van Jefferson": {
+   "price": 850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     850,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Ben Sinnott": {
+   "price": 1450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1450,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kylen Granson": {
+   "price": 3500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     3500,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Tony Pollard": [
+   {
+    "stat": "rush",
+    "line": 72.5,
+    "over": -114,
+    "book": "FanDuel (12-05)"
+   }
+  ],
+  "Cam Ward": [
+   {
+    "stat": "rush",
+    "line": 14.5,
+    "over": -114,
+    "book": "FanDuel (12-04)"
+   }
+  ]
+ },
+ "injuries": [
+  "TEN Chimere Dike (WR): Out, Shoulder",
+  "TEN Carnell Tate (WR): Questionable, Shoulder",
+  "WAS Dyami Brown (WR): Questionable, Calf",
+  "WAS Luke McCaffrey (WR): Out, Neck",
+  "WAS Antonio Williams (WR): Out, Knee"
+ ],
+ "inputs": {
+  "qbs": {
+   "TEN": "Cam Ward",
+   "WAS": "Jayden Daniels"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Thunderstorms and strong wind are forecast in Nashville, with a flood watch and a possible lightning delay: lean away from receiving-yard overs.",
+   "Commanders WRs Luke McCaffrey and Antonio Williams are out and Brandon Aiyuk will not play; WR Dyami Brown is on track to come off injured reserve. Titans WR Chimere Dike is out (season-ending surgery).",
+   "The model's total (36) sits 6.5 under the book's 42.5. Daniels and Ward are both confirmed starters with no designation, so the gap is the weather adjustment for near-certain thunderstorms and 15 to 20 mph wind. The book has seen the same forecast, so the Under lean is a bet that the storms arrive as forecast; check for a lightning delay or a changed forecast before kickoff."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Commanders-Titans anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/commanders-titans-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "SI Commanders-Titans props (FanDuel, Dec 5)",
+   "url": "https://www.si.com/betting/commanders-vs-titans-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z27tvpa0"
+  },
+  {
+   "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+   "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ]
+}

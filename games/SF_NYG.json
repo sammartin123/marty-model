@@ -1,0 +1,361 @@
+{
+ "home": "NYG",
+ "away": "SF",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "NYG": "00-0039923",
+  "SF": "00-0037834"
+ },
+ "out": [
+  "00-0035719",
+  "00-0039384",
+  "00-0040715"
+ ],
+ "status": {
+  "00-0039337": "Questionable",
+  "00-0039384": "Doubtful",
+  "00-0040715": "Out",
+  "00-0031408": "Questionable",
+  "00-0035719": "Out",
+  "00-0036972": "Questionable"
+ },
+ "out_json": "out/SF_NYG.json",
+ "meta": {
+  "title": "49ers at Giants",
+  "home_name": "Giants",
+  "away_name": "49ers",
+  "home_city": "New York",
+  "away_city": "San Francisco",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "MetLife Stadium, New York",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 40.813,
+  "lon": -74.074,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 6.5,
+  "total": 46.5,
+  "ml_home": 250,
+  "ml_away": -310,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 6.5,
+    "total": 45.5,
+    "ml_home": 240,
+    "ml_away": -295
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Cool, mostly dry",
+  "precip": 15,
+  "wind": "E 7 to 9 mph, gusts to 18",
+  "rain_flag": false,
+  "temp_f": 49,
+  "note": "East Rutherford (MetLife, outdoors), about 48 to 50F at the 1 PM kickoff, rain chance 1 to 16% by hour, light east wind.",
+  "effect": "None: rain chance under the 30% line, above the 40F cold line, light wind."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Christian McCaffrey": {
+   "price": -210,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -210,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Devin Singletary": {
+   "price": 105,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     105,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Mike Evans": {
+   "price": 150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     150,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "George Kittle": {
+   "price": 165,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     165,
+     "2026-12-05"
+    ],
+    [
+     "DraftKings",
+     155,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Malik Nabers": {
+   "price": 185,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     185,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Isaiah Likely": {
+   "price": 220,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     220,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     240,
+     "2026-12-04"
+    ]
+   ]
+  },
+  "Keenan Allen": {
+   "price": 340,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     340,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Brock Purdy": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Darnell Mooney": {
+   "price": 425,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     425,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kaelon Black": {
+   "price": 475,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     475,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "J.J. McCarthy": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Demarcus Robinson": {
+   "price": 775,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     775,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Theo Johnson": {
+   "price": 1300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1300,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jalin Hyatt": {
+   "price": 1350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1350,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Luke Farrell": {
+   "price": 1500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1500,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Christian McCaffrey": [
+   {
+    "stat": "rush",
+    "line": 60.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ],
+  "Kaelon Black": [
+   {
+    "stat": "rush",
+    "line": 30.5,
+    "over": -115,
+    "book": "BetMGM (12-01)"
+   }
+  ]
+ },
+ "injuries": [
+  "NYG Malik Nabers (WR): Questionable, Heel",
+  "NYG Tyrone Tracy Jr. (RB): Doubtful, Hamstring",
+  "NYG Cam Skattebo (RB): Out, Calf",
+  "SF Mike Evans (WR): Questionable, Achilles",
+  "SF Deebo Samuel Sr. (WR): Out, Shoulder",
+  "SF Mac Jones (QB): Questionable, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "NYG": "J.J. McCarthy",
+   "SF": "Brock Purdy"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Brock Purdy did not travel with the team Friday because his wife is due with their second child, and was listed questionable for personal reasons. Saturday reports say he is flying to New Jersey and will play; his ankle was declared good to go Thursday. If he does not play, Mac Jones (ankle, questionable) or Kurtis Rourke starts and this game's numbers are wrong.",
+   "J.J. McCarthy makes his sixth start for the Giants. RB Cam Skattebo is out and RB Tyrone Tracy Jr. will not play, so Devin Singletary starts.",
+   "Malik Nabers (heel) is a real game-time call. 49ers WR Mike Evans (Achilles) did not practise and is not expected to play; Deebo Samuel is out."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM 49ers-Giants anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/49ers-giants-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "BetMGM 49ers-Giants player props (Dec 1)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/49ers-giants-prediction-odds-player-prop-bets-picks-week-13-jaa/"
+  },
+  {
+   "label": "SI 49ers-Giants props (DraftKings, Dec 5)",
+   "url": "https://www.si.com/betting/49ers-vs-giants-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-count-on-kittle-01m8za94dh1g"
+  },
+  {
+   "label": "RotoBaller Week 13 TD props (DraftKings, Dec 5)",
+   "url": "https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068"
+  },
+  {
+   "label": "FantasyLife Week 13 props (FanDuel, Dec 4)",
+   "url": "https://www.fantasylife.com/articles/betting/nfl-player-props-and-anytime-td-bets-for-week-13"
+  },
+  {
+   "label": "49ers Webzone: Purdy flying in, will play (Dec 5)",
+   "url": "https://www.49erswebzone.com/news/205858-report-brock-new-jersey-sunday/"
+  },
+  {
+   "label": "ESPN: Purdy ankle good to go (Dec 4)",
+   "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
+  },
+  {
+   "label": "ESPN: Giants rule out Skattebo, Nabers questionable (Dec 4)",
+   "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
+  },
+  {
+   "label": "FantasyAlarm Week 13 injury report (Dec 4)",
+   "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-sunday-week-13-games-michael-penix-malik-nabers/199663"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ]
+}

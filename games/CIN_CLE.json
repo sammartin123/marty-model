@@ -1,0 +1,330 @@
+{
+ "home": "CLE",
+ "away": "CIN",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "CLE": "00-0040668",
+  "CIN": "00-0036442"
+ },
+ "out": [
+  "00-0039920"
+ ],
+ "status": {
+  "00-0036410": "Questionable",
+  "00-0036442": "Questionable",
+  "00-0039920": "Out",
+  "00-0040663": "Questionable",
+  "00-0041037": "Questionable"
+ },
+ "out_json": "out/CIN_CLE.json",
+ "meta": {
+  "title": "Bengals at Browns",
+  "home_name": "Browns",
+  "away_name": "Bengals",
+  "home_city": "Cleveland",
+  "away_city": "Cincinnati",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Huntington Bank Field, Cleveland",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 41.506,
+  "lon": -81.699,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 7.5,
+  "total": 42.5,
+  "ml_home": 280,
+  "ml_away": -360,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 7.0,
+    "total": 40.5,
+    "ml_home": 280,
+    "ml_away": -350
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Rain arriving mid-game, windy",
+  "precip": 77,
+  "wind": "SE 14 mph building to 20, gusts 23 to 40",
+  "rain_flag": true,
+  "temp_f": 60,
+  "note": "Cleveland (Huntington Bank Field, outdoors), about 58 to 61F. Hourly forecasts have rain chances around 20 to 35% at kickoff jumping to 93 to 97% from about 3 PM, so the second half is likely wet; CBS gives 77% for the game. Southeast wind builds from about 14 to 20 mph with gusts reported anywhere from 23 to 40.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim uses the 77% game rain chance plus the full measured wind effect, since sustained wind sits at 15 mph or more for most of the game."
+ },
+ "wx_model": {
+  "pass_mult": 0.925,
+  "cr_mult": 0.824,
+  "td_shift": -0.428,
+  "fg_shift": -0.292
+ },
+ "td_odds": {
+  "Ja'Marr Chase": {
+   "price": 120,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     120,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     100,
+     "2026-12-04"
+    ]
+   ]
+  },
+  "Chase Brown": {
+   "price": 120,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     120,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Quinshon Judkins": {
+   "price": 150,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     150,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Samaje Perine": {
+   "price": 235,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     165,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     210,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     235,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Tee Higgins": {
+   "price": 175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     175,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Mike Gesicki": {
+   "price": 280,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     280,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Harold Fannin Jr.": {
+   "price": 280,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     280,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "KC Concepcion": {
+   "price": 310,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     310,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Shedeur Sanders": {
+   "price": 360,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     360,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Dylan Sampson": {
+   "price": 375,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     375,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Joe Burrow": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     525,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Andrei Iosivas": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     525,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jerry Jeudy": {
+   "price": 600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     600,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Drew Sample": {
+   "price": 1050,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1050,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "CIN Tee Higgins (WR): Questionable, Hamstring",
+  "CIN Joe Burrow (QB): Questionable, Ankle",
+  "CLE Malachi Corley (WR): Out, Quadricep",
+  "CLE Harold Fannin Jr. (TE): Questionable, Concussion",
+  "CLE Denzel Boston (WR): Questionable, Quadricep"
+ ],
+ "inputs": {
+  "qbs": {
+   "CLE": "Shedeur Sanders",
+   "CIN": "Joe Burrow"
+  },
+  "report_final": true,
+  "low_conf": {
+   "CLE": "Shedeur Sanders has 34 pass attempts for the Browns this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Shedeur Sanders starts for Cleveland after Deshaun Watson's season-ending knee injury in Week 12. It is his second start of the season, so the Browns numbers are low confidence: game lines and Browns player calls are held (Bengals player calls stay live).",
+   "Joe Burrow (ankle) is questionable but practised fully Thursday and was limited Friday; Zac Taylor feels good about him playing. Tee Higgins (hamstring) is questionable and likely to play.",
+   "Browns TE Harold Fannin Jr. cleared the concussion protocol. WR Malachi Corley is out and WR Denzel Boston is questionable.",
+   "Rain likely from around the second half with wind building: lean away from receiving-yard overs.",
+   "The model's total (36) sits 6.5 under the book's 42.5. Both quarterbacks are confirmed, so the gap comes from the weather adjustment (rain likely for the second half, wind 15 to 20 mph) and Sanders' thin record; the book has seen the same forecast, and the game lines are held anyway."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Bengals-Browns anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/bengals-browns-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "SI Bengals-Browns props (FanDuel, Dec 5)",
+   "url": "https://www.si.com/betting/bengals-vs-browns-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8zgns3waf"
+  },
+  {
+   "label": "OddsShopper Bengals-Browns TD picks (Fanatics, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/cincinnati-bengals-vs-cleveland-browns-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "SportsbookReview anytime TD predictions (Dec 4)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-13-2026/"
+  },
+  {
+   "label": "Browns: Shedeur Sanders 2nd start (Dec 2)",
+   "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-strives-to-use-his-preparation-to-fuel-2nd-start-and-lead-the-browns"
+  },
+  {
+   "label": "Bengals Week 13 injury report (Dec 4)",
+   "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
+  },
+  {
+   "label": "CBS Sports Week 13 weather (via SportsNewsReport, Dec 5)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-weather-report-rain-snow-and-windy-conditions-could-impact-key-games"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "home": "PIT",
+ "away": "HOU",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "PIT": "00-0034771",
+  "HOU": "00-0039163"
+ },
+ "out": [
+  "00-0038519",
+  "00-0038608"
+ ],
+ "status": {
+  "00-0038519": "Out",
+  "00-0038608": "Out",
+  "00-0038977": "Questionable",
+  "00-0039849": "Questionable",
+  "00-0036252": "Questionable",
+  "00-0036894": "Questionable"
+ },
+ "out_json": "out/HOU_PIT.json",
+ "meta": {
+  "title": "Texans at Steelers",
+  "home_name": "Steelers",
+  "away_name": "Texans",
+  "home_city": "Pittsburgh",
+  "away_city": "Houston",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 8:20 PM ET",
+  "time": "8:20 PM",
+  "venue": "Acrisure Stadium, Pittsburgh",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 40.447,
+  "lon": -80.016,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": 2.5,
+  "total": 38.5,
+  "ml_home": 113,
+  "ml_away": -133,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": 2.5,
+    "total": 37.5,
+    "ml_home": 108,
+    "ml_away": -126
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Rain, breezy",
+  "precip": 95,
+  "wind": "S 13 to 17 mph, gusts 24 to 30",
+  "rain_flag": true,
+  "temp_f": 58,
+  "note": "Pittsburgh (Acrisure, outdoors), about 58 to 60F for the 8:20 PM kickoff. Hourly forecasts show 90 to 100% light rain from 6 PM to midnight (CBS gives 77%), with south wind 13 to 17 mph and gusts up to about 30.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the rain effect at 95% plus half the wind effect, since sustained wind sits around 15 mph."
+ },
+ "wx_model": {
+  "pass_mult": 0.929,
+  "cr_mult": 0.823,
+  "td_shift": -0.44,
+  "fg_shift": -0.287
+ },
+ "td_odds": {
+  "Jaylen Warren": {
+   "price": 130,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     130,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "David Montgomery": {
+   "price": 165,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     165,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Nico Collins": {
+   "price": 210,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     210,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     200,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Rico Dowdle": {
+   "price": 220,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     220,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Woody Marks": {
+   "price": 370,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     310,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     370,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "DK Metcalf": {
+   "price": 360,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     360,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Tank Dell": {
+   "price": 380,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     380,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Dalton Schultz": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Xavier Hutchinson": {
+   "price": 500,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Marvin Harrison Jr.": {
+   "price": 475,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     475,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Darnell Washington": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     525,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Pat Freiermuth": {
+   "price": 575,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     575,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Michael Pittman": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "C.J. Stroud": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     700,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Roman Wilson": {
+   "price": 1050,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1050,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Mason Rudolph": {
+   "price": 1200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1200,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Cade Stover": {
+   "price": 1900,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1900,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Emari Demercado": {
+   "price": 2000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     2000,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "HOU Nikko Remigio (WR): Out, Concussion",
+  "HOU Kayshon Boutte (WR): Out, Hip",
+  "HOU Tank Dell (WR): Questionable, Shoulder",
+  "HOU Marvin Harrison Jr. (WR): Questionable, Hamstring",
+  "PIT Michael Pittman (WR): Questionable, Foot",
+  "PIT Pat Freiermuth (TE): Questionable, Illness"
+ ],
+ "inputs": {
+  "qbs": {
+   "PIT": "Mason Rudolph",
+   "HOU": "C.J. Stroud"
+  },
+  "report_final": true,
+  "low_conf": {
+   "PIT": "Mason Rudolph has 19 pass attempts for the Steelers this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Mason Rudolph makes his second start for Pittsburgh after Aaron Rodgers was benched and released, so the Steelers numbers are low confidence: game lines and Steelers player calls are held (Texans player calls stay live). The model rates Pittsburgh well below the market (Houston about 74% against the book's 55%) because its Steelers numbers lean on Rudolph's thin record; treat the model side here with caution.",
+   "Texans WRs Kayshon Boutte and Nikko Remigio are out; Tank Dell and Marvin Harrison Jr. are questionable. Steelers WR Michael Pittman and TE Pat Freiermuth are questionable.",
+   "Rain is near certain for the night game with a breeze: lean away from receiving-yard overs.",
+   "The model's total (30) sits 8.5 under the book's 38.5: near-certain rain and a breeze on top of a low-scoring Rudolph-led offence. Stroud and Rudolph are both confirmed, but the Steelers numbers are thin, so treat the model's view of this game as rough."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Texans-Steelers anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/texans-steelers-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "FanDuel Research TD picks (Dec 5)",
+   "url": "https://fanduel.com/research/touchdown-picks-this-week-td-predictions-week-13"
+  },
+  {
+   "label": "OddsShopper Texans-Steelers TD picks (Fanatics, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/houston-texans-vs-pittsburgh-steelers-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "Athlon: Mason Rudolph vs Texans (Dec 3)",
+   "url": "https://athlonsports.com/nfl/pittsburgh-steelers/pittsburgh-steelers-quarterback-mason-rudolph-houston-texans-will-anderson-jr-danielle-hunter"
+  },
+  {
+   "label": "ESPN: Steelers bench Rodgers for Rudolph (Nov 24)",
+   "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph"
+  },
+  {
+   "label": "Covers Texans-Steelers weather note (Dec 5)",
+   "url": "https://www.covers.com/nfl/texans-vs-steelers-prediction-picks-dec-6-2026"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ]
+}

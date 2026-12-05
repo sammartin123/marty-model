@@ -1,0 +1,299 @@
+{
+ "home": "CHI",
+ "away": "JAX",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "CHI": "00-0039918",
+  "JAX": "00-0036971"
+ },
+ "out": [
+  "00-0038606",
+  "00-0038935",
+  "00-0040126",
+  "00-0040719"
+ ],
+ "status": {
+  "00-0040126": "Out",
+  "00-0041170": "Questionable",
+  "00-0038606": "Out",
+  "00-0038935": "Out",
+  "00-0040719": "Out"
+ },
+ "out_json": "out/JAX_CHI.json",
+ "meta": {
+  "title": "Jaguars at Bears",
+  "home_name": "Bears",
+  "away_name": "Jaguars",
+  "home_city": "Chicago",
+  "away_city": "Jacksonville",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Soldier Field, Chicago",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 41.862,
+  "lon": -87.617,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": -2.5,
+  "total": 44.5,
+  "ml_home": -167,
+  "ml_away": 142,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": -3.0,
+    "total": 43.5,
+    "ml_home": -166,
+    "ml_away": 140
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Rain, near certain",
+  "precip": 95,
+  "wind": "NE 8 to 15 mph, gusts to 23",
+  "rain_flag": true,
+  "temp_f": 51,
+  "note": "Chicago (Soldier Field, outdoors), about 51 to 53F. Hourly forecasts for the noon CT kickoff window show 90 to 100% rain every hour (medium rain), with northeast wind around 10 mph and gusts near 23.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim trims passing and scoring by the measured rain effect weighted by a 95% rain chance; sustained wind stays under 15 mph, so no wind effect."
+ },
+ "wx_model": {
+  "pass_mult": 0.943,
+  "cr_mult": 0.848,
+  "td_shift": -0.38,
+  "fg_shift": -0.237
+ },
+ "td_odds": {
+  "D'Andre Swift": {
+   "price": -125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -125,
+     "2026-12-05"
+    ],
+    [
+     "DraftKings",
+     -110,
+     "2026-12-04"
+    ]
+   ]
+  },
+  "Chris Rodriguez Jr.": {
+   "price": 115,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     115,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Luther Burden III": {
+   "price": 230,
+   "book": "FanDuel",
+   "all": [
+    [
+     "BetMGM",
+     175,
+     "2026-12-05"
+    ],
+    [
+     "FanDuel",
+     230,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kyle Monangai": {
+   "price": 185,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     185,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jakobi Meyers": {
+   "price": 210,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     210,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Rome Odunze": {
+   "price": 250,
+   "book": "Circa",
+   "all": [
+    [
+     "BetMGM",
+     210,
+     "2026-12-05"
+    ],
+    [
+     "Circa",
+     250,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Caleb Williams": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     390,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kalif Raymond": {
+   "price": 400,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     400,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Brian Thomas Jr.": {
+   "price": 400,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     400,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Trevor Lawrence": {
+   "price": 450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     450,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Travis Hunter": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     500,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Josh Cameron": {
+   "price": 300,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     300,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "CHI Colston Loveland (TE): Out, Knee",
+  "CHI Hayden Large (TE): Questionable, Abdomen",
+  "JAX Parker Washington (WR): Out, Shoulder",
+  "JAX Brenton Strange (TE): Out, Concussion",
+  "JAX Bhayshul Tuten (RB): Out, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "CHI": "Caleb Williams",
+   "JAX": "Trevor Lawrence"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Jaguars RB Bhayshul Tuten, WR Parker Washington and TE Brenton Strange are out, so Chris Rodriguez Jr. leads the backfield. Bears TE Colston Loveland is out.",
+   "Caleb Williams (finger on his throwing hand) practised all week and was taken off the report.",
+   "Rain is close to certain in Chicago: lean away from receiving-yard overs."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Jaguars-Bears anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/jaguars-bears-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "OddsShopper Jaguars-Bears TD picks (FanDuel, Circa, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/jacksonville-jaguars-vs-chicago-bears-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "SI Jaguars-Bears props (FanDuel, Dec 5)",
+   "url": "https://www.si.com/betting/jaguars-vs-bears-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z4fytpxp"
+  },
+  {
+   "label": "SportsbookReview anytime TD predictions (Dec 4)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-13-2026/"
+  },
+  {
+   "label": "TSN: Bears clear Caleb Williams (Dec 4)",
+   "url": "https://www.tsn.ca/nfl/article/bears-clear-qb-williams-to-play-vs-jags-after-minor-finger-injury/"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ]
+}

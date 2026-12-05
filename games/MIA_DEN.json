@@ -1,0 +1,350 @@
+{
+ "home": "DEN",
+ "away": "MIA",
+ "season": 2026,
+ "week": 13,
+ "asof": "2026-12-06",
+ "n_sims": 100000,
+ "seed": 20261206,
+ "neutral": false,
+ "qb": {
+  "DEN": "00-0039732",
+  "MIA": "00-0040014"
+ },
+ "out": [
+  "00-0036158",
+  "00-0038728",
+  "00-0040240"
+ ],
+ "status": {
+  "00-0040240": "Out",
+  "00-0040730": "Questionable",
+  "00-0038728": "Out",
+  "00-0036158": "Out"
+ },
+ "out_json": "out/MIA_DEN.json",
+ "meta": {
+  "title": "Dolphins at Broncos",
+  "home_name": "Broncos",
+  "away_name": "Dolphins",
+  "home_city": "Denver",
+  "away_city": "Miami",
+  "kickoff": "Sun Dec 6, 2026 \u00b7 4:05 PM ET",
+  "time": "4:05 PM",
+  "venue": "Empower Field at Mile High, Denver",
+  "generated": "Sat Dec 5, 2026",
+  "roof": "outdoors",
+  "lat": 39.744,
+  "lon": -105.02,
+  "data_through": "Week 13",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook: mainly BetMGM's per-game pages (Sat Dec 5, 10 AM ET), plus FanDuel, DraftKings, Fanatics, BetRivers and Circa where articles quoted them (Dec 3 to 5). Prediction markets, exchanges and offshore books are not used. Only Dec 5 or Dec 6 quotes can make a call; older ones show as Old price. Prices move and some were posted before Saturday injury news, so confirm the price in your own book first: a call only holds at the price shown or longer. Yardage lines are BetMGM (Dec 1), FanDuel and DraftKings (Dec 3 to 5) and are projections only."
+ },
+ "market": {
+  "spread_home": -16.5,
+  "total": 36.5,
+  "ml_home": -1800,
+  "ml_away": 975,
+  "book": "bet365 (Dec 4, via SportsbookReview)",
+  "others": [
+   {
+    "book": "FanDuel (Dec 3, via FanDuel Research)",
+    "spread_home": -16.5,
+    "total": 36.5,
+    "ml_home": -2500,
+    "ml_away": 1200
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Cold, chance of light snow",
+  "precip": 54,
+  "wind": "N 3 to 5 mph",
+  "rain_flag": true,
+  "temp_f": 33,
+  "note": "Denver (Empower Field, outdoors), about 31 to 33F for the 2:05 PM MT kickoff with a 54% chance of light snow (hourly 54 to 71% through the afternoon), light north wind.",
+  "effect": "Real precipitation risk: steer away from receiving-yard overs toward rushing volume, receptions or unders. Snow has no separately measured effect in the model, so the rain effect is applied weighted by the 54% chance, plus the full cold effect (under 40F)."
+ },
+ "wx_model": {
+  "pass_mult": 0.944,
+  "cr_mult": 0.855,
+  "td_shift": -0.302,
+  "fg_shift": -0.189
+ },
+ "td_odds": {
+  "Jonah Coleman": {
+   "price": -185,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -185,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Ollie Gordon II": {
+   "price": 210,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     210,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jaylen Waddle": {
+   "price": 220,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     220,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Courtland Sutton": {
+   "price": 310,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     310,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Pat Bryant": {
+   "price": 360,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     360,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "RJ Harvey": {
+   "price": 360,
+   "book": "Fanatics",
+   "all": [
+    [
+     "Fanatics",
+     360,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Evan Engram": {
+   "price": 450,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     450,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Caleb Douglas": {
+   "price": 550,
+   "book": "Fanatics",
+   "all": [
+    [
+     "BetMGM",
+     450,
+     "2026-12-05"
+    ],
+    [
+     "Fanatics",
+     550,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Bo Nix": {
+   "price": 475,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     475,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Marvin Mims Jr.": {
+   "price": 575,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     575,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Greg Dulcich": {
+   "price": 650,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     650,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Chris Bell": {
+   "price": 825,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     825,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Adam Trautman": {
+   "price": 850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     850,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Troy Franklin": {
+   "price": 1000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1000,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jaylen Wright": {
+   "price": 1200,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1200,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kyle McCord": {
+   "price": 1350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1350,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Jalen Tolbert": {
+   "price": 1850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     1850,
+     "2026-12-05"
+    ]
+   ]
+  },
+  "Kaytron Allen": {
+   "price": 3300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     3300,
+     "2026-12-05"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "DEN Caleb Lohner (TE): Out, Foot",
+  "DEN RJ Harvey (RB): Questionable, Knee",
+  "MIA Jared Wayne (WR): Out, Quadricep",
+  "DEN J.K. Dobbins: Out (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "DEN": "Bo Nix",
+   "MIA": "Kyle McCord"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Broncos activated RB RJ Harvey from injured reserve Saturday and released J.K. Dobbins. Jonah Coleman is expected to keep most of the carries, with Harvey at roughly 30% at most.",
+   "Kyle McCord starts for Miami with Malik Willis still on injured reserve.",
+   "About a 54% chance of light snow at 33F: lean away from receiving-yard overs."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 13 odds, updated Dec 4 6:12 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-13-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Alternative lines: FanDuel (FanDuel Research Week 13 odds, Dec 3)",
+   "url": "https://fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13"
+  },
+  {
+   "label": "BetMGM Dolphins-Broncos anytime TD odds (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/dolphins-broncos-first-anytime-td-odds-picks-week-13-gaa/"
+  },
+  {
+   "label": "OddsShopper Dolphins-Broncos TD picks (Fanatics, Dec 5)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/miami-dolphins-vs-denver-broncos-anytime-td-picks-2026-12-06"
+  },
+  {
+   "label": "NBC/Rotoworld: Broncos activate RJ Harvey (Dec 5)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/broncos-activate-rb-rj-harvey-knee-from-ir"
+  },
+  {
+   "label": "NFL.com official Week 13 injury report (2026)",
+   "url": "https://www.nfl.com/injuries/league/2026/REG13"
+  },
+  {
+   "label": "NFL.com news roundup, Saturday Dec 5",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Weather: ffbeacon game weather (NWS-based, read Sat Dec 5)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Weather: Fantasy Info Central hourly NFL forecasts (Dec 5)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Weather: RotoGrinders Week 13 weather report (hourly, Dec 5)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ],
+ "add": [
+  [
+   "00-0040730",
+   "DEN"
+  ]
+ ]
+}

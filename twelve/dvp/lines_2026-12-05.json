@@ -293,12 +293,20 @@
  "notes": [
   "Detroit is without Cade Cunningham, Jalen Duren and Taurean Prince (all out, and none has played recently, so the averages already reflect it). Boston's injury report is clean.",
   "Portland's Jrue Holiday (shoulder) and Damian Lillard (calf) are day-to-day; check before betting on Portland guards. Memphis is still without Cameron Boozer.",
-  "Defense ranks tonight come from our own box scores, not Hashtag Basketball, Steezanomics or xEP (those sites could not be reached from this run). ESPN only tags players guard, forward or centre, so the grids have three rows instead of five."
+  "Positions decide which defense row a player is compared with, and sites disagree on them. Positions here follow xEP's labels for tonight (for example Tatum as a power forward, Ausar Thompson as a shooting guard)."
  ],
  "sources": [
   {
-   "label": "Defense vs position and player splits: box scores 2024-25 to date (ESPN via sportsdataverse)",
-   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+   "label": "Defense vs position, all 30 teams, PG to C (Hashtag Basketball, updated Dec 5)",
+   "url": "https://hashtagbasketball.com/nba-defense-vs-position"
+  },
+  {
+   "label": "Defense vs position cross-check (Steezanomics, games through Dec 3)",
+   "url": "https://steezanomics.com/lab/nba/defense-vs-position/"
+  },
+  {
+   "label": "Defense vs position cross-check and player positions (xEP)",
+   "url": "https://xep.ai/nba/defense"
   },
   {
    "label": "Lines: BetMGM Celtics-Pistons props (Dec 5)",
@@ -323,8 +331,12 @@
   {
    "label": "Damian Lillard day-to-day, calf (FanDuel Research, Dec 4)",
    "url": "https://www.fanduel.com/research/nba/player-news/injuries/damian-lillard-dtd-december-5-2026-against-grizzlies-calf"
+  },
+  {
+   "label": "Box scores 2024-25 to Dec 4, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
   }
  ],
- "headline": "Portland gives guards the fewest assists in the league and forwards the fewest points. Boston shuts down centres, and Detroit gives up the boards to forwards.",
- "dek": "Ranks are per 48 minutes at the position, from this season's box scores. Detroit ranks #7 against guard assists on the season but #22 over its last 10 games, which is the matchup behind today's 12 Days pick, Payton Pritchard over 3.5 assists."
+ "headline": "Detroit is the hardest draw in the league for guards but gives up the boards to forwards. Boston shuts down point guards and centres, and Portland gives point guards the fewest assists.",
+ "dek": "Hashtag, Steezanomics and xEP all agree on those. Tonight's 12 Days pick, Payton Pritchard over 3.5 assists, gets a middling matchup: Detroit ranks #12 against point guard assists (#8 on Steezanomics), so the bet leans on his role more than the defense."
 }

@@ -8,169 +8,277 @@
    "kick": "Celtics at Pistons, 7:30 PM ET (NBA Cup quarterfinal)",
    "defense": {
     "BOS": {
-     "G": {
-      "pts": {
-       "allowed": 20.6,
-       "rank": 1,
-       "league": 22.9,
-       "steez": 3
-      },
-      "reb": {
-       "allowed": 6.2,
-       "rank": 12,
-       "league": 6.2,
-       "steez": 11
-      },
-      "ast": {
-       "allowed": 6.0,
-       "rank": 12,
-       "league": 6.2,
-       "steez": 13
-      },
-      "fg3": {
-       "allowed": 3.0,
-       "rank": 11,
-       "league": 3.2,
-       "steez": 8
-      },
-      "xep_pts": null
-     },
-     "F": {
-      "pts": {
-       "allowed": 21.0,
-       "rank": 5,
-       "league": 22.5,
-       "steez": 9
-      },
-      "reb": {
-       "allowed": 10.5,
-       "rank": 25,
-       "league": 9.7,
-       "steez": 26
-      },
-      "ast": {
-       "allowed": 4.0,
-       "rank": 8,
-       "league": 4.3,
-       "steez": 11
-      },
-      "fg3": {
-       "allowed": 2.6,
-       "rank": 17,
-       "league": 2.5,
-       "steez": 5
-      },
-      "xep_pts": null
-     },
-     "C": {
-      "pts": {
-       "allowed": 18.1,
-       "rank": 3,
-       "league": 20.6,
-       "steez": 1
-      },
-      "reb": {
-       "allowed": 10.7,
-       "rank": 1,
-       "league": 14.6,
-       "steez": 1
-      },
-      "ast": {
-       "allowed": 4.4,
-       "rank": 20,
-       "league": 4.3,
-       "steez": 16
-      },
-      "fg3": {
-       "allowed": 1.5,
-       "rank": 27,
-       "league": 1.1,
-       "steez": 23
-      },
-      "xep_pts": null
-     }
-    },
-    "DET": {
-     "G": {
+     "PG": {
       "pts": {
        "allowed": 20.7,
-       "rank": 2,
-       "league": 22.9,
-       "steez": 6
-      },
-      "reb": {
-       "allowed": 5.4,
-       "rank": 2,
-       "league": 6.2,
-       "steez": 16
-      },
-      "ast": {
-       "allowed": 5.9,
-       "rank": 7,
-       "league": 6.2,
-       "steez": 22
-      },
-      "fg3": {
-       "allowed": 2.9,
-       "rank": 5,
-       "league": 3.2,
-       "steez": 10
-      },
-      "xep_pts": null
-     },
-     "F": {
-      "pts": {
-       "allowed": 21.9,
-       "rank": 15,
-       "league": 22.5,
-       "steez": 11
-      },
-      "reb": {
-       "allowed": 10.8,
-       "rank": 28,
-       "league": 9.7,
-       "steez": 25
-      },
-      "ast": {
-       "allowed": 3.9,
-       "rank": 5,
-       "league": 4.3,
-       "steez": 5
-      },
-      "fg3": {
-       "allowed": 2.2,
-       "rank": 5,
-       "league": 2.5,
-       "steez": 5
-      },
-      "xep_pts": null
-     },
-     "C": {
-      "pts": {
-       "allowed": 19.0,
-       "rank": 6,
-       "league": 20.6,
+       "rank": 1,
+       "league": 25.3,
        "steez": 2
       },
       "reb": {
-       "allowed": 15.9,
-       "rank": 23,
-       "league": 14.6,
-       "steez": 14
+       "allowed": 5.5,
+       "rank": 9,
+       "league": 5.7,
+       "steez": 16
       },
       "ast": {
-       "allowed": 3.1,
-       "rank": 3,
-       "league": 4.3,
+       "allowed": 7.5,
+       "rank": 7,
+       "league": 8.0,
        "steez": 5
       },
       "fg3": {
-       "allowed": 1.0,
-       "rank": 8,
-       "league": 1.1,
+       "allowed": 2.5,
+       "rank": 3,
+       "league": 3.2,
+       "steez": 4
+      },
+      "xep_pts": 1
+     },
+     "SG": {
+      "pts": {
+       "allowed": 21.3,
+       "rank": 7,
+       "league": 22.2,
+       "steez": 5
+      },
+      "reb": {
+       "allowed": 6.3,
+       "rank": 9,
+       "league": 6.6,
+       "steez": 7
+      },
+      "ast": {
+       "allowed": 5.2,
+       "rank": 11,
+       "league": 5.4,
+       "steez": 5
+      },
+      "fg3": {
+       "allowed": 3.5,
+       "rank": 21,
+       "league": 3.2,
+       "steez": 15
+      },
+      "xep_pts": 12
+     },
+     "SF": {
+      "pts": {
+       "allowed": 20.7,
+       "rank": 12,
+       "league": 21.1,
+       "steez": 16
+      },
+      "reb": {
+       "allowed": 8.6,
+       "rank": 25,
+       "league": 7.9,
+       "steez": 13
+      },
+      "ast": {
+       "allowed": 4.9,
+       "rank": 24,
+       "league": 4.3,
+       "steez": 12
+      },
+      "fg3": {
+       "allowed": 3.1,
+       "rank": 19,
+       "league": 2.9,
+       "steez": 24
+      },
+      "xep_pts": 15
+     },
+     "PF": {
+      "pts": {
+       "allowed": 21.3,
+       "rank": 7,
+       "league": 22.4,
+       "steez": 20
+      },
+      "reb": {
+       "allowed": 11.0,
+       "rank": 23,
+       "league": 10.4,
+       "steez": 30
+      },
+      "ast": {
+       "allowed": 3.2,
+       "rank": 2,
+       "league": 4.2,
+       "steez": 19
+      },
+      "fg3": {
+       "allowed": 2.5,
+       "rank": 20,
+       "league": 2.3,
+       "steez": 28
+      },
+      "xep_pts": 22
+     },
+     "C": {
+      "pts": {
+       "allowed": 17.5,
+       "rank": 1,
+       "league": 20.6,
+       "steez": 1
+      },
+      "reb": {
+       "allowed": 11.9,
+       "rank": 2,
+       "league": 14.6,
+       "steez": 3
+      },
+      "ast": {
+       "allowed": 4.4,
+       "rank": 17,
+       "league": 4.2,
+       "steez": 14
+      },
+      "fg3": {
+       "allowed": 1.1,
+       "rank": 20,
+       "league": 1.0,
        "steez": 8
       },
-      "xep_pts": null
+      "xep_pts": 7
+     }
+    },
+    "DET": {
+     "PG": {
+      "pts": {
+       "allowed": 21.9,
+       "rank": 4,
+       "league": 25.3,
+       "steez": 4
+      },
+      "reb": {
+       "allowed": 4.5,
+       "rank": 1,
+       "league": 5.7,
+       "steez": 1
+      },
+      "ast": {
+       "allowed": 8.0,
+       "rank": 12,
+       "league": 8.0,
+       "steez": 8
+      },
+      "fg3": {
+       "allowed": 1.9,
+       "rank": 1,
+       "league": 3.2,
+       "steez": 3
+      },
+      "xep_pts": 4
+     },
+     "SG": {
+      "pts": {
+       "allowed": 19.7,
+       "rank": 1,
+       "league": 22.2,
+       "steez": 1
+      },
+      "reb": {
+       "allowed": 5.9,
+       "rank": 7,
+       "league": 6.6,
+       "steez": 6
+      },
+      "ast": {
+       "allowed": 4.7,
+       "rank": 4,
+       "league": 5.4,
+       "steez": 6
+      },
+      "fg3": {
+       "allowed": 3.3,
+       "rank": 16,
+       "league": 3.2,
+       "steez": 17
+      },
+      "xep_pts": 6
+     },
+     "SF": {
+      "pts": {
+       "allowed": 22.7,
+       "rank": 22,
+       "league": 21.1,
+       "steez": 28
+      },
+      "reb": {
+       "allowed": 8.8,
+       "rank": 28,
+       "league": 7.9,
+       "steez": 28
+      },
+      "ast": {
+       "allowed": 4.8,
+       "rank": 21,
+       "league": 4.3,
+       "steez": 14
+      },
+      "fg3": {
+       "allowed": 3.0,
+       "rank": 16,
+       "league": 2.9,
+       "steez": 30
+      },
+      "xep_pts": 23
+     },
+     "PF": {
+      "pts": {
+       "allowed": 20.1,
+       "rank": 2,
+       "league": 22.4,
+       "steez": 12
+      },
+      "reb": {
+       "allowed": 12.2,
+       "rank": 30,
+       "league": 10.4,
+       "steez": 27
+      },
+      "ast": {
+       "allowed": 2.8,
+       "rank": 1,
+       "league": 4.2,
+       "steez": 4
+      },
+      "fg3": {
+       "allowed": 2.0,
+       "rank": 2,
+       "league": 2.3,
+       "steez": 1
+      },
+      "xep_pts": 7
+     },
+     "C": {
+      "pts": {
+       "allowed": 19.8,
+       "rank": 11,
+       "league": 20.6,
+       "steez": 9
+      },
+      "reb": {
+       "allowed": 15.7,
+       "rank": 23,
+       "league": 14.6,
+       "steez": 29
+      },
+      "ast": {
+       "allowed": 3.2,
+       "rank": 5,
+       "league": 4.2,
+       "steez": 4
+      },
+      "fg3": {
+       "allowed": 0.9,
+       "rank": 8,
+       "league": 1.0,
+       "steez": 6
+      },
+      "xep_pts": 28
      }
     }
    },
@@ -179,7 +287,7 @@
      {
       "name": "Jayson Tatum",
       "team": "BOS",
-      "pos": "F",
+      "pos": "PF",
       "status": "",
       "season": {
        "n": 20,
@@ -236,14 +344,15 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 5,
-        "avg": 22.4,
+        "tier": "tough",
+        "n": 7,
+        "avg": 24.6,
         "opps": [
          "CHA",
+         "CHI",
          "DET",
-         "GS",
-         "PHI"
+         "NY",
+         "SA"
         ]
        },
        "reb": {
@@ -260,25 +369,26 @@
        "ast": {
         "tier": "tough",
         "n": 6,
-        "avg": 7.3,
+        "avg": 7.2,
         "opps": [
-         "ATL",
-         "CHA",
          "DET",
+         "MIL",
+         "NY",
          "PHI",
-         "TOR"
+         "SA",
+         "WSH"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 6,
-        "avg": 1.3,
+        "n": 7,
+        "avg": 1.9,
         "opps": [
-         "CHI",
+         "CHA",
          "DET",
          "HOU",
-         "SA",
-         "TOR"
+         "ORL",
+         "PHI"
         ]
        }
       },
@@ -293,7 +403,7 @@
         "last10_over": 3,
         "n10": 10,
         "sim_over": 2,
-        "sim_n": 5,
+        "sim_n": 7,
         "vs_over": 2,
         "vs_n": 3
        },
@@ -320,35 +430,35 @@
         "n": 20,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 0,
-        "sim_n": 6,
+        "sim_over": 3,
+        "sim_n": 7,
         "vs_over": 2,
         "vs_n": 3
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.9,
-        "rank": 15
+        "allowed": 20.1,
+        "rank": 2
        },
        "reb": {
-        "allowed": 10.8,
-        "rank": 28
+        "allowed": 12.2,
+        "rank": 30
        },
        "ast": {
-        "allowed": 3.9,
-        "rank": 5
+        "allowed": 2.8,
+        "rank": 1
        },
        "fg3": {
-        "allowed": 2.2,
-        "rank": 5
+        "allowed": 2.0,
+        "rank": 2
        }
       }
      },
      {
       "name": "Paul George",
       "team": "BOS",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 18,
@@ -414,45 +524,55 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 4,
-        "avg": 25.8,
+        "tier": "soft",
+        "n": 11,
+        "avg": 21.5,
         "opps": [
-         "CHA",
+         "BKN",
+         "CHI",
+         "DEN",
          "DET",
-         "PHI"
+         "MIL",
+         "NY",
+         "ORL",
+         "WSH"
         ]
        },
        "reb": {
         "tier": "soft",
         "n": 5,
-        "avg": 3.6,
+        "avg": 5.0,
         "opps": [
-         "ATL",
+         "DAL",
          "DET",
          "MIL",
-         "WSH"
+         "NY"
         ]
        },
        "ast": {
-        "tier": "tough",
-        "n": 5,
-        "avg": 2.2,
+        "tier": "soft",
+        "n": 9,
+        "avg": 5.1,
         "opps": [
-         "ATL",
-         "CHA",
+         "BKN",
+         "CHI",
          "DET",
-         "PHI"
+         "MIL",
+         "ORL",
+         "WSH"
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 4,
-        "avg": 3.2,
+        "tier": "middle",
+        "n": 7,
+        "avg": 3.9,
         "opps": [
-         "CHI",
+         "DAL",
          "DET",
-         "SA"
+         "NY",
+         "ORL",
+         "SAC",
+         "WSH"
         ]
        }
       },
@@ -466,8 +586,8 @@
         "n": 18,
         "last10_over": 6,
         "n10": 10,
-        "sim_over": 3,
-        "sim_n": 4,
+        "sim_over": 7,
+        "sim_n": 11,
         "vs_over": 2,
         "vs_n": 4
        },
@@ -480,8 +600,8 @@
         "n": 18,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 1,
-        "sim_n": 5,
+        "sim_over": 5,
+        "sim_n": 9,
         "vs_over": 2,
         "vs_n": 4
        },
@@ -494,35 +614,35 @@
         "n": 18,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 2,
-        "sim_n": 4,
+        "sim_over": 5,
+        "sim_n": 7,
         "vs_over": 2,
         "vs_n": 4
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.9,
-        "rank": 15
+        "allowed": 22.7,
+        "rank": 22
        },
        "reb": {
-        "allowed": 10.8,
+        "allowed": 8.8,
         "rank": 28
        },
        "ast": {
-        "allowed": 3.9,
-        "rank": 5
+        "allowed": 4.8,
+        "rank": 21
        },
        "fg3": {
-        "allowed": 2.2,
-        "rank": 5
+        "allowed": 3.0,
+        "rank": 16
        }
       }
      },
      {
       "name": "Derrick White",
       "team": "BOS",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 21,
@@ -634,55 +754,52 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 10,
-        "avg": 11.4,
+        "n": 6,
+        "avg": 12.7,
         "opps": [
          "ATL",
-         "DEN",
          "DET",
          "GS",
          "NY",
-         "ORL",
-         "PHI",
          "SA",
          "WSH"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 5,
-        "avg": 2.2,
+        "n": 6,
+        "avg": 2.5,
         "opps": [
-         "ATL",
          "DET",
+         "GS",
          "HOU",
          "NY",
-         "TOR"
+         "ORL"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 6,
-        "avg": 4.3,
+        "n": 7,
+        "avg": 3.4,
         "opps": [
+         "ATL",
+         "CHA",
          "DET",
          "HOU",
-         "NY",
-         "ORL",
-         "SA"
+         "ORL"
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 6,
-        "avg": 2.2,
+        "tier": "middle",
+        "n": 8,
+        "avg": 2.8,
         "opps": [
-         "ATL",
+         "BKN",
+         "CHA",
+         "DAL",
          "DET",
-         "GS",
-         "PHI",
-         "TOR",
-         "WSH"
+         "NY",
+         "SA"
         ]
        }
       },
@@ -696,35 +813,35 @@
         "n": 21,
         "last10_over": 8,
         "n10": 10,
-        "sim_over": 7,
-        "sim_n": 10,
+        "sim_over": 5,
+        "sim_n": 6,
         "vs_over": 8,
         "vs_n": 9
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.7,
-        "rank": 2
+        "allowed": 19.7,
+        "rank": 1
        },
        "reb": {
-        "allowed": 5.4,
-        "rank": 2
-       },
-       "ast": {
         "allowed": 5.9,
         "rank": 7
        },
+       "ast": {
+        "allowed": 4.7,
+        "rank": 4
+       },
        "fg3": {
-        "allowed": 2.9,
-        "rank": 5
+        "allowed": 3.3,
+        "rank": 16
        }
       }
      },
      {
       "name": "Payton Pritchard",
       "team": "BOS",
-      "pos": "G",
+      "pos": "PG",
       "status": "",
       "season": {
        "n": 22,
@@ -837,51 +954,56 @@
        "pts": {
         "tier": "tough",
         "n": 10,
-        "avg": 12.0,
+        "avg": 12.4,
         "opps": [
          "ATL",
+         "DAL",
          "DEN",
          "DET",
          "GS",
          "NY",
          "ORL",
-         "PHI",
-         "SA",
-         "WSH"
+         "PHI"
         ]
        },
        "reb": {
-        "tier": "tough",
-        "n": 5,
-        "avg": 2.4,
-        "opps": [
-         "ATL",
-         "DET",
-         "HOU",
-         "NY",
-         "TOR"
-        ]
-       },
-       "ast": {
-        "tier": "tough",
-        "n": 6,
-        "avg": 4.2,
-        "opps": [
-         "DET",
-         "HOU",
-         "NY",
-         "ORL",
-         "SA"
-        ]
-       },
-       "fg3": {
         "tier": "tough",
         "n": 6,
         "avg": 2.5,
         "opps": [
          "ATL",
+         "CHI",
          "DET",
-         "GS",
+         "HOU",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 13,
+        "avg": 3.9,
+        "opps": [
+         "CHA",
+         "CHI",
+         "DAL",
+         "DEN",
+         "DET",
+         "MIL",
+         "PHI",
+         "SAC",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 2.5,
+        "opps": [
+         "ATL",
+         "DAL",
+         "DET",
+         "NY",
+         "ORL",
          "PHI",
          "TOR",
          "WSH"
@@ -898,8 +1020,8 @@
         "n": 22,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 3,
-        "sim_n": 5,
+        "sim_over": 4,
+        "sim_n": 6,
         "vs_over": 8,
         "vs_n": 9
        },
@@ -912,8 +1034,8 @@
         "n": 22,
         "last10_over": 7,
         "n10": 10,
-        "sim_over": 3,
-        "sim_n": 6,
+        "sim_over": 8,
+        "sim_n": 13,
         "vs_over": 5,
         "vs_n": 9
        },
@@ -926,28 +1048,28 @@
         "n": 22,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 2,
-        "sim_n": 6,
+        "sim_over": 4,
+        "sim_n": 10,
         "vs_over": 6,
         "vs_n": 9
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.7,
-        "rank": 2
+        "allowed": 21.9,
+        "rank": 4
        },
        "reb": {
-        "allowed": 5.4,
-        "rank": 2
+        "allowed": 4.5,
+        "rank": 1
        },
        "ast": {
-        "allowed": 5.9,
-        "rank": 7
+        "allowed": 8.0,
+        "rank": 12
        },
        "fg3": {
-        "allowed": 2.9,
-        "rank": 5
+        "allowed": 1.9,
+        "rank": 1
        }
       }
      },
@@ -1038,56 +1160,57 @@
       ],
       "similar": {
        "pts": {
-        "tier": "tough",
-        "n": 8,
-        "avg": 9.8,
+        "tier": "middle",
+        "n": 6,
+        "avg": 12.2,
         "opps": [
-         "CHA",
-         "DAL",
+         "DEN",
          "DET",
-         "HOU",
-         "NY",
-         "ORL"
+         "GS",
+         "SAC",
+         "TOR",
+         "WSH"
         ]
        },
        "reb": {
         "tier": "soft",
-        "n": 8,
-        "avg": 7.1,
+        "n": 5,
+        "avg": 7.8,
         "opps": [
-         "CHI",
          "DEN",
          "DET",
          "MIL",
-         "SAC",
          "WSH"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 8,
-        "avg": 1.4,
+        "n": 9,
+        "avg": 1.6,
         "opps": [
          "BKN",
+         "CHI",
          "DAL",
          "DET",
-         "HOU",
          "NY",
-         "SA",
-         "SAC"
+         "SAC",
+         "TOR"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 9,
-        "avg": 0.3,
+        "n": 13,
+        "avg": 0.2,
         "opps": [
          "ATL",
+         "CHI",
          "DAL",
          "DEN",
          "DET",
+         "GS",
          "HOU",
          "MIL",
+         "ORL",
          "SAC"
         ]
        }
@@ -1102,8 +1225,8 @@
         "n": 21,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 4,
-        "sim_n": 8,
+        "sim_over": 3,
+        "sim_n": 5,
         "vs_over": 2,
         "vs_n": 6
        },
@@ -1116,27 +1239,27 @@
         "n": 21,
         "last10_over": 7,
         "n10": 10,
-        "sim_over": 4,
-        "sim_n": 8,
+        "sim_over": 5,
+        "sim_n": 9,
         "vs_over": 2,
         "vs_n": 6
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 19.0,
-        "rank": 6
+        "allowed": 19.8,
+        "rank": 11
        },
        "reb": {
-        "allowed": 15.9,
+        "allowed": 15.7,
         "rank": 23
        },
        "ast": {
-        "allowed": 3.1,
-        "rank": 3
+        "allowed": 3.2,
+        "rank": 5
        },
        "fg3": {
-        "allowed": 1.0,
+        "allowed": 0.9,
         "rank": 8
        }
       }
@@ -1144,7 +1267,7 @@
      {
       "name": "Sam Hauser",
       "team": "BOS",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 22,
@@ -1237,76 +1360,84 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 5,
-        "avg": 8.8,
+        "tier": "soft",
+        "n": 12,
+        "avg": 7.8,
         "opps": [
-         "CHA",
+         "BKN",
+         "CHI",
+         "DEN",
          "DET",
          "GS",
-         "PHI"
+         "MIL",
+         "NY",
+         "ORL",
+         "WSH"
         ]
        },
        "reb": {
         "tier": "soft",
-        "n": 5,
-        "avg": 2.8,
+        "n": 7,
+        "avg": 2.3,
         "opps": [
-         "ATL",
+         "DAL",
          "DET",
+         "GS",
          "MIL",
-         "WSH"
+         "NY"
         ]
        },
        "ast": {
-        "tier": "tough",
-        "n": 6,
-        "avg": 1.2,
+        "tier": "soft",
+        "n": 9,
+        "avg": 0.9,
         "opps": [
-         "ATL",
-         "CHA",
+         "BKN",
+         "CHI",
          "DET",
-         "PHI",
-         "TOR"
+         "MIL",
+         "ORL",
+         "WSH"
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 6,
-        "avg": 2.0,
+        "tier": "middle",
+        "n": 8,
+        "avg": 2.4,
         "opps": [
-         "CHI",
+         "DAL",
          "DET",
-         "HOU",
-         "SA",
-         "TOR"
+         "NY",
+         "ORL",
+         "SAC",
+         "WSH"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 21.9,
-        "rank": 15
+        "allowed": 22.7,
+        "rank": 22
        },
        "reb": {
-        "allowed": 10.8,
+        "allowed": 8.8,
         "rank": 28
        },
        "ast": {
-        "allowed": 3.9,
-        "rank": 5
+        "allowed": 4.8,
+        "rank": 21
        },
        "fg3": {
-        "allowed": 2.2,
-        "rank": 5
+        "allowed": 3.0,
+        "rank": 16
        }
       }
      },
      {
       "name": "Baylor Scheierman",
       "team": "BOS",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 22,
@@ -1391,75 +1522,72 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 10,
-        "avg": 4.9,
+        "n": 6,
+        "avg": 5.7,
         "opps": [
          "ATL",
-         "DEN",
          "DET",
          "GS",
          "NY",
-         "ORL",
-         "PHI",
          "SA",
          "WSH"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 5,
-        "avg": 3.6,
+        "n": 6,
+        "avg": 2.5,
         "opps": [
-         "ATL",
          "DET",
+         "GS",
          "HOU",
          "NY",
-         "TOR"
+         "ORL"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 6,
-        "avg": 0.8,
+        "n": 7,
+        "avg": 0.9,
         "opps": [
+         "ATL",
+         "CHA",
          "DET",
          "HOU",
-         "NY",
-         "ORL",
-         "SA"
+         "ORL"
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 6,
-        "avg": 1.7,
+        "tier": "middle",
+        "n": 8,
+        "avg": 1.4,
         "opps": [
-         "ATL",
+         "BKN",
+         "CHA",
+         "DAL",
          "DET",
-         "GS",
-         "PHI",
-         "TOR",
-         "WSH"
+         "NY",
+         "SA"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 20.7,
-        "rank": 2
+        "allowed": 19.7,
+        "rank": 1
        },
        "reb": {
-        "allowed": 5.4,
-        "rank": 2
-       },
-       "ast": {
         "allowed": 5.9,
         "rank": 7
        },
+       "ast": {
+        "allowed": 4.7,
+        "rank": 4
+       },
        "fg3": {
-        "allowed": 2.9,
-        "rank": 5
+        "allowed": 3.3,
+        "rank": 16
        }
       }
      },
@@ -1586,24 +1714,20 @@
       ],
       "similar": {
        "pts": {
-        "tier": "tough",
-        "n": 8,
-        "avg": 3.6,
+        "tier": "middle",
+        "n": 3,
+        "avg": 4.0,
         "opps": [
-         "CHA",
-         "DAL",
+         "DEN",
          "DET",
-         "HOU",
-         "NY",
-         "ORL"
+         "TOR"
         ]
        },
        "reb": {
         "tier": "soft",
-        "n": 6,
-        "avg": 5.8,
+        "n": 4,
+        "avg": 6.0,
         "opps": [
-         "CHI",
          "DEN",
          "DET",
          "MIL"
@@ -1611,45 +1735,48 @@
        },
        "ast": {
         "tier": "tough",
-        "n": 6,
-        "avg": 0.7,
+        "n": 8,
+        "avg": 0.5,
         "opps": [
          "BKN",
+         "CHI",
          "DAL",
          "DET",
-         "HOU",
-         "NY"
+         "NY",
+         "TOR"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 7,
+        "n": 10,
         "avg": 0.0,
         "opps": [
+         "CHI",
          "DAL",
          "DEN",
          "DET",
          "HOU",
-         "MIL"
+         "MIL",
+         "ORL"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 19.0,
-        "rank": 6
+        "allowed": 19.8,
+        "rank": 11
        },
        "reb": {
-        "allowed": 15.9,
+        "allowed": 15.7,
         "rank": 23
        },
        "ast": {
-        "allowed": 3.1,
-        "rank": 3
+        "allowed": 3.2,
+        "rank": 5
        },
        "fg3": {
-        "allowed": 1.0,
+        "allowed": 0.9,
         "rank": 8
        }
       }
@@ -1659,7 +1786,7 @@
      {
       "name": "Daniss Jenkins",
       "team": "DET",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 21,
@@ -1735,60 +1862,55 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 11,
-        "avg": 13.1,
+        "n": 7,
+        "avg": 16.7,
         "opps": [
          "ATL",
          "BOS",
-         "DEN",
+         "MEM",
          "NY",
-         "ORL",
-         "PHI",
          "SA",
          "WSH"
         ]
        },
        "reb": {
-        "tier": "middle",
+        "tier": "tough",
         "n": 8,
-        "avg": 3.5,
+        "avg": 3.2,
         "opps": [
-         "BKN",
          "BOS",
-         "DEN",
-         "LAL",
+         "MEM",
          "MIA",
+         "NO",
+         "NY",
          "ORL"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 11,
-        "avg": 4.5,
+        "n": 10,
+        "avg": 4.3,
         "opps": [
-         "ATL",
          "BOS",
-         "CHA",
          "MIA",
          "MIL",
          "NO",
+         "NY",
          "PHI",
+         "SA",
          "TOR"
         ]
        },
        "fg3": {
-        "tier": "middle",
-        "n": 9,
-        "avg": 2.2,
+        "tier": "soft",
+        "n": 7,
+        "avg": 1.6,
         "opps": [
-         "BKN",
          "BOS",
-         "DEN",
-         "LAL",
+         "MIA",
+         "MIL",
          "NO",
-         "NY",
-         "ORL",
-         "SA"
+         "ORL"
         ]
        }
       },
@@ -1802,7 +1924,7 @@
         "n": 21,
         "last10_over": 7,
         "n10": 10,
-        "sim_over": 5,
+        "sim_over": 4,
         "sim_n": 8,
         "vs_over": 0,
         "vs_n": 5
@@ -1816,35 +1938,35 @@
         "n": 21,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 4,
-        "sim_n": 9,
+        "sim_over": 2,
+        "sim_n": 7,
         "vs_over": 0,
         "vs_n": 5
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.6,
-        "rank": 1
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 6.2,
-        "rank": 12
+        "allowed": 6.3,
+        "rank": 9
        },
        "ast": {
-        "allowed": 6.0,
-        "rank": 12
+        "allowed": 5.2,
+        "rank": 11
        },
        "fg3": {
-        "allowed": 3.0,
-        "rank": 11
+        "allowed": 3.5,
+        "rank": 21
        }
       }
      },
      {
       "name": "Ausar Thompson",
       "team": "DET",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 20,
@@ -1938,60 +2060,55 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 10,
-        "avg": 11.7,
+        "n": 7,
+        "avg": 12.9,
         "opps": [
          "ATL",
          "BOS",
-         "DEN",
+         "MEM",
          "NY",
-         "ORL",
-         "PHI",
          "SA",
          "WSH"
         ]
        },
        "reb": {
-        "tier": "middle",
+        "tier": "tough",
         "n": 8,
-        "avg": 7.6,
+        "avg": 7.0,
         "opps": [
-         "BKN",
          "BOS",
-         "DEN",
-         "LAL",
+         "MEM",
          "MIA",
+         "NO",
+         "NY",
          "ORL"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 10,
-        "avg": 4.6,
+        "n": 9,
+        "avg": 4.8,
         "opps": [
-         "ATL",
          "BOS",
-         "CHA",
          "MIA",
          "MIL",
          "NO",
+         "NY",
          "PHI",
+         "SA",
          "TOR"
         ]
        },
        "fg3": {
-        "tier": "middle",
-        "n": 9,
+        "tier": "soft",
+        "n": 7,
         "avg": 0.0,
         "opps": [
-         "BKN",
          "BOS",
-         "DEN",
-         "LAL",
+         "MIA",
+         "MIL",
          "NO",
-         "NY",
-         "ORL",
-         "SA"
+         "ORL"
         ]
        }
       },
@@ -2005,8 +2122,8 @@
         "n": 20,
         "last10_over": 6,
         "n10": 10,
-        "sim_over": 7,
-        "sim_n": 10,
+        "sim_over": 6,
+        "sim_n": 7,
         "vs_over": 2,
         "vs_n": 7
        },
@@ -2019,7 +2136,7 @@
         "n": 20,
         "last10_over": 4,
         "n10": 10,
-        "sim_over": 5,
+        "sim_over": 3,
         "sim_n": 8,
         "vs_over": 3,
         "vs_n": 7
@@ -2027,27 +2144,27 @@
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.6,
-        "rank": 1
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 6.2,
-        "rank": 12
+        "allowed": 6.3,
+        "rank": 9
        },
        "ast": {
-        "allowed": 6.0,
-        "rank": 12
+        "allowed": 5.2,
+        "rank": 11
        },
        "fg3": {
-        "allowed": 3.0,
-        "rank": 11
+        "allowed": 3.5,
+        "rank": 21
        }
       }
      },
      {
       "name": "Duncan Robinson",
       "team": "DET",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 14,
@@ -2149,49 +2266,48 @@
       ],
       "similar": {
        "pts": {
-        "tier": "tough",
-        "n": 4,
-        "avg": 14.2,
+        "tier": "middle",
+        "n": 8,
+        "avg": 18.1,
         "opps": [
          "BOS",
+         "CHA",
          "LAL",
-         "MEM",
-         "NY"
+         "MIA",
+         "PHI"
         ]
        },
        "reb": {
         "tier": "soft",
-        "n": 5,
-        "avg": 2.0,
+        "n": 4,
+        "avg": 1.0,
         "opps": [
+         "BOS",
+         "MIA",
+         "NY"
+        ]
+       },
+       "ast": {
+        "tier": "soft",
+        "n": 6,
+        "avg": 1.7,
+        "opps": [
+         "BKN",
          "BOS",
          "MIA",
          "WSH"
         ]
        },
-       "ast": {
-        "tier": "tough",
-        "n": 7,
-        "avg": 2.3,
-        "opps": [
-         "BOS",
-         "CHA",
-         "LAL",
-         "MEM",
-         "PHI"
-        ]
-       },
        "fg3": {
         "tier": "middle",
-        "n": 8,
-        "avg": 3.9,
+        "n": 7,
+        "avg": 3.4,
         "opps": [
-         "BKN",
          "BOS",
          "LAL",
          "MIA",
          "NY",
-         "PHI"
+         "WSH"
         ]
        }
       },
@@ -2205,8 +2321,8 @@
         "n": 14,
         "last10_over": 7,
         "n10": 10,
-        "sim_over": 6,
-        "sim_n": 7,
+        "sim_over": 4,
+        "sim_n": 6,
         "vs_over": 6,
         "vs_n": 8
        },
@@ -2220,34 +2336,34 @@
         "last10_over": 6,
         "n10": 10,
         "sim_over": 5,
-        "sim_n": 8,
+        "sim_n": 7,
         "vs_over": 3,
         "vs_n": 8
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.0,
-        "rank": 5
+        "allowed": 20.7,
+        "rank": 12
        },
        "reb": {
-        "allowed": 10.5,
+        "allowed": 8.6,
         "rank": 25
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 4.9,
+        "rank": 24
        },
        "fg3": {
-        "allowed": 2.6,
-        "rank": 17
+        "allowed": 3.1,
+        "rank": 19
        }
       }
      },
      {
       "name": "Kevin Huerter",
       "team": "DET",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 20,
@@ -2314,84 +2430,82 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 10,
-        "avg": 8.6,
+        "n": 7,
+        "avg": 7.1,
         "opps": [
          "ATL",
          "BOS",
+         "MEM",
          "NY",
-         "ORL",
-         "PHI",
          "SA",
          "WSH"
         ]
        },
        "reb": {
-        "tier": "middle",
-        "n": 7,
+        "tier": "tough",
+        "n": 8,
         "avg": 3.9,
         "opps": [
-         "BKN",
          "BOS",
-         "LAL",
+         "MEM",
          "MIA",
+         "NO",
+         "NY",
          "ORL"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 11,
-        "avg": 3.2,
+        "n": 10,
+        "avg": 2.9,
         "opps": [
-         "ATL",
          "BOS",
-         "CHA",
          "MIA",
          "MIL",
          "NO",
+         "NY",
          "PHI",
+         "SA",
          "TOR"
         ]
        },
        "fg3": {
-        "tier": "middle",
-        "n": 8,
-        "avg": 1.5,
+        "tier": "soft",
+        "n": 7,
+        "avg": 1.1,
         "opps": [
-         "BKN",
          "BOS",
-         "LAL",
+         "MIA",
+         "MIL",
          "NO",
-         "NY",
-         "ORL",
-         "SA"
+         "ORL"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 20.6,
-        "rank": 1
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 6.2,
-        "rank": 12
+        "allowed": 6.3,
+        "rank": 9
        },
        "ast": {
-        "allowed": 6.0,
-        "rank": 12
+        "allowed": 5.2,
+        "rank": 11
        },
        "fg3": {
-        "allowed": 3.0,
-        "rank": 11
+        "allowed": 3.5,
+        "rank": 21
        }
       }
      },
      {
       "name": "Paul Reed",
       "team": "DET",
-      "pos": "F",
+      "pos": "C",
       "status": "",
       "season": {
        "n": 20,
@@ -2449,84 +2563,78 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 6,
-        "avg": 10.5,
+        "n": 9,
+        "avg": 11.7,
         "opps": [
          "BOS",
-         "LAL",
+         "CHA",
          "MEM",
          "NY",
-         "SA",
-         "TOR"
+         "ORL",
+         "PHI"
         ]
        },
        "reb": {
-        "tier": "soft",
-        "n": 8,
-        "avg": 8.2,
+        "tier": "tough",
+        "n": 9,
+        "avg": 5.7,
         "opps": [
-         "ATL",
+         "BKN",
          "BOS",
-         "MIA",
-         "MIL",
-         "NO",
-         "WSH"
+         "CHA",
+         "MEM",
+         "NY",
+         "ORL",
+         "SA"
         ]
        },
        "ast": {
-        "tier": "tough",
-        "n": 10,
-        "avg": 1.9,
+        "tier": "middle",
+        "n": 5,
+        "avg": 2.0,
         "opps": [
-         "ATL",
          "BOS",
          "CHA",
-         "LAL",
-         "MEM",
-         "NO",
-         "PHI",
-         "TOR"
+         "ORL"
         ]
        },
        "fg3": {
         "tier": "middle",
-        "n": 9,
+        "n": 7,
         "avg": 0.3,
         "opps": [
-         "BKN",
          "BOS",
-         "LAL",
          "MIA",
          "NO",
-         "NY",
-         "PHI"
+         "PHI",
+         "TOR"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 21.0,
-        "rank": 5
+        "allowed": 17.5,
+        "rank": 1
        },
        "reb": {
-        "allowed": 10.5,
-        "rank": 25
+        "allowed": 11.9,
+        "rank": 2
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 4.4,
+        "rank": 17
        },
        "fg3": {
-        "allowed": 2.6,
-        "rank": 17
+        "allowed": 1.1,
+        "rank": 20
        }
       }
      },
      {
       "name": "John Collins",
       "team": "DET",
-      "pos": "F",
+      "pos": "PF",
       "status": "",
       "season": {
        "n": 21,
@@ -2593,15 +2701,15 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 6,
-        "avg": 6.3,
+        "n": 7,
+        "avg": 6.1,
         "opps": [
          "BOS",
+         "CHA",
          "LAL",
          "MEM",
          "NY",
-         "SA",
-         "TOR"
+         "SA"
         ]
        },
        "reb": {
@@ -2620,30 +2728,29 @@
        "ast": {
         "tier": "tough",
         "n": 10,
-        "avg": 0.7,
+        "avg": 0.8,
         "opps": [
-         "ATL",
          "BOS",
-         "CHA",
          "LAL",
          "MEM",
-         "NO",
+         "MIL",
+         "NY",
          "PHI",
-         "TOR"
+         "SA",
+         "WSH"
         ]
        },
        "fg3": {
         "tier": "middle",
-        "n": 9,
-        "avg": 1.6,
+        "n": 6,
+        "avg": 0.8,
         "opps": [
          "BKN",
          "BOS",
-         "LAL",
-         "MIA",
          "NO",
          "NY",
-         "PHI"
+         "SA",
+         "TOR"
         ]
        }
       },
@@ -2658,7 +2765,7 @@
         "last10_over": 6,
         "n10": 10,
         "sim_over": 1,
-        "sim_n": 6,
+        "sim_n": 7,
         "vs_over": 3,
         "vs_n": 4
        },
@@ -2679,27 +2786,27 @@
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.0,
-        "rank": 5
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 10.5,
-        "rank": 25
+        "allowed": 11.0,
+        "rank": 23
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 3.2,
+        "rank": 2
        },
        "fg3": {
-        "allowed": 2.6,
-        "rank": 17
+        "allowed": 2.5,
+        "rank": 20
        }
       }
      },
      {
       "name": "Isaiah Joe",
       "team": "DET",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 11,
@@ -2775,33 +2882,31 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 6,
-        "avg": 15.2,
+        "n": 3,
+        "avg": 14.0,
         "opps": [
          "ATL",
          "BOS",
-         "DEN",
-         "ORL",
-         "PHI"
+         "MEM"
         ]
        },
        "reb": {
-        "tier": "middle",
-        "n": 5,
-        "avg": 3.8,
+        "tier": "tough",
+        "n": 6,
+        "avg": 2.2,
         "opps": [
          "BOS",
-         "DEN",
+         "MEM",
          "MIA",
+         "NO",
          "ORL"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 7,
-        "avg": 1.6,
+        "n": 6,
+        "avg": 1.3,
         "opps": [
-         "ATL",
          "BOS",
          "MIA",
          "MIL",
@@ -2811,12 +2916,13 @@
         ]
        },
        "fg3": {
-        "tier": "middle",
-        "n": 5,
-        "avg": 3.6,
+        "tier": "soft",
+        "n": 6,
+        "avg": 3.3,
         "opps": [
          "BOS",
-         "DEN",
+         "MIA",
+         "MIL",
          "NO",
          "ORL"
         ]
@@ -2825,27 +2931,27 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 20.6,
-        "rank": 1
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 6.2,
-        "rank": 12
+        "allowed": 6.3,
+        "rank": 9
        },
        "ast": {
-        "allowed": 6.0,
-        "rank": 12
+        "allowed": 5.2,
+        "rank": 11
        },
        "fg3": {
-        "allowed": 3.0,
-        "rank": 11
+        "allowed": 3.5,
+        "rank": 21
        }
       }
      },
      {
       "name": "Javonte Green",
       "team": "DET",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 21,
@@ -2939,87 +3045,82 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 11,
-        "avg": 7.1,
+        "n": 7,
+        "avg": 6.6,
         "opps": [
          "ATL",
          "BOS",
-         "DEN",
+         "MEM",
          "NY",
-         "ORL",
-         "PHI",
          "SA",
          "WSH"
         ]
        },
        "reb": {
-        "tier": "middle",
+        "tier": "tough",
         "n": 8,
-        "avg": 2.4,
+        "avg": 2.8,
         "opps": [
-         "BKN",
          "BOS",
-         "DEN",
-         "LAL",
+         "MEM",
          "MIA",
+         "NO",
+         "NY",
          "ORL"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 11,
-        "avg": 0.4,
+        "n": 10,
+        "avg": 0.1,
         "opps": [
-         "ATL",
          "BOS",
-         "CHA",
          "MIA",
          "MIL",
          "NO",
+         "NY",
          "PHI",
+         "SA",
          "TOR"
         ]
        },
        "fg3": {
-        "tier": "middle",
-        "n": 9,
-        "avg": 1.8,
+        "tier": "soft",
+        "n": 7,
+        "avg": 1.9,
         "opps": [
-         "BKN",
          "BOS",
-         "DEN",
-         "LAL",
+         "MIA",
+         "MIL",
          "NO",
-         "NY",
-         "ORL",
-         "SA"
+         "ORL"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 20.6,
-        "rank": 1
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 6.2,
-        "rank": 12
+        "allowed": 6.3,
+        "rank": 9
        },
        "ast": {
-        "allowed": 6.0,
-        "rank": 12
+        "allowed": 5.2,
+        "rank": 11
        },
        "fg3": {
-        "allowed": 3.0,
-        "rank": 11
+        "allowed": 3.5,
+        "rank": 21
        }
       }
      },
      {
       "name": "Ronald Holland II",
       "team": "DET",
-      "pos": "F",
+      "pos": "PF",
       "status": "",
       "season": {
        "n": 18,
@@ -3131,10 +3232,11 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 4,
-        "avg": 3.8,
+        "n": 6,
+        "avg": 4.3,
         "opps": [
          "BOS",
+         "CHA",
          "LAL",
          "MEM",
          "NY"
@@ -3154,48 +3256,46 @@
        },
        "ast": {
         "tier": "tough",
-        "n": 8,
-        "avg": 1.1,
+        "n": 9,
+        "avg": 1.7,
         "opps": [
-         "ATL",
          "BOS",
-         "CHA",
          "LAL",
          "MEM",
-         "PHI"
+         "MIL",
+         "NY",
+         "PHI",
+         "WSH"
         ]
        },
        "fg3": {
         "tier": "middle",
-        "n": 8,
-        "avg": 0.6,
+        "n": 3,
+        "avg": 0.7,
         "opps": [
          "BKN",
          "BOS",
-         "LAL",
-         "MIA",
-         "NY",
-         "PHI"
+         "NY"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 21.0,
-        "rank": 5
+        "allowed": 21.3,
+        "rank": 7
        },
        "reb": {
-        "allowed": 10.5,
-        "rank": 25
+        "allowed": 11.0,
+        "rank": 23
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 3.2,
+        "rank": 2
        },
        "fg3": {
-        "allowed": 2.6,
-        "rank": 17
+        "allowed": 2.5,
+        "rank": 20
        }
       }
      }
@@ -3208,169 +3308,277 @@
    "kick": "Grizzlies at Trail Blazers, 10:00 PM ET (NBA Cup quarterfinal)",
    "defense": {
     "MEM": {
-     "G": {
+     "PG": {
       "pts": {
-       "allowed": 23.1,
-       "rank": 15,
-       "league": 22.9,
-       "steez": 14
+       "allowed": 27.7,
+       "rank": 25,
+       "league": 25.3,
+       "steez": 17
       },
       "reb": {
-       "allowed": 6.0,
+       "allowed": 5.1,
        "rank": 7,
-       "league": 6.2,
-       "steez": 8
-      },
-      "ast": {
-       "allowed": 5.7,
-       "rank": 4,
-       "league": 6.2,
+       "league": 5.7,
        "steez": 4
       },
-      "fg3": {
-       "allowed": 2.8,
-       "rank": 3,
-       "league": 3.2,
-       "steez": 5
-      },
-      "xep_pts": null
-     },
-     "F": {
-      "pts": {
-       "allowed": 21.1,
-       "rank": 6,
-       "league": 22.5,
-       "steez": 5
-      },
-      "reb": {
-       "allowed": 9.3,
-       "rank": 8,
-       "league": 9.7,
-       "steez": 8
-      },
       "ast": {
-       "allowed": 3.8,
-       "rank": 3,
-       "league": 4.3,
-       "steez": 5
-      },
-      "fg3": {
-       "allowed": 2.1,
-       "rank": 2,
-       "league": 2.5,
-       "steez": 1
-      },
-      "xep_pts": null
-     },
-     "C": {
-      "pts": {
-       "allowed": 19.0,
-       "rank": 6,
-       "league": 20.6,
-       "steez": 3
-      },
-      "reb": {
-       "allowed": 13.2,
-       "rank": 5,
-       "league": 14.6,
-       "steez": 5
-      },
-      "ast": {
-       "allowed": 4.8,
-       "rank": 25,
-       "league": 4.3,
-       "steez": 13
-      },
-      "fg3": {
-       "allowed": 0.9,
-       "rank": 3,
-       "league": 1.1,
+       "allowed": 7.5,
+       "rank": 7,
+       "league": 8.0,
        "steez": 6
       },
-      "xep_pts": null
-     }
-    },
-    "POR": {
-     "G": {
-      "pts": {
-       "allowed": 23.3,
-       "rank": 18,
-       "league": 22.9,
-       "steez": 21
-      },
-      "reb": {
-       "allowed": 5.7,
-       "rank": 4,
-       "league": 6.2,
-       "steez": 8
-      },
-      "ast": {
-       "allowed": 5.0,
-       "rank": 1,
-       "league": 6.2,
-       "steez": 1
-      },
       "fg3": {
-       "allowed": 2.9,
-       "rank": 5,
-       "league": 3.2,
-       "steez": 22
-      },
-      "xep_pts": null
-     },
-     "F": {
-      "pts": {
-       "allowed": 20.0,
-       "rank": 1,
-       "league": 22.5,
-       "steez": 1
-      },
-      "reb": {
-       "allowed": 10.0,
-       "rank": 20,
-       "league": 9.7,
-       "steez": 18
-      },
-      "ast": {
-       "allowed": 4.0,
-       "rank": 8,
-       "league": 4.3,
-       "steez": 1
-      },
-      "fg3": {
-       "allowed": 2.2,
-       "rank": 5,
-       "league": 2.5,
-       "steez": 3
-      },
-      "xep_pts": null
-     },
-     "C": {
-      "pts": {
-       "allowed": 21.7,
+       "allowed": 3.4,
        "rank": 19,
-       "league": 20.6,
-       "steez": 10
+       "league": 3.2,
+       "steez": 16
+      },
+      "xep_pts": 21
+     },
+     "SG": {
+      "pts": {
+       "allowed": 20.8,
+       "rank": 4,
+       "league": 22.2,
+       "steez": 27
       },
       "reb": {
-       "allowed": 15.1,
-       "rank": 18,
-       "league": 14.6,
-       "steez": 25
+       "allowed": 6.3,
+       "rank": 9,
+       "league": 6.6,
+       "steez": 11
       },
       "ast": {
        "allowed": 4.3,
-       "rank": 16,
-       "league": 4.3,
-       "steez": 12
-      },
-      "fg3": {
-       "allowed": 1.1,
-       "rank": 11,
-       "league": 1.1,
+       "rank": 2,
+       "league": 5.4,
        "steez": 14
       },
-      "xep_pts": null
+      "fg3": {
+       "allowed": 2.5,
+       "rank": 2,
+       "league": 3.2,
+       "steez": 4
+      },
+      "xep_pts": 11
+     },
+     "SF": {
+      "pts": {
+       "allowed": 19.7,
+       "rank": 8,
+       "league": 21.1,
+       "steez": 13
+      },
+      "reb": {
+       "allowed": 7.5,
+       "rank": 5,
+       "league": 7.9,
+       "steez": 27
+      },
+      "ast": {
+       "allowed": 4.3,
+       "rank": 13,
+       "league": 4.3,
+       "steez": 4
+      },
+      "fg3": {
+       "allowed": 2.4,
+       "rank": 7,
+       "league": 2.9,
+       "steez": 12
+      },
+      "xep_pts": 22
+     },
+     "PF": {
+      "pts": {
+       "allowed": 20.4,
+       "rank": 3,
+       "league": 22.4,
+       "steez": 3
+      },
+      "reb": {
+       "allowed": 9.8,
+       "rank": 8,
+       "league": 10.4,
+       "steez": 5
+      },
+      "ast": {
+       "allowed": 3.5,
+       "rank": 3,
+       "league": 4.2,
+       "steez": 10
+      },
+      "fg3": {
+       "allowed": 2.0,
+       "rank": 2,
+       "league": 2.3,
+       "steez": 2
+      },
+      "xep_pts": 5
+     },
+     "C": {
+      "pts": {
+       "allowed": 19.7,
+       "rank": 10,
+       "league": 20.6,
+       "steez": 13
+      },
+      "reb": {
+       "allowed": 13.7,
+       "rank": 7,
+       "league": 14.6,
+       "steez": 11
+      },
+      "ast": {
+       "allowed": 4.9,
+       "rank": 26,
+       "league": 4.2,
+       "steez": 22
+      },
+      "fg3": {
+       "allowed": 0.8,
+       "rank": 3,
+       "league": 1.0,
+       "steez": 15
+      },
+      "xep_pts": 8
+     }
+    },
+    "POR": {
+     "PG": {
+      "pts": {
+       "allowed": 27.0,
+       "rank": 23,
+       "league": 25.3,
+       "steez": 24
+      },
+      "reb": {
+       "allowed": 6.0,
+       "rank": 17,
+       "league": 5.7,
+       "steez": 10
+      },
+      "ast": {
+       "allowed": 5.4,
+       "rank": 1,
+       "league": 8.0,
+       "steez": 1
+      },
+      "fg3": {
+       "allowed": 3.4,
+       "rank": 19,
+       "league": 3.2,
+       "steez": 12
+      },
+      "xep_pts": 16
+     },
+     "SG": {
+      "pts": {
+       "allowed": 22.8,
+       "rank": 21,
+       "league": 22.2,
+       "steez": 18
+      },
+      "reb": {
+       "allowed": 5.4,
+       "rank": 2,
+       "league": 6.6,
+       "steez": 19
+      },
+      "ast": {
+       "allowed": 5.1,
+       "rank": 9,
+       "league": 5.4,
+       "steez": 27
+      },
+      "fg3": {
+       "allowed": 2.8,
+       "rank": 4,
+       "league": 3.2,
+       "steez": 15
+      },
+      "xep_pts": 23
+     },
+     "SF": {
+      "pts": {
+       "allowed": 16.5,
+       "rank": 1,
+       "league": 21.1,
+       "steez": 1
+      },
+      "reb": {
+       "allowed": 7.6,
+       "rank": 9,
+       "league": 7.9,
+       "steez": 4
+      },
+      "ast": {
+       "allowed": 3.1,
+       "rank": 3,
+       "league": 4.3,
+       "steez": 1
+      },
+      "fg3": {
+       "allowed": 2.3,
+       "rank": 3,
+       "league": 2.9,
+       "steez": 1
+      },
+      "xep_pts": 12
+     },
+     "PF": {
+      "pts": {
+       "allowed": 21.4,
+       "rank": 9,
+       "league": 22.4,
+       "steez": 5
+      },
+      "reb": {
+       "allowed": 10.3,
+       "rank": 12,
+       "league": 10.4,
+       "steez": 12
+      },
+      "ast": {
+       "allowed": 4.7,
+       "rank": 25,
+       "league": 4.2,
+       "steez": 5
+      },
+      "fg3": {
+       "allowed": 2.2,
+       "rank": 12,
+       "league": 2.3,
+       "steez": 18
+      },
+      "xep_pts": 1
+     },
+     "C": {
+      "pts": {
+       "allowed": 21.6,
+       "rank": 20,
+       "league": 20.6,
+       "steez": 27
+      },
+      "reb": {
+       "allowed": 15.8,
+       "rank": 25,
+       "league": 14.6,
+       "steez": 23
+      },
+      "ast": {
+       "allowed": 4.5,
+       "rank": 19,
+       "league": 4.2,
+       "steez": 23
+      },
+      "fg3": {
+       "allowed": 1.0,
+       "rank": 16,
+       "league": 1.0,
+       "steez": 16
+      },
+      "xep_pts": 25
      }
     }
    },
@@ -3379,7 +3587,7 @@
      {
       "name": "Ty Jerome",
       "team": "MEM",
-      "pos": "G",
+      "pos": "PG",
       "status": "",
       "season": {
        "n": 18,
@@ -3445,36 +3653,35 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 5,
-        "avg": 20.0,
+        "tier": "soft",
+        "n": 7,
+        "avg": 25.0,
         "opps": [
-         "CHA",
-         "IND",
-         "LAL",
+         "LAC",
+         "NO",
          "POR",
-         "TOR"
+         "SAC",
+         "UTAH"
         ]
        },
        "reb": {
-        "tier": "tough",
-        "n": 7,
-        "avg": 3.7,
+        "tier": "middle",
+        "n": 4,
+        "avg": 2.8,
         "opps": [
-         "DET",
+         "DEN",
          "LAC",
-         "NO",
          "OKC",
-         "POR",
-         "TOR"
+         "POR"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 7,
-        "avg": 5.0,
+        "n": 8,
+        "avg": 5.1,
         "opps": [
-         "DET",
+         "IND",
+         "LAC",
          "MIN",
          "OKC",
          "POR",
@@ -3482,16 +3689,15 @@
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 9,
-        "avg": 2.3,
+        "tier": "middle",
+        "n": 7,
+        "avg": 1.9,
         "opps": [
-         "DET",
+         "DEN",
          "GS",
-         "MIN",
-         "PHI",
+         "LAL",
          "POR",
-         "TOR",
+         "SAC",
          "UTAH"
         ]
        }
@@ -3507,7 +3713,7 @@
         "last10_over": 3,
         "n10": 10,
         "sim_over": 3,
-        "sim_n": 5,
+        "sim_n": 7,
         "vs_over": 2,
         "vs_n": 4
        },
@@ -3520,8 +3726,8 @@
         "n": 18,
         "last10_over": 4,
         "n10": 10,
-        "sim_over": 4,
-        "sim_n": 7,
+        "sim_over": 5,
+        "sim_n": 8,
         "vs_over": 1,
         "vs_n": 4
        },
@@ -3534,35 +3740,35 @@
         "n": 18,
         "last10_over": 3,
         "n10": 10,
-        "sim_over": 4,
-        "sim_n": 9,
+        "sim_over": 2,
+        "sim_n": 7,
         "vs_over": 1,
         "vs_n": 4
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 23.3,
-        "rank": 18
+        "allowed": 27.0,
+        "rank": 23
        },
        "reb": {
-        "allowed": 5.7,
-        "rank": 4
+        "allowed": 6.0,
+        "rank": 17
        },
        "ast": {
-        "allowed": 5.0,
+        "allowed": 5.4,
         "rank": 1
        },
        "fg3": {
-        "allowed": 2.9,
-        "rank": 5
+        "allowed": 3.4,
+        "rank": 19
        }
       }
      },
      {
       "name": "Cedric Coward",
       "team": "MEM",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 22,
@@ -3620,38 +3826,43 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 5,
-        "avg": 16.2,
+        "n": 11,
+        "avg": 15.4,
         "opps": [
-         "LAL",
+         "CLE",
+         "IND",
+         "LAC",
          "MIN",
+         "NO",
          "POR",
-         "TOR"
+         "TOR",
+         "UTAH"
         ]
        },
        "reb": {
-        "tier": "middle",
-        "n": 8,
+        "tier": "tough",
+        "n": 7,
         "avg": 8.6,
         "opps": [
-         "GS",
+         "BKN",
+         "CHA",
+         "DEN",
          "IND",
-         "LAL",
-         "POR",
-         "SAC",
-         "UTAH"
+         "OKC",
+         "PHI",
+         "POR"
         ]
        },
        "ast": {
         "tier": "tough",
         "n": 12,
-        "avg": 3.4,
+        "avg": 3.2,
         "opps": [
          "CHA",
-         "DET",
-         "LAL",
+         "DEN",
          "MIN",
          "NO",
+         "OKC",
          "PHI",
          "POR",
          "TOR",
@@ -3660,14 +3871,16 @@
        },
        "fg3": {
         "tier": "tough",
-        "n": 6,
-        "avg": 2.0,
+        "n": 10,
+        "avg": 2.1,
         "opps": [
-         "DET",
+         "IND",
          "LAC",
          "MIN",
+         "NO",
          "POR",
-         "TOR"
+         "TOR",
+         "UTAH"
         ]
        }
       },
@@ -3681,8 +3894,8 @@
         "n": 22,
         "last10_over": 6,
         "n10": 10,
-        "sim_over": 2,
-        "sim_n": 5,
+        "sim_over": 4,
+        "sim_n": 11,
         "vs_over": 0,
         "vs_n": 3
        },
@@ -3695,8 +3908,8 @@
         "n": 22,
         "last10_over": 5,
         "n10": 10,
-        "sim_over": 4,
-        "sim_n": 8,
+        "sim_over": 5,
+        "sim_n": 7,
         "vs_over": 1,
         "vs_n": 3
        },
@@ -3723,35 +3936,35 @@
         "n": 22,
         "last10_over": 4,
         "n10": 10,
-        "sim_over": 2,
-        "sim_n": 6,
+        "sim_over": 4,
+        "sim_n": 10,
         "vs_over": 1,
         "vs_n": 3
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.0,
+        "allowed": 16.5,
         "rank": 1
        },
        "reb": {
-        "allowed": 10.0,
-        "rank": 20
+        "allowed": 7.6,
+        "rank": 9
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 3.1,
+        "rank": 3
        },
        "fg3": {
-        "allowed": 2.2,
-        "rank": 5
+        "allowed": 2.3,
+        "rank": 3
        }
       }
      },
      {
       "name": "Jaylen Wells",
       "team": "MEM",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 23,
@@ -3845,38 +4058,43 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 5,
-        "avg": 11.0,
+        "n": 11,
+        "avg": 10.8,
         "opps": [
-         "LAL",
+         "CLE",
+         "IND",
+         "LAC",
          "MIN",
+         "NO",
          "POR",
-         "TOR"
+         "TOR",
+         "UTAH"
         ]
        },
        "reb": {
-        "tier": "middle",
-        "n": 9,
-        "avg": 3.9,
+        "tier": "tough",
+        "n": 7,
+        "avg": 1.9,
         "opps": [
-         "GS",
+         "BKN",
+         "CHA",
+         "DEN",
          "IND",
-         "LAL",
-         "POR",
-         "SAC",
-         "UTAH"
+         "OKC",
+         "PHI",
+         "POR"
         ]
        },
        "ast": {
         "tier": "tough",
         "n": 12,
-        "avg": 0.8,
+        "avg": 0.7,
         "opps": [
          "CHA",
-         "DET",
-         "LAL",
+         "DEN",
          "MIN",
          "NO",
+         "OKC",
          "PHI",
          "POR",
          "TOR",
@@ -3885,14 +4103,16 @@
        },
        "fg3": {
         "tier": "tough",
-        "n": 6,
-        "avg": 2.0,
+        "n": 10,
+        "avg": 1.8,
         "opps": [
-         "DET",
+         "IND",
          "LAC",
          "MIN",
+         "NO",
          "POR",
-         "TOR"
+         "TOR",
+         "UTAH"
         ]
        }
       },
@@ -3906,35 +4126,35 @@
         "n": 23,
         "last10_over": 6,
         "n10": 10,
-        "sim_over": 5,
-        "sim_n": 9,
+        "sim_over": 1,
+        "sim_n": 7,
         "vs_over": 2,
         "vs_n": 7
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.0,
+        "allowed": 16.5,
         "rank": 1
        },
        "reb": {
-        "allowed": 10.0,
-        "rank": 20
+        "allowed": 7.6,
+        "rank": 9
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 3.1,
+        "rank": 3
        },
        "fg3": {
-        "allowed": 2.2,
-        "rank": 5
+        "allowed": 2.3,
+        "rank": 3
        }
       }
      },
      {
       "name": "Cam Spencer",
       "team": "MEM",
-      "pos": "G",
+      "pos": "PG",
       "status": "",
       "season": {
        "n": 23,
@@ -4009,38 +4229,37 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 7,
-        "avg": 13.6,
+        "tier": "soft",
+        "n": 8,
+        "avg": 10.6,
         "opps": [
-         "BKN",
-         "CHA",
-         "CLE",
-         "IND",
-         "LAL",
+         "LAC",
+         "NO",
          "POR",
-         "TOR"
+         "SAC",
+         "UTAH"
         ]
        },
        "reb": {
-        "tier": "tough",
-        "n": 7,
-        "avg": 2.7,
+        "tier": "middle",
+        "n": 6,
+        "avg": 2.0,
         "opps": [
-         "DET",
+         "BKN",
+         "CLE",
+         "DEN",
          "LAC",
-         "NO",
          "OKC",
-         "POR",
-         "TOR"
+         "POR"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 7,
-        "avg": 4.1,
+        "n": 8,
+        "avg": 4.6,
         "opps": [
-         "DET",
+         "IND",
+         "LAC",
          "MIN",
          "OKC",
          "POR",
@@ -4048,18 +4267,18 @@
         ]
        },
        "fg3": {
-        "tier": "tough",
+        "tier": "middle",
         "n": 11,
-        "avg": 1.4,
+        "avg": 2.3,
         "opps": [
-         "DET",
+         "BKN",
+         "CLE",
+         "DEN",
          "GS",
-         "MIN",
-         "PHI",
+         "LAL",
          "POR",
-         "TOR",
-         "UTAH",
-         "WSH"
+         "SAC",
+         "UTAH"
         ]
        }
       },
@@ -4074,27 +4293,27 @@
         "last10_over": 8,
         "n10": 10,
         "sim_over": 4,
-        "sim_n": 7,
+        "sim_n": 8,
         "vs_over": 4,
         "vs_n": 5
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 23.3,
-        "rank": 18
+        "allowed": 27.0,
+        "rank": 23
        },
        "reb": {
-        "allowed": 5.7,
-        "rank": 4
+        "allowed": 6.0,
+        "rank": 17
        },
        "ast": {
-        "allowed": 5.0,
+        "allowed": 5.4,
         "rank": 1
        },
        "fg3": {
-        "allowed": 2.9,
-        "rank": 5
+        "allowed": 3.4,
+        "rank": 19
        }
       }
      },
@@ -4168,55 +4387,54 @@
       "similar": {
        "pts": {
         "tier": "middle",
-        "n": 5,
-        "avg": 7.0,
+        "n": 8,
+        "avg": 9.1,
         "opps": [
          "DEN",
+         "DET",
          "GS",
+         "LAC",
          "POR",
          "SAC",
-         "TOR"
+         "TOR",
+         "WSH"
         ]
        },
        "reb": {
-        "tier": "middle",
-        "n": 6,
-        "avg": 7.8,
+        "tier": "soft",
+        "n": 8,
+        "avg": 6.9,
         "opps": [
-         "GS",
+         "CLE",
+         "DEN",
+         "DET",
+         "IND",
+         "LAC",
          "NO",
          "POR",
-         "TOR",
-         "UTAH"
+         "WSH"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 11,
-        "avg": 1.0,
+        "n": 9,
+        "avg": 0.9,
         "opps": [
          "CHA",
          "GS",
          "IND",
-         "LAC",
          "MIN",
          "OKC",
          "POR",
-         "TOR",
          "UTAH"
         ]
        },
        "fg3": {
         "tier": "middle",
-        "n": 9,
-        "avg": 0.1,
+        "n": 3,
+        "avg": 0.3,
         "opps": [
-         "CHA",
-         "GS",
-         "IND",
-         "MIN",
          "NO",
-         "OKC",
          "POR",
          "TOR"
         ]
@@ -4232,35 +4450,35 @@
         "n": 17,
         "last10_over": 7,
         "n10": 10,
-        "sim_over": 3,
-        "sim_n": 5,
+        "sim_over": 5,
+        "sim_n": 8,
         "vs_over": 3,
         "vs_n": 4
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.7,
-        "rank": 19
+        "allowed": 21.6,
+        "rank": 20
        },
        "reb": {
-        "allowed": 15.1,
-        "rank": 18
+        "allowed": 15.8,
+        "rank": 25
        },
        "ast": {
-        "allowed": 4.3,
-        "rank": 16
+        "allowed": 4.5,
+        "rank": 19
        },
        "fg3": {
-        "allowed": 1.1,
-        "rank": 11
+        "allowed": 1.0,
+        "rank": 16
        }
       }
      },
      {
       "name": "Javon Small",
       "team": "MEM",
-      "pos": "G",
+      "pos": "PG",
       "status": "",
       "season": {
        "n": 15,
@@ -4317,27 +4535,25 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 5,
-        "avg": 7.0,
+        "tier": "soft",
+        "n": 3,
+        "avg": 8.3,
         "opps": [
-         "BKN",
-         "CHA",
-         "CLE",
-         "LAL",
-         "TOR"
+         "LAC",
+         "NO",
+         "SAC"
         ]
        },
        "reb": {
-        "tier": "tough",
+        "tier": "middle",
         "n": 5,
         "avg": 2.6,
         "opps": [
-         "DET",
+         "BKN",
+         "CLE",
+         "DEN",
          "LAC",
-         "NO",
-         "OKC",
-         "TOR"
+         "OKC"
         ]
        },
        "ast": {
@@ -4345,42 +4561,42 @@
         "n": 3,
         "avg": 1.7,
         "opps": [
-         "DET",
+         "LAC",
          "MIN",
          "OKC"
         ]
        },
        "fg3": {
-        "tier": "tough",
+        "tier": "middle",
         "n": 6,
-        "avg": 1.2,
+        "avg": 1.3,
         "opps": [
-         "DET",
+         "BKN",
+         "CLE",
+         "DEN",
          "GS",
-         "MIN",
-         "PHI",
-         "TOR",
-         "WSH"
+         "LAL",
+         "SAC"
         ]
        }
       },
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 23.3,
-        "rank": 18
+        "allowed": 27.0,
+        "rank": 23
        },
        "reb": {
-        "allowed": 5.7,
-        "rank": 4
+        "allowed": 6.0,
+        "rank": 17
        },
        "ast": {
-        "allowed": 5.0,
+        "allowed": 5.4,
         "rank": 1
        },
        "fg3": {
-        "allowed": 2.9,
-        "rank": 5
+        "allowed": 3.4,
+        "rank": 19
        }
       }
      },
@@ -4463,39 +4679,39 @@
       "similar": {
        "pts": {
         "tier": "middle",
-        "n": 8,
-        "avg": 11.6,
+        "n": 9,
+        "avg": 11.1,
         "opps": [
          "DEN",
+         "DET",
          "GS",
+         "LAC",
          "LAL",
-         "PHI",
          "POR",
          "SAC"
         ]
        },
        "reb": {
-        "tier": "middle",
-        "n": 8,
-        "avg": 4.6,
+        "tier": "soft",
+        "n": 7,
+        "avg": 3.3,
         "opps": [
-         "GS",
-         "LAL",
+         "DEN",
+         "DET",
+         "IND",
+         "LAC",
          "NO",
-         "PHI",
-         "POR",
-         "UTAH"
+         "POR"
         ]
        },
        "ast": {
         "tier": "middle",
-        "n": 8,
-        "avg": 0.4,
+        "n": 7,
+        "avg": 0.3,
         "opps": [
          "CHA",
          "GS",
          "IND",
-         "LAC",
          "MIN",
          "POR",
          "UTAH"
@@ -4503,14 +4719,11 @@
        },
        "fg3": {
         "tier": "middle",
-        "n": 8,
-        "avg": 0.6,
+        "n": 4,
+        "avg": 1.2,
         "opps": [
-         "CHA",
-         "GS",
-         "IND",
-         "MIN",
          "NO",
+         "PHI",
          "POR"
         ]
        }
@@ -4518,27 +4731,27 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 21.7,
-        "rank": 19
+        "allowed": 21.6,
+        "rank": 20
        },
        "reb": {
-        "allowed": 15.1,
-        "rank": 18
+        "allowed": 15.8,
+        "rank": 25
        },
        "ast": {
-        "allowed": 4.3,
-        "rank": 16
+        "allowed": 4.5,
+        "rank": 19
        },
        "fg3": {
-        "allowed": 1.1,
-        "rank": 11
+        "allowed": 1.0,
+        "rank": 16
        }
       }
      },
      {
       "name": "Taylor Hendricks",
       "team": "MEM",
-      "pos": "F",
+      "pos": "PF",
       "status": "",
       "season": {
        "n": 18,
@@ -4615,48 +4828,52 @@
        "pts": {
         "tier": "tough",
         "n": 5,
-        "avg": 7.0,
+        "avg": 6.6,
         "opps": [
+         "CHA",
+         "DET",
          "LAL",
-         "MIN",
-         "POR",
-         "TOR"
+         "OKC",
+         "POR"
         ]
        },
        "reb": {
         "tier": "middle",
-        "n": 5,
-        "avg": 1.4,
+        "n": 9,
+        "avg": 3.3,
         "opps": [
-         "GS",
-         "LAL",
+         "BKN",
+         "CLE",
+         "LAC",
+         "MIN",
+         "PHI",
          "POR",
          "SAC"
         ]
        },
        "ast": {
-        "tier": "tough",
-        "n": 9,
+        "tier": "soft",
+        "n": 6,
         "avg": 0.8,
         "opps": [
          "CHA",
-         "DET",
-         "LAL",
-         "MIN",
-         "NO",
-         "PHI",
-         "POR",
-         "TOR"
+         "CLE",
+         "DEN",
+         "LAC",
+         "OKC",
+         "POR"
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 6,
-        "avg": 0.7,
+        "tier": "middle",
+        "n": 8,
+        "avg": 0.8,
         "opps": [
-         "DET",
-         "LAC",
+         "BKN",
+         "CLE",
          "MIN",
+         "NO",
+         "OKC",
          "POR",
          "TOR"
         ]
@@ -4665,27 +4882,27 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 20.0,
-        "rank": 1
+        "allowed": 21.4,
+        "rank": 9
        },
        "reb": {
-        "allowed": 10.0,
-        "rank": 20
+        "allowed": 10.3,
+        "rank": 12
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 4.7,
+        "rank": 25
        },
        "fg3": {
         "allowed": 2.2,
-        "rank": 5
+        "rank": 12
        }
       }
      },
      {
       "name": "Kris Murray",
       "team": "MEM",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 19,
@@ -4725,37 +4942,40 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 5,
-        "avg": 5.6,
+        "n": 9,
+        "avg": 3.4,
         "opps": [
-         "LAL",
+         "CLE",
+         "IND",
+         "LAC",
          "MIN",
+         "NO",
          "POR",
          "TOR"
         ]
        },
        "reb": {
-        "tier": "middle",
+        "tier": "tough",
         "n": 6,
-        "avg": 1.3,
+        "avg": 2.7,
         "opps": [
-         "GS",
+         "BKN",
+         "CHA",
          "IND",
-         "LAL",
-         "POR",
-         "SAC"
+         "OKC",
+         "PHI",
+         "POR"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 10,
-        "avg": 1.0,
+        "n": 9,
+        "avg": 0.9,
         "opps": [
          "CHA",
-         "DET",
-         "LAL",
          "MIN",
          "NO",
+         "OKC",
          "PHI",
          "POR",
          "TOR"
@@ -4763,12 +4983,13 @@
        },
        "fg3": {
         "tier": "tough",
-        "n": 6,
+        "n": 8,
         "avg": 0.2,
         "opps": [
-         "DET",
+         "IND",
          "LAC",
          "MIN",
+         "NO",
          "POR",
          "TOR"
         ]
@@ -4785,7 +5006,7 @@
         "last10_over": 3,
         "n10": 10,
         "sim_over": 1,
-        "sim_n": 5,
+        "sim_n": 9,
         "vs_over": 0,
         "vs_n": 1
        },
@@ -4798,7 +5019,7 @@
         "n": 19,
         "last10_over": 3,
         "n10": 10,
-        "sim_over": 0,
+        "sim_over": 1,
         "sim_n": 6,
         "vs_over": 0,
         "vs_n": 1
@@ -4806,20 +5027,20 @@
       },
       "opp_def": {
        "pts": {
-        "allowed": 20.0,
+        "allowed": 16.5,
         "rank": 1
        },
        "reb": {
-        "allowed": 10.0,
-        "rank": 20
+        "allowed": 7.6,
+        "rank": 9
        },
        "ast": {
-        "allowed": 4.0,
-        "rank": 8
+        "allowed": 3.1,
+        "rank": 3
        },
        "fg3": {
-        "allowed": 2.2,
-        "rank": 5
+        "allowed": 2.3,
+        "rank": 3
        }
       }
      }
@@ -4828,7 +5049,7 @@
      {
       "name": "Deni Avdija",
       "team": "POR",
-      "pos": "F",
+      "pos": "PF",
       "status": "",
       "season": {
        "n": 20,
@@ -4904,51 +5125,52 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 10,
-        "avg": 22.3,
+        "n": 8,
+        "avg": 23.6,
         "opps": [
          "LAL",
          "MEM",
-         "MIN",
          "NY",
-         "PHX",
+         "OKC",
          "SA"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 7,
-        "avg": 7.9,
+        "n": 9,
+        "avg": 7.2,
         "opps": [
          "DEN",
+         "GS",
+         "LAL",
          "MEM",
-         "MIN",
-         "PHI",
-         "PHX"
+         "PHX",
+         "SA"
         ]
        },
        "ast": {
         "tier": "tough",
         "n": 9,
-        "avg": 6.3,
+        "avg": 7.0,
         "opps": [
          "LAL",
          "MEM",
-         "MIN",
-         "NO",
+         "NY",
          "PHI",
-         "UTAH"
+         "PHX",
+         "SA"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 7,
-        "avg": 1.9,
+        "n": 8,
+        "avg": 2.1,
         "opps": [
+         "LAL",
          "MEM",
-         "MIN",
+         "PHI",
          "PHX",
-         "SA"
+         "SAC"
         ]
        }
       },
@@ -4963,7 +5185,7 @@
         "last10_over": 7,
         "n10": 10,
         "sim_over": 2,
-        "sim_n": 10,
+        "sim_n": 8,
         "vs_over": 1,
         "vs_n": 5
        },
@@ -4977,7 +5199,7 @@
         "last10_over": 5,
         "n10": 10,
         "sim_over": 4,
-        "sim_n": 7,
+        "sim_n": 9,
         "vs_over": 3,
         "vs_n": 5
        },
@@ -5005,26 +5227,26 @@
         "last10_over": 7,
         "n10": 10,
         "sim_over": 4,
-        "sim_n": 7,
+        "sim_n": 8,
         "vs_over": 3,
         "vs_n": 5
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.1,
-        "rank": 6
+        "allowed": 20.4,
+        "rank": 3
        },
        "reb": {
-        "allowed": 9.3,
+        "allowed": 9.8,
         "rank": 8
        },
        "ast": {
-        "allowed": 3.8,
+        "allowed": 3.5,
         "rank": 3
        },
        "fg3": {
-        "allowed": 2.1,
+        "allowed": 2.0,
         "rank": 2
        }
       }
@@ -5032,7 +5254,7 @@
      {
       "name": "Toumani Camara",
       "team": "POR",
-      "pos": "F",
+      "pos": "SF",
       "status": "",
       "season": {
        "n": 22,
@@ -5136,50 +5358,52 @@
        "pts": {
         "tier": "tough",
         "n": 11,
-        "avg": 11.7,
+        "avg": 11.9,
         "opps": [
-         "LAL",
          "MEM",
          "MIN",
-         "NY",
+         "NO",
          "PHX",
-         "SA"
+         "SA",
+         "UTAH"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 8,
-        "avg": 3.8,
+        "n": 7,
+        "avg": 3.7,
         "opps": [
          "DEN",
          "MEM",
-         "MIN",
+         "OKC",
          "PHI",
          "PHX"
         ]
        },
        "ast": {
-        "tier": "tough",
-        "n": 10,
-        "avg": 0.9,
+        "tier": "middle",
+        "n": 9,
+        "avg": 1.0,
         "opps": [
+         "GS",
          "LAL",
          "MEM",
-         "MIN",
-         "NO",
-         "PHI",
-         "UTAH"
+         "NY",
+         "SA",
+         "SAC"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 8,
-        "avg": 2.1,
+        "n": 11,
+        "avg": 2.3,
         "opps": [
          "MEM",
          "MIN",
+         "NO",
          "PHX",
-         "SA"
+         "SA",
+         "UTAH"
         ]
        }
       },
@@ -5194,7 +5418,7 @@
         "last10_over": 7,
         "n10": 10,
         "sim_over": 3,
-        "sim_n": 8,
+        "sim_n": 7,
         "vs_over": 4,
         "vs_n": 8
        },
@@ -5207,35 +5431,35 @@
         "n": 22,
         "last10_over": 4,
         "n10": 10,
-        "sim_over": 3,
-        "sim_n": 8,
+        "sim_over": 5,
+        "sim_n": 11,
         "vs_over": 4,
         "vs_n": 8
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 21.1,
-        "rank": 6
-       },
-       "reb": {
-        "allowed": 9.3,
+        "allowed": 19.7,
         "rank": 8
        },
+       "reb": {
+        "allowed": 7.5,
+        "rank": 5
+       },
        "ast": {
-        "allowed": 3.8,
-        "rank": 3
+        "allowed": 4.3,
+        "rank": 13
        },
        "fg3": {
-        "allowed": 2.1,
-        "rank": 2
+        "allowed": 2.4,
+        "rank": 7
        }
       }
      },
      {
       "name": "Damian Lillard",
       "team": "POR",
-      "pos": "G",
+      "pos": "PG",
       "status": "Day-to-day (calf); has not played since Nov 25",
       "season": {
        "n": 18,
@@ -5292,33 +5516,34 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 4,
+        "tier": "soft",
+        "n": 8,
         "avg": 21.2,
         "opps": [
-         "LAL",
          "MEM",
-         "MIL"
+         "PHX",
+         "SA",
+         "SAC",
+         "UTAH"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 4,
-        "avg": 2.8,
+        "n": 5,
+        "avg": 2.4,
         "opps": [
+         "LAL",
          "MEM",
-         "NY",
-         "OKC"
+         "MIN"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 11,
-        "avg": 4.5,
+        "n": 10,
+        "avg": 4.6,
         "opps": [
          "MEM",
          "MIN",
-         "NY",
          "OKC",
          "PHX",
          "SA",
@@ -5326,13 +5551,16 @@
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 5,
-        "avg": 2.4,
+        "tier": "middle",
+        "n": 10,
+        "avg": 3.3,
         "opps": [
+         "DEN",
+         "LAL",
          "MEM",
-         "MIN",
-         "PHI",
+         "MIL",
+         "SA",
+         "SAC",
          "UTAH"
         ]
        }
@@ -5340,27 +5568,27 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 23.1,
-        "rank": 15
+        "allowed": 27.7,
+        "rank": 25
        },
        "reb": {
-        "allowed": 6.0,
+        "allowed": 5.1,
         "rank": 7
        },
        "ast": {
-        "allowed": 5.7,
-        "rank": 4
+        "allowed": 7.5,
+        "rank": 7
        },
        "fg3": {
-        "allowed": 2.8,
-        "rank": 3
+        "allowed": 3.4,
+        "rank": 19
        }
       }
      },
      {
       "name": "Jrue Holiday",
       "team": "POR",
-      "pos": "G",
+      "pos": "PG",
       "status": "Day-to-day (shoulder), FanDuel Research Sat morning",
       "season": {
        "n": 22,
@@ -5444,34 +5672,36 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 4,
-        "avg": 15.5,
+        "tier": "soft",
+        "n": 10,
+        "avg": 11.5,
         "opps": [
-         "LAL",
          "MEM",
-         "MIL"
+         "NO",
+         "PHX",
+         "SA",
+         "SAC",
+         "UTAH"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 5,
-        "avg": 4.4,
+        "n": 7,
+        "avg": 3.7,
         "opps": [
+         "LAL",
          "MEM",
-         "NO",
-         "NY",
-         "OKC"
+         "MIN",
+         "NO"
         ]
        },
        "ast": {
         "tier": "tough",
-        "n": 13,
-        "avg": 3.8,
+        "n": 12,
+        "avg": 3.5,
         "opps": [
          "MEM",
          "MIN",
-         "NY",
          "OKC",
          "PHX",
          "SA",
@@ -5479,14 +5709,17 @@
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 8,
-        "avg": 2.5,
+        "tier": "middle",
+        "n": 12,
+        "avg": 2.1,
         "opps": [
+         "DEN",
          "GS",
+         "LAL",
          "MEM",
-         "MIN",
-         "PHI",
+         "MIL",
+         "SA",
+         "SAC",
          "UTAH"
         ]
        }
@@ -5501,28 +5734,28 @@
         "n": 22,
         "last10_over": 7,
         "n10": 10,
-        "sim_over": 6,
-        "sim_n": 13,
+        "sim_over": 5,
+        "sim_n": 12,
         "vs_over": 5,
         "vs_n": 6
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 23.1,
-        "rank": 15
+        "allowed": 27.7,
+        "rank": 25
        },
        "reb": {
-        "allowed": 6.0,
+        "allowed": 5.1,
         "rank": 7
        },
        "ast": {
-        "allowed": 5.7,
-        "rank": 4
+        "allowed": 7.5,
+        "rank": 7
        },
        "fg3": {
-        "allowed": 2.8,
-        "rank": 3
+        "allowed": 3.4,
+        "rank": 19
        }
       }
      },
@@ -5614,12 +5847,13 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 7,
-        "avg": 12.7,
+        "n": 8,
+        "avg": 13.0,
         "opps": [
          "MEM",
          "MIN",
          "NY",
+         "PHI",
          "UTAH"
         ]
        },
@@ -5637,25 +5871,28 @@
        },
        "ast": {
         "tier": "soft",
-        "n": 7,
-        "avg": 2.3,
+        "n": 9,
+        "avg": 2.0,
         "opps": [
          "DEN",
          "MEM",
          "MIL",
          "NO",
          "PHI",
-         "PHX"
+         "PHX",
+         "SA"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 7,
+        "n": 11,
         "avg": 0.4,
         "opps": [
          "DEN",
+         "GS",
          "MEM",
          "MIL",
+         "MIN",
          "SAC",
          "UTAH"
         ]
@@ -5664,19 +5901,19 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 19.0,
-        "rank": 6
+        "allowed": 19.7,
+        "rank": 10
        },
        "reb": {
-        "allowed": 13.2,
-        "rank": 5
+        "allowed": 13.7,
+        "rank": 7
        },
        "ast": {
-        "allowed": 4.8,
-        "rank": 25
+        "allowed": 4.9,
+        "rank": 26
        },
        "fg3": {
-        "allowed": 0.9,
+        "allowed": 0.8,
         "rank": 3
        }
       }
@@ -5684,7 +5921,7 @@
      {
       "name": "Ja Morant",
       "team": "POR",
-      "pos": "G",
+      "pos": "PG",
       "status": "",
       "season": {
        "n": 7,
@@ -5723,20 +5960,25 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 2,
-        "avg": 18.5,
+        "tier": "soft",
+        "n": 5,
+        "avg": 15.6,
         "opps": [
-         "LAL",
-         "MEM"
+         "MEM",
+         "NO",
+         "PHX",
+         "SAC",
+         "UTAH"
         ]
        },
        "reb": {
         "tier": "tough",
-        "n": 2,
-        "avg": 2.5,
+        "n": 4,
+        "avg": 2.2,
         "opps": [
+         "LAL",
          "MEM",
+         "MIN",
          "NO"
         ]
        },
@@ -5752,12 +5994,13 @@
         ]
        },
        "fg3": {
-        "tier": "tough",
-        "n": 3,
-        "avg": 1.7,
+        "tier": "middle",
+        "n": 4,
+        "avg": 1.5,
         "opps": [
+         "LAL",
          "MEM",
-         "MIN",
+         "SAC",
          "UTAH"
         ]
        }
@@ -5773,34 +6016,34 @@
         "last10_over": 4,
         "n10": 7,
         "sim_over": 2,
-        "sim_n": 3,
+        "sim_n": 4,
         "vs_over": 1,
         "vs_n": 1
        }
       },
       "opp_def": {
        "pts": {
-        "allowed": 23.1,
-        "rank": 15
+        "allowed": 27.7,
+        "rank": 25
        },
        "reb": {
-        "allowed": 6.0,
+        "allowed": 5.1,
         "rank": 7
        },
        "ast": {
-        "allowed": 5.7,
-        "rank": 4
+        "allowed": 7.5,
+        "rank": 7
        },
        "fg3": {
-        "allowed": 2.8,
-        "rank": 3
+        "allowed": 3.4,
+        "rank": 19
        }
       }
      },
      {
       "name": "Sidy Cissoko",
       "team": "POR",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 22,
@@ -5875,45 +6118,46 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 4,
-        "avg": 7.5,
-        "opps": [
-         "LAL",
-         "MEM",
-         "MIL"
-        ]
-       },
-       "reb": {
         "tier": "tough",
-        "n": 5,
-        "avg": 3.8,
+        "n": 12,
+        "avg": 7.8,
         "opps": [
-         "MEM",
-         "NO",
-         "NY",
-         "OKC"
-        ]
-       },
-       "ast": {
-        "tier": "tough",
-        "n": 13,
-        "avg": 1.8,
-        "opps": [
+         "GS",
          "MEM",
          "MIN",
          "NY",
          "OKC",
-         "PHX",
          "SA",
+         "UTAH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 4.2,
+        "opps": [
+         "GS",
+         "MEM",
+         "NO",
+         "NY"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.4,
+        "opps": [
+         "MEM",
+         "PHX",
          "UTAH"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 8,
-        "avg": 0.5,
+        "n": 9,
+        "avg": 0.7,
         "opps": [
+         "DEN",
          "GS",
          "MEM",
          "MIN",
@@ -5925,27 +6169,27 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 23.1,
-        "rank": 15
-       },
-       "reb": {
-        "allowed": 6.0,
-        "rank": 7
-       },
-       "ast": {
-        "allowed": 5.7,
+        "allowed": 20.8,
         "rank": 4
        },
+       "reb": {
+        "allowed": 6.3,
+        "rank": 9
+       },
+       "ast": {
+        "allowed": 4.3,
+        "rank": 2
+       },
        "fg3": {
-        "allowed": 2.8,
-        "rank": 3
+        "allowed": 2.5,
+        "rank": 2
        }
       }
      },
      {
       "name": "Scoot Henderson",
       "team": "POR",
-      "pos": "G",
+      "pos": "SG",
       "status": "",
       "season": {
        "n": 22,
@@ -6020,45 +6264,46 @@
       ],
       "similar": {
        "pts": {
-        "tier": "middle",
-        "n": 4,
-        "avg": 10.0,
-        "opps": [
-         "LAL",
-         "MEM",
-         "MIL"
-        ]
-       },
-       "reb": {
         "tier": "tough",
-        "n": 5,
-        "avg": 2.6,
+        "n": 12,
+        "avg": 11.6,
         "opps": [
-         "MEM",
-         "NO",
-         "NY",
-         "OKC"
-        ]
-       },
-       "ast": {
-        "tier": "tough",
-        "n": 13,
-        "avg": 1.3,
-        "opps": [
+         "GS",
          "MEM",
          "MIN",
          "NY",
          "OKC",
-         "PHX",
          "SA",
+         "UTAH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 4.0,
+        "opps": [
+         "GS",
+         "MEM",
+         "NO",
+         "NY"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 1.0,
+        "opps": [
+         "MEM",
+         "PHX",
          "UTAH"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 8,
+        "n": 9,
         "avg": 1.4,
         "opps": [
+         "DEN",
          "GS",
          "MEM",
          "MIN",
@@ -6070,20 +6315,20 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 23.1,
-        "rank": 15
-       },
-       "reb": {
-        "allowed": 6.0,
-        "rank": 7
-       },
-       "ast": {
-        "allowed": 5.7,
+        "allowed": 20.8,
         "rank": 4
        },
+       "reb": {
+        "allowed": 6.3,
+        "rank": 9
+       },
+       "ast": {
+        "allowed": 4.3,
+        "rank": 2
+       },
        "fg3": {
-        "allowed": 2.8,
-        "rank": 3
+        "allowed": 2.5,
+        "rank": 2
        }
       }
      },
@@ -6157,11 +6402,12 @@
       "similar": {
        "pts": {
         "tier": "tough",
-        "n": 4,
-        "avg": 3.8,
+        "n": 5,
+        "avg": 4.2,
         "opps": [
          "MIN",
          "NY",
+         "PHI",
          "UTAH"
         ]
        },
@@ -6178,20 +6424,23 @@
        },
        "ast": {
         "tier": "soft",
-        "n": 4,
-        "avg": 1.2,
+        "n": 5,
+        "avg": 1.0,
         "opps": [
          "DEN",
          "PHI",
-         "PHX"
+         "PHX",
+         "SA"
         ]
        },
        "fg3": {
         "tier": "tough",
-        "n": 4,
+        "n": 7,
         "avg": 0.0,
         "opps": [
          "DEN",
+         "GS",
+         "MIN",
          "SAC",
          "UTAH"
         ]
@@ -6200,19 +6449,19 @@
       "lines": {},
       "opp_def": {
        "pts": {
-        "allowed": 19.0,
-        "rank": 6
+        "allowed": 19.7,
+        "rank": 10
        },
        "reb": {
-        "allowed": 13.2,
-        "rank": 5
+        "allowed": 13.7,
+        "rank": 7
        },
        "ast": {
-        "allowed": 4.8,
-        "rank": 25
+        "allowed": 4.9,
+        "rank": 26
        },
        "fg3": {
-        "allowed": 0.9,
+        "allowed": 0.8,
         "rank": 3
        }
       }
@@ -6224,20 +6473,30 @@
  "notes": [
   "Detroit is without Cade Cunningham, Jalen Duren and Taurean Prince (all out, and none has played recently, so the averages already reflect it). Boston's injury report is clean.",
   "Portland's Jrue Holiday (shoulder) and Damian Lillard (calf) are day-to-day; check before betting on Portland guards. Memphis is still without Cameron Boozer.",
-  "Defense ranks tonight come from our own box scores, not Hashtag Basketball, Steezanomics or xEP (those sites could not be reached from this run). ESPN only tags players guard, forward or centre, so the grids have three rows instead of five."
+  "Positions decide which defense row a player is compared with, and sites disagree on them. Positions here follow xEP's labels for tonight (for example Tatum as a power forward, Ausar Thompson as a shooting guard)."
  ],
  "positions": [
-  "G",
-  "F",
+  "PG",
+  "SG",
+  "SF",
+  "PF",
   "C"
  ],
- "dvp_source": "box",
- "headline": "Portland gives guards the fewest assists in the league and forwards the fewest points. Boston shuts down centres, and Detroit gives up the boards to forwards.",
- "dek": "Ranks are per 48 minutes at the position, from this season's box scores. Detroit ranks #7 against guard assists on the season but #22 over its last 10 games, which is the matchup behind today's 12 Days pick, Payton Pritchard over 3.5 assists.",
+ "dvp_source": "hashtag",
+ "headline": "Detroit is the hardest draw in the league for guards but gives up the boards to forwards. Boston shuts down point guards and centres, and Portland gives point guards the fewest assists.",
+ "dek": "Hashtag, Steezanomics and xEP all agree on those. Tonight's 12 Days pick, Payton Pritchard over 3.5 assists, gets a middling matchup: Detroit ranks #12 against point guard assists (#8 on Steezanomics), so the bet leans on his role more than the defense.",
  "sources": [
   {
-   "label": "Defense vs position and player splits: box scores 2024-25 to date (ESPN via sportsdataverse)",
-   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+   "label": "Defense vs position, all 30 teams, PG to C (Hashtag Basketball, updated Dec 5)",
+   "url": "https://hashtagbasketball.com/nba-defense-vs-position"
+  },
+  {
+   "label": "Defense vs position cross-check (Steezanomics, games through Dec 3)",
+   "url": "https://steezanomics.com/lab/nba/defense-vs-position/"
+  },
+  {
+   "label": "Defense vs position cross-check and player positions (xEP)",
+   "url": "https://xep.ai/nba/defense"
   },
   {
    "label": "Lines: BetMGM Celtics-Pistons props (Dec 5)",
@@ -6262,6 +6521,10 @@
   {
    "label": "Damian Lillard day-to-day, calf (FanDuel Research, Dec 4)",
    "url": "https://www.fanduel.com/research/nba/player-news/injuries/damian-lillard-dtd-december-5-2026-against-grizzlies-calf"
+  },
+  {
+   "label": "Box scores 2024-25 to Dec 4, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
   }
  ]
 }

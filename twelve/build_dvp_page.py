@@ -8,8 +8,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STAT = [('pts', 'Points'), ('reb', 'Rebounds'), ('ast', 'Assists'), ('fg3', 'Threes')]
 SHORT = {'pts': 'PTS', 'reb': 'REB', 'ast': 'AST', 'fg3': '3PM'}
 POS = ['PG', 'SG', 'SF', 'PF', 'C']
-NAMES = {'ATL': 'Hawks', 'PHI': '76ers', 'SA': 'Spurs', 'DAL': 'Mavericks'}
+NAMES = {'ATL': 'Hawks', 'PHI': '76ers', 'SA': 'Spurs', 'DAL': 'Mavericks', 'BOS': 'Celtics', 'DET': 'Pistons', 'MEM': 'Grizzlies', 'POR': 'Trail Blazers'}
 e = lambda s: html.escape(str(s))
+GRIDHOW = {
+ 'hashtag': "Each cell is what that defense allows per game to players at the position (Hashtag Basketball, whole season, per 48 minutes at the position), with its rank from #1 (allows the least) to #30. The small numbers are the same rank on Steezanomics, and for points also xEP. A tick means every site puts the team in the same third.",
+ 'box': "Each cell is what that defense has allowed this season to opponents at the position, per 48 minutes played at that position, worked out from every box score (ESPN tags players only as guard, forward or centre), with its rank from #1 (allows the least) to #30. The small number is the same rank over the defense's last 10 games; a tick means the season and recent ranks fall in the same third, so the matchup is not just an early-season leftover."}
 
 def am(p):
     return '' if p is None else (f'+{p}' if p > 0 else str(p))
@@ -31,13 +34,13 @@ def agrees(ranks):
     ts = {tier_word(r) for r in ranks}
     return len(ts) == 1
 
-def defense_grid(team, opp, d):
+def defense_grid(team, opp, d, POS=POS):
     rows = []
     for pos in POS:
         cells = []
         for k, _ in STAT:
             c = d[pos][k]
-            others = [c['steez']] + ([d[pos]['xep_pts']] if k == 'pts' else [])
+            others = [c['steez']] + ([d[pos]['xep_pts']] if k == 'pts' and d[pos].get('xep_pts') is not None else [])
             ok = agrees([c['rank']] + others)
             oth = ' · '.join(f'#{r}' for r in others)
             cells.append(f"<td style='background:{heat(c['rank'])}' title='League average {c['league']}'>"
@@ -116,7 +119,8 @@ def main(date):
     games = []
     for g in O['games']:
         a, h = g['away'], g['home']
-        grids = defense_grid(h, a, g['defense'][h]) + defense_grid(a, h, g['defense'][a])
+        P = O.get('positions', POS)
+        grids = defense_grid(h, a, g['defense'][h], P) + defense_grid(a, h, g['defense'][a], P)
         teams = ''
         for t, o in ((a, h), (h, a)):
             cards = ''.join(player_card(p, o) for p in g['players'][t])
@@ -128,7 +132,7 @@ def main(date):
     out = (tpl.replace('{{DAY}}', e(day)).replace('{{THROUGH}}', e(_d.fromisoformat(O['box_through']).strftime('%b ') + str(_d.fromisoformat(O['box_through']).day)))
            .replace('{{HEADLINE}}', e(O['headline'])).replace('{{DEK}}', e(O['dek']))
            .replace('{{AGREE}}', agree_rows(A)).replace('{{GAMES}}', ''.join(games))
-           .replace('{{NOTES}}', notes).replace('{{SOURCES}}', srcs))
+           .replace('{{GRIDHOW}}', e(GRIDHOW[O.get('dvp_source', 'hashtag')])).replace('{{NOTES}}', notes).replace('{{SOURCES}}', srcs))
     os.makedirs(os.path.join(HERE, 'site'), exist_ok=True)
     path = os.path.join(HERE, 'site', 'matchups.html')
     open(path, 'w').write(out)

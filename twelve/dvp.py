@@ -31,7 +31,31 @@ def load_box():
         b[k] = b[c].astype(float)
     b['pid'] = b.athlete_id.astype(str); b['name'] = b.athlete_display_name
     b['team'] = b.team_abbreviation; b['opp'] = b.opponent_team_abbreviation
-    return b[['season', 'season_type', 'game_id', 'date', 'pid', 'name', 'team', 'opp', 'min', 'starter'] + list(STATS)]
+    b['epos'] = b.athlete_position_abbreviation.fillna('')
+    return b[['season', 'season_type', 'game_id', 'date', 'pid', 'name', 'team', 'opp', 'min', 'starter', 'epos'] + list(STATS)]
+
+def box_dvp(b, recent_n=10):
+    """Defense vs position from our own box scores (used when no Hashtag file is saved for the night, e.g. unattended
+    runs). ESPN tags players G, F or C only. For each defense and position: stats allowed per 48 minutes played by
+    opponents at that position (like Hashtag's per-48-at-position), this regular season; ranked 1 = fewest allowed.
+    'recent' is the same rank over each defense's last `recent_n` games, shown as the cross-check."""
+    cur = b[(b.season == b.season.max()) & (b.season_type == 2) & b.epos.isin(['G', 'F', 'C'])]
+    def table(x):
+        g = x.groupby(['epos', 'opp'])[['min'] + list(STATS)].sum()
+        for k in STATS:
+            g[k] = (g[k] / g['min'] * 48).round(1)
+        g = g.reset_index().rename(columns={'epos': 'POS', 'opp': 'team'})
+        for k in STATS:
+            g[k + '_rank'] = g.groupby('POS')[k].rank(method='min').astype(int)
+            g[k + '_lg'] = g.groupby('POS')[k].transform('mean')
+        return g
+    d = table(cur)
+    last = cur.drop_duplicates(['game_id', 'opp']).sort_values('date').groupby('opp').game_id.apply(lambda s: set(s.tail(recent_n)))
+    rec = cur[[gid in last[o] for gid, o in zip(cur.game_id, cur.opp)]]
+    r = table(rec).set_index(['POS', 'team'])
+    for k in STATS:
+        d[k + '_recent'] = [int(r.loc[(p, t), k + '_rank']) for p, t in zip(d.POS, d.team)]
+    return d
 
 def load_dvp(date):
     d = pd.read_csv(os.path.join(HERE, 'dvp', f'hashtag_{date}.csv'))
@@ -51,14 +75,18 @@ def avg(df):
     return {'n': int(len(df)), 'min': round(df['min'].mean(), 1), **{k: round(df[k].mean(), 1) for k in STATS}}
 
 def main(date, matchups, min_mpg=15.0):
-    b = load_box(); D = load_dvp(date)
-    X = json.load(open(os.path.join(HERE, 'dvp', f'crosscheck_{date}.json')))
+    b = load_box()
+    own = not os.path.exists(os.path.join(HERE, 'dvp', f'hashtag_{date}.csv'))
+    D = box_dvp(b) if own else load_dvp(date)
+    POSL = ('G', 'F', 'C') if own else ('PG', 'SG', 'SF', 'PF', 'C')
+    X = {} if own else json.load(open(os.path.join(HERE, 'dvp', f'crosscheck_{date}.json')))
     L = json.load(open(os.path.join(HERE, 'dvp', f'lines_{date}.json')))
     status = L.get('status', {})
     cur_season = int(b.season.max())
     cur = b[(b.season == cur_season) & (b.season_type == 2)]
     Dix = D.set_index(['POS', 'team'])
     out = {'date': date, 'box_through': str(cur.date.max().date()), 'games': [], 'notes': L.get('notes', []),
+           'positions': list(POSL), 'dvp_source': 'box' if own else 'hashtag',
            'headline': L.get('headline', ''), 'dek': L.get('dek', ''),
            'sources': L.get('sources', [])}
     for m in matchups:
@@ -66,11 +94,11 @@ def main(date, matchups, min_mpg=15.0):
         g = {'away': away, 'home': home, 'kick': L['games'].get(m, ''), 'defense': {}, 'players': {}}
         for t in (away, home):
             g['defense'][t] = {}
-            for pos in ('PG', 'SG', 'SF', 'PF', 'C'):
+            for pos in POSL:
                 r = Dix.loc[(pos, t)]
                 g['defense'][t][pos] = {k: {'allowed': float(r[k]), 'rank': int(r[k + '_rank']), 'league': round(float(r[k + '_lg']), 1),
-                                            'steez': X['steez'][pos][t][i]} for i, k in enumerate(STATS)}
-                g['defense'][t][pos]['xep_pts'] = X['xep_pts'][pos][t]
+                                            'steez': int(r[k + '_recent']) if own else X['steez'][pos][t][i]} for i, k in enumerate(STATS)}
+                g['defense'][t][pos]['xep_pts'] = None if own else X['xep_pts'][pos][t]
         for t, o in ((away, home), (home, away)):
             tg = cur[cur.team == t]
             last5 = tg.drop_duplicates('game_id').sort_values('date').game_id.tail(5)
@@ -83,7 +111,7 @@ def main(date, matchups, min_mpg=15.0):
                     continue
                 if st.lower().startswith('out'):
                     continue
-                pos_raw = X['positions'].get(name)
+                pos_raw = h.epos.iloc[-1] if own else X['positions'].get(name)
                 if not pos_raw:
                     continue
                 pos = pos_raw.rstrip('*')

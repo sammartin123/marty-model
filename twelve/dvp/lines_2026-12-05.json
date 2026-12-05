@@ -1,0 +1,330 @@
+{
+ "games": {
+  "BOS@DET": "Celtics at Pistons, 7:30 PM ET (NBA Cup quarterfinal)",
+  "MEM@POR": "Grizzlies at Trail Blazers, 10:00 PM ET (NBA Cup quarterfinal)"
+ },
+ "lines": {
+  "John Collins": {
+   "pts": {
+    "line": 10.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -120,
+    "u": -110
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 100,
+    "u": -135
+   }
+  },
+  "Jayson Tatum": {
+   "pts": {
+    "line": 26.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 100,
+    "u": -135
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 100,
+    "u": -135
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -150,
+    "u": 110
+   }
+  },
+  "Ausar Thompson": {
+   "pts": {
+    "line": 10.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -115,
+    "u": -115
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 100,
+    "u": -135
+   }
+  },
+  "Paul George": {
+   "pts": {
+    "line": 17.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -115,
+    "u": -115
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 110,
+    "u": -150
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -120,
+    "u": -110
+   }
+  },
+  "Derrick White": {
+   "pts": {
+    "line": 11.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -125,
+    "u": -105
+   }
+  },
+  "Payton Pritchard": {
+   "reb": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -135,
+    "u": 100
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -115,
+    "u": -115
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 130,
+    "u": -175
+   }
+  },
+  "Neemias Queta": {
+   "reb": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -135,
+    "u": 100
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -160,
+    "u": 120
+   }
+  },
+  "Daniss Jenkins": {
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -155,
+    "u": 115
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -150,
+    "u": 110
+   }
+  },
+  "Duncan Robinson": {
+   "ast": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -155,
+    "u": 115
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -125,
+    "u": -105
+   }
+  },
+  "Cedric Coward": {
+   "pts": {
+    "line": 17.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -115,
+    "u": -115
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 105,
+    "u": -140
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -120,
+    "u": -111
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 125,
+    "u": -165
+   }
+  },
+  "Kris Murray": {
+   "pts": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 100,
+    "u": -135
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -105,
+    "u": -125
+   }
+  },
+  "Ty Jerome": {
+   "pts": {
+    "line": 20.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -120,
+    "u": -110
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 110,
+    "u": -150
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 115,
+    "u": -155
+   }
+  },
+  "Deni Avdija": {
+   "pts": {
+    "line": 25.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -115,
+    "u": -115
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 105,
+    "u": -145
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -125,
+    "u": -105
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -165,
+    "u": 125
+   }
+  },
+  "Zach Edey": {
+   "pts": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -135,
+    "u": 100
+   }
+  },
+  "Jaylen Wells": {
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 125,
+    "u": -165
+   }
+  },
+  "Toumani Camara": {
+   "reb": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -135,
+    "u": 100
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 100,
+    "u": -135
+   }
+  },
+  "Jrue Holiday": {
+   "ast": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -160,
+    "u": 120
+   }
+  },
+  "Cam Spencer": {
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 5)",
+    "o": -185,
+    "u": 135
+   }
+  },
+  "Ja Morant": {
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 5)",
+    "o": 115,
+    "u": -155
+   }
+  }
+ },
+ "status": {
+  "Cade Cunningham": "Out (right knee)",
+  "Jalen Duren": "Out (hamstring, ankle)",
+  "Taurean Prince": "Out (knee)",
+  "Jrue Holiday": "Day-to-day (shoulder), FanDuel Research Sat morning",
+  "Damian Lillard": "Day-to-day (calf); has not played since Nov 25"
+ },
+ "notes": [
+  "Detroit is without Cade Cunningham, Jalen Duren and Taurean Prince (all out, and none has played recently, so the averages already reflect it). Boston's injury report is clean.",
+  "Portland's Jrue Holiday (shoulder) and Damian Lillard (calf) are day-to-day; check before betting on Portland guards. Memphis is still without Cameron Boozer.",
+  "Defense ranks tonight come from our own box scores, not Hashtag Basketball, Steezanomics or xEP (those sites could not be reached from this run). ESPN only tags players guard, forward or centre, so the grids have three rows instead of five."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to date (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Lines: BetMGM Celtics-Pistons props (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/celtics-pistons-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "Lines: BetMGM Grizzlies-Trail Blazers props (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/grizzlies-trail-blazers-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "Celtics clean injury report, Pistons out list (Boston.com, Dec 4)",
+   "url": "https://www.boston.com/sports/boston-celtics/2026/12/04/nba-cup-celtics-pistons-injury-report-updates/"
+  },
+  {
+   "label": "Pistons injury report vs Celtics (Yahoo Sports/Heavy, Dec 5)",
+   "url": "https://sports.yahoo.com/nba/articles/pistons-announce-loaded-injury-report-033515424.html"
+  },
+  {
+   "label": "Jrue Holiday day-to-day, shoulder (FanDuel Research, Dec 5)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/jrue-holiday-dtd-december-5-2026-against-grizzlies-shoulder"
+  },
+  {
+   "label": "Damian Lillard day-to-day, calf (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/damian-lillard-dtd-december-5-2026-against-grizzlies-calf"
+  }
+ ],
+ "headline": "Portland gives guards the fewest assists in the league and forwards the fewest points. Boston shuts down centres, and Detroit gives up the boards to forwards.",
+ "dek": "Ranks are per 48 minutes at the position, from this season's box scores. Detroit ranks #7 against guard assists on the season but #22 over its last 10 games, which is the matchup behind today's 12 Days pick, Payton Pritchard over 3.5 assists."
+}

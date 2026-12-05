@@ -80,5 +80,5 @@ see quoted. Publish to the same artifact and push.
 ## 12 Days of Picks (Dec 2 to 13, 2026)
 
 A separate daily pick for Sam lives in `twelve/` with its own page. Follow `twelve/README.md`: one bet a day at
-1.80 to 2.10, NFL on Thu/Sun/Mon, NBA or NHL otherwise, never an under on goals, TDs or baskets. Commit
-`twelve/picks.json` and `twelve/days/` every run.
+1.80 to 2.10, NFL on Thu/Sun/Mon, NBA otherwise (NHL only if a non-NFL day has no NBA game), never an under on goals, TDs or baskets. On NBA days also rebuild the matchup sheet
+(`twelve/README.md` "Matchup sheet"). Commit `twelve/picks.json`, `twelve/days/` and `twelve/dvp/` every run.

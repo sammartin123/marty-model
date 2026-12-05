@@ -8,7 +8,8 @@ to that same artifact (pass its URL).
 ## Rules (from Sam)
 
 - Price 1.80 to 2.10 decimal (-125 to +110). Adjusted / alternate lines are fine if they land in that range.
-- NFL on Thursday, Sunday and Monday; NBA or NHL on the other days.
+- NFL on Thursday, Sunday and Monday; NBA on the other days (Sam, Dec 5: NBA and NFL only). NHL only as a fallback on a
+  non-NFL day with no NBA game at all, and say so in the report.
 - Allowed: game lines, player overs, player unders, Bet Builder combos. Never an under on goals, touchdowns or
   baskets (so no NBA threes-made unders, no NHL goals or points unders).
 - Goal: the best chance of each pick hitting, not a parlay. All 12 in a row is about 1 in 700 even at 58% a pick.
@@ -51,3 +52,10 @@ python3 twelve/build_dvp_page.py <date>              # -> twelve/site/matchups.h
 ```
 
 Page (private artifact): https://claude.ai/artifact/HfcHTjvTAw4ChpJ62W9d7Y. Republish to that same artifact.
+Rebuild it on every NBA day, in the scheduled run too.
+
+Unattended runs cannot reach Hashtag Basketball, Steezanomics or xEP (the fetch needs a person to approve it). When no
+`twelve/dvp/hashtag_<date>.csv` is saved for the night, `dvp.py` builds the defense table from our own box scores
+instead: stats allowed per 48 minutes at the position this season, ranked 1-30, with ESPN's G/F/C positions (three
+rows, not five), and the defense's rank over its last 10 games as the cross-check. Only `lines_<date>.json` (lines,
+status, notes, sources, headline, dek) is needed then. The page says which source it used.

@@ -1,0 +1,6267 @@
+{
+ "date": "2026-12-05",
+ "box_through": "2026-12-04",
+ "games": [
+  {
+   "away": "BOS",
+   "home": "DET",
+   "kick": "Celtics at Pistons, 7:30 PM ET (NBA Cup quarterfinal)",
+   "defense": {
+    "BOS": {
+     "G": {
+      "pts": {
+       "allowed": 20.6,
+       "rank": 1,
+       "league": 22.9,
+       "steez": 3
+      },
+      "reb": {
+       "allowed": 6.2,
+       "rank": 12,
+       "league": 6.2,
+       "steez": 11
+      },
+      "ast": {
+       "allowed": 6.0,
+       "rank": 12,
+       "league": 6.2,
+       "steez": 13
+      },
+      "fg3": {
+       "allowed": 3.0,
+       "rank": 11,
+       "league": 3.2,
+       "steez": 8
+      },
+      "xep_pts": null
+     },
+     "F": {
+      "pts": {
+       "allowed": 21.0,
+       "rank": 5,
+       "league": 22.5,
+       "steez": 9
+      },
+      "reb": {
+       "allowed": 10.5,
+       "rank": 25,
+       "league": 9.7,
+       "steez": 26
+      },
+      "ast": {
+       "allowed": 4.0,
+       "rank": 8,
+       "league": 4.3,
+       "steez": 11
+      },
+      "fg3": {
+       "allowed": 2.6,
+       "rank": 17,
+       "league": 2.5,
+       "steez": 5
+      },
+      "xep_pts": null
+     },
+     "C": {
+      "pts": {
+       "allowed": 18.1,
+       "rank": 3,
+       "league": 20.6,
+       "steez": 1
+      },
+      "reb": {
+       "allowed": 10.7,
+       "rank": 1,
+       "league": 14.6,
+       "steez": 1
+      },
+      "ast": {
+       "allowed": 4.4,
+       "rank": 20,
+       "league": 4.3,
+       "steez": 16
+      },
+      "fg3": {
+       "allowed": 1.5,
+       "rank": 27,
+       "league": 1.1,
+       "steez": 23
+      },
+      "xep_pts": null
+     }
+    },
+    "DET": {
+     "G": {
+      "pts": {
+       "allowed": 20.7,
+       "rank": 2,
+       "league": 22.9,
+       "steez": 6
+      },
+      "reb": {
+       "allowed": 5.4,
+       "rank": 2,
+       "league": 6.2,
+       "steez": 16
+      },
+      "ast": {
+       "allowed": 5.9,
+       "rank": 7,
+       "league": 6.2,
+       "steez": 22
+      },
+      "fg3": {
+       "allowed": 2.9,
+       "rank": 5,
+       "league": 3.2,
+       "steez": 10
+      },
+      "xep_pts": null
+     },
+     "F": {
+      "pts": {
+       "allowed": 21.9,
+       "rank": 15,
+       "league": 22.5,
+       "steez": 11
+      },
+      "reb": {
+       "allowed": 10.8,
+       "rank": 28,
+       "league": 9.7,
+       "steez": 25
+      },
+      "ast": {
+       "allowed": 3.9,
+       "rank": 5,
+       "league": 4.3,
+       "steez": 5
+      },
+      "fg3": {
+       "allowed": 2.2,
+       "rank": 5,
+       "league": 2.5,
+       "steez": 5
+      },
+      "xep_pts": null
+     },
+     "C": {
+      "pts": {
+       "allowed": 19.0,
+       "rank": 6,
+       "league": 20.6,
+       "steez": 2
+      },
+      "reb": {
+       "allowed": 15.9,
+       "rank": 23,
+       "league": 14.6,
+       "steez": 14
+      },
+      "ast": {
+       "allowed": 3.1,
+       "rank": 3,
+       "league": 4.3,
+       "steez": 5
+      },
+      "fg3": {
+       "allowed": 1.0,
+       "rank": 8,
+       "league": 1.1,
+       "steez": 8
+      },
+      "xep_pts": null
+     }
+    }
+   },
+   "players": {
+    "BOS": [
+     {
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 20,
+       "min": 34.6,
+       "pts": 26.0,
+       "reb": 7.2,
+       "ast": 6.9,
+       "fg3": 2.6
+      },
+      "last10": {
+       "n": 10,
+       "min": 35.6,
+       "pts": 25.4,
+       "reb": 8.3,
+       "ast": 6.4,
+       "fg3": 2.7
+      },
+      "vs_opp": {
+       "n": 3,
+       "min": 36.3,
+       "pts": 25.7,
+       "reb": 4.7,
+       "ast": 5.3,
+       "fg3": 3.3
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-10-26",
+        "team": "BOS",
+        "min": 38,
+        "pts": 37,
+        "reb": 4,
+        "ast": 2,
+        "fg3": 6
+       },
+       {
+        "date": "2025-02-26",
+        "team": "BOS",
+        "min": 33,
+        "pts": 27,
+        "reb": 6,
+        "ast": 3,
+        "fg3": 4
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 38,
+        "pts": 13,
+        "reb": 4,
+        "ast": 11,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 22.4,
+        "opps": [
+         "CHA",
+         "DET",
+         "GS",
+         "PHI"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 4,
+        "avg": 5.8,
+        "opps": [
+         "ATL",
+         "DET",
+         "MIL",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 7.3,
+        "opps": [
+         "ATL",
+         "CHA",
+         "DET",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 1.3,
+        "opps": [
+         "CHI",
+         "DET",
+         "HOU",
+         "SA",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 26.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 100,
+        "u": -135,
+        "over": 7,
+        "n": 20,
+        "last10_over": 3,
+        "n10": 10,
+        "sim_over": 2,
+        "sim_n": 5,
+        "vs_over": 2,
+        "vs_n": 3
+       },
+       "ast": {
+        "line": 6.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 100,
+        "u": -135,
+        "over": 12,
+        "n": 20,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 6,
+        "vs_over": 1,
+        "vs_n": 3
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -150,
+        "u": 110,
+        "over": 9,
+        "n": 20,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 0,
+        "sim_n": 6,
+        "vs_over": 2,
+        "vs_n": 3
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.9,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 10.8,
+        "rank": 28
+       },
+       "ast": {
+        "allowed": 3.9,
+        "rank": 5
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Paul George",
+      "team": "BOS",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 18,
+       "min": 30.2,
+       "pts": 19.3,
+       "reb": 5.0,
+       "ast": 4.0,
+       "fg3": 3.2
+      },
+      "last10": {
+       "n": 10,
+       "min": 30.0,
+       "pts": 19.0,
+       "reb": 4.6,
+       "ast": 3.6,
+       "fg3": 3.2
+      },
+      "vs_opp": {
+       "n": 4,
+       "min": 28.8,
+       "pts": 20.8,
+       "reb": 4.8,
+       "ast": 3.0,
+       "fg3": 3.2
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-30",
+        "team": "PHI",
+        "min": 26,
+        "pts": 11,
+        "reb": 8,
+        "ast": 5,
+        "fg3": 1
+       },
+       {
+        "date": "2025-02-07",
+        "team": "PHI",
+        "min": 30,
+        "pts": 14,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 2
+       },
+       {
+        "date": "2026-04-04",
+        "team": "PHI",
+        "min": 28,
+        "pts": 20,
+        "reb": 5,
+        "ast": 4,
+        "fg3": 3
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 31,
+        "pts": 38,
+        "reb": 5,
+        "ast": 3,
+        "fg3": 7
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 4,
+        "avg": 25.8,
+        "opps": [
+         "CHA",
+         "DET",
+         "PHI"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 5,
+        "avg": 3.6,
+        "opps": [
+         "ATL",
+         "DET",
+         "MIL",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.2,
+        "opps": [
+         "ATL",
+         "CHA",
+         "DET",
+         "PHI"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 3.2,
+        "opps": [
+         "CHI",
+         "DET",
+         "SA"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 17.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -115,
+        "u": -115,
+        "over": 10,
+        "n": 18,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 4,
+        "vs_over": 2,
+        "vs_n": 4
+       },
+       "ast": {
+        "line": 3.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 110,
+        "u": -150,
+        "over": 9,
+        "n": 18,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 1,
+        "sim_n": 5,
+        "vs_over": 2,
+        "vs_n": 4
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -120,
+        "u": -110,
+        "over": 10,
+        "n": 18,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 2,
+        "sim_n": 4,
+        "vs_over": 2,
+        "vs_n": 4
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.9,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 10.8,
+        "rank": 28
+       },
+       "ast": {
+        "allowed": 3.9,
+        "rank": 5
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Derrick White",
+      "team": "BOS",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 21,
+       "min": 29.7,
+       "pts": 12.7,
+       "reb": 3.1,
+       "ast": 4.9,
+       "fg3": 1.9
+      },
+      "last10": {
+       "n": 10,
+       "min": 30.4,
+       "pts": 13.3,
+       "reb": 3.2,
+       "ast": 4.6,
+       "fg3": 2.2
+      },
+      "vs_opp": {
+       "n": 9,
+       "min": 35.4,
+       "pts": 18.4,
+       "reb": 4.7,
+       "ast": 4.6,
+       "fg3": 3.6
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-10-26",
+        "team": "BOS",
+        "min": 39,
+        "pts": 17,
+        "reb": 6,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2024-12-04",
+        "team": "BOS",
+        "min": 38,
+        "pts": 14,
+        "reb": 4,
+        "ast": 11,
+        "fg3": 3
+       },
+       {
+        "date": "2024-12-12",
+        "team": "BOS",
+        "min": 31,
+        "pts": 23,
+        "reb": 2,
+        "ast": 4,
+        "fg3": 7
+       },
+       {
+        "date": "2025-02-26",
+        "team": "BOS",
+        "min": 31,
+        "pts": 18,
+        "reb": 3,
+        "ast": 3,
+        "fg3": 5
+       },
+       {
+        "date": "2025-10-26",
+        "team": "BOS",
+        "min": 37,
+        "pts": 15,
+        "reb": 4,
+        "ast": 3,
+        "fg3": 3
+       },
+       {
+        "date": "2025-11-26",
+        "team": "BOS",
+        "min": 31,
+        "pts": 27,
+        "reb": 7,
+        "ast": 3,
+        "fg3": 6
+       },
+       {
+        "date": "2025-12-15",
+        "team": "BOS",
+        "min": 38,
+        "pts": 31,
+        "reb": 6,
+        "ast": 1,
+        "fg3": 5
+       },
+       {
+        "date": "2026-01-19",
+        "team": "BOS",
+        "min": 38,
+        "pts": 4,
+        "reb": 9,
+        "ast": 5,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 36,
+        "pts": 17,
+        "reb": 1,
+        "ast": 8,
+        "fg3": 3
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 11.4,
+        "opps": [
+         "ATL",
+         "DEN",
+         "DET",
+         "GS",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.2,
+        "opps": [
+         "ATL",
+         "DET",
+         "HOU",
+         "NY",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 4.3,
+        "opps": [
+         "DET",
+         "HOU",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 2.2,
+        "opps": [
+         "ATL",
+         "DET",
+         "GS",
+         "PHI",
+         "TOR",
+         "WSH"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 11.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -125,
+        "u": -105,
+        "over": 14,
+        "n": 21,
+        "last10_over": 8,
+        "n10": 10,
+        "sim_over": 7,
+        "sim_n": 10,
+        "vs_over": 8,
+        "vs_n": 9
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.7,
+        "rank": 2
+       },
+       "reb": {
+        "allowed": 5.4,
+        "rank": 2
+       },
+       "ast": {
+        "allowed": 5.9,
+        "rank": 7
+       },
+       "fg3": {
+        "allowed": 2.9,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Payton Pritchard",
+      "team": "BOS",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 27.9,
+       "pts": 13.0,
+       "reb": 3.0,
+       "ast": 4.1,
+       "fg3": 2.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 28.6,
+       "pts": 12.6,
+       "reb": 2.6,
+       "ast": 4.7,
+       "fg3": 2.5
+      },
+      "vs_opp": {
+       "n": 9,
+       "min": 31.1,
+       "pts": 18.4,
+       "reb": 4.4,
+       "ast": 3.7,
+       "fg3": 3.9
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-10-26",
+        "team": "BOS",
+        "min": 19,
+        "pts": 19,
+        "reb": 2,
+        "ast": 0,
+        "fg3": 5
+       },
+       {
+        "date": "2024-12-04",
+        "team": "BOS",
+        "min": 34,
+        "pts": 19,
+        "reb": 5,
+        "ast": 4,
+        "fg3": 5
+       },
+       {
+        "date": "2024-12-12",
+        "team": "BOS",
+        "min": 31,
+        "pts": 27,
+        "reb": 4,
+        "ast": 10,
+        "fg3": 7
+       },
+       {
+        "date": "2025-02-26",
+        "team": "BOS",
+        "min": 31,
+        "pts": 18,
+        "reb": 3,
+        "ast": 4,
+        "fg3": 5
+       },
+       {
+        "date": "2025-10-26",
+        "team": "BOS",
+        "min": 34,
+        "pts": 21,
+        "reb": 10,
+        "ast": 4,
+        "fg3": 2
+       },
+       {
+        "date": "2025-11-26",
+        "team": "BOS",
+        "min": 34,
+        "pts": 16,
+        "reb": 5,
+        "ast": 2,
+        "fg3": 4
+       },
+       {
+        "date": "2025-12-15",
+        "team": "BOS",
+        "min": 35,
+        "pts": 12,
+        "reb": 4,
+        "ast": 5,
+        "fg3": 2
+       },
+       {
+        "date": "2026-01-19",
+        "team": "BOS",
+        "min": 34,
+        "pts": 17,
+        "reb": 3,
+        "ast": 3,
+        "fg3": 3
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 28,
+        "pts": 17,
+        "reb": 4,
+        "ast": 1,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 12.0,
+        "opps": [
+         "ATL",
+         "DEN",
+         "DET",
+         "GS",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.4,
+        "opps": [
+         "ATL",
+         "DET",
+         "HOU",
+         "NY",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 4.2,
+        "opps": [
+         "DET",
+         "HOU",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 2.5,
+        "opps": [
+         "ATL",
+         "DET",
+         "GS",
+         "PHI",
+         "TOR",
+         "WSH"
+        ]
+       }
+      },
+      "lines": {
+       "reb": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -135,
+        "u": 100,
+        "over": 12,
+        "n": 22,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 5,
+        "vs_over": 8,
+        "vs_n": 9
+       },
+       "ast": {
+        "line": 3.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -115,
+        "u": -115,
+        "over": 14,
+        "n": 22,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 6,
+        "vs_over": 5,
+        "vs_n": 9
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 130,
+        "u": -175,
+        "over": 10,
+        "n": 22,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 2,
+        "sim_n": 6,
+        "vs_over": 6,
+        "vs_n": 9
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.7,
+        "rank": 2
+       },
+       "reb": {
+        "allowed": 5.4,
+        "rank": 2
+       },
+       "ast": {
+        "allowed": 5.9,
+        "rank": 7
+       },
+       "fg3": {
+        "allowed": 2.9,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Neemias Queta",
+      "team": "BOS",
+      "pos": "C",
+      "status": "",
+      "season": {
+       "n": 21,
+       "min": 23.6,
+       "pts": 10.7,
+       "reb": 7.4,
+       "ast": 1.9,
+       "fg3": 0.2
+      },
+      "last10": {
+       "n": 10,
+       "min": 25.7,
+       "pts": 12.5,
+       "reb": 8.8,
+       "ast": 2.0,
+       "fg3": 0.3
+      },
+      "vs_opp": {
+       "n": 6,
+       "min": 23.2,
+       "pts": 4.5,
+       "reb": 4.7,
+       "ast": 1.5,
+       "fg3": 0.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-12-12",
+        "team": "BOS",
+        "min": 18,
+        "pts": 4,
+        "reb": 2,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-02-26",
+        "team": "BOS",
+        "min": 11,
+        "pts": 0,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-10-26",
+        "team": "BOS",
+        "min": 26,
+        "pts": 4,
+        "reb": 6,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-15",
+        "team": "BOS",
+        "min": 34,
+        "pts": 6,
+        "reb": 7,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-19",
+        "team": "BOS",
+        "min": 28,
+        "pts": 10,
+        "reb": 8,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 22,
+        "pts": 3,
+        "reb": 4,
+        "ast": 2,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 9.8,
+        "opps": [
+         "CHA",
+         "DAL",
+         "DET",
+         "HOU",
+         "NY",
+         "ORL"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 8,
+        "avg": 7.1,
+        "opps": [
+         "CHI",
+         "DEN",
+         "DET",
+         "MIL",
+         "SAC",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 1.4,
+        "opps": [
+         "BKN",
+         "DAL",
+         "DET",
+         "HOU",
+         "NY",
+         "SA",
+         "SAC"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 9,
+        "avg": 0.3,
+        "opps": [
+         "ATL",
+         "DAL",
+         "DEN",
+         "DET",
+         "HOU",
+         "MIL",
+         "SAC"
+        ]
+       }
+      },
+      "lines": {
+       "reb": {
+        "line": 6.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -135,
+        "u": 100,
+        "over": 8,
+        "n": 21,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 8,
+        "vs_over": 2,
+        "vs_n": 6
+       },
+       "ast": {
+        "line": 1.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -160,
+        "u": 120,
+        "over": 12,
+        "n": 21,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 8,
+        "vs_over": 2,
+        "vs_n": 6
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 19.0,
+        "rank": 6
+       },
+       "reb": {
+        "allowed": 15.9,
+        "rank": 23
+       },
+       "ast": {
+        "allowed": 3.1,
+        "rank": 3
+       },
+       "fg3": {
+        "allowed": 1.0,
+        "rank": 8
+       }
+      }
+     },
+     {
+      "name": "Sam Hauser",
+      "team": "BOS",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 21.1,
+       "pts": 8.1,
+       "reb": 3.0,
+       "ast": 1.2,
+       "fg3": 2.3
+      },
+      "last10": {
+       "n": 10,
+       "min": 21.3,
+       "pts": 8.1,
+       "reb": 2.5,
+       "ast": 1.3,
+       "fg3": 2.4
+      },
+      "vs_opp": {
+       "n": 7,
+       "min": 19.0,
+       "pts": 9.0,
+       "reb": 2.6,
+       "ast": 0.6,
+       "fg3": 2.3
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-12-04",
+        "team": "BOS",
+        "min": 31,
+        "pts": 20,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 5
+       },
+       {
+        "date": "2025-02-26",
+        "team": "BOS",
+        "min": 12,
+        "pts": 3,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2025-10-26",
+        "team": "BOS",
+        "min": 24,
+        "pts": 8,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 2
+       },
+       {
+        "date": "2025-11-26",
+        "team": "BOS",
+        "min": 17,
+        "pts": 5,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2025-12-15",
+        "team": "BOS",
+        "min": 4,
+        "pts": 0,
+        "reb": 0,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-19",
+        "team": "BOS",
+        "min": 27,
+        "pts": 16,
+        "reb": 5,
+        "ast": 1,
+        "fg3": 4
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 18,
+        "pts": 11,
+        "reb": 4,
+        "ast": 1,
+        "fg3": 3
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 8.8,
+        "opps": [
+         "CHA",
+         "DET",
+         "GS",
+         "PHI"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 5,
+        "avg": 2.8,
+        "opps": [
+         "ATL",
+         "DET",
+         "MIL",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 1.2,
+        "opps": [
+         "ATL",
+         "CHA",
+         "DET",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 2.0,
+        "opps": [
+         "CHI",
+         "DET",
+         "HOU",
+         "SA",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 21.9,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 10.8,
+        "rank": 28
+       },
+       "ast": {
+        "allowed": 3.9,
+        "rank": 5
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Baylor Scheierman",
+      "team": "BOS",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 18.6,
+       "pts": 6.1,
+       "reb": 3.6,
+       "ast": 1.3,
+       "fg3": 1.3
+      },
+      "last10": {
+       "n": 10,
+       "min": 16.1,
+       "pts": 6.1,
+       "reb": 3.2,
+       "ast": 1.2,
+       "fg3": 1.1
+      },
+      "vs_opp": {
+       "n": 6,
+       "min": 14.7,
+       "pts": 4.2,
+       "reb": 1.5,
+       "ast": 0.5,
+       "fg3": 1.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-02-26",
+        "team": "BOS",
+        "min": 5,
+        "pts": 1,
+        "reb": 0,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-10-26",
+        "team": "BOS",
+        "min": 5,
+        "pts": 0,
+        "reb": 2,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-11-26",
+        "team": "BOS",
+        "min": 30,
+        "pts": 13,
+        "reb": 3,
+        "ast": 1,
+        "fg3": 3
+       },
+       {
+        "date": "2025-12-15",
+        "team": "BOS",
+        "min": 15,
+        "pts": 0,
+        "reb": 0,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-19",
+        "team": "BOS",
+        "min": 15,
+        "pts": 3,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 18,
+        "pts": 8,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 4.9,
+        "opps": [
+         "ATL",
+         "DEN",
+         "DET",
+         "GS",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 3.6,
+        "opps": [
+         "ATL",
+         "DET",
+         "HOU",
+         "NY",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 0.8,
+        "opps": [
+         "DET",
+         "HOU",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 1.7,
+        "opps": [
+         "ATL",
+         "DET",
+         "GS",
+         "PHI",
+         "TOR",
+         "WSH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 20.7,
+        "rank": 2
+       },
+       "reb": {
+        "allowed": 5.4,
+        "rank": 2
+       },
+       "ast": {
+        "allowed": 5.9,
+        "rank": 7
+       },
+       "fg3": {
+        "allowed": 2.9,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "pos": "C",
+      "status": "",
+      "season": {
+       "n": 16,
+       "min": 17.7,
+       "pts": 4.9,
+       "reb": 5.5,
+       "ast": 0.8,
+       "fg3": 0.0
+      },
+      "last10": {
+       "n": 10,
+       "min": 16.8,
+       "pts": 4.2,
+       "reb": 6.1,
+       "ast": 1.0,
+       "fg3": 0.0
+      },
+      "vs_opp": {
+       "n": 10,
+       "min": 18.1,
+       "pts": 3.9,
+       "reb": 5.6,
+       "ast": 0.3,
+       "fg3": 0.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-04-19",
+        "team": "NY",
+        "min": 18,
+        "pts": 6,
+        "reb": 6,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-04-21",
+        "team": "NY",
+        "min": 20,
+        "pts": 0,
+        "reb": 7,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-04-24",
+        "team": "NY",
+        "min": 16,
+        "pts": 2,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-04-27",
+        "team": "NY",
+        "min": 9,
+        "pts": 0,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-04-29",
+        "team": "NY",
+        "min": 23,
+        "pts": 13,
+        "reb": 11,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-05-01",
+        "team": "NY",
+        "min": 13,
+        "pts": 1,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-05",
+        "team": "NY",
+        "min": 25,
+        "pts": 2,
+        "reb": 10,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-02-06",
+        "team": "NY",
+        "min": 20,
+        "pts": 4,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-02-19",
+        "team": "NY",
+        "min": 19,
+        "pts": 7,
+        "reb": 6,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "BOS",
+        "min": 18,
+        "pts": 4,
+        "reb": 3,
+        "ast": 1,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 3.6,
+        "opps": [
+         "CHA",
+         "DAL",
+         "DET",
+         "HOU",
+         "NY",
+         "ORL"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 6,
+        "avg": 5.8,
+        "opps": [
+         "CHI",
+         "DEN",
+         "DET",
+         "MIL"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 0.7,
+        "opps": [
+         "BKN",
+         "DAL",
+         "DET",
+         "HOU",
+         "NY"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 0.0,
+        "opps": [
+         "DAL",
+         "DEN",
+         "DET",
+         "HOU",
+         "MIL"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 19.0,
+        "rank": 6
+       },
+       "reb": {
+        "allowed": 15.9,
+        "rank": 23
+       },
+       "ast": {
+        "allowed": 3.1,
+        "rank": 3
+       },
+       "fg3": {
+        "allowed": 1.0,
+        "rank": 8
+       }
+      }
+     }
+    ],
+    "DET": [
+     {
+      "name": "Daniss Jenkins",
+      "team": "DET",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 21,
+       "min": 31.0,
+       "pts": 13.8,
+       "reb": 3.7,
+       "ast": 4.4,
+       "fg3": 2.0
+      },
+      "last10": {
+       "n": 10,
+       "min": 35.1,
+       "pts": 14.2,
+       "reb": 3.5,
+       "ast": 4.6,
+       "fg3": 1.7
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 7.6,
+       "pts": 0.6,
+       "reb": 0.6,
+       "ast": 1.0,
+       "fg3": 0.2
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-02-26",
+        "team": "DET",
+        "min": 2,
+        "pts": 0,
+        "reb": 0,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-10-26",
+        "team": "DET",
+        "min": 10,
+        "pts": 0,
+        "reb": 0,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-11-26",
+        "team": "DET",
+        "min": 8,
+        "pts": 0,
+        "reb": 0,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-15",
+        "team": "DET",
+        "min": 3,
+        "pts": 0,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 15,
+        "pts": 3,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 11,
+        "avg": 13.1,
+        "opps": [
+         "ATL",
+         "BOS",
+         "DEN",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 3.5,
+        "opps": [
+         "BKN",
+         "BOS",
+         "DEN",
+         "LAL",
+         "MIA",
+         "ORL"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 11,
+        "avg": 4.5,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "MIA",
+         "MIL",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 2.2,
+        "opps": [
+         "BKN",
+         "BOS",
+         "DEN",
+         "LAL",
+         "NO",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       }
+      },
+      "lines": {
+       "reb": {
+        "line": 3.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -155,
+        "u": 115,
+        "over": 12,
+        "n": 21,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 5,
+        "sim_n": 8,
+        "vs_over": 0,
+        "vs_n": 5
+       },
+       "fg3": {
+        "line": 1.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -150,
+        "u": 110,
+        "over": 11,
+        "n": 21,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 9,
+        "vs_over": 0,
+        "vs_n": 5
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.6,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 6.2,
+        "rank": 12
+       },
+       "ast": {
+        "allowed": 6.0,
+        "rank": 12
+       },
+       "fg3": {
+        "allowed": 3.0,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Ausar Thompson",
+      "team": "DET",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 20,
+       "min": 29.7,
+       "pts": 10.8,
+       "reb": 8.0,
+       "ast": 5.5,
+       "fg3": 0.0
+      },
+      "last10": {
+       "n": 10,
+       "min": 30.7,
+       "pts": 11.5,
+       "reb": 7.2,
+       "ast": 5.9,
+       "fg3": 0.0
+      },
+      "vs_opp": {
+       "n": 7,
+       "min": 26.6,
+       "pts": 9.3,
+       "reb": 7.6,
+       "ast": 2.0,
+       "fg3": 0.1
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-12-12",
+        "team": "DET",
+        "min": 13,
+        "pts": 4,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-02-26",
+        "team": "DET",
+        "min": 27,
+        "pts": 7,
+        "reb": 6,
+        "ast": 2,
+        "fg3": 0
+       },
+       {
+        "date": "2025-10-26",
+        "team": "DET",
+        "min": 36,
+        "pts": 21,
+        "reb": 12,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2025-11-26",
+        "team": "DET",
+        "min": 26,
+        "pts": 8,
+        "reb": 8,
+        "ast": 2,
+        "fg3": 1
+       },
+       {
+        "date": "2025-12-15",
+        "team": "DET",
+        "min": 23,
+        "pts": 7,
+        "reb": 6,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-19",
+        "team": "DET",
+        "min": 28,
+        "pts": 7,
+        "reb": 7,
+        "ast": 2,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 33,
+        "pts": 11,
+        "reb": 11,
+        "ast": 5,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 11.7,
+        "opps": [
+         "ATL",
+         "BOS",
+         "DEN",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 7.6,
+        "opps": [
+         "BKN",
+         "BOS",
+         "DEN",
+         "LAL",
+         "MIA",
+         "ORL"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 10,
+        "avg": 4.6,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "MIA",
+         "MIL",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 0.0,
+        "opps": [
+         "BKN",
+         "BOS",
+         "DEN",
+         "LAL",
+         "NO",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 10.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -115,
+        "u": -115,
+        "over": 12,
+        "n": 20,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 7,
+        "sim_n": 10,
+        "vs_over": 2,
+        "vs_n": 7
+       },
+       "reb": {
+        "line": 7.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 100,
+        "u": -135,
+        "over": 10,
+        "n": 20,
+        "last10_over": 4,
+        "n10": 10,
+        "sim_over": 5,
+        "sim_n": 8,
+        "vs_over": 3,
+        "vs_n": 7
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.6,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 6.2,
+        "rank": 12
+       },
+       "ast": {
+        "allowed": 6.0,
+        "rank": 12
+       },
+       "fg3": {
+        "allowed": 3.0,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Duncan Robinson",
+      "team": "DET",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 14,
+       "min": 29.6,
+       "pts": 16.2,
+       "reb": 1.8,
+       "ast": 2.0,
+       "fg3": 3.6
+      },
+      "last10": {
+       "n": 10,
+       "min": 29.4,
+       "pts": 15.6,
+       "reb": 1.9,
+       "ast": 1.9,
+       "fg3": 3.3
+      },
+      "vs_opp": {
+       "n": 8,
+       "min": 26.9,
+       "pts": 9.8,
+       "reb": 2.5,
+       "ast": 2.2,
+       "fg3": 2.4
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-12-02",
+        "team": "MIA",
+        "min": 20,
+        "pts": 5,
+        "reb": 3,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2025-02-10",
+        "team": "MIA",
+        "min": 23,
+        "pts": 5,
+        "reb": 2,
+        "ast": 5,
+        "fg3": 1
+       },
+       {
+        "date": "2025-03-14",
+        "team": "MIA",
+        "min": 26,
+        "pts": 6,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 2
+       },
+       {
+        "date": "2025-10-26",
+        "team": "DET",
+        "min": 30,
+        "pts": 8,
+        "reb": 4,
+        "ast": 1,
+        "fg3": 2
+       },
+       {
+        "date": "2025-11-26",
+        "team": "DET",
+        "min": 30,
+        "pts": 11,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 3
+       },
+       {
+        "date": "2025-12-15",
+        "team": "DET",
+        "min": 26,
+        "pts": 7,
+        "reb": 1,
+        "ast": 2,
+        "fg3": 1
+       },
+       {
+        "date": "2026-01-19",
+        "team": "DET",
+        "min": 32,
+        "pts": 15,
+        "reb": 3,
+        "ast": 2,
+        "fg3": 5
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 28,
+        "pts": 21,
+        "reb": 2,
+        "ast": 2,
+        "fg3": 5
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 14.2,
+        "opps": [
+         "BOS",
+         "LAL",
+         "MEM",
+         "NY"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 5,
+        "avg": 2.0,
+        "opps": [
+         "BOS",
+         "MIA",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 2.3,
+        "opps": [
+         "BOS",
+         "CHA",
+         "LAL",
+         "MEM",
+         "PHI"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 3.9,
+        "opps": [
+         "BKN",
+         "BOS",
+         "LAL",
+         "MIA",
+         "NY",
+         "PHI"
+        ]
+       }
+      },
+      "lines": {
+       "ast": {
+        "line": 1.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -155,
+        "u": 115,
+        "over": 11,
+        "n": 14,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 6,
+        "sim_n": 7,
+        "vs_over": 6,
+        "vs_n": 8
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -125,
+        "u": -105,
+        "over": 9,
+        "n": 14,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 5,
+        "sim_n": 8,
+        "vs_over": 3,
+        "vs_n": 8
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.0,
+        "rank": 5
+       },
+       "reb": {
+        "allowed": 10.5,
+        "rank": 25
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.6,
+        "rank": 17
+       }
+      }
+     },
+     {
+      "name": "Kevin Huerter",
+      "team": "DET",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 20,
+       "min": 27.0,
+       "pts": 9.9,
+       "reb": 3.1,
+       "ast": 3.0,
+       "fg3": 1.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 30.9,
+       "pts": 11.0,
+       "reb": 3.7,
+       "ast": 3.7,
+       "fg3": 1.1
+      },
+      "vs_opp": {
+       "n": 4,
+       "min": 20.2,
+       "pts": 6.2,
+       "reb": 3.0,
+       "ast": 1.2,
+       "fg3": 0.8
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-01-10",
+        "team": "SAC",
+        "min": 19,
+        "pts": 2,
+        "reb": 0,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-05",
+        "team": "CHI",
+        "min": 20,
+        "pts": 8,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-24",
+        "team": "CHI",
+        "min": 24,
+        "pts": 12,
+        "reb": 6,
+        "ast": 3,
+        "fg3": 2
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 18,
+        "pts": 3,
+        "reb": 3,
+        "ast": 2,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 8.6,
+        "opps": [
+         "ATL",
+         "BOS",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 7,
+        "avg": 3.9,
+        "opps": [
+         "BKN",
+         "BOS",
+         "LAL",
+         "MIA",
+         "ORL"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 11,
+        "avg": 3.2,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "MIA",
+         "MIL",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 1.5,
+        "opps": [
+         "BKN",
+         "BOS",
+         "LAL",
+         "NO",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 20.6,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 6.2,
+        "rank": 12
+       },
+       "ast": {
+        "allowed": 6.0,
+        "rank": 12
+       },
+       "fg3": {
+        "allowed": 3.0,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Paul Reed",
+      "team": "DET",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 20,
+       "min": 25.9,
+       "pts": 11.8,
+       "reb": 7.2,
+       "ast": 2.1,
+       "fg3": 0.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 25.8,
+       "pts": 12.1,
+       "reb": 6.9,
+       "ast": 2.1,
+       "fg3": 0.3
+      },
+      "vs_opp": {
+       "n": 3,
+       "min": 11.7,
+       "pts": 4.0,
+       "reb": 3.0,
+       "ast": 2.0,
+       "fg3": 0.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-12-12",
+        "team": "DET",
+        "min": 15,
+        "pts": 4,
+        "reb": 0,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2025-02-26",
+        "team": "DET",
+        "min": 3,
+        "pts": 2,
+        "reb": 3,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 17,
+        "pts": 6,
+        "reb": 6,
+        "ast": 2,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 10.5,
+        "opps": [
+         "BOS",
+         "LAL",
+         "MEM",
+         "NY",
+         "SA",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 8,
+        "avg": 8.2,
+        "opps": [
+         "ATL",
+         "BOS",
+         "MIA",
+         "MIL",
+         "NO",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 1.9,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "LAL",
+         "MEM",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 0.3,
+        "opps": [
+         "BKN",
+         "BOS",
+         "LAL",
+         "MIA",
+         "NO",
+         "NY",
+         "PHI"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 21.0,
+        "rank": 5
+       },
+       "reb": {
+        "allowed": 10.5,
+        "rank": 25
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.6,
+        "rank": 17
+       }
+      }
+     },
+     {
+      "name": "John Collins",
+      "team": "DET",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 21,
+       "min": 25.6,
+       "pts": 11.8,
+       "reb": 5.4,
+       "ast": 0.7,
+       "fg3": 1.5
+      },
+      "last10": {
+       "n": 10,
+       "min": 24.9,
+       "pts": 13.0,
+       "reb": 4.9,
+       "ast": 0.7,
+       "fg3": 2.0
+      },
+      "vs_opp": {
+       "n": 4,
+       "min": 29.5,
+       "pts": 18.2,
+       "reb": 4.8,
+       "ast": 0.8,
+       "fg3": 1.5
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-03-10",
+        "team": "UTAH",
+        "min": 34,
+        "pts": 28,
+        "reb": 10,
+        "ast": 2,
+        "fg3": 2
+       },
+       {
+        "date": "2025-11-16",
+        "team": "LAC",
+        "min": 30,
+        "pts": 17,
+        "reb": 2,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2026-01-03",
+        "team": "LAC",
+        "min": 29,
+        "pts": 22,
+        "reb": 2,
+        "ast": 0,
+        "fg3": 3
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 25,
+        "pts": 6,
+        "reb": 5,
+        "ast": 1,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 6.3,
+        "opps": [
+         "BOS",
+         "LAL",
+         "MEM",
+         "NY",
+         "SA",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 8,
+        "avg": 6.8,
+        "opps": [
+         "ATL",
+         "BOS",
+         "MIA",
+         "MIL",
+         "NO",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 0.7,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "LAL",
+         "MEM",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 1.6,
+        "opps": [
+         "BKN",
+         "BOS",
+         "LAL",
+         "MIA",
+         "NO",
+         "NY",
+         "PHI"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 10.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -120,
+        "u": -110,
+        "over": 10,
+        "n": 21,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 1,
+        "sim_n": 6,
+        "vs_over": 3,
+        "vs_n": 4
+       },
+       "reb": {
+        "line": 5.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 100,
+        "u": -135,
+        "over": 10,
+        "n": 21,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 6,
+        "sim_n": 8,
+        "vs_over": 1,
+        "vs_n": 4
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.0,
+        "rank": 5
+       },
+       "reb": {
+        "allowed": 10.5,
+        "rank": 25
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.6,
+        "rank": 17
+       }
+      }
+     },
+     {
+      "name": "Isaiah Joe",
+      "team": "DET",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 11,
+       "min": 23.5,
+       "pts": 14.5,
+       "reb": 2.3,
+       "ast": 2.4,
+       "fg3": 2.9
+      },
+      "last10": {
+       "n": 10,
+       "min": 23.9,
+       "pts": 15.2,
+       "reb": 2.3,
+       "ast": 2.4,
+       "fg3": 3.0
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 17.2,
+       "pts": 6.4,
+       "reb": 1.4,
+       "ast": 1.2,
+       "fg3": 1.4
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-01-05",
+        "team": "OKC",
+        "min": 17,
+        "pts": 6,
+        "reb": 2,
+        "ast": 2,
+        "fg3": 2
+       },
+       {
+        "date": "2025-03-12",
+        "team": "OKC",
+        "min": 25,
+        "pts": 11,
+        "reb": 2,
+        "ast": 2,
+        "fg3": 2
+       },
+       {
+        "date": "2026-03-12",
+        "team": "OKC",
+        "min": 13,
+        "pts": 2,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-03-25",
+        "team": "OKC",
+        "min": 12,
+        "pts": 5,
+        "reb": 0,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 19,
+        "pts": 8,
+        "reb": 2,
+        "ast": 2,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 15.2,
+        "opps": [
+         "ATL",
+         "BOS",
+         "DEN",
+         "ORL",
+         "PHI"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 3.8,
+        "opps": [
+         "BOS",
+         "DEN",
+         "MIA",
+         "ORL"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 7,
+        "avg": 1.6,
+        "opps": [
+         "ATL",
+         "BOS",
+         "MIA",
+         "MIL",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 3.6,
+        "opps": [
+         "BOS",
+         "DEN",
+         "NO",
+         "ORL"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 20.6,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 6.2,
+        "rank": 12
+       },
+       "ast": {
+        "allowed": 6.0,
+        "rank": 12
+       },
+       "fg3": {
+        "allowed": 3.0,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Javonte Green",
+      "team": "DET",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 21,
+       "min": 19.2,
+       "pts": 7.3,
+       "reb": 3.0,
+       "ast": 0.4,
+       "fg3": 1.2
+      },
+      "last10": {
+       "n": 10,
+       "min": 21.2,
+       "pts": 8.6,
+       "reb": 3.8,
+       "ast": 0.3,
+       "fg3": 1.4
+      },
+      "vs_opp": {
+       "n": 7,
+       "min": 16.4,
+       "pts": 7.6,
+       "reb": 2.9,
+       "ast": 0.6,
+       "fg3": 1.6
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-01-12",
+        "team": "NO",
+        "min": 20,
+        "pts": 10,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 2
+       },
+       {
+        "date": "2025-01-31",
+        "team": "NO",
+        "min": 29,
+        "pts": 6,
+        "reb": 6,
+        "ast": 2,
+        "fg3": 0
+       },
+       {
+        "date": "2025-10-26",
+        "team": "DET",
+        "min": 17,
+        "pts": 7,
+        "reb": 3,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2025-11-26",
+        "team": "DET",
+        "min": 10,
+        "pts": 0,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-15",
+        "team": "DET",
+        "min": 14,
+        "pts": 8,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 2
+       },
+       {
+        "date": "2026-01-19",
+        "team": "DET",
+        "min": 7,
+        "pts": 3,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 18,
+        "pts": 19,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 5
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 11,
+        "avg": 7.1,
+        "opps": [
+         "ATL",
+         "BOS",
+         "DEN",
+         "NY",
+         "ORL",
+         "PHI",
+         "SA",
+         "WSH"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 2.4,
+        "opps": [
+         "BKN",
+         "BOS",
+         "DEN",
+         "LAL",
+         "MIA",
+         "ORL"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 11,
+        "avg": 0.4,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "MIA",
+         "MIL",
+         "NO",
+         "PHI",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 1.8,
+        "opps": [
+         "BKN",
+         "BOS",
+         "DEN",
+         "LAL",
+         "NO",
+         "NY",
+         "ORL",
+         "SA"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 20.6,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 6.2,
+        "rank": 12
+       },
+       "ast": {
+        "allowed": 6.0,
+        "rank": 12
+       },
+       "fg3": {
+        "allowed": 3.0,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Ronald Holland II",
+      "team": "DET",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 18,
+       "min": 16.3,
+       "pts": 5.9,
+       "reb": 3.8,
+       "ast": 1.8,
+       "fg3": 0.7
+      },
+      "last10": {
+       "n": 10,
+       "min": 16.7,
+       "pts": 6.0,
+       "reb": 4.1,
+       "ast": 1.8,
+       "fg3": 0.7
+      },
+      "vs_opp": {
+       "n": 9,
+       "min": 13.8,
+       "pts": 7.9,
+       "reb": 2.3,
+       "ast": 1.2,
+       "fg3": 0.7
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-10-26",
+        "team": "DET",
+        "min": 6,
+        "pts": 5,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2024-12-04",
+        "team": "DET",
+        "min": 16,
+        "pts": 7,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 2
+       },
+       {
+        "date": "2024-12-12",
+        "team": "DET",
+        "min": 21,
+        "pts": 26,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 2
+       },
+       {
+        "date": "2025-02-26",
+        "team": "DET",
+        "min": 19,
+        "pts": 8,
+        "reb": 3,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2025-10-26",
+        "team": "DET",
+        "min": 19,
+        "pts": 7,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-11-26",
+        "team": "DET",
+        "min": 14,
+        "pts": 6,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-15",
+        "team": "DET",
+        "min": 14,
+        "pts": 9,
+        "reb": 5,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2026-01-19",
+        "team": "DET",
+        "min": 12,
+        "pts": 3,
+        "reb": 4,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-20",
+        "team": "DET",
+        "min": 3,
+        "pts": 0,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 3.8,
+        "opps": [
+         "BOS",
+         "LAL",
+         "MEM",
+         "NY"
+        ]
+       },
+       "reb": {
+        "tier": "soft",
+        "n": 7,
+        "avg": 4.9,
+        "opps": [
+         "ATL",
+         "BOS",
+         "MIA",
+         "MIL",
+         "WSH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 1.1,
+        "opps": [
+         "ATL",
+         "BOS",
+         "CHA",
+         "LAL",
+         "MEM",
+         "PHI"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 0.6,
+        "opps": [
+         "BKN",
+         "BOS",
+         "LAL",
+         "MIA",
+         "NY",
+         "PHI"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 21.0,
+        "rank": 5
+       },
+       "reb": {
+        "allowed": 10.5,
+        "rank": 25
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.6,
+        "rank": 17
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "away": "MEM",
+   "home": "POR",
+   "kick": "Grizzlies at Trail Blazers, 10:00 PM ET (NBA Cup quarterfinal)",
+   "defense": {
+    "MEM": {
+     "G": {
+      "pts": {
+       "allowed": 23.1,
+       "rank": 15,
+       "league": 22.9,
+       "steez": 14
+      },
+      "reb": {
+       "allowed": 6.0,
+       "rank": 7,
+       "league": 6.2,
+       "steez": 8
+      },
+      "ast": {
+       "allowed": 5.7,
+       "rank": 4,
+       "league": 6.2,
+       "steez": 4
+      },
+      "fg3": {
+       "allowed": 2.8,
+       "rank": 3,
+       "league": 3.2,
+       "steez": 5
+      },
+      "xep_pts": null
+     },
+     "F": {
+      "pts": {
+       "allowed": 21.1,
+       "rank": 6,
+       "league": 22.5,
+       "steez": 5
+      },
+      "reb": {
+       "allowed": 9.3,
+       "rank": 8,
+       "league": 9.7,
+       "steez": 8
+      },
+      "ast": {
+       "allowed": 3.8,
+       "rank": 3,
+       "league": 4.3,
+       "steez": 5
+      },
+      "fg3": {
+       "allowed": 2.1,
+       "rank": 2,
+       "league": 2.5,
+       "steez": 1
+      },
+      "xep_pts": null
+     },
+     "C": {
+      "pts": {
+       "allowed": 19.0,
+       "rank": 6,
+       "league": 20.6,
+       "steez": 3
+      },
+      "reb": {
+       "allowed": 13.2,
+       "rank": 5,
+       "league": 14.6,
+       "steez": 5
+      },
+      "ast": {
+       "allowed": 4.8,
+       "rank": 25,
+       "league": 4.3,
+       "steez": 13
+      },
+      "fg3": {
+       "allowed": 0.9,
+       "rank": 3,
+       "league": 1.1,
+       "steez": 6
+      },
+      "xep_pts": null
+     }
+    },
+    "POR": {
+     "G": {
+      "pts": {
+       "allowed": 23.3,
+       "rank": 18,
+       "league": 22.9,
+       "steez": 21
+      },
+      "reb": {
+       "allowed": 5.7,
+       "rank": 4,
+       "league": 6.2,
+       "steez": 8
+      },
+      "ast": {
+       "allowed": 5.0,
+       "rank": 1,
+       "league": 6.2,
+       "steez": 1
+      },
+      "fg3": {
+       "allowed": 2.9,
+       "rank": 5,
+       "league": 3.2,
+       "steez": 22
+      },
+      "xep_pts": null
+     },
+     "F": {
+      "pts": {
+       "allowed": 20.0,
+       "rank": 1,
+       "league": 22.5,
+       "steez": 1
+      },
+      "reb": {
+       "allowed": 10.0,
+       "rank": 20,
+       "league": 9.7,
+       "steez": 18
+      },
+      "ast": {
+       "allowed": 4.0,
+       "rank": 8,
+       "league": 4.3,
+       "steez": 1
+      },
+      "fg3": {
+       "allowed": 2.2,
+       "rank": 5,
+       "league": 2.5,
+       "steez": 3
+      },
+      "xep_pts": null
+     },
+     "C": {
+      "pts": {
+       "allowed": 21.7,
+       "rank": 19,
+       "league": 20.6,
+       "steez": 10
+      },
+      "reb": {
+       "allowed": 15.1,
+       "rank": 18,
+       "league": 14.6,
+       "steez": 25
+      },
+      "ast": {
+       "allowed": 4.3,
+       "rank": 16,
+       "league": 4.3,
+       "steez": 12
+      },
+      "fg3": {
+       "allowed": 1.1,
+       "rank": 11,
+       "league": 1.1,
+       "steez": 14
+      },
+      "xep_pts": null
+     }
+    }
+   },
+   "players": {
+    "MEM": [
+     {
+      "name": "Ty Jerome",
+      "team": "MEM",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 18,
+       "min": 29.3,
+       "pts": 22.3,
+       "reb": 3.4,
+       "ast": 4.9,
+       "fg3": 2.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 28.3,
+       "pts": 18.8,
+       "reb": 3.5,
+       "ast": 4.7,
+       "fg3": 2.3
+      },
+      "vs_opp": {
+       "n": 4,
+       "min": 25.2,
+       "pts": 18.2,
+       "reb": 2.5,
+       "ast": 3.2,
+       "fg3": 2.2
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-03-02",
+        "team": "CLE",
+        "min": 36,
+        "pts": 25,
+        "reb": 5,
+        "ast": 6,
+        "fg3": 2
+       },
+       {
+        "date": "2025-03-25",
+        "team": "CLE",
+        "min": 21,
+        "pts": 25,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 4
+       },
+       {
+        "date": "2026-02-07",
+        "team": "MEM",
+        "min": 20,
+        "pts": 13,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 2
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 24,
+        "pts": 10,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 20.0,
+        "opps": [
+         "CHA",
+         "IND",
+         "LAL",
+         "POR",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 3.7,
+        "opps": [
+         "DET",
+         "LAC",
+         "NO",
+         "OKC",
+         "POR",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 5.0,
+        "opps": [
+         "DET",
+         "MIN",
+         "OKC",
+         "POR",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 9,
+        "avg": 2.3,
+        "opps": [
+         "DET",
+         "GS",
+         "MIN",
+         "PHI",
+         "POR",
+         "TOR",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 20.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -120,
+        "u": -110,
+        "over": 9,
+        "n": 18,
+        "last10_over": 3,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 5,
+        "vs_over": 2,
+        "vs_n": 4
+       },
+       "ast": {
+        "line": 4.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 110,
+        "u": -150,
+        "over": 10,
+        "n": 18,
+        "last10_over": 4,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 7,
+        "vs_over": 1,
+        "vs_n": 4
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 115,
+        "u": -155,
+        "over": 6,
+        "n": 18,
+        "last10_over": 3,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 9,
+        "vs_over": 1,
+        "vs_n": 4
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 23.3,
+        "rank": 18
+       },
+       "reb": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "ast": {
+        "allowed": 5.0,
+        "rank": 1
+       },
+       "fg3": {
+        "allowed": 2.9,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Cedric Coward",
+      "team": "MEM",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 29.0,
+       "pts": 15.9,
+       "reb": 8.0,
+       "ast": 3.3,
+       "fg3": 2.3
+      },
+      "last10": {
+       "n": 10,
+       "min": 29.1,
+       "pts": 18.4,
+       "reb": 7.0,
+       "ast": 3.5,
+       "fg3": 2.4
+      },
+      "vs_opp": {
+       "n": 3,
+       "min": 25.7,
+       "pts": 13.0,
+       "reb": 7.0,
+       "ast": 2.7,
+       "fg3": 1.3
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-12-07",
+        "team": "MEM",
+        "min": 25,
+        "pts": 11,
+        "reb": 6,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2026-02-06",
+        "team": "MEM",
+        "min": 25,
+        "pts": 11,
+        "reb": 8,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 27,
+        "pts": 17,
+        "reb": 7,
+        "ast": 4,
+        "fg3": 3
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 16.2,
+        "opps": [
+         "LAL",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 8.6,
+        "opps": [
+         "GS",
+         "IND",
+         "LAL",
+         "POR",
+         "SAC",
+         "UTAH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 12,
+        "avg": 3.4,
+        "opps": [
+         "CHA",
+         "DET",
+         "LAL",
+         "MIN",
+         "NO",
+         "PHI",
+         "POR",
+         "TOR",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 2.0,
+        "opps": [
+         "DET",
+         "LAC",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 17.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -115,
+        "u": -115,
+        "over": 8,
+        "n": 22,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 2,
+        "sim_n": 5,
+        "vs_over": 0,
+        "vs_n": 3
+       },
+       "reb": {
+        "line": 7.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 105,
+        "u": -140,
+        "over": 12,
+        "n": 22,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 8,
+        "vs_over": 1,
+        "vs_n": 3
+       },
+       "ast": {
+        "line": 3.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -120,
+        "u": -111,
+        "over": 11,
+        "n": 22,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 5,
+        "sim_n": 12,
+        "vs_over": 1,
+        "vs_n": 3
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 125,
+        "u": -165,
+        "over": 9,
+        "n": 22,
+        "last10_over": 4,
+        "n10": 10,
+        "sim_over": 2,
+        "sim_n": 6,
+        "vs_over": 1,
+        "vs_n": 3
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.0,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 10.0,
+        "rank": 20
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Jaylen Wells",
+      "team": "MEM",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 23,
+       "min": 26.2,
+       "pts": 11.1,
+       "reb": 3.3,
+       "ast": 1.2,
+       "fg3": 2.0
+      },
+      "last10": {
+       "n": 10,
+       "min": 25.1,
+       "pts": 10.8,
+       "reb": 3.8,
+       "ast": 1.1,
+       "fg3": 1.9
+      },
+      "vs_opp": {
+       "n": 7,
+       "min": 24.3,
+       "pts": 12.3,
+       "reb": 2.9,
+       "ast": 1.6,
+       "fg3": 1.9
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "MEM",
+        "min": 24,
+        "pts": 16,
+        "reb": 3,
+        "ast": 1,
+        "fg3": 2
+       },
+       {
+        "date": "2024-11-25",
+        "team": "MEM",
+        "min": 16,
+        "pts": 5,
+        "reb": 4,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2025-03-19",
+        "team": "MEM",
+        "min": 21,
+        "pts": 2,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-07",
+        "team": "MEM",
+        "min": 26,
+        "pts": 16,
+        "reb": 5,
+        "ast": 3,
+        "fg3": 2
+       },
+       {
+        "date": "2026-02-06",
+        "team": "MEM",
+        "min": 27,
+        "pts": 13,
+        "reb": 3,
+        "ast": 4,
+        "fg3": 2
+       },
+       {
+        "date": "2026-03-04",
+        "team": "MEM",
+        "min": 31,
+        "pts": 24,
+        "reb": 3,
+        "ast": 2,
+        "fg3": 4
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 25,
+        "pts": 10,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 11.0,
+        "opps": [
+         "LAL",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 3.9,
+        "opps": [
+         "GS",
+         "IND",
+         "LAL",
+         "POR",
+         "SAC",
+         "UTAH"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 12,
+        "avg": 0.8,
+        "opps": [
+         "CHA",
+         "DET",
+         "LAL",
+         "MIN",
+         "NO",
+         "PHI",
+         "POR",
+         "TOR",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 2.0,
+        "opps": [
+         "DET",
+         "LAC",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {
+       "reb": {
+        "line": 3.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 125,
+        "u": -165,
+        "over": 10,
+        "n": 23,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 5,
+        "sim_n": 9,
+        "vs_over": 2,
+        "vs_n": 7
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.0,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 10.0,
+        "rank": 20
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Cam Spencer",
+      "team": "MEM",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 23,
+       "min": 23.7,
+       "pts": 12.3,
+       "reb": 3.1,
+       "ast": 5.6,
+       "fg3": 1.9
+      },
+      "last10": {
+       "n": 10,
+       "min": 27.2,
+       "pts": 14.9,
+       "reb": 3.2,
+       "ast": 6.3,
+       "fg3": 1.8
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 22.2,
+       "pts": 10.0,
+       "reb": 3.2,
+       "ast": 5.2,
+       "fg3": 1.2
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-03-19",
+        "team": "MEM",
+        "min": 2,
+        "pts": 0,
+        "reb": 0,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-07",
+        "team": "MEM",
+        "min": 32,
+        "pts": 12,
+        "reb": 3,
+        "ast": 6,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-06",
+        "team": "MEM",
+        "min": 26,
+        "pts": 18,
+        "reb": 0,
+        "ast": 5,
+        "fg3": 2
+       },
+       {
+        "date": "2026-03-04",
+        "team": "MEM",
+        "min": 28,
+        "pts": 12,
+        "reb": 7,
+        "ast": 7,
+        "fg3": 2
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 23,
+        "pts": 8,
+        "reb": 6,
+        "ast": 8,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 7,
+        "avg": 13.6,
+        "opps": [
+         "BKN",
+         "CHA",
+         "CLE",
+         "IND",
+         "LAL",
+         "POR",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 2.7,
+        "opps": [
+         "DET",
+         "LAC",
+         "NO",
+         "OKC",
+         "POR",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 4.1,
+        "opps": [
+         "DET",
+         "MIN",
+         "OKC",
+         "POR",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 11,
+        "avg": 1.4,
+        "opps": [
+         "DET",
+         "GS",
+         "MIN",
+         "PHI",
+         "POR",
+         "TOR",
+         "UTAH",
+         "WSH"
+        ]
+       }
+      },
+      "lines": {
+       "ast": {
+        "line": 4.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -185,
+        "u": 135,
+        "over": 15,
+        "n": 23,
+        "last10_over": 8,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 7,
+        "vs_over": 4,
+        "vs_n": 5
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 23.3,
+        "rank": 18
+       },
+       "reb": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "ast": {
+        "allowed": 5.0,
+        "rank": 1
+       },
+       "fg3": {
+        "allowed": 2.9,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Zach Edey",
+      "team": "MEM",
+      "pos": "C",
+      "status": "",
+      "season": {
+       "n": 17,
+       "min": 19.9,
+       "pts": 8.6,
+       "reb": 6.9,
+       "ast": 0.8,
+       "fg3": 0.1
+      },
+      "last10": {
+       "n": 10,
+       "min": 19.4,
+       "pts": 9.4,
+       "reb": 6.0,
+       "ast": 0.7,
+       "fg3": 0.0
+      },
+      "vs_opp": {
+       "n": 4,
+       "min": 19.0,
+       "pts": 10.8,
+       "reb": 6.5,
+       "ast": 1.8,
+       "fg3": 0.5
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "MEM",
+        "min": 24,
+        "pts": 12,
+        "reb": 6,
+        "ast": 2,
+        "fg3": 1
+       },
+       {
+        "date": "2025-03-19",
+        "team": "MEM",
+        "min": 11,
+        "pts": 6,
+        "reb": 3,
+        "ast": 2,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-07",
+        "team": "MEM",
+        "min": 22,
+        "pts": 12,
+        "reb": 10,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 19,
+        "pts": 13,
+        "reb": 7,
+        "ast": 0,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 7.0,
+        "opps": [
+         "DEN",
+         "GS",
+         "POR",
+         "SAC",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 6,
+        "avg": 7.8,
+        "opps": [
+         "GS",
+         "NO",
+         "POR",
+         "TOR",
+         "UTAH"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 11,
+        "avg": 1.0,
+        "opps": [
+         "CHA",
+         "GS",
+         "IND",
+         "LAC",
+         "MIN",
+         "OKC",
+         "POR",
+         "TOR",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 9,
+        "avg": 0.1,
+        "opps": [
+         "CHA",
+         "GS",
+         "IND",
+         "MIN",
+         "NO",
+         "OKC",
+         "POR",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 7.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -135,
+        "u": 100,
+        "over": 10,
+        "n": 17,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 5,
+        "vs_over": 3,
+        "vs_n": 4
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.7,
+        "rank": 19
+       },
+       "reb": {
+        "allowed": 15.1,
+        "rank": 18
+       },
+       "ast": {
+        "allowed": 4.3,
+        "rank": 16
+       },
+       "fg3": {
+        "allowed": 1.1,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Javon Small",
+      "team": "MEM",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 15,
+       "min": 19.9,
+       "pts": 8.4,
+       "reb": 2.9,
+       "ast": 4.3,
+       "fg3": 1.2
+      },
+      "last10": {
+       "n": 10,
+       "min": 20.4,
+       "pts": 8.7,
+       "reb": 3.3,
+       "ast": 4.4,
+       "fg3": 1.1
+      },
+      "vs_opp": {
+       "n": 3,
+       "min": 27.7,
+       "pts": 14.7,
+       "reb": 6.0,
+       "ast": 4.0,
+       "fg3": 1.3
+      },
+      "vs_opp_games": [
+       {
+        "date": "2026-02-06",
+        "team": "MEM",
+        "min": 22,
+        "pts": 11,
+        "reb": 5,
+        "ast": 3,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-07",
+        "team": "MEM",
+        "min": 28,
+        "pts": 22,
+        "reb": 6,
+        "ast": 4,
+        "fg3": 2
+       },
+       {
+        "date": "2026-03-04",
+        "team": "MEM",
+        "min": 33,
+        "pts": 11,
+        "reb": 7,
+        "ast": 5,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 7.0,
+        "opps": [
+         "BKN",
+         "CHA",
+         "CLE",
+         "LAL",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.6,
+        "opps": [
+         "DET",
+         "LAC",
+         "NO",
+         "OKC",
+         "TOR"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 3,
+        "avg": 1.7,
+        "opps": [
+         "DET",
+         "MIN",
+         "OKC"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 1.2,
+        "opps": [
+         "DET",
+         "GS",
+         "MIN",
+         "PHI",
+         "TOR",
+         "WSH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 23.3,
+        "rank": 18
+       },
+       "reb": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "ast": {
+        "allowed": 5.0,
+        "rank": 1
+       },
+       "fg3": {
+        "allowed": 2.9,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Isaiah Stewart",
+      "team": "MEM",
+      "pos": "C",
+      "status": "",
+      "season": {
+       "n": 17,
+       "min": 18.5,
+       "pts": 10.4,
+       "reb": 3.8,
+       "ast": 0.7,
+       "fg3": 0.9
+      },
+      "last10": {
+       "n": 10,
+       "min": 18.7,
+       "pts": 9.4,
+       "reb": 4.1,
+       "ast": 0.8,
+       "fg3": 0.7
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 18.4,
+       "pts": 7.4,
+       "reb": 4.0,
+       "ast": 0.6,
+       "fg3": 0.4
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-01-06",
+        "team": "DET",
+        "min": 14,
+        "pts": 2,
+        "reb": 6,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-03-09",
+        "team": "DET",
+        "min": 19,
+        "pts": 5,
+        "reb": 6,
+        "ast": 2,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-05",
+        "team": "DET",
+        "min": 22,
+        "pts": 9,
+        "reb": 1,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2025-12-22",
+        "team": "DET",
+        "min": 21,
+        "pts": 3,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 16,
+        "pts": 18,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 11.6,
+        "opps": [
+         "DEN",
+         "GS",
+         "LAL",
+         "PHI",
+         "POR",
+         "SAC"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 4.6,
+        "opps": [
+         "GS",
+         "LAL",
+         "NO",
+         "PHI",
+         "POR",
+         "UTAH"
+        ]
+       },
+       "ast": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 0.4,
+        "opps": [
+         "CHA",
+         "GS",
+         "IND",
+         "LAC",
+         "MIN",
+         "POR",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "middle",
+        "n": 8,
+        "avg": 0.6,
+        "opps": [
+         "CHA",
+         "GS",
+         "IND",
+         "MIN",
+         "NO",
+         "POR"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 21.7,
+        "rank": 19
+       },
+       "reb": {
+        "allowed": 15.1,
+        "rank": 18
+       },
+       "ast": {
+        "allowed": 4.3,
+        "rank": 16
+       },
+       "fg3": {
+        "allowed": 1.1,
+        "rank": 11
+       }
+      }
+     },
+     {
+      "name": "Taylor Hendricks",
+      "team": "MEM",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 18,
+       "min": 17.6,
+       "pts": 8.6,
+       "reb": 3.6,
+       "ast": 0.9,
+       "fg3": 1.1
+      },
+      "last10": {
+       "n": 10,
+       "min": 22.4,
+       "pts": 9.7,
+       "reb": 3.7,
+       "ast": 0.9,
+       "fg3": 1.2
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 16.0,
+       "pts": 4.6,
+       "reb": 3.2,
+       "ast": 0.6,
+       "fg3": 0.4
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-10-29",
+        "team": "UTAH",
+        "min": 15,
+        "pts": 5,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-01-05",
+        "team": "UTAH",
+        "min": 19,
+        "pts": 7,
+        "reb": 5,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-06",
+        "team": "MEM",
+        "min": 21,
+        "pts": 5,
+        "reb": 5,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-07",
+        "team": "MEM",
+        "min": 22,
+        "pts": 6,
+        "reb": 1,
+        "ast": 2,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 3,
+        "pts": 0,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 7.0,
+        "opps": [
+         "LAL",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 5,
+        "avg": 1.4,
+        "opps": [
+         "GS",
+         "LAL",
+         "POR",
+         "SAC"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 9,
+        "avg": 0.8,
+        "opps": [
+         "CHA",
+         "DET",
+         "LAL",
+         "MIN",
+         "NO",
+         "PHI",
+         "POR",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 0.7,
+        "opps": [
+         "DET",
+         "LAC",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 20.0,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 10.0,
+        "rank": 20
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     },
+     {
+      "name": "Kris Murray",
+      "team": "MEM",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 19,
+       "min": 16.8,
+       "pts": 3.8,
+       "reb": 2.4,
+       "ast": 1.1,
+       "fg3": 0.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 21.4,
+       "pts": 6.0,
+       "reb": 3.0,
+       "ast": 1.2,
+       "fg3": 0.5
+      },
+      "vs_opp": {
+       "n": 1,
+       "min": 3.0,
+       "pts": 0.0,
+       "reb": 1.0,
+       "ast": 0.0,
+       "fg3": 0.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2026-10-29",
+        "team": "MEM",
+        "min": 3,
+        "pts": 0,
+        "reb": 1,
+        "ast": 0,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 5.6,
+        "opps": [
+         "LAL",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       },
+       "reb": {
+        "tier": "middle",
+        "n": 6,
+        "avg": 1.3,
+        "opps": [
+         "GS",
+         "IND",
+         "LAL",
+         "POR",
+         "SAC"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 1.0,
+        "opps": [
+         "CHA",
+         "DET",
+         "LAL",
+         "MIN",
+         "NO",
+         "PHI",
+         "POR",
+         "TOR"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 0.2,
+        "opps": [
+         "DET",
+         "LAC",
+         "MIN",
+         "POR",
+         "TOR"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 7.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 100,
+        "u": -135,
+        "over": 3,
+        "n": 19,
+        "last10_over": 3,
+        "n10": 10,
+        "sim_over": 1,
+        "sim_n": 5,
+        "vs_over": 0,
+        "vs_n": 1
+       },
+       "reb": {
+        "line": 4.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -105,
+        "u": -125,
+        "over": 3,
+        "n": 19,
+        "last10_over": 3,
+        "n10": 10,
+        "sim_over": 0,
+        "sim_n": 6,
+        "vs_over": 0,
+        "vs_n": 1
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 20.0,
+        "rank": 1
+       },
+       "reb": {
+        "allowed": 10.0,
+        "rank": 20
+       },
+       "ast": {
+        "allowed": 4.0,
+        "rank": 8
+       },
+       "fg3": {
+        "allowed": 2.2,
+        "rank": 5
+       }
+      }
+     }
+    ],
+    "POR": [
+     {
+      "name": "Deni Avdija",
+      "team": "POR",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 20,
+       "min": 32.2,
+       "pts": 23.9,
+       "reb": 7.1,
+       "ast": 6.1,
+       "fg3": 2.1
+      },
+      "last10": {
+       "n": 10,
+       "min": 32.2,
+       "pts": 25.3,
+       "reb": 7.8,
+       "ast": 5.7,
+       "fg3": 2.5
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 29.4,
+       "pts": 17.8,
+       "reb": 8.4,
+       "ast": 6.4,
+       "fg3": 1.8
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "POR",
+        "min": 13,
+        "pts": 0,
+        "reb": 2,
+        "ast": 4,
+        "fg3": 0
+       },
+       {
+        "date": "2024-11-25",
+        "team": "POR",
+        "min": 32,
+        "pts": 17,
+        "reb": 8,
+        "ast": 6,
+        "fg3": 2
+       },
+       {
+        "date": "2025-03-19",
+        "team": "POR",
+        "min": 39,
+        "pts": 31,
+        "reb": 16,
+        "ast": 8,
+        "fg3": 5
+       },
+       {
+        "date": "2025-12-07",
+        "team": "POR",
+        "min": 31,
+        "pts": 17,
+        "reb": 7,
+        "ast": 7,
+        "fg3": 2
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 32,
+        "pts": 24,
+        "reb": 9,
+        "ast": 7,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 22.3,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIN",
+         "NY",
+         "PHX",
+         "SA"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 7.9,
+        "opps": [
+         "DEN",
+         "MEM",
+         "MIN",
+         "PHI",
+         "PHX"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 9,
+        "avg": 6.3,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIN",
+         "NO",
+         "PHI",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 1.9,
+        "opps": [
+         "MEM",
+         "MIN",
+         "PHX",
+         "SA"
+        ]
+       }
+      },
+      "lines": {
+       "pts": {
+        "line": 25.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -115,
+        "u": -115,
+        "over": 9,
+        "n": 20,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 2,
+        "sim_n": 10,
+        "vs_over": 1,
+        "vs_n": 5
+       },
+       "reb": {
+        "line": 7.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 105,
+        "u": -145,
+        "over": 8,
+        "n": 20,
+        "last10_over": 5,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 7,
+        "vs_over": 3,
+        "vs_n": 5
+       },
+       "ast": {
+        "line": 5.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -125,
+        "u": -105,
+        "over": 12,
+        "n": 20,
+        "last10_over": 6,
+        "n10": 10,
+        "sim_over": 6,
+        "sim_n": 9,
+        "vs_over": 4,
+        "vs_n": 5
+       },
+       "fg3": {
+        "line": 1.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -165,
+        "u": 125,
+        "over": 13,
+        "n": 20,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 4,
+        "sim_n": 7,
+        "vs_over": 3,
+        "vs_n": 5
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.1,
+        "rank": 6
+       },
+       "reb": {
+        "allowed": 9.3,
+        "rank": 8
+       },
+       "ast": {
+        "allowed": 3.8,
+        "rank": 3
+       },
+       "fg3": {
+        "allowed": 2.1,
+        "rank": 2
+       }
+      }
+     },
+     {
+      "name": "Toumani Camara",
+      "team": "POR",
+      "pos": "F",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 30.7,
+       "pts": 12.6,
+       "reb": 4.2,
+       "ast": 1.4,
+       "fg3": 2.6
+      },
+      "last10": {
+       "n": 10,
+       "min": 32.7,
+       "pts": 12.0,
+       "reb": 5.3,
+       "ast": 1.4,
+       "fg3": 2.3
+      },
+      "vs_opp": {
+       "n": 8,
+       "min": 31.1,
+       "pts": 11.5,
+       "reb": 5.0,
+       "ast": 1.9,
+       "fg3": 1.9
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "POR",
+        "min": 26,
+        "pts": 9,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2024-11-25",
+        "team": "POR",
+        "min": 28,
+        "pts": 10,
+        "reb": 8,
+        "ast": 3,
+        "fg3": 1
+       },
+       {
+        "date": "2025-03-19",
+        "team": "POR",
+        "min": 32,
+        "pts": 15,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 3
+       },
+       {
+        "date": "2025-12-07",
+        "team": "POR",
+        "min": 33,
+        "pts": 13,
+        "reb": 6,
+        "ast": 1,
+        "fg3": 3
+       },
+       {
+        "date": "2026-02-06",
+        "team": "POR",
+        "min": 30,
+        "pts": 15,
+        "reb": 4,
+        "ast": 3,
+        "fg3": 3
+       },
+       {
+        "date": "2026-02-07",
+        "team": "POR",
+        "min": 34,
+        "pts": 8,
+        "reb": 7,
+        "ast": 1,
+        "fg3": 1
+       },
+       {
+        "date": "2026-03-04",
+        "team": "POR",
+        "min": 40,
+        "pts": 9,
+        "reb": 7,
+        "ast": 3,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 26,
+        "pts": 13,
+        "reb": 2,
+        "ast": 1,
+        "fg3": 3
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 11,
+        "avg": 11.7,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIN",
+         "NY",
+         "PHX",
+         "SA"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 3.8,
+        "opps": [
+         "DEN",
+         "MEM",
+         "MIN",
+         "PHI",
+         "PHX"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 10,
+        "avg": 0.9,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIN",
+         "NO",
+         "PHI",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 2.1,
+        "opps": [
+         "MEM",
+         "MIN",
+         "PHX",
+         "SA"
+        ]
+       }
+      },
+      "lines": {
+       "reb": {
+        "line": 4.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -135,
+        "u": 100,
+        "over": 10,
+        "n": 22,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 8,
+        "vs_over": 4,
+        "vs_n": 8
+       },
+       "fg3": {
+        "line": 2.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 100,
+        "u": -135,
+        "over": 11,
+        "n": 22,
+        "last10_over": 4,
+        "n10": 10,
+        "sim_over": 3,
+        "sim_n": 8,
+        "vs_over": 4,
+        "vs_n": 8
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 21.1,
+        "rank": 6
+       },
+       "reb": {
+        "allowed": 9.3,
+        "rank": 8
+       },
+       "ast": {
+        "allowed": 3.8,
+        "rank": 3
+       },
+       "fg3": {
+        "allowed": 2.1,
+        "rank": 2
+       }
+      }
+     },
+     {
+      "name": "Damian Lillard",
+      "team": "POR",
+      "pos": "G",
+      "status": "Day-to-day (calf); has not played since Nov 25",
+      "season": {
+       "n": 18,
+       "min": 30.0,
+       "pts": 20.9,
+       "reb": 3.2,
+       "ast": 4.2,
+       "fg3": 3.1
+      },
+      "last10": {
+       "n": 10,
+       "min": 29.5,
+       "pts": 21.3,
+       "reb": 2.8,
+       "ast": 4.3,
+       "fg3": 3.3
+      },
+      "vs_opp": {
+       "n": 3,
+       "min": 33.3,
+       "pts": 9.3,
+       "reb": 2.3,
+       "ast": 5.7,
+       "fg3": 1.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-10-31",
+        "team": "MIL",
+        "min": 33,
+        "pts": 4,
+        "reb": 2,
+        "ast": 6,
+        "fg3": 0
+       },
+       {
+        "date": "2025-02-02",
+        "team": "MIL",
+        "min": 37,
+        "pts": 15,
+        "reb": 3,
+        "ast": 9,
+        "fg3": 2
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 30,
+        "pts": 9,
+        "reb": 2,
+        "ast": 2,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 4,
+        "avg": 21.2,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIL"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 2.8,
+        "opps": [
+         "MEM",
+         "NY",
+         "OKC"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 11,
+        "avg": 4.5,
+        "opps": [
+         "MEM",
+         "MIN",
+         "NY",
+         "OKC",
+         "PHX",
+         "SA",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.4,
+        "opps": [
+         "MEM",
+         "MIN",
+         "PHI",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 23.1,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 6.0,
+        "rank": 7
+       },
+       "ast": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "fg3": {
+        "allowed": 2.8,
+        "rank": 3
+       }
+      }
+     },
+     {
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "pos": "G",
+      "status": "Day-to-day (shoulder), FanDuel Research Sat morning",
+      "season": {
+       "n": 22,
+       "min": 28.1,
+       "pts": 13.8,
+       "reb": 3.8,
+       "ast": 4.5,
+       "fg3": 2.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 30.3,
+       "pts": 15.1,
+       "reb": 4.3,
+       "ast": 5.2,
+       "fg3": 2.4
+      },
+      "vs_opp": {
+       "n": 6,
+       "min": 28.2,
+       "pts": 20.5,
+       "reb": 4.8,
+       "ast": 6.0,
+       "fg3": 3.8
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-12-07",
+        "team": "BOS",
+        "min": 30,
+        "pts": 23,
+        "reb": 4,
+        "ast": 3,
+        "fg3": 4
+       },
+       {
+        "date": "2025-03-31",
+        "team": "BOS",
+        "min": 31,
+        "pts": 18,
+        "reb": 7,
+        "ast": 7,
+        "fg3": 4
+       },
+       {
+        "date": "2026-02-06",
+        "team": "POR",
+        "min": 25,
+        "pts": 20,
+        "reb": 5,
+        "ast": 7,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-07",
+        "team": "POR",
+        "min": 27,
+        "pts": 21,
+        "reb": 2,
+        "ast": 4,
+        "fg3": 4
+       },
+       {
+        "date": "2026-03-04",
+        "team": "POR",
+        "min": 32,
+        "pts": 35,
+        "reb": 5,
+        "ast": 11,
+        "fg3": 8
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 24,
+        "pts": 6,
+        "reb": 6,
+        "ast": 4,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 4,
+        "avg": 15.5,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIL"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 4.4,
+        "opps": [
+         "MEM",
+         "NO",
+         "NY",
+         "OKC"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 13,
+        "avg": 3.8,
+        "opps": [
+         "MEM",
+         "MIN",
+         "NY",
+         "OKC",
+         "PHX",
+         "SA",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 2.5,
+        "opps": [
+         "GS",
+         "MEM",
+         "MIN",
+         "PHI",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {
+       "ast": {
+        "line": 3.5,
+        "book": "BetMGM (Dec 5)",
+        "o": -160,
+        "u": 120,
+        "over": 13,
+        "n": 22,
+        "last10_over": 7,
+        "n10": 10,
+        "sim_over": 6,
+        "sim_n": 13,
+        "vs_over": 5,
+        "vs_n": 6
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 23.1,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 6.0,
+        "rank": 7
+       },
+       "ast": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "fg3": {
+        "allowed": 2.8,
+        "rank": 3
+       }
+      }
+     },
+     {
+      "name": "Donovan Clingan",
+      "team": "POR",
+      "pos": "C",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 27.3,
+       "pts": 11.5,
+       "reb": 11.5,
+       "ast": 2.1,
+       "fg3": 0.9
+      },
+      "last10": {
+       "n": 10,
+       "min": 29.4,
+       "pts": 12.2,
+       "reb": 12.6,
+       "ast": 2.7,
+       "fg3": 0.7
+      },
+      "vs_opp": {
+       "n": 6,
+       "min": 24.2,
+       "pts": 11.8,
+       "reb": 11.2,
+       "ast": 0.8,
+       "fg3": 0.7
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "POR",
+        "min": 17,
+        "pts": 13,
+        "reb": 3,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2025-03-19",
+        "team": "POR",
+        "min": 26,
+        "pts": 7,
+        "reb": 11,
+        "ast": 0,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-06",
+        "team": "POR",
+        "min": 25,
+        "pts": 13,
+        "reb": 17,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2026-02-07",
+        "team": "POR",
+        "min": 36,
+        "pts": 20,
+        "reb": 19,
+        "ast": 3,
+        "fg3": 2
+       },
+       {
+        "date": "2026-03-04",
+        "team": "POR",
+        "min": 12,
+        "pts": 7,
+        "reb": 9,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 29,
+        "pts": 11,
+        "reb": 8,
+        "ast": 1,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 12.7,
+        "opps": [
+         "MEM",
+         "MIN",
+         "NY",
+         "UTAH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 9,
+        "avg": 10.4,
+        "opps": [
+         "MEM",
+         "MIN",
+         "NY",
+         "OKC",
+         "SA"
+        ]
+       },
+       "ast": {
+        "tier": "soft",
+        "n": 7,
+        "avg": 2.3,
+        "opps": [
+         "DEN",
+         "MEM",
+         "MIL",
+         "NO",
+         "PHI",
+         "PHX"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 7,
+        "avg": 0.4,
+        "opps": [
+         "DEN",
+         "MEM",
+         "MIL",
+         "SAC",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 19.0,
+        "rank": 6
+       },
+       "reb": {
+        "allowed": 13.2,
+        "rank": 5
+       },
+       "ast": {
+        "allowed": 4.8,
+        "rank": 25
+       },
+       "fg3": {
+        "allowed": 0.9,
+        "rank": 3
+       }
+      }
+     },
+     {
+      "name": "Ja Morant",
+      "team": "POR",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 7,
+       "min": 26.7,
+       "pts": 16.1,
+       "reb": 2.6,
+       "ast": 5.6,
+       "fg3": 1.6
+      },
+      "last10": {
+       "n": 7,
+       "min": 26.7,
+       "pts": 16.1,
+       "reb": 2.6,
+       "ast": 5.6,
+       "fg3": 1.6
+      },
+      "vs_opp": {
+       "n": 1,
+       "min": 23.0,
+       "pts": 14.0,
+       "reb": 2.0,
+       "ast": 3.0,
+       "fg3": 2.0
+      },
+      "vs_opp_games": [
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 23,
+        "pts": 14,
+        "reb": 2,
+        "ast": 3,
+        "fg3": 2
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 2,
+        "avg": 18.5,
+        "opps": [
+         "LAL",
+         "MEM"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 2,
+        "avg": 2.5,
+        "opps": [
+         "MEM",
+         "NO"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 4.5,
+        "opps": [
+         "MEM",
+         "MIN",
+         "PHX",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 3,
+        "avg": 1.7,
+        "opps": [
+         "MEM",
+         "MIN",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {
+       "fg3": {
+        "line": 1.5,
+        "book": "BetMGM (Dec 5)",
+        "o": 115,
+        "u": -155,
+        "over": 4,
+        "n": 7,
+        "last10_over": 4,
+        "n10": 7,
+        "sim_over": 2,
+        "sim_n": 3,
+        "vs_over": 1,
+        "vs_n": 1
+       }
+      },
+      "opp_def": {
+       "pts": {
+        "allowed": 23.1,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 6.0,
+        "rank": 7
+       },
+       "ast": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "fg3": {
+        "allowed": 2.8,
+        "rank": 3
+       }
+      }
+     },
+     {
+      "name": "Sidy Cissoko",
+      "team": "POR",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 25.7,
+       "pts": 8.1,
+       "reb": 3.8,
+       "ast": 1.7,
+       "fg3": 1.4
+      },
+      "last10": {
+       "n": 10,
+       "min": 28.7,
+       "pts": 8.4,
+       "reb": 4.0,
+       "ast": 1.5,
+       "fg3": 1.4
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 24.6,
+       "pts": 6.0,
+       "reb": 4.6,
+       "ast": 1.8,
+       "fg3": 0.8
+      },
+      "vs_opp_games": [
+       {
+        "date": "2025-12-07",
+        "team": "POR",
+        "min": 24,
+        "pts": 6,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 2
+       },
+       {
+        "date": "2026-02-06",
+        "team": "POR",
+        "min": 25,
+        "pts": 9,
+        "reb": 1,
+        "ast": 2,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-07",
+        "team": "POR",
+        "min": 33,
+        "pts": 7,
+        "reb": 10,
+        "ast": 4,
+        "fg3": 1
+       },
+       {
+        "date": "2026-03-04",
+        "team": "POR",
+        "min": 22,
+        "pts": 4,
+        "reb": 2,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 19,
+        "pts": 4,
+        "reb": 6,
+        "ast": 2,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 4,
+        "avg": 7.5,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIL"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 3.8,
+        "opps": [
+         "MEM",
+         "NO",
+         "NY",
+         "OKC"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 13,
+        "avg": 1.8,
+        "opps": [
+         "MEM",
+         "MIN",
+         "NY",
+         "OKC",
+         "PHX",
+         "SA",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 0.5,
+        "opps": [
+         "GS",
+         "MEM",
+         "MIN",
+         "PHI",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 23.1,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 6.0,
+        "rank": 7
+       },
+       "ast": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "fg3": {
+        "allowed": 2.8,
+        "rank": 3
+       }
+      }
+     },
+     {
+      "name": "Scoot Henderson",
+      "team": "POR",
+      "pos": "G",
+      "status": "",
+      "season": {
+       "n": 22,
+       "min": 24.7,
+       "pts": 11.5,
+       "reb": 2.6,
+       "ast": 1.9,
+       "fg3": 1.3
+      },
+      "last10": {
+       "n": 10,
+       "min": 27.7,
+       "pts": 15.1,
+       "reb": 3.5,
+       "ast": 2.4,
+       "fg3": 1.7
+      },
+      "vs_opp": {
+       "n": 5,
+       "min": 22.0,
+       "pts": 7.6,
+       "reb": 2.8,
+       "ast": 5.0,
+       "fg3": 1.2
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "POR",
+        "min": 26,
+        "pts": 5,
+        "reb": 1,
+        "ast": 8,
+        "fg3": 1
+       },
+       {
+        "date": "2025-03-19",
+        "team": "POR",
+        "min": 20,
+        "pts": 5,
+        "reb": 3,
+        "ast": 5,
+        "fg3": 1
+       },
+       {
+        "date": "2026-02-06",
+        "team": "POR",
+        "min": 21,
+        "pts": 11,
+        "reb": 5,
+        "ast": 9,
+        "fg3": 2
+       },
+       {
+        "date": "2026-03-04",
+        "team": "POR",
+        "min": 24,
+        "pts": 8,
+        "reb": 1,
+        "ast": 3,
+        "fg3": 1
+       },
+       {
+        "date": "2026-10-29",
+        "team": "POR",
+        "min": 19,
+        "pts": 9,
+        "reb": 4,
+        "ast": 0,
+        "fg3": 1
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "middle",
+        "n": 4,
+        "avg": 10.0,
+        "opps": [
+         "LAL",
+         "MEM",
+         "MIL"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 5,
+        "avg": 2.6,
+        "opps": [
+         "MEM",
+         "NO",
+         "NY",
+         "OKC"
+        ]
+       },
+       "ast": {
+        "tier": "tough",
+        "n": 13,
+        "avg": 1.3,
+        "opps": [
+         "MEM",
+         "MIN",
+         "NY",
+         "OKC",
+         "PHX",
+         "SA",
+         "UTAH"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 8,
+        "avg": 1.4,
+        "opps": [
+         "GS",
+         "MEM",
+         "MIN",
+         "PHI",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 23.1,
+        "rank": 15
+       },
+       "reb": {
+        "allowed": 6.0,
+        "rank": 7
+       },
+       "ast": {
+        "allowed": 5.7,
+        "rank": 4
+       },
+       "fg3": {
+        "allowed": 2.8,
+        "rank": 3
+       }
+      }
+     },
+     {
+      "name": "Robert Williams III",
+      "team": "POR",
+      "pos": "C",
+      "status": "",
+      "season": {
+       "n": 16,
+       "min": 16.6,
+       "pts": 6.5,
+       "reb": 6.2,
+       "ast": 1.0,
+       "fg3": 0.0
+      },
+      "last10": {
+       "n": 10,
+       "min": 16.6,
+       "pts": 6.1,
+       "reb": 5.6,
+       "ast": 1.0,
+       "fg3": 0.0
+      },
+      "vs_opp": {
+       "n": 4,
+       "min": 16.2,
+       "pts": 10.8,
+       "reb": 6.5,
+       "ast": 0.8,
+       "fg3": 0.2
+      },
+      "vs_opp_games": [
+       {
+        "date": "2024-11-10",
+        "team": "POR",
+        "min": 11,
+        "pts": 4,
+        "reb": 5,
+        "ast": 0,
+        "fg3": 0
+       },
+       {
+        "date": "2024-11-25",
+        "team": "POR",
+        "min": 12,
+        "pts": 6,
+        "reb": 3,
+        "ast": 1,
+        "fg3": 0
+       },
+       {
+        "date": "2026-02-06",
+        "team": "POR",
+        "min": 19,
+        "pts": 13,
+        "reb": 7,
+        "ast": 2,
+        "fg3": 1
+       },
+       {
+        "date": "2026-03-04",
+        "team": "POR",
+        "min": 23,
+        "pts": 20,
+        "reb": 11,
+        "ast": 0,
+        "fg3": 0
+       }
+      ],
+      "similar": {
+       "pts": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 3.8,
+        "opps": [
+         "MIN",
+         "NY",
+         "UTAH"
+        ]
+       },
+       "reb": {
+        "tier": "tough",
+        "n": 6,
+        "avg": 5.0,
+        "opps": [
+         "MIN",
+         "NY",
+         "OKC",
+         "SA"
+        ]
+       },
+       "ast": {
+        "tier": "soft",
+        "n": 4,
+        "avg": 1.2,
+        "opps": [
+         "DEN",
+         "PHI",
+         "PHX"
+        ]
+       },
+       "fg3": {
+        "tier": "tough",
+        "n": 4,
+        "avg": 0.0,
+        "opps": [
+         "DEN",
+         "SAC",
+         "UTAH"
+        ]
+       }
+      },
+      "lines": {},
+      "opp_def": {
+       "pts": {
+        "allowed": 19.0,
+        "rank": 6
+       },
+       "reb": {
+        "allowed": 13.2,
+        "rank": 5
+       },
+       "ast": {
+        "allowed": 4.8,
+        "rank": 25
+       },
+       "fg3": {
+        "allowed": 0.9,
+        "rank": 3
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "notes": [
+  "Detroit is without Cade Cunningham, Jalen Duren and Taurean Prince (all out, and none has played recently, so the averages already reflect it). Boston's injury report is clean.",
+  "Portland's Jrue Holiday (shoulder) and Damian Lillard (calf) are day-to-day; check before betting on Portland guards. Memphis is still without Cameron Boozer.",
+  "Defense ranks tonight come from our own box scores, not Hashtag Basketball, Steezanomics or xEP (those sites could not be reached from this run). ESPN only tags players guard, forward or centre, so the grids have three rows instead of five."
+ ],
+ "positions": [
+  "G",
+  "F",
+  "C"
+ ],
+ "dvp_source": "box",
+ "headline": "Portland gives guards the fewest assists in the league and forwards the fewest points. Boston shuts down centres, and Detroit gives up the boards to forwards.",
+ "dek": "Ranks are per 48 minutes at the position, from this season's box scores. Detroit ranks #7 against guard assists on the season but #22 over its last 10 games, which is the matchup behind today's 12 Days pick, Payton Pritchard over 3.5 assists.",
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to date (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Lines: BetMGM Celtics-Pistons props (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/celtics-pistons-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "Lines: BetMGM Grizzlies-Trail Blazers props (Dec 5)",
+   "url": "https://sports.betmgm.com/en/blog/nba/grizzlies-trail-blazers-player-prop-bets-picks-nba-dec-5-jaa/"
+  },
+  {
+   "label": "Celtics clean injury report, Pistons out list (Boston.com, Dec 4)",
+   "url": "https://www.boston.com/sports/boston-celtics/2026/12/04/nba-cup-celtics-pistons-injury-report-updates/"
+  },
+  {
+   "label": "Pistons injury report vs Celtics (Yahoo Sports/Heavy, Dec 5)",
+   "url": "https://sports.yahoo.com/nba/articles/pistons-announce-loaded-injury-report-033515424.html"
+  },
+  {
+   "label": "Jrue Holiday day-to-day, shoulder (FanDuel Research, Dec 5)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/jrue-holiday-dtd-december-5-2026-against-grizzlies-shoulder"
+  },
+  {
+   "label": "Damian Lillard day-to-day, calf (FanDuel Research, Dec 4)",
+   "url": "https://www.fanduel.com/research/nba/player-news/injuries/damian-lillard-dtd-december-5-2026-against-grizzlies-calf"
+  }
+ ]
+}

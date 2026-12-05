@@ -1,6 +1,6 @@
 {
  "title": "12 Days of Picks",
- "rules": "One pick a day for 12 days, each its own flat-stake bet, priced 1.80 to 2.10 (-125 to +110) on bet365. NFL on Thursday, Sunday and Monday; NBA or NHL on the other days. Never an under on goals, touchdowns or baskets.",
+ "rules": "One pick a day for 12 days, each its own flat-stake bet, priced 1.80 to 2.10 (-125 to +110) on bet365. NFL on Thursday, Sunday and Monday; NBA on the other days. Never an under on goals, touchdowns or baskets.",
  "days": [
   {
    "day": 1,
@@ -403,12 +403,12 @@
   {
    "day": 7,
    "date": "2026-12-08",
-   "sport": "NBA/NHL"
+   "sport": "NBA"
   },
   {
    "day": 8,
    "date": "2026-12-09",
-   "sport": "NBA/NHL"
+   "sport": "NBA"
   },
   {
    "day": 9,
@@ -418,12 +418,12 @@
   {
    "day": 10,
    "date": "2026-12-11",
-   "sport": "NBA/NHL"
+   "sport": "NBA"
   },
   {
    "day": 11,
    "date": "2026-12-12",
-   "sport": "NBA/NHL"
+   "sport": "NBA"
   },
   {
    "day": 12,

@@ -31,7 +31,7 @@
   "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
   "time": "1:00 PM",
   "venue": "Mercedes-Benz Stadium, Atlanta",
-  "generated": "Sat Dec 5, 2026",
+  "generated": "Sun Dec 6, 2026",
   "roof": "retractable",
   "lat": 33.755,
   "lon": -84.401,
@@ -342,11 +342,9 @@
    "DET": "Jared Goff"
   },
   "report_final": true,
-  "low_conf": {
-   "ATL": "Michael Penix Jr. practised fully Wednesday and Thursday, then hurt his back Friday and had an MRI; he is questionable and Andy Dalton starts if he cannot go, so the Falcons quarterback is not certain."
-  },
+  "low_conf": {},
   "notes": [
-   "Falcons QB Michael Penix Jr. (back) is a true game-time call: he felt back pain Friday morning, was shut down and had an MRI, and no result had been reported by Saturday. Andy Dalton took the first-team reps Friday. Game lines and Falcons player calls are held until his status is known (Lions player calls stay live).",
+   "Falcons QB Michael Penix Jr. (back, questionable) is active and playing: the Falcons' Sunday inactives page says he \"will suit up\" against Detroit. The hold on game lines and Falcons player calls is lifted.",
    "Lions RB Isiah Pacheco was not activated and is out, so Jahmyr Gibbs carries the load. Falcons WR Jahan Dotson is out.",
    "Books disagree on the spread: bet365 had Detroit -4.5 on Thursday, FanDuel -6.5."
   ]
@@ -407,6 +405,10 @@
   {
    "label": "NFL.com news roundup, Saturday Dec 5",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+  },
+  {
+   "label": "Atlanta Falcons: Week 13 inactives vs. Detroit (Dec 6)",
+   "url": "https://www.atlantafalcons.com/news/atlanta-falcons-week-13-inactives-vs-detroit-lions"
   }
  ]
 }

@@ -388,12 +388,110 @@
      "p_model": 0.53,
      "p_call": 0.484
     }
-   ]
+   ],
+   "actual": 5.0,
+   "result": "win",
+   "units": 0.87
   },
   {
    "day": 5,
    "date": "2026-12-06",
-   "sport": "NFL"
+   "sport": "NFL",
+   "pick": {
+    "sport": "nfl",
+    "player": "Bucky Irving",
+    "team": "TB",
+    "pid": "00-0039361",
+    "game": "Chargers at Buccaneers, 1:00 PM ET",
+    "game_id": "2026_13_LAC_TB",
+    "stat": "rush",
+    "side": "over",
+    "line": 93.5,
+    "price": -115,
+    "decimal": 1.87,
+    "book": "BetMGM (Dec 6); confirm in bet365",
+    "proj": "116 rushing yards on 23 carries on average across 100,000 sims (median 111); clears 93.5 in 67% of sims",
+    "minutes": "n/a",
+    "p_model": 0.667,
+    "p_book": 0.5,
+    "p_call": 0.567,
+    "hits": "Over 93.5 rushing yards in 5 of 11 games this season and 4 of his last 5 (106, 170, 97, 68, 144); 94 yards a game on 18 carries",
+    "why": "Tampa Bay is a 6.5-point home favourite against a Chargers run defence ranked 21st, in warm, dry weather, so the game script should keep feeding Irving, who has 20 or more carries in three of his last five games. The model projects 116 yards and gives the over 67%; blended 40/60 with the book that is 57%, the highest blended chance of any player prop with a game-day price in the -125 to +110 band. DraftKings had 89.5 at -122 on Saturday; the line has since moved up to 93.5, so the market agrees with the direction.",
+    "risk": "Rushing yards swing hard on one long run or an early deficit, and the model's yardage calls on the main page went 6-16 earlier this season, which is why the blend leans on the book; Justin Herbert is back from a concussion, so a Chargers lead would cut Irving's carries.",
+    "date": "2026-12-06"
+   },
+   "runners": [
+    {
+     "sport": "nfl",
+     "player": "Bucky Irving",
+     "team": "TB",
+     "pid": "00-0039361",
+     "stat": "rush",
+     "side": "over",
+     "line": 89.5,
+     "price": -122,
+     "book": "DraftKings (Dec 5)",
+     "proj": 116.4,
+     "p_model": 0.702,
+     "p_call": 0.581
+    },
+    {
+     "sport": "nfl",
+     "player": "Tony Pollard",
+     "team": "TEN",
+     "pid": "00-0035261",
+     "stat": "rush",
+     "side": "over",
+     "line": 72.5,
+     "price": -114,
+     "book": "FanDuel (Dec 5)",
+     "proj": 93.3,
+     "p_model": 0.67,
+     "p_call": 0.568
+    },
+    {
+     "sport": "nfl",
+     "player": "Tony Pollard",
+     "team": "TEN",
+     "pid": "00-0035261",
+     "stat": "td",
+     "side": "",
+     "line": "",
+     "price": -125,
+     "book": "BetMGM (Dec 5)",
+     "proj": 0.52,
+     "p_model": 0.515,
+     "p_call": 0.539
+    },
+    {
+     "sport": "nfl",
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "pid": "00-0039139",
+     "stat": "rush",
+     "side": "over",
+     "line": 103.5,
+     "price": -115,
+     "book": "BetMGM (Dec 6)",
+     "proj": "",
+     "p_model": 0.572,
+     "p_call": 0.529
+    },
+    {
+     "sport": "nfl",
+     "player": "Chuba Hubbard",
+     "team": "CAR",
+     "pid": "00-0036555",
+     "stat": "td",
+     "side": "",
+     "line": "",
+     "price": -118,
+     "book": "BetMGM (Dec 5)",
+     "proj": 0.5,
+     "p_model": 0.499,
+     "p_call": 0.525
+    }
+   ]
   },
   {
    "day": 6,
@@ -583,6 +681,26 @@
   {
    "label": "Pistons injury report vs Celtics (Yahoo Sports/Heavy, Dec 5)",
    "url": "https://sports.yahoo.com/nba/articles/pistons-announce-loaded-injury-report-033515424.html"
+  },
+  {
+   "label": "Sunday props, BetMGM and theScore Bet odds (SportsBettingDime, Dec 6)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/week-13-nfl-player-props-picks-best-bets-every-matchup/"
+  },
+  {
+   "label": "SI Chargers-Buccaneers props (DraftKings, Dec 5)",
+   "url": "https://www.si.com/betting/chargers-vs-buccaneers-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-bet-on-bucky-01m8za40m4ww"
+  },
+  {
+   "label": "NFL.com: Herbert clears concussion protocol (Dec 5)",
+   "url": "https://www.nfl.com/news/justin-herbert-clears-concussion-protocol-will-start-for-chargers-vs-buccaneers"
+  },
+  {
+   "label": "CBS Sports Week 13 inactives tracker (Dec 6)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/"
+  },
+  {
+   "label": "Atlanta Falcons Week 13 inactives (Dec 6)",
+   "url": "https://www.atlantafalcons.com/news/atlanta-falcons-week-13-inactives-vs-detroit-lions"
   }
  ]
 }

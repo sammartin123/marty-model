@@ -18,7 +18,6 @@
   "00-0036410": "Questionable",
   "00-0036442": "Questionable",
   "00-0039920": "Out",
-  "00-0040663": "Questionable",
   "00-0041037": "Questionable"
  },
  "out_json": "out/CIN_CLE.json",
@@ -31,7 +30,7 @@
   "kickoff": "Sun Dec 6, 2026 \u00b7 1:00 PM ET",
   "time": "1:00 PM",
   "venue": "Huntington Bank Field, Cleveland",
-  "generated": "Sat Dec 5, 2026",
+  "generated": "Sun Dec 6, 2026",
   "roof": "outdoors",
   "lat": 41.506,
   "lon": -81.699,
@@ -245,7 +244,6 @@
   "CIN Tee Higgins (WR): Questionable, Hamstring",
   "CIN Joe Burrow (QB): Questionable, Ankle",
   "CLE Malachi Corley (WR): Out, Quadricep",
-  "CLE Harold Fannin Jr. (TE): Questionable, Concussion",
   "CLE Denzel Boston (WR): Questionable, Quadricep"
  ],
  "inputs": {

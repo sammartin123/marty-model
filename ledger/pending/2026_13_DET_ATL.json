@@ -6,7 +6,7 @@
  "home": "ATL",
  "kickoff_utc": "2026-12-06T18:00:00+00:00",
  "book": "bet365 (Dec 4, via SportsbookReview)",
- "logged_utc": "2026-12-05T22:21+00:00",
+ "logged_utc": "2026-12-06T16:52+00:00",
  "entries": [
   {
    "kind": "td",
@@ -21,7 +21,7 @@
    "p_call": 0.0862,
    "call": "pass",
    "live": false,
-   "gate": "QB unclear"
+   "gate": null
   },
   {
    "kind": "td",
@@ -36,7 +36,7 @@
    "p_call": 0.1488,
    "call": "pass",
    "live": false,
-   "gate": "QB unclear"
+   "gate": null
   },
   {
    "kind": "td",
@@ -51,7 +51,7 @@
    "p_call": 0.1292,
    "call": "pass",
    "live": false,
-   "gate": "QB unclear"
+   "gate": null
   },
   {
    "kind": "td",
@@ -65,8 +65,8 @@
    "mkt": 0.087,
    "p_call": 0.1102,
    "call": "lean",
-   "live": false,
-   "gate": "QB unclear"
+   "live": true,
+   "gate": null
   },
   {
    "kind": "td",
@@ -81,7 +81,7 @@
    "p_call": 0.3039,
    "call": "pass",
    "live": false,
-   "gate": "QB unclear"
+   "gate": null
   },
   {
    "kind": "yards",
@@ -131,8 +131,8 @@
    "mkt": 0.4,
    "p_call": 0.4159,
    "call": "lean",
-   "live": false,
-   "gate": "QB unclear"
+   "live": true,
+   "gate": null
   },
   {
    "kind": "yards",
@@ -165,7 +165,7 @@
    "p_call": 0.6903,
    "call": "pass",
    "live": false,
-   "gate": "QB unclear"
+   "gate": null
   },
   {
    "kind": "yards",
@@ -198,7 +198,7 @@
    "p_call": 0.1731,
    "call": "pass",
    "live": false,
-   "gate": "QB unclear"
+   "gate": "Questionable"
   },
   {
    "kind": "td",
@@ -396,7 +396,7 @@
    "kind": "spread",
    "call": "pass",
    "live": false,
-   "gate": "QB unclear",
+   "gate": null,
    "team": "ATL",
    "line": 4.5,
    "price": -110,
@@ -406,7 +406,7 @@
    "kind": "total",
    "call": "pass",
    "live": false,
-   "gate": "QB unclear",
+   "gate": null,
    "side": "under",
    "line": 54.5,
    "price": -110,

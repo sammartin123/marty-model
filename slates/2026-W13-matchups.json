@@ -1,0 +1,505 @@
+{
+ "date": "2026-12-06",
+ "games": {
+  "DET_ATL": {
+   "lines": [
+    {
+     "player": "Jahmyr Gibbs",
+     "stat": "rushing yards",
+     "line": 103.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Jared Goff",
+     "stat": "passing yards",
+     "line": 256.5,
+     "side": "over",
+     "price": -113,
+     "book": "book not named (Dec 6, Predictem)"
+    },
+    {
+     "player": "Bijan Robinson",
+     "stat": "receiving yards",
+     "line": 31.5,
+     "side": "over",
+     "price": -114,
+     "book": "book not named (Dec 6, OutKick)"
+    }
+   ],
+   "weather": null,
+   "news": [
+    "Michael Penix Jr. is expected to play barring a surprise (ESPN's Jeremy Fowler, 7:15 AM ET Sunday; NFL Network's Ian Rapoport agrees). Andy Dalton starts if he cannot."
+   ],
+   "status": [
+    {
+     "player": "Michael Penix Jr.",
+     "status": "Questionable (back), expected to play"
+    }
+   ],
+   "wx_tag": "Indoors"
+  },
+  "JAX_CHI": {
+   "lines": [
+    {
+     "player": "Trevor Lawrence",
+     "stat": "passing tds",
+     "line": 1.5,
+     "side": "under",
+     "price": -182,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Chris Rodriguez Jr.",
+     "stat": "rushing yards",
+     "line": 48.5,
+     "side": "under",
+     "price": -113,
+     "book": "FanDuel (Dec 6, via Action Network)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 51F, rain 88 to 90% through the game, wind NNE 15 mph gusting to 28.",
+   "news": [],
+   "status": [],
+   "role": [
+    {
+     "player": "Chris Rodriguez Jr.",
+     "note": "Role change: leads the backfield with Bhayshul Tuten out for a second week. In Week 12, his first game in that role, he had 12 carries for 38 yards; most of his averages come from a backup role."
+    }
+   ],
+   "wx_tag": "Rain"
+  },
+  "CIN_CLE": {
+   "lines": [
+    {
+     "player": "Quinshon Judkins",
+     "stat": "rushing yards",
+     "line": 48.5,
+     "side": "over",
+     "price": 100,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "stat": "receiving yards",
+     "line": 74.5,
+     "side": "under",
+     "price": -113,
+     "book": "FanDuel (Dec 6, via Action Network)"
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "stat": "receptions",
+     "line": 4.5,
+     "side": "under",
+     "price": -165,
+     "book": "BetMGM (Dec 6, via Dimers)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 61F, rain 64% at kickoff rising to 99% by 3 PM, wind SE 13 to 18 mph (one source has gusts to 37).",
+   "news": [
+    "Joe Burrow (ankle) is still listed questionable but is expected to play; Cincinnati elevated a backup quarterback as cover.",
+    "Denzel Boston (quad) is a game-time call; KC Concepcion takes more snaps if he sits."
+   ],
+   "status": [
+    {
+     "player": "Joe Burrow",
+     "status": "Questionable (ankle), expected to play"
+    }
+   ],
+   "wx_tag": "Rain"
+  },
+  "GB_NO": {
+   "lines": [
+    {
+     "player": "Josh Jacobs",
+     "stat": "rush attempts",
+     "line": 15.5,
+     "side": "over",
+     "price": -102,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Josh Jacobs",
+     "stat": "rushing yards",
+     "line": 56.5,
+     "side": "over",
+     "price": -110,
+     "book": "book not named (Dec 6, OutKick)"
+    },
+    {
+     "player": "Spencer Rattler",
+     "stat": "passing tds",
+     "line": 1.5,
+     "side": "under",
+     "price": -238,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Devaughn Vele",
+     "stat": "receiving yards",
+     "line": 24.5,
+     "side": "over",
+     "price": -113,
+     "book": "book not named (Dec 6, Predictem)"
+    }
+   ],
+   "weather": null,
+   "news": [
+    "Josh Jacobs (finger) is trending toward playing with a protective glove. Christian Watson has cleared the concussion protocol and will play."
+   ],
+   "status": [
+    {
+     "player": "Josh Jacobs",
+     "status": "Questionable (finger), trending toward playing"
+    },
+    {
+     "player": "Christian Watson",
+     "status": "Cleared concussion protocol, playing"
+    }
+   ],
+   "wx_tag": "Indoors"
+  },
+  "SF_NYG": {
+   "lines": [
+    {
+     "player": "Christian McCaffrey",
+     "stat": "rushing yards",
+     "line": 59.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Devin Singletary",
+     "stat": "rushing yards",
+     "line": 45.5,
+     "side": "under",
+     "price": -113,
+     "book": "FanDuel (Dec 6, via Action Network)"
+    },
+    {
+     "player": "George Kittle",
+     "stat": "receiving yards",
+     "line": 50.5,
+     "side": "over",
+     "price": -113,
+     "book": "book not named (Dec 6, Predictem)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 50F, overcast, rain chance 6 to 8%, wind E 9 mph.",
+   "news": [
+    "Brock Purdy flew in Saturday night and will start. Malik Nabers (heel) is still questionable with no Sunday update; Malachi Fields gets more work if he sits."
+   ],
+   "status": [
+    {
+     "player": "Brock Purdy",
+     "status": "Starting (flew in Saturday night)"
+    },
+    {
+     "player": "Tyrone Tracy Jr.",
+     "status": "Out (coach: will not play)"
+    },
+    {
+     "player": "Mike Evans",
+     "status": "Questionable (Achilles), did not practise and not expected to play"
+    }
+   ],
+   "role": [
+    {
+     "player": "Devin Singletary",
+     "note": "Role change: starts with Cam Skattebo out and Tyrone Tracy Jr. not playing. His averages are mostly from a backup role; in Week 9, the one game he led the backfield, he had 21 carries for 31 yards on 93% of snaps."
+    }
+   ],
+   "wx_tag": "Dry"
+  },
+  "LAC_TB": {
+   "lines": [
+    {
+     "player": "Justin Herbert",
+     "stat": "passing tds",
+     "line": 0.5,
+     "side": "under",
+     "price": -238,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Bucky Irving",
+     "stat": "rushing yards",
+     "line": 93.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Baker Mayfield",
+     "stat": "passing yards",
+     "line": 204.5,
+     "side": "under",
+     "price": -113,
+     "book": "DraftKings (Dec 6, via Action Network)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 82F, clear, wind 7 mph.",
+   "news": [
+    "Justin Herbert has cleared the concussion protocol and starts."
+   ],
+   "status": [
+    {
+     "player": "Justin Herbert",
+     "status": "Cleared concussion protocol, starting"
+    }
+   ],
+   "wx_tag": "Dry"
+  },
+  "WAS_TEN": {
+   "lines": [
+    {
+     "player": "Jayden Daniels",
+     "stat": "passing tds",
+     "line": 1.5,
+     "side": "under",
+     "price": -167,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Tony Pollard",
+     "stat": "rush attempts",
+     "line": 20.5,
+     "side": "over",
+     "price": -110,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 70F, thunderstorms 82 to 96%, wind SW 15 mph gusting to 28.",
+   "news": [],
+   "status": [],
+   "wx_tag": "Storms"
+  },
+  "PHI_ARI": {
+   "lines": [
+    {
+     "player": "Tyler Allgeier",
+     "stat": "rushing yards",
+     "line": 63.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Trey McBride",
+     "stat": "receptions",
+     "line": 6.5,
+     "side": "over",
+     "price": 100,
+     "book": "book not named (Dec 6, Predictem)"
+    }
+   ],
+   "weather": null,
+   "news": [],
+   "status": [],
+   "role": [
+    {
+     "player": "Tyler Allgeier",
+     "note": "Role change: lead back with Jeremiyah Love and Bam Knight out. Last week, in that role, he had 21 carries for 83 yards on 76% of snaps, well above his season averages."
+    }
+   ],
+   "wx_tag": "Roof"
+  },
+  "MIA_DEN": {
+   "lines": [
+    {
+     "player": "Ollie Gordon II",
+     "stat": "rushing yards",
+     "line": 50.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Kyle McCord",
+     "stat": "completions",
+     "line": 13.5,
+     "side": "over",
+     "price": -135,
+     "book": "DraftKings (Dec 6, via Dimers)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 33F, light snow 53% (about 0.3 in), almost no wind.",
+   "news": [
+    "RJ Harvey was activated from injured reserve and is set to return behind Jonah Coleman."
+   ],
+   "status": [
+    {
+     "player": "RJ Harvey",
+     "status": "Activated from IR, set to return"
+    }
+   ],
+   "wx_tag": "Snow"
+  },
+  "CAR_MIN": {
+   "lines": [
+    {
+     "player": "Bryce Young",
+     "stat": "passing tds",
+     "line": 1.5,
+     "side": "under",
+     "price": -278,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Justin Jefferson",
+     "stat": "receiving yards",
+     "line": 83.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "Chuba Hubbard",
+     "stat": "rushing yards",
+     "line": 68.5,
+     "side": "over",
+     "price": -113,
+     "book": "book not named (Dec 6, Predictem)"
+    },
+    {
+     "player": "Kirk Cousins",
+     "stat": "passing yards",
+     "line": 237.5,
+     "side": "under",
+     "price": -113,
+     "book": "book not named (Dec 6, Predictem)"
+    }
+   ],
+   "weather": null,
+   "news": [
+    "Jordan Addison (thumb) is still questionable; he has not played since Week 9."
+   ],
+   "status": [],
+   "role": [
+    {
+     "player": "Chuba Hubbard",
+     "note": "Jonathon Brooks returns for the first time since Week 2, which could take a few of Hubbard's carries."
+    }
+   ],
+   "wx_tag": "Indoors"
+  },
+  "BUF_NE": {
+   "lines": [
+    {
+     "player": "Rhamondre Stevenson",
+     "stat": "rushing yards",
+     "line": 52.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 41 to 45F falling through the game, dry (0 to 4%), wind 3 to 5 mph.",
+   "news": [
+    "Romeo Doubs was activated from injured reserve and is expected to play, possibly with some rust."
+   ],
+   "status": [
+    {
+     "player": "Romeo Doubs",
+     "status": "Activated from IR, expected to play"
+    }
+   ],
+   "wx_tag": "Dry"
+  },
+  "HOU_PIT": {
+   "lines": [
+    {
+     "player": "C.J. Stroud",
+     "stat": "passing tds",
+     "line": 1.5,
+     "side": "under",
+     "price": -208,
+     "book": "BetMGM or theScore Bet (Dec 6, via SportsBettingDime)"
+    },
+    {
+     "player": "C.J. Stroud",
+     "stat": "completions",
+     "line": 19.5,
+     "side": "over",
+     "price": -106,
+     "book": "book not named (Dec 6, Predictem)"
+    }
+   ],
+   "weather": "Sunday 8:45 AM: 60F, rain 82% at kickoff easing to 58% by 10 PM, wind S 13 to 16 mph gusting to 28.",
+   "news": [
+    "Marvin Harrison Jr. (hamstring) is questionable but played through it last week. Michael Pittman Jr. and Pat Freiermuth are questionable for Pittsburgh."
+   ],
+   "status": [],
+   "wx_tag": "Rain"
+  }
+ },
+ "headline": "Tennessee is the worst pass defense in the league, all season and over the last four games, but thunderstorms are forecast in Nashville. Carolina gives running backs the most and Washington gives tight ends the most yards.",
+ "dek": "Jacksonville is the toughest draw for running backs, which matters in the Chicago rain, and New England has allowed the fewest points to tight ends. Rain is likely in Chicago, Cleveland, Nashville and Pittsburgh and light snow in Denver, so receiving-yard numbers carry less weight in those five games.",
+ "notes": [
+  "Defense ranks are this regular season's per-game totals allowed to every opposing player at the position (nflverse play-by-play, games through Thursday Dec 3), not a fantasy site's numbers: the free sites either publish only their own ratings or put the full table behind a paywall.",
+  "Positions come from nflverse. A player who moves around (a slot receiver listed as a running back, a move tight end) is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. BetMGM lines dated Dec 1 are older and may have moved. Where a page gave a price without naming the book it says so: treat those as a guide only and confirm in bet365.",
+  "Starting quarterbacks, injury statuses and model projections come from the main MartyMakesMoneyModel slate run this morning, with Sunday-morning news layered on top. Inactives come out 90 minutes before each kickoff."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 3)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Week 13 slate: lines, TD prices, Saturday weather and news (MartyMakesMoneyModel, Dec 5)",
+   "url": "https://claude.ai/artifact/G1Lc9453gKaZtNvn6oUVg7"
+  },
+  {
+   "label": "Sunday props, BetMGM and theScore Bet odds (SportsBettingDime, Dec 6)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/week-13-nfl-player-props-picks-best-bets-every-matchup/"
+  },
+  {
+   "label": "Sunday props, FanDuel and DraftKings (Action Network via Yahoo, Dec 6)",
+   "url": "https://sports.yahoo.com/betting/articles/week-13-nfl-player-props-002515224.html"
+  },
+  {
+   "label": "Sunday props, DraftKings and BetMGM (Dimers, Dec 6)",
+   "url": "https://www.dimers.com/nfl/news/nfl-player-props-12-06-2026-ac"
+  },
+  {
+   "label": "Sunday props, book not named (Predictem, Dec 6)",
+   "url": "https://www.predictem.com/nfl/nfl-week-13-player-props-best-sunday-bets-for-dec-6/"
+  },
+  {
+   "label": "Sunday props, book not named (OutKick, Dec 6)",
+   "url": "https://www.foxnews.com/outkick-betting/nfl-week-13-sunday-best-bets-props-five-plays-home-dog-cleveland"
+  },
+  {
+   "label": "Sunday injury news (Yahoo live blog, Dec 5 to 6)",
+   "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-163138734.html"
+  },
+  {
+   "label": "Week 13 Sunday injury report (Dynasty Nerds, Dec 6)",
+   "url": "https://www.dynastynerds.com/injury/week-13-sunday-injury-report-2026/"
+  },
+  {
+   "label": "Penix expected to play (Heavy, citing ESPN, Dec 6)",
+   "url": "https://heavy.com/sports/nfl/atlanta-falcons/falcons-qb-michael-penix-jr-injury-update/"
+  },
+  {
+   "label": "Penix injury update (SI, Dec 6)",
+   "url": "https://www.si.com/betting/michael-penix-jr-injury-update-betting-impact-for-lions-vs-falcons-in-nfl-week-13-2026"
+  },
+  {
+   "label": "Hourly game forecasts (Fantasy Info Central, Sunday)",
+   "url": "https://fantasyinfocentral.com/nfl/weather/"
+  },
+  {
+   "label": "Game forecasts, NWS 8:45 AM Sunday (ffbeacon)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Week 13 weather report (RotoGrinders)",
+   "url": "https://rotogrinders.com/articles/nfl-week-13-weather-report-forecast-4173368"
+  }
+ ]
+}

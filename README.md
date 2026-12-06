@@ -35,6 +35,27 @@ The page only makes a call when all of these hold: a real sportsbook price was f
 is in (6 PM ET two days before the game), the player is not Questionable, and neither team's quarterback is
 flagged low confidence (new starter with under 60 attempts for the team, or a starter who has not practised).
 
+## NFL matchup sheet (added Dec 6, 2026, at Sam's request)
+
+The NFL version of the NBA matchup sheet (`twelve/README.md`): every defense against QB, RB, WR and TE this season
+(per-game totals allowed to the position, ranked 1 = fewest of 32, with each defense's last-4-games rank as the
+cross-check), then a card per key player with his season, last 4, vs today's opponent since 2024 and vs defenses
+ranked like today's, the model's projection, and the latest posted line, plus weather and injury news per game.
+Defense numbers come from our own play-by-play: the free fantasy sites publish only ratings or paywall the full table.
+
+```bash
+python3 src/prep.py && python3 src/run_slate.py slates/<season>-W<week>.json   # QBs, statuses, projections -> out/slate.json
+git checkout -- games ledger        # only if you are not republishing the main page: run_slate rewrites them
+# slates/<season>-W<week>-matchups.json: Sunday news, status overrides, role-change notes, refreshed weather and
+# wx_tag per game, extra dated lines with book, headline, dek, notes, sources (copy the latest one)
+python3 src/nfl_matchups.py slates/<season>-W<week>.json slates/<season>-W<week>-matchups.json
+python3 src/build_nfl_matchups.py <date>   # -> site/nfl_matchups.html
+```
+
+Page (private artifact): https://claude.ai/artifact/MYcxYPmurARUytZRjTia8V. Republish to that same artifact.
+Flag any back or receiver whose role changed this week (`role` in the matchups file): his season averages come from
+a different job, and the agree list sets those rows aside.
+
 ## What goes in a game config
 
 `make_config.py` fills in teams, week, kickoff, venue, starting QBs (depth chart QB1) and the schedule's

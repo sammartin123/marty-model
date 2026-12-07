@@ -1,0 +1,78 @@
+{
+ "label": "NFL Week 13 · Monday Dec 7, 2026",
+ "week": 13,
+ "season": 2026,
+ "date": "2026-12-07",
+ "td_note": "No anytime TD price from a named sportsbook was found for this game (the Action Network TD page would not load and no book's TD table was published in the pages read), so there are no TD calls. Game lines are bet365 via VegasInsider (page updated Dec 3), checked against BetMGM, DraftKings and FanDuel (Dec 3 to 6).",
+ "games": {
+  "DAL_SEA": {
+   "market": {
+    "spread_home": -6.5,
+    "total": 51.5,
+    "ml_home": -330,
+    "ml_away": 265,
+    "book": "bet365 (Dec 3, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 3, via VegasInsider)",
+      "spread_home": -7.0,
+      "total": 51.5,
+      "ml_home": -329,
+      "ml_away": 265
+     },
+     {
+      "book": "FanDuel (Dec 3, via VegasInsider)",
+      "spread_home": -6.5,
+      "total": 51.5,
+      "ml_home": -320,
+      "ml_away": 260
+     },
+     {
+      "book": "BetMGM (Dec 5, BetMGM preview)",
+      "spread_home": -6.5,
+      "total": null,
+      "ml_home": -300,
+      "ml_away": 250
+     }
+    ]
+   },
+   "td_odds": {},
+   "weather": {
+    "summary": "Showers likely",
+    "precip": 65,
+    "wind": "S around 10 to 15 mph",
+    "rain_flag": true,
+    "temp_f": 47,
+    "note": "Seattle (Lumen Field, outdoors; the roof covers most seats but not the field), about 46 to 50F. Hourly forecasts for the 5:15 PM PT kickoff window show showers with the chance rising from 40% at 5 PM to 70% by 7 PM (The Weather Network) and light rain from 7 PM (SpaceRef), light amounts. Wind about 14 to 15 mph on one forecast, 5 to 10 mph from the south on another.",
+    "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim trims passing and scoring by the measured rain effect weighted by a 65% rain chance; sustained wind stays under 15 mph, so no wind effect."
+   },
+   "wx_model": {
+    "pass_mult": 0.961,
+    "cr_mult": 0.896,
+    "td_shift": -0.26,
+    "fg_shift": -0.162
+   },
+   "out_names": [
+    ["Jake Ferguson", "DAL"],
+    ["Jonathan Mingo", "DAL"],
+    ["KaVontae Turpin", "DAL"],
+    ["Jadarian Price", "SEA"]
+   ],
+   "notes": [
+    "Seahawks RB Jadarian Price tore his ACL in practice Thursday and is out for the season, so Zach Charbonnet (full practices, no designation) leads the backfield. WR Cooper Kupp (hip) was limited Saturday but carries no designation. Sam Darnold starts; backup Drew Lock is on injured reserve.",
+    "Cowboys TE Jake Ferguson (fourth straight game) and WRs Jonathan Mingo and KaVontae Turpin are out, which concentrates targets on CeeDee Lamb and George Pickens. G Tyler Booker (ankle) is questionable.",
+    "Books split between Seattle -6.5 (bet365, FanDuel, BetMGM) and -7 (DraftKings, Caesars). The total is 51.5 everywhere."
+   ],
+   "sources": [
+    {"label": "Spread, total and moneyline by book incl. bet365 (VegasInsider, updated Dec 3)", "url": "https://www.vegasinsider.com/nfl/cowboys-vs-seahawks-prediction-odds-december-7-2026/"},
+    {"label": "BetMGM preview and line movement (Dec 5)", "url": "https://sports.betmgm.com/en/blog/nfl/seahawks-vs-cowboys-prediction-odds-picks-week-13-mnf-2026-bm16/"},
+    {"label": "FanDuel Research odds and picks (Dec 3)", "url": "https://fanduel.com/research/seahawks-vs-cowboys-predictions-odds-picks-best-bets-for-nfl-week-13-monday-night-football-2026"},
+    {"label": "Seahawks final injury report (Dec 5)", "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"},
+    {"label": "Seattle Sports: Price torn ACL, four Seahawks ruled out (Dec 5)", "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys"},
+    {"label": "Cowboys final injury report, Dallas Sports Journal (Dec 5)", "url": "https://dallassportsjournal.com/cowboys-seahawks-final-injury-report-jake-ferguson-tyler-booker/"},
+    {"label": "Seattle hourly forecast (The Weather Network)", "url": "https://www.theweathernetwork.com/en/city/us/washington/seattle/hourly"},
+    {"label": "Seattle hourly forecast (SpaceRef)", "url": "https://www.spaceref.com/weather/washington/seattle/"}
+   ]
+  }
+ }
+}

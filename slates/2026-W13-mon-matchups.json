@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-07",
+ "headline": "Jaxon Smith-Njigba gets the softest receiver defense in the league: Dallas has allowed the most touchdowns and the third most yards to wide receivers. Seattle is the opposite, allowing the fewest passing yards, running back rushing yards and receiver yards, which makes it a hard night for CeeDee Lamb, George Pickens and Javonte Williams.",
+ "dek": "Dallas ranks in the bottom two against quarterbacks and receivers in points allowed, both all season and over the last four games, but has held tight ends to the second fewest points over that stretch. Seattle's backfield is Zach Charbonnet's alone with Jadarian Price out for the season, against a Dallas run defense ranked 27th. Showers are likely through the game, so receiving-yard numbers carry less weight.",
+ "notes": [
+  "Defense ranks are this regular season's per-game totals allowed to every opposing player at the position (nflverse play-by-play, games through Sunday Dec 6), not a fantasy site's numbers: the free sites either publish only their own ratings or put the full table behind a paywall.",
+  "Positions come from nflverse. A player who moves around (a slot receiver listed as a running back, a move tight end) is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. No anytime TD price from a named book was found for this game, so the TD columns are empty. DraftKings also had Sam Darnold over 1.5 interceptions at -141 (Dec 7, via SI); the sheet has no interceptions column.",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run this morning, with Monday news layered on top. Inactives come out at 6:45 PM ET, 90 minutes before kickoff."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 6)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Game lines by book incl. bet365 (VegasInsider, updated Dec 3)",
+   "url": "https://www.vegasinsider.com/nfl/cowboys-vs-seahawks-prediction-odds-december-7-2026/"
+  },
+  {
+   "label": "MNF props, DraftKings odds (SI, Dec 7)",
+   "url": "https://www.si.com/betting/cowboys-vs-seahawks-best-nfl-prop-bets-for-monday-night-football-in-week-13-bet-on-jsn-to-torch-dallas-2026"
+  },
+  {
+   "label": "Charbonnet status and rushing line, DraftKings odds (SI, Dec 7)",
+   "url": "https://www.si.com/betting/zach-charbonnet-injury-update-betting-impact-for-cowboys-vs-seahawks-in-nfl-week-13-2026"
+  },
+  {
+   "label": "MNF props, FanDuel odds (FanDuel Research, Dec 7)",
+   "url": "https://www.fanduel.com/research/cowboys-vs-seahawks-props-nfl-picks-and-best-bets-mnf"
+  },
+  {
+   "label": "MNF props, theScore Bet odds (Forbes via Yahoo, Dec 5)",
+   "url": "https://sports.yahoo.com/fantasy/articles/nfl-week-13-monday-night-024440281.html"
+  },
+  {
+   "label": "Seahawks final injury report (Dec 5)",
+   "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
+  },
+  {
+   "label": "Seattle Sports: Price torn ACL, four Seahawks ruled out (Dec 5)",
+   "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys"
+  },
+  {
+   "label": "Cowboys final injury report, Dallas Sports Journal (Dec 5)",
+   "url": "https://dallassportsjournal.com/cowboys-seahawks-final-injury-report-jake-ferguson-tyler-booker/"
+  },
+  {
+   "label": "Lindy's via Yardbarker: Seahawks RB news, Wilson healthy scratches (Dec 6)",
+   "url": "https://www.yardbarker.com/nfl/articles/seahawks_rb_injury_news_lands_before_cowboys_game/s1_17812_44674160"
+  },
+  {
+   "label": "ESPN fantasy buzz: Wilson likely activated as backup (Dec 6)",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
+  },
+  {
+   "label": "Seattle hourly forecast (The Weather Network)",
+   "url": "https://www.theweathernetwork.com/en/city/us/washington/seattle/hourly"
+  },
+  {
+   "label": "Seattle hourly forecast (SpaceRef)",
+   "url": "https://www.spaceref.com/weather/washington/seattle/"
+  }
+ ],
+ "games": {
+  "DAL_SEA": {
+   "lines": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "stat": "receiving yards",
+     "line": 110.5,
+     "side": "over",
+     "price": -110,
+     "book": "DraftKings (Dec 7, via SI)"
+    },
+    {
+     "player": "CeeDee Lamb",
+     "stat": "receptions",
+     "line": 7.5,
+     "side": "over",
+     "price": 115,
+     "book": "DraftKings (Dec 7, via SI)"
+    },
+    {
+     "player": "Zach Charbonnet",
+     "stat": "rushing yards",
+     "line": 79.5,
+     "side": "over",
+     "price": -114,
+     "book": "DraftKings (Dec 7, via SI)"
+    },
+    {
+     "player": "Zach Charbonnet",
+     "stat": "receptions",
+     "line": 1.5,
+     "side": "over",
+     "price": -168,
+     "book": "FanDuel (Dec 7, via FanDuel Research)"
+    },
+    {
+     "player": "Javonte Williams",
+     "stat": "rushing yards",
+     "line": 59.5,
+     "side": "under",
+     "price": -125,
+     "book": "theScore Bet (Dec 5, via Forbes)"
+    }
+   ],
+   "weather": "Monday forecast for the 5:15 PM PT kickoff: 46 to 50F, showers with the chance rising from 40% at 5 PM to 70% by 7 PM, light amounts, wind around 10 to 15 mph.",
+   "news": [
+    "Emanuel Wilson, a healthy scratch in recent games, is expected to be activated as Zach Charbonnet's backup (ESPN, Dec 6). Mike Macdonald said Seattle might add a back; free agent J.K. Dobbins has not been linked to Seattle.",
+    "Cooper Kupp (hip) missed Friday's practice and was limited Saturday but carries no designation.",
+    "Inactives are not out yet: they post at 6:45 PM ET."
+   ],
+   "status": [
+    {
+     "player": "Zach Charbonnet",
+     "status": "No designation (shoulder), full practices"
+    },
+    {
+     "player": "Cooper Kupp",
+     "status": "No designation (hip), limited Saturday"
+    },
+    {
+     "player": "Emanuel Wilson",
+     "status": "Expected active as backup (healthy scratch recent games)"
+    }
+   ],
+   "role": [
+    {
+     "player": "Zach Charbonnet",
+     "note": "Role change: sole lead back with Jadarian Price (8 to 10 carries a game) out for the season. Since returning in Week 8 he has averaged 14 carries in a split with Price. The model still splits the work with Emanuel Wilson, so its 55 rushing yards likely understates his load."
+    },
+    {
+     "player": "Emanuel Wilson",
+     "note": "Role change: he led the backfield through Week 7 but has not played since (healthy scratch). Tonight he is expected only as Charbonnet's backup, so his season numbers and the model's 52-yard projection overstate his job."
+    }
+   ],
+   "wx_tag": "Rain"
+  }
+ }
+}

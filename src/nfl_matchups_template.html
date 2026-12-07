@@ -25,6 +25,8 @@ h2{font-size:clamp(26px,3vw,34px);text-transform:uppercase;margin-bottom:14px}
 h3{font-size:22px}h3 span{font:500 15px var(--body);font-style:normal;color:var(--dim);margin-left:6px}
 .dek{color:#e6d2cc;max-width:62em;margin:12px 0 0}
 .legend{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--dim);flex-wrap:wrap}
+.mu td.who{background:none;color:var(--dim);font-size:12px;text-align:left;white-space:nowrap;min-width:0;padding:4px 6px}
+.mu tr.md td,.mu tr.md th{border-bottom-width:10px}.mu tbody th{vertical-align:middle}
 .ramp{width:220px;height:12px;border-radius:2px;background:linear-gradient(90deg,#9e1f2b,#3a2628,#1f7a52)}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
@@ -80,19 +82,19 @@ a{color:var(--gold)}ul{color:var(--dim);font-size:14px;padding-left:18px;margin:
 <section class="band"><div class="in">
 <h1>{{HEADLINE}}</h1>
 <p class="dek">{{DEK}}</p>
-<div class="legend"><span>Defense rank at that position:</span><span>#1 allows the least</span><div class="ramp" role="img" aria-label="red is a tough defense, green is a soft one"></div><span>#32 allows the most</span></div>
+<div class="legend"><span>This season only. Good for the defense</span><div class="ramp" role="img" aria-label="red is good for the defense, green is good for the offense"></div><span>Good for the offense</span><span>· Offense #1 produces the most, defense #1 allows the least</span></div>
 <nav class="idx" aria-label="Games">{{INDEX}}</nav>
 </div></section>
 <section class="band"><div class="in">
 <h2>Where every split points the same way</h2>
-<div class="box"><div class="scroll"><table class="agree"><thead><tr><th>Player</th><th>Bet</th><th>Price</th><th>Season / L4 / vs opp / similar D</th><th>Season hits</th><th>Opp D rank</th><th>Book</th></tr></thead><tbody>{{AGREE}}</tbody></table></div>
-<p>A posted line makes this list only when his season average, last-4 average, average against defenses ranked like today's (3+ games) and, where he has 2+ games against today's opponent, that average too, all sit on the same side of it. That is agreement, not a probability: NFL samples are small and the book already prices most of this in. A dash in Price means the book quoted only the other side.</p></div>
+<div class="box"><div class="scroll"><table class="agree"><thead><tr><th>Player</th><th>Bet</th><th>Price</th><th>Season / L4 / Adj / similar D</th><th>Season hits</th><th>Opp D rank</th><th>Book</th></tr></thead><tbody>{{AGREE}}</tbody></table></div>
+<p>A posted line makes this list only when his season average, last-4 average, matchup-adjusted average and average against defenses ranked like today's (3+ games), all from this season, sit on the same side of it. That is agreement, not a probability: NFL samples are small and the book already prices most of this in. A dash in Price means the book quoted only the other side.</p></div>
 </div></section>
 {{GAMES}}
 <section class="band"><div class="in how">
 <div><h2>How to read it</h2>
-<p><b>Defense grids.</b> Each cell is what that defense has allowed per game this regular season to every opposing player at the position, added together (two receivers' yards count together in the WR row), with its rank from #1 (allows the least) to #32. PPR points are standard PPR fantasy points without fumbles or two-point plays. The small number is the same rank over the defense's last 4 games; a tick means the season and recent ranks fall in the same third, so the matchup is not an early-season leftover.</p>
-<p><b>Player cards.</b> Opp D (red tough, green soft) is today's defense rank against his position for that stat. Szn and L4 are his averages this season and over his last 4 games. vs opp is every game he has played against today's opponent since 2024, for any team. Sim D is this season's games against defenses ranked in the same third as today's for that stat (tough #1-11, mid #12-21, soft #22-32). Model is the MartyMakesMoneyModel projection from this morning's 100,000-game simulation (for TDs, its chance he scores). Line is the latest posted line with its price, book and how often he went over it this season.</p></div>
-<div><h2>Caveats</h2><ul>{{NOTES}}<li>Against-opponent samples are usually 1 or 2 games, and similar-defense samples 3 to 6. Big gaps in a small sample are mostly noise; weather and injuries today matter more.</li></ul>
+<p><b>Offense vs defense grids.</b> Everything is this regular season only. For each position the top row is what the offense has produced per game (every player at the position added together, so two receivers' yards count together in the WR row), ranked #1 (most) to #32. The bottom row is what tonight's defense has allowed per game to that position, ranked #1 (fewest) to #32. Green is good for the offense and red is good for the defense in both rows, so green on green is the spot to look at and red on red the one to avoid. PPR points are standard PPR fantasy points without fumbles or two-point plays. The small number is the same rank over the last 4 games; a tick means the season and recent ranks fall in the same third, so the number is not an early-season leftover.</p>
+<p><b>Player cards.</b> Opp D (red tough, green soft) is today's defense rank against his position for that stat. Szn and L4 are his averages this season and over his last 4 games. Adj is his season average scaled by how much today's defense allows at his position for that stat against the league average (a defense allowing 20% more than average turns 50 into 60). Sim D is his games this season against defenses ranked in the same third as today's for that stat (tough #1-11, mid #12-21, soft #22-32). Model is the MartyMakesMoneyModel projection from this morning's 100,000-game simulation (for TDs, its chance he scores). Line is the latest posted line with its price, book and how often he went over it this season. Games against today's opponent appear under the card only if they were this season. The Model column is the one number that is not purely this season: the simulator also learns from earlier seasons how usage and matchups turn into yards and touchdowns.</p></div>
+<div><h2>Caveats</h2><ul>{{NOTES}}<li>Similar-defense samples are usually 3 to 6 games. Big gaps in a small sample are mostly noise; weather and injuries today matter more.</li></ul>
 <h2 style="margin-top:20px">Sources</h2><ul>{{SOURCES}}</ul></div>
 </div></section>

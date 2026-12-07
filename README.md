@@ -37,11 +37,14 @@ flagged low confidence (new starter with under 60 attempts for the team, or a st
 
 ## NFL matchup sheet (added Dec 6, 2026, at Sam's request)
 
-The NFL version of the NBA matchup sheet (`twelve/README.md`): every defense against QB, RB, WR and TE this season
-(per-game totals allowed to the position, ranked 1 = fewest of 32, with each defense's last-4-games rank as the
-cross-check), then a card per key player with his season, last 4, vs today's opponent since 2024 and vs defenses
-ranked like today's, the model's projection, and the latest posted line, plus weather and injury news per game.
-Defense numbers come from our own play-by-play: the free fantasy sites publish only ratings or paywall the full table.
+The NFL version of the NBA matchup sheet (`twelve/README.md`). Everything is this regular season only (Sam, Dec 7:
+no past years). Per game, each offense against tonight's defense position by position: what the offense produced per
+game at QB, RB, WR and TE (ranked 1 = most) above what the defense allowed (ranked 1 = fewest), each with its last-4-games
+rank as the cross-check, green = good for the offense in both rows. Then a card per key player with his season, last 4,
+a matchup-adjusted average (season average scaled by what tonight's defense allows at his position against the league
+average), his games this season against defenses ranked like today's, the model's projection, and the latest posted
+line, plus weather and injury news per game. Games against tonight's opponent show only if they were this season.
+Offense and defense numbers come from our own play-by-play: the free fantasy sites publish only ratings or paywall the full table.
 
 ```bash
 python3 src/prep.py && python3 src/run_slate.py slates/<season>-W<week>.json   # QBs, statuses, projections -> out/slate.json

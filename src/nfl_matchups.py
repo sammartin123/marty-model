@@ -7,8 +7,12 @@ starting quarterbacks, injury statuses and the model's projections.
 Defense vs position (this regular season, games before today): what each defense allowed per game to all opposing
 players at QB, RB, WR and TE (positions from nflverse), ranked 1 = fewest allowed (toughest) to 32 = most (softest).
 Fantasy points are PPR (no fumbles or two-point plays). The cross-check is the same rank over each defense's last 4
-games. Player cards compare his season, last 4 games, every game against tonight's opponent since 2024 (any team), and
-this season's games against defenses in the same third of the ranking (tough 1-11, middle 12-21, soft 22-32).
+games. Offense vs position is the mirror image: what each offense produced per game at QB, RB, WR and TE this season,
+ranked 1 = most produced. Everything on the sheet is this regular season only (Sam, Dec 7: no past years).
+Player cards compare his season, last 4 games, a matchup-adjusted average (his season average scaled by how much
+tonight's defense allows at his position against the league average), and this season's games against defenses in the
+same third of the ranking (tough 1-11, middle 12-21, soft 22-32). Games against tonight's opponent are shown only when
+they were this season.
 
 The matchups file adds what the data cannot see: Sunday news per game, refreshed weather, extra posted lines
 (with book and quote date), headline, dek and sources.
@@ -67,6 +71,26 @@ def dvp_table(pg, season, last_n=4):
     d['games'] = d.team.map(ng)
     return d
 
+def off_table(pg, season, last_n=4):
+    """Per-game production by each offense at each position this season, ranked 1 = most produced."""
+    cur = pg[(pg.season == season) & (pg.reg == 1) & pg.pos.isin(POSL)]
+    games = cur.drop_duplicates(['game_id', 'team'])[['game_id', 'team', 'game_date']]
+    def table(x):
+        s = x.groupby(['team', 'game_id', 'pos'])[STATS].sum().unstack('pos', fill_value=0).stack('pos', future_stack=True).reset_index()
+        t = s.groupby(['pos', 'team'])[STATS].mean().reset_index().rename(columns={'pos': 'POS'})
+        for k in STATS:
+            t[k + '_rank'] = t.groupby('POS')[k].rank(method='min', ascending=False).astype(int)
+            t[k + '_lg'] = t.groupby('POS')[k].transform('mean')
+        return t
+    d = table(cur)
+    last = games.sort_values('game_date').groupby('team').game_id.apply(lambda s: set(s.tail(last_n)))
+    rec = cur[[g in last[t] for g, t in zip(cur.game_id, cur.team)]]
+    r = table(rec).set_index(['POS', 'team'])
+    for k in STATS:
+        d[k + '_recent'] = [int(r.loc[(p, t), k + '_rank']) for p, t in zip(d.POS, d.team)]
+    d['games'] = d.team.map(games.groupby('team').size())
+    return d
+
 def avg(df, keys):
     if df.empty:
         return None
@@ -81,8 +105,8 @@ def main(slate_path, extra_path):
     season, date = S['season'], S['date']
     pg = load_pg(season, date)
     D = dvp_table(pg, season); Dix = D.set_index(['POS', 'team'])
+    Oix = off_table(pg, season).set_index(['POS', 'team'])
     cur = pg[(pg.season == season) & (pg.reg == 1)]
-    hist = pg[pg.season >= season - 2]
     out = {'date': date, 'label': S['label'], 'week': S['week'], 'data_through': str(cur.game_date.max().date()),
            'headline': X.get('headline', ''), 'dek': X.get('dek', ''), 'notes': X.get('notes', []),
            'sources': X.get('sources', []), 'games': []}
@@ -99,13 +123,18 @@ def main(slate_path, extra_path):
              'qbs': g['inputs']['qbs'], 'low_conf': g['inputs'].get('low_conf', {}),
              'weather': sg.get('weather', {}), 'weather_sun': xg.get('weather'), 'wx_tag': xg.get('wx_tag'),
              'injuries': g.get('injuries', []), 'notes_sat': g['inputs'].get('notes', []), 'news': xg.get('news', []),
-             'defense': {}, 'players': {}}
+             'defense': {}, 'offense': {}, 'players': {}}
         for t in (away, home):
             G['defense'][t] = {p: {k: {'allowed': round(float(Dix.loc[(p, t), k]), 1), 'rank': int(Dix.loc[(p, t), k + '_rank']),
                                        'recent': int(Dix.loc[(p, t), k + '_recent']),
                                        'league': round(float(Dix.loc[(p, t), k + '_lg']), 1)} for k in STATS}
                                for p in POSL}
             G['defense'][t]['games'] = int(Dix.loc[('QB', t), 'games'])
+            G['offense'][t] = {p: {k: {'made': round(float(Oix.loc[(p, t), k]), 1), 'rank': int(Oix.loc[(p, t), k + '_rank']),
+                                       'recent': int(Oix.loc[(p, t), k + '_recent']),
+                                       'league': round(float(Oix.loc[(p, t), k + '_lg']), 1)} for k in STATS}
+                               for p in POSL}
+            G['offense'][t]['games'] = int(Oix.loc[('QB', t), 'games'])
         # lines: slate yard_lines + td_odds + extra lines from the matchups file
         lines = {}
         for nm, ls in sg.get('yard_lines', {}).items():
@@ -143,8 +172,12 @@ def main(slate_path, extra_path):
                 h = cur[(cur.pid == p['id'])].sort_values('game_date')
                 if h.empty:
                     continue
-                vs = hist[(hist.pid == p['id']) & (hist.opp == o)].sort_values('game_date')
+                vs = h[h.opp == o]   # this season only
                 keys = CARD[pos]
+                adj = {}
+                for k in keys:
+                    lg = float(Dix.loc[(pos, o), k + '_lg'])
+                    adj[k] = round(float(h[k].mean()) * float(Dix.loc[(pos, o), k]) / lg, 1) if lg > 0.05 else None
                 sim = {}
                 for k in keys:
                     rk = int(Dix.loc[(pos, o), k + '_rank']); tr = tier(rk)
@@ -172,7 +205,7 @@ def main(slate_path, extra_path):
                              'season': avg(h, keys), 'last4': avg(h.tail(4), keys), 'vs_opp': avg(vs, keys),
                              'vs_opp_games': [{'date': str(r['game_date'].date()), 'team': r['team'], **{k: int(r[k]) for k in keys}}
                                               for _, r in vs.iterrows()],
-                             'similar': sim, 'lines': hits, 'proj': proj,
+                             'adj': adj, 'similar': sim, 'lines': hits, 'proj': proj,
                              'td': None if not td else {'price': td['price'], 'book': td['book'], 'date': max(a[2] for a in td['all']),
                                                         'games_with_td': int((h.tds > 0).sum()), 'n': int(len(h))},
                              'opp_def': {k: {'allowed': round(float(Dix.loc[(pos, o), k]), 1), 'rank': int(Dix.loc[(pos, o), k + '_rank']),

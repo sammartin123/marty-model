@@ -39,18 +39,27 @@ def wx_tag(g):
     cls = {'Indoors': 'in', 'Roof': 'in', 'Snow': 'snow', 'Rain': 'wet', 'Storms': 'wet'}.get(t, 'dry')
     return f"<span class='wx {cls}'>{e(t)}</span>"
 
-def defense_grid(team, opp, d, names):
+def matchup_grid(off_t, def_t, off, dfn, names):
+    """This season's offense against this season's defense, position by position. Two rows per position: what the
+    offense produces per game (rank 1 = most) and what the defense allows (rank 1 = fewest). Green = good for the
+    offense in both rows, red = good for the defense."""
     rows = []
     for pos in POSL:
-        cells = []
-        for k in GRID[pos]:
-            c = d[pos][k]
-            ok = third(c['rank']) == third(c['recent'])
-            cells.append(f"<td style='background:{heat(c['rank'])}' title='League average {c['league']}'><em>{LABEL[k]}</em>"
-                         f"<b>{c['allowed']:.1f}</b><span>#{c['rank']}</span><small class='{'ag' if ok else ''}'>{'✓ ' if ok else ''}L4 #{c['recent']}</small></td>")
-        rows.append(f"<tr><th>{pos}</th>{''.join(cells)}</tr>")
-    return (f"<div class='dv'><h3>{e(names[team])} defense <span>faced by the {e(names[opp])} · {d['games']} games</span></h3>"
-            f"<div class='scroll'><table class='heat'><tbody>{''.join(rows)}</tbody></table></div></div>")
+        for side, d in (('O', off), ('D', dfn)):
+            cells = []
+            for k in GRID[pos]:
+                c = d[pos][k]
+                v = c['made'] if side == 'O' else c['allowed']
+                col = heat(33 - c['rank']) if side == 'O' else heat(c['rank'])
+                ok = third(c['rank']) == third(c['recent'])
+                cells.append(f"<td style='background:{col}' title='League average {c['league']}'><em>{LABEL[k]}</em>"
+                             f"<b>{v:.1f}</b><span>#{c['rank']}</span><small class='{'ag' if ok else ''}'>{'✓ ' if ok else ''}L4 #{c['recent']}</small></td>")
+            who = f"{off_t} offense" if side == 'O' else f"{def_t} defense"
+            head = f"<th rowspan='2'>{pos}</th>" if side == 'O' else ''
+            rows.append(f"<tr class='{'mo' if side == 'O' else 'md'}'>{head}<td class='who'>{e(who)}</td>{''.join(cells)}</tr>")
+    return (f"<div class='dv'><h3>{e(names[off_t])} offense vs {e(names[def_t])} defense "
+            f"<span>this season · {off['games']} and {dfn['games']} games</span></h3>"
+            f"<div class='scroll'><table class='heat mu'><tbody>{''.join(rows)}</tbody></table></div></div>")
 
 def agreements(O):
     out = []
@@ -59,12 +68,10 @@ def agreements(O):
             for p in ps:
                 for k, h in p['lines'].items():
                     ln = h['line']
-                    vals = [('season', p['season'][k]), ('last 4', p['last4'][k])]
-                    if p['vs_opp'] and p['vs_opp']['n'] >= 2:
-                        vals.append(('vs opp', p['vs_opp'][k]))
-                    if p['similar'][k]['n'] < 3:
+                    if p['similar'][k]['n'] < 3 or p['adj'].get(k) is None:
                         continue
-                    vals.append(('similar D', p['similar'][k]['avg']))
+                    vals = [('season', p['season'][k]), ('last 4', p['last4'][k]), ('adjusted', p['adj'][k]),
+                            ('similar D', p['similar'][k]['avg'])]
                     side = 'over' if all(v > ln for _, v in vals) else ('under' if all(v < ln for _, v in vals) else None)
                     if not side:
                         continue
@@ -79,8 +86,6 @@ def agree_rows(A):
     rows = []
     for r in A:
         p = r['p']; vals = ' / '.join(fmt(v, r['k']) for _, v in r['vals'])
-        if len(r['vals']) == 3:
-            vals = ' / '.join([fmt(r['vals'][0][1], r['k']), fmt(r['vals'][1][1], r['k']), '–', fmt(r['vals'][2][1], r['k'])])
         band = " <span class='tag'>· in the 12 Days band</span>" if in_band(r['price']) else ''
         flag = f"<br><span class='role'>Role change: averages understate today's job</span>" if p.get('role') and p['role'].startswith('Role') else (f"<br><span class='role'>{e(p['role'])}</span>" if p.get('role') else '')
         rows.append(f"<tr class='{'' if r['ok'] else 'dim'}'><td><b>{e(p['name'])}</b> <span class='mut'>{e(p['team'])} {e(p['pos'])}</span>{flag}</td>"
@@ -91,7 +96,7 @@ def agree_rows(A):
 def player_card(p, opp):
     rows = []
     for k in CARD[p['pos']]:
-        od = p['opp_def'][k]; sim = p['similar'][k]; h = p['lines'].get(k); vs = p['vs_opp']
+        od = p['opp_def'][k]; sim = p['similar'][k]; h = p['lines'].get(k)
         sv = '–' if sim['avg'] is None else fmt(sim['avg'], k)
         model = '–'
         if k == 'tds' and p['proj'].get('tds'):
@@ -109,19 +114,19 @@ def player_card(p, opp):
                     f"<br><span class='mut'>scored in {t['games_with_td']}/{t['n']}</span>")
         rows.append(f"<tr><th>{LABEL[k]}</th><td class='n' style='background:{heat(od['rank'])}'>#{od['rank']}</td>"
                     f"<td class='n'>{fmt(p['season'][k], k)}</td><td class='n'>{fmt(p['last4'][k], k)}</td>"
-                    f"<td class='n'>{fmt(vs[k], k) if vs else '–'}</td>"
+                    f"<td class='n'>{fmt(p['adj'].get(k), k)}</td>"
                     f"<td class='n'>{sv}<br><span class='mut'>{sim['tier']}, {sim['n']}g</span></td>"
                     f"<td class='n'>{model}</td><td class='n ln'>{line}</td></tr>")
     log = ''
     if p['vs_opp_games']:
         ks = CARD[p['pos']]
         lr = ''.join(f"<tr><td>{g['date']}</td><td>{e(g['team'])}</td>{''.join(f'<td class=n>{g[k]}</td>' for k in ks)}</tr>" for g in reversed(p['vs_opp_games']))
-        log = (f"<details><summary>Every game against {e(opp)} since 2024 ({len(p['vs_opp_games'])})</summary><div class='scroll'><table class='log'>"
+        log = (f"<details><summary>Earlier this season against {e(opp)} ({len(p['vs_opp_games'])})</summary><div class='scroll'><table class='log'>"
                f"<thead><tr><th>Date</th><th>For</th>{''.join(f'<th>{LABEL[k]}</th>' for k in ks)}</tr></thead><tbody>{lr}</tbody></table></div></details>")
     st = (f"<p class='st'>{e(p['status'])}</p>" if p['status'] else '') + (f"<p class='role'>{e(p['role'])}</p>" if p.get('role') else '')
     snap = f" · {p['snap']}% snaps L4" if p.get('snap') is not None else ''
     return (f"<article class='card'><header><h4>{e(p['name'])}</h4><span>{e(p['pos'])} · {p['season']['n']} games{snap}</span></header>{st}"
-            f"<div class='scroll'><table class='pl'><thead><tr><th></th><th>Opp D</th><th>Szn</th><th>L4</th><th>vs {e(opp)}{'' if not p['vs_opp'] else ' (' + str(p['vs_opp']['n']) + ')'}</th><th>Sim D</th><th>Model</th><th>Line</th></tr></thead>"
+            f"<div class='scroll'><table class='pl'><thead><tr><th></th><th>Opp D</th><th>Szn</th><th>L4</th><th>Adj</th><th>Sim D</th><th>Model</th><th>Line</th></tr></thead>"
             f"<tbody>{''.join(rows)}</tbody></table></div>{log}</article>")
 
 def conditions(g, names):
@@ -159,7 +164,7 @@ def main(date):
         kick = g['kickoff'].split('·')[-1].strip()
         anchor = g['key'].lower()
         idx.append(f"<a href='#{anchor}'><b>{e(names[a])} at {e(names[h])}</b><span>{e(kick)}{wx_tag(g)}</span></a>")
-        grids = defense_grid(h, a, g['defense'][h], names) + defense_grid(a, h, g['defense'][a], names)
+        grids = matchup_grid(a, h, g['offense'][a], g['defense'][h], names) + matchup_grid(h, a, g['offense'][h], g['defense'][a], names)
         teams = ''
         for t, o in ((a, h), (h, a)):
             cards = ''.join(player_card(p, o) for p in g['players'][t])

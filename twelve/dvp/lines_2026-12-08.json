@@ -1,0 +1,330 @@
+{
+ "games": {
+  "BOS@ATL": "Celtics at Hawks, 7:00 PM ET (NBA Cup semifinal)",
+  "SA@MEM": "Spurs at Grizzlies, 9:30 PM ET (NBA Cup semifinal)"
+ },
+ "lines": {
+  "Kingston Flemings": {
+   "pts": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -140,
+    "u": 105
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 105,
+    "u": -140
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -105,
+    "u": -125
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -110
+   }
+  },
+  "Nickeil Alexander-Walker": {
+   "pts": {
+    "line": 20.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -115,
+    "u": -115
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -160,
+    "u": 120
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 100,
+    "u": -135
+   },
+   "fg3": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -105,
+    "u": -125
+   }
+  },
+  "Dyson Daniels": {
+   "pts": {
+    "line": 9.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -135,
+    "u": 100
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -145,
+    "u": 105
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -130,
+    "u": -105
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 105,
+    "u": -140
+   }
+  },
+  "Jalen Johnson": {
+   "pts": {
+    "line": 20.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -110
+   },
+   "reb": {
+    "line": 9.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -110
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -140,
+    "u": 105
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 120,
+    "u": -160
+   }
+  },
+  "Onyeka Okongwu": {
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -105,
+    "u": -125
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 125,
+    "u": -165
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -160,
+    "u": 120
+   }
+  },
+  "Derrick White": {
+   "pts": {
+    "line": 13.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -105,
+    "u": -125
+   }
+  },
+  "Dylan Harper": {
+   "pts": {
+    "line": 17.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -135,
+    "u": 100
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -140,
+    "u": 105
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 120,
+    "u": -160
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 138,
+    "u": -190
+   }
+  },
+  "Stephon Castle": {
+   "pts": {
+    "line": 16.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -115,
+    "u": -115
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -105,
+    "u": -125
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 100,
+    "u": -135
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -175,
+    "u": 130
+   }
+  },
+  "Devin Vassell": {
+   "pts": {
+    "line": 10.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -111
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -110
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -115,
+    "u": -115
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -140,
+    "u": 105
+   }
+  },
+  "Victor Wembanyama": {
+   "pts": {
+    "line": 29.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -111
+   },
+   "reb": {
+    "line": 12.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 100,
+    "u": -135
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -175,
+    "u": 130
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 8)",
+    "o": 125,
+    "u": -165
+   }
+  },
+  "De'Aaron Fox": {
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -135,
+    "u": 100
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -110
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -235,
+    "u": 175
+   }
+  },
+  "Jaylen Wells": {
+   "pts": {
+    "line": 9.5,
+    "book": "BetMGM (Dec 8)",
+    "o": -120,
+    "u": -110
+   }
+  }
+ },
+ "status": {
+  "Luguentz Dort": "Out (left shoulder AC joint sprain), re-evaluated in 7 to 10 days",
+  "CJ McCollum": "Out (left calf strain)",
+  "Mouhamed Gueye": "Out (left foot fracture)",
+  "Asa Newell": "Out (left great toe surgery)",
+  "Henri Veesaar": "Out (right ACL surgery)",
+  "Tobias Harris": "Out (left calf strain), yet to make his season debut",
+  "Jayden Quaintance": "Out (right knee surgery)",
+  "Ty Jerome": "Questionable (right hamstring soreness); played 27 minutes Saturday",
+  "Cedric Coward": "Questionable (right calf soreness); played 28 minutes Saturday",
+  "Jerami Grant": "Questionable (left calf strain); has missed eight straight games",
+  "Scotty Pippen Jr.": "Questionable (lumbar disc herniation); out since Oct 29",
+  "Cameron Boozer": "Out (right ankle sprain)",
+  "GG Jackson": "Out (left foot fracture)",
+  "Richie Saunders": "Out (right knee surgery)"
+ },
+ "notes": [
+  "Atlanta is without Luguentz Dort (shoulder), who left Friday's quarterfinal after 4 minutes, so his 24 minutes a game are not yet out of the Hawks averages below. CJ McCollum, Mouhamed Gueye, Asa Newell and Henri Veesaar are also out. Boston has nobody on the injury report.",
+  "Memphis lists Ty Jerome (hamstring) and Cedric Coward (calf) as questionable, but both played Saturday and are expected to go; check before betting on either. Jerami Grant and Scotty Pippen Jr. are questionable after long layoffs, and Cameron Boozer remains out. San Antonio is only without Tobias Harris and Jayden Quaintance, neither of whom has played this season.",
+  "Lines are BetMGM's posted props from Tuesday morning. Only BetMGM's two blog posts were readable from this run, so Boston's and Memphis's players have few or no lines; nothing else was filled in.",
+  "Defense ranks tonight come from our own box scores, not Hashtag Basketball, Steezanomics or xEP (those sites cannot be reached from an unattended run). ESPN only tags players guard, forward or centre, so the grids have three rows instead of five."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to Dec 7, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Lines: BetMGM Celtics-Hawks props (Dec 8, 9:30 AM)",
+   "url": "https://sports.betmgm.com/en/blog/nba/celtics-hawks-player-prop-bets-picks-nba-dec-8-jaa/"
+  },
+  {
+   "label": "Lines: BetMGM Spurs-Grizzlies props (Dec 8, 9:30 AM)",
+   "url": "https://sports.betmgm.com/en/blog/nba/spurs-grizzlies-player-prop-bets-picks-nba-dec-8-jaa/"
+  },
+  {
+   "label": "Celtics vs Hawks injury report, official NBA list (ClutchPoints via Yahoo, Dec 8)",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-vs-hawks-injury-report-151422412.html"
+  },
+  {
+   "label": "Hawks without key forward for semifinal (MassLive via Yahoo, Dec 8)",
+   "url": "https://sports.yahoo.com/nba/articles/hawks-without-key-forward-nba-144921116.html"
+  },
+  {
+   "label": "Spurs vs Grizzlies injury report, Jerome among four Memphis questionables (ClutchPoints, Dec 8)",
+   "url": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals"
+  },
+  {
+   "label": "Spurs injury report vs Grizzlies (Heavy, Dec 8)",
+   "url": "https://heavy.com/sports/nba/san-antonio-spurs/injury-report-nba-cup-vs-grizzlies/"
+  },
+  {
+   "label": "Grant and Pippen Jr. trending toward return (Commercial Appeal via Yahoo, Dec 7)",
+   "url": "https://sports.yahoo.com/nba/articles/grizzlies-reveal-nba-injury-report-231927737.html"
+  }
+ ],
+ "headline": "Atlanta and Memphis are the hard draws for guards tonight: Atlanta allows guards the fewest threes in the league and Memphis the second-fewest assists. Boston shuts down guard scoring and centres but gives up the boards to forwards.",
+ "dek": "Ranks are per 48 minutes at the position, from this season's box scores. The clearest fit with a posted line is Jalen Johnson's 9.5 rebounds against Boston (#24 on forward boards, #26 over its last 10), where he has averaged 11.0 in 8 meetings. The toughest is Victor Wembanyama's 29.5 points: Memphis has allowed forwards the fewest points of any team over its last 10 games, and he has averaged 21.6 in 5 games against the Grizzlies."
+}

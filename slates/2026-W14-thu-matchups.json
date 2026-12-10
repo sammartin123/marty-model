@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-10",
+ "headline": "Justin Jefferson gets the softest matchup on the board: New England has allowed the most touchdowns to wide receivers this season and ranks 30th in receiver yards allowed over its last four games. The Patriots' passing game goes the other way, with Tommy DeVito facing the Minnesota defense that has allowed the fewest fantasy points to quarterbacks.",
+ "dek": "Minnesota's receivers rank 25th in yards this season but seventh over the last four games with Kirk Cousins, against a New England pass defense ranked 26th in yards allowed to receivers. T.J. Hockenson runs into the stingiest tight end defense in the league over the last four games, and the model has him at 34 yards against a 44.5 line. Minnesota ranks second in passing yards allowed and fifth in receiver yards, though it has slipped to about 12th over the last four and is without edge Andrew Van Ginkel and CB Isaiah Rodgers tonight. Both run defenses sit in the middle of the league. Cold and dry in Foxborough, mid 30s with light wind.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Monday Dec 7): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Minnesota's quarterback offense row covers the whole season, including starts before Kirk Cousins took over; Cousins's own card (including his games for Las Vegas, one of them against New England on Oct 11) is the better guide to tonight.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. Most props are BetMGM's Tuesday preview (Dec 8); DeVito's passing line is FanDuel (Dec 9). The anytime TD prices are BetMGM (Dec 8). Game line: DraftKings Minnesota -4.5, total 39.5 (Dec 9); bet365's last quote found was -5.5 (Dec 7) before the market moved.",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run this morning, with Thursday news layered on top. Inactives come out at 6:45 PM ET, 90 minutes before kickoff."
+ ],
+ "sources": [
+  {"label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 7)", "url": "https://github.com/nflverse/nflverse-data"},
+  {"label": "Spread, total and moneyline: DraftKings (SI, Dec 9)", "url": "https://www.si.com/betting/vikings-vs-patriots-odds-for-nfl-week-14-shift-toward-new-england-ahead-of-thursday-night-football"},
+  {"label": "bet365 Week 14 lines (SportsbookReview, updated Dec 7)", "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"},
+  {"label": "BetMGM preview: yardage props and anytime TD odds (Dec 8)", "url": "https://sports.betmgm.com/en/blog/nfl/vikings-patriots-prediction-odds-player-prop-bets-picks-week-14-jaa/"},
+  {"label": "FanDuel Research TNF picks and props, FanDuel odds (Dec 9)", "url": "https://www.fanduel.com/research/vikings-vs-patriots-nfl-picks-player-props-thursday-night-football"},
+  {"label": "Vikings final injury report (vikings.com)", "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"},
+  {"label": "Patriots Week 14 injury report (patriots.com, Dec 9)", "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"},
+  {"label": "Patriots injury report analysis: Davis, Barmore return, Douglas (Dec 9)", "url": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"},
+  {"label": "Vikings rule out three, Cashman questionable (Yahoo, Dec 9)", "url": "https://sports.yahoo.com/nfl/articles/mn-vikings-rule-three-players-230215254.html"},
+  {"label": "Vikings final injury report analysis (Yardbarker, Dec 9)", "url": "https://www.yardbarker.com/nfl/articles/vikings_final_injury_report_multiple_starters_out_and_it_could_be_costly_vs_patriots/s1_17313_44688890"},
+  {"label": "WeatherQB game forecast (Dec 9, 4:16 PM ET)", "url": "https://weatherqb.com/nfl/game/vikings-at-patriots-dec-10/"},
+  {"label": "NWS point forecast, Foxborough (Dec 9, 10:11 PM)", "url": "https://forecast.weather.gov/MapClick.php?lat=42.0632&lon=-71.2505"},
+  {"label": "Bring Me The News: models keep the game dry, rain after 2 AM (Dec 8)", "url": "https://www.newsbreak.com/bring-me-the-news-560130/5055804798501-will-the-weather-play-a-role-in-thursday-night-s-vikings-patriots-game"}
+ ],
+ "games": {
+  "MIN_NE": {
+   "lines": [
+    {"player": "Tommy DeVito", "stat": "passing yards", "line": 179.5, "side": "under", "price": -114, "book": "FanDuel (Dec 9, via FanDuel Research)"}
+   ],
+   "weather": "Thursday forecast for the 8:15 PM ET kickoff: about 37F easing to 35F by the fourth quarter, wind chill near 32, north-northeast wind under 5 mph, rain chance near 10% with a coastal storm not due until after midnight.",
+   "news": [
+    "Tommy DeVito makes his third straight start for New England with Drake Maye out (fractured fibula). DeVito (chest) practiced fully all week and carries no designation.",
+    "Kirk Cousins starts for Minnesota. Edge Andrew Van Ginkel is out for the season (shoulder surgery, to IR) and rookie Jake Golday takes more of his snaps; CB Isaiah Rodgers is out, so James Pierre is next up at corner. LB Blake Cashman (back) is questionable, with a decision expected about 90 minutes before kickoff.",
+    "WR Myles Price (groin) is out, so Tai Felton returns kicks and punts. Jordan Addison (thumb) has no designation.",
+    "Patriots CB Carlton Davis III and DT Christian Barmore return after missing last week. WR DeMario Douglas (ankle) has no designation; if he is limited, Efton Chism III would take more slot snaps. Romeo Doubs played 17 snaps in his return from IR last week.",
+    "Inactives are not out yet: they post at 6:45 PM ET."
+   ],
+   "status": [
+    {"player": "Tommy DeVito", "status": "Starting; no designation (chest), full practices"},
+    {"player": "Jordan Addison", "status": "No designation (thumb), full practice"},
+    {"player": "DeMario Douglas", "status": "No designation (ankle)"},
+    {"player": "Rhamondre Stevenson", "status": "No designation (rest day only)"}
+   ],
+   "wx_tag": "Cold"
+  }
+ }
+}

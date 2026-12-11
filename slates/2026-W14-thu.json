@@ -3,39 +3,241 @@
  "week": 14,
  "season": 2026,
  "date": "2026-12-10",
- "td_note": "Anytime TD prices are BetMGM's own preview (Tue Dec 8), two days before the game, so they show as Old price and cannot make a call. No fresher TD price from a named book was found (the Action Network props page would not load). Game lines are DraftKings (Dec 9, via SI), the latest named-book quote found; bet365 (Dec 7, via SportsbookReview) had Minnesota -5.5 before the line moved to -4.5. Yardage lines are BetMGM (Dec 8) and are projections only.",
+ "td_note": "Anytime TD prices are the best found from a named US sportsbook on game day (Thu Dec 10, via OddsShopper's best-book table: betPARX, PointsBet, BetMGM, DraftKings), plus BetMGM's Tuesday preview (Dec 8), which shows as Old price. Prediction markets and exchanges (Polymarket, Novig) are not used, so Rhamondre Stevenson's only price is BetMGM's Tuesday +105. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are DraftKings (Dec 10, via OutKick); no bet365 quote newer than Dec 7 (-5.5) was found. Yardage lines are BetMGM, FanDuel and Hard Rock Bet (Dec 10) where posted, otherwise BetMGM (Dec 8), and are projections only.",
  "games": {
   "MIN_NE": {
    "market": {
     "spread_home": 4.5,
     "total": 39.5,
-    "ml_home": 186,
-    "ml_away": -224,
-    "book": "DraftKings (Dec 9, via SI)",
+    "ml_home": 199,
+    "ml_away": -240,
+    "book": "DraftKings (Dec 10, via OutKick)",
     "others": [
-     {"book": "bet365 (Dec 7, via SportsbookReview)", "spread_home": 5.5, "total": 39.5, "ml_home": 195, "ml_away": -240},
-     {"book": "BetMGM (Dec 8, BetMGM preview)", "spread_home": 6.0, "total": 38.0, "ml_home": 185, "ml_away": -225},
-     {"book": "FanDuel (Dec 9, FanDuel Research)", "spread_home": 4.5, "total": 39.5, "ml_home": 205, "ml_away": null}
+     {
+      "book": "DraftKings (Dec 9, via SI)",
+      "spread_home": 4.5,
+      "total": 39.5,
+      "ml_home": 186,
+      "ml_away": -224
+     },
+     {
+      "book": "bet365 (Dec 7, via SportsbookReview)",
+      "spread_home": 5.5,
+      "total": 39.5,
+      "ml_home": 195,
+      "ml_away": -240
+     },
+     {
+      "book": "BetMGM (Dec 8, BetMGM preview)",
+      "spread_home": 6.0,
+      "total": 38.0,
+      "ml_home": 185,
+      "ml_away": -225
+     },
+     {
+      "book": "FanDuel (Dec 9, FanDuel Research)",
+      "spread_home": 4.5,
+      "total": 39.5,
+      "ml_home": 205,
+      "ml_away": null
+     }
     ]
    },
    "td_odds": {
-    "Rhamondre Stevenson": {"price": 105, "book": "BetMGM", "all": [["BetMGM", 105, "2026-12-08"]]},
-    "Justin Jefferson": {"price": 140, "book": "BetMGM", "all": [["BetMGM", 140, "2026-12-08"]]},
-    "Aaron Jones": {"price": 145, "book": "BetMGM", "all": [["BetMGM", 145, "2026-12-08"]]},
-    "Jordan Mason": {"price": 175, "book": "BetMGM", "all": [["BetMGM", 175, "2026-12-08"]]},
-    "T.J. Hockenson": {"price": 240, "book": "BetMGM", "all": [["BetMGM", 240, "2026-12-08"]]}
+    "Rhamondre Stevenson": {
+     "price": 105,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       105,
+       "2026-12-08"
+      ]
+     ]
+    },
+    "Justin Jefferson": {
+     "price": 130,
+     "book": "betPARX",
+     "all": [
+      [
+       "BetMGM",
+       140,
+       "2026-12-08"
+      ],
+      [
+       "betPARX",
+       130,
+       "2026-12-10"
+      ]
+     ]
+    },
+    "Aaron Jones": {
+     "price": 145,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       145,
+       "2026-12-08"
+      ]
+     ]
+    },
+    "Jordan Mason": {
+     "price": 210,
+     "book": "PointsBet",
+     "all": [
+      [
+       "BetMGM",
+       175,
+       "2026-12-08"
+      ],
+      [
+       "PointsBet",
+       210,
+       "2026-12-10"
+      ]
+     ]
+    },
+    "T.J. Hockenson": {
+     "price": 260,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       240,
+       "2026-12-08"
+      ],
+      [
+       "BetMGM",
+       260,
+       "2026-12-10"
+      ]
+     ]
+    },
+    "Hunter Henry": {
+     "price": 475,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       475,
+       "2026-12-10"
+      ]
+     ]
+    },
+    "Eli Raridon": {
+     "price": 575,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       575,
+       "2026-12-10"
+      ]
+     ]
+    }
    },
    "yard_lines": {
-    "Justin Jefferson": [{"stat": "rec", "line": 80.5, "over": -115, "book": "BetMGM (12-08)"}],
-    "T.J. Hockenson": [{"stat": "rec", "line": 44.5, "over": -111, "book": "BetMGM (12-08)"}],
-    "Jordan Addison": [{"stat": "rec", "line": 36.5, "over": -125, "book": "BetMGM (12-08)"}],
-    "Hunter Henry": [{"stat": "rec", "line": 29.5, "over": -111, "book": "BetMGM (12-08)"}],
-    "Mack Hollins": [{"stat": "rec", "line": 27.5, "over": -111, "book": "BetMGM (12-08)"}],
-    "Rhamondre Stevenson": [{"stat": "rush", "line": 54.5, "over": -115, "book": "BetMGM (12-08)"}],
-    "Jordan Mason": [{"stat": "rush", "line": 46.5, "over": -115, "book": "BetMGM (12-08)"}],
-    "Aaron Jones": [{"stat": "rush", "line": 34.5, "over": -120, "book": "BetMGM (12-08)"}],
-    "Corey Kiner": [{"stat": "rush", "line": 18.5, "over": -120, "book": "BetMGM (12-08)"}],
-    "Tommy DeVito": [{"stat": "rush", "line": 17.5, "over": -115, "book": "BetMGM (12-08)"}]
+    "Justin Jefferson": [
+     {
+      "stat": "rec",
+      "line": 80.5,
+      "over": -115,
+      "book": "BetMGM (12-10)"
+     }
+    ],
+    "T.J. Hockenson": [
+     {
+      "stat": "rec",
+      "line": 44.5,
+      "over": -111,
+      "book": "BetMGM (12-08)"
+     }
+    ],
+    "Jordan Addison": [
+     {
+      "stat": "rec",
+      "line": 36.5,
+      "over": -125,
+      "book": "BetMGM (12-08)"
+     }
+    ],
+    "Hunter Henry": [
+     {
+      "stat": "rec",
+      "line": 29.5,
+      "over": -111,
+      "book": "BetMGM (12-08)"
+     }
+    ],
+    "Mack Hollins": [
+     {
+      "stat": "rec",
+      "line": 27.5,
+      "over": -111,
+      "book": "BetMGM (12-08)"
+     }
+    ],
+    "Rhamondre Stevenson": [
+     {
+      "stat": "rush",
+      "line": 54.5,
+      "over": -115,
+      "book": "Hard Rock Bet (12-10)"
+     }
+    ],
+    "Jordan Mason": [
+     {
+      "stat": "rush",
+      "line": 46.5,
+      "over": -115,
+      "book": "BetMGM (12-08)"
+     }
+    ],
+    "Aaron Jones": [
+     {
+      "stat": "rush",
+      "line": 34.5,
+      "over": -120,
+      "book": "BetMGM (12-08)"
+     },
+     {
+      "stat": "recs",
+      "line": 1.5,
+      "over": -180,
+      "book": "Hard Rock Bet (12-10)"
+     }
+    ],
+    "Corey Kiner": [
+     {
+      "stat": "rush",
+      "line": 18.5,
+      "over": -120,
+      "book": "BetMGM (12-08)"
+     }
+    ],
+    "Tommy DeVito": [
+     {
+      "stat": "pass",
+      "line": 181.5,
+      "over": -115,
+      "book": "BetMGM (12-10)"
+     },
+     {
+      "stat": "rush",
+      "line": 15.5,
+      "over": -114,
+      "book": "FanDuel (12-10)"
+     }
+    ],
+    "Kirk Cousins": [
+     {
+      "stat": "pass",
+      "line": 232.5,
+      "over": -115,
+      "book": "BetMGM (12-10)"
+     }
+    ]
    },
    "weather": {
     "summary": "Cold and dry",
@@ -53,25 +255,87 @@
     "fg_shift": -0.054
    },
    "out_names": [
-    ["Myles Price", "MIN"]
+    [
+     "Myles Price",
+     "MIN"
+    ],
+    [
+     "Kyle Williams",
+     "NE"
+    ]
    ],
    "notes": [
     "Tommy DeVito starts again for New England with Drake Maye out (fractured fibula, third straight missed game). DeVito (chest) was a full participant and carries no designation; he threw for 265 yards and two TDs in last week's 26-24 win over Buffalo.",
-    "Kirk Cousins starts for Minnesota. The Vikings ruled out WR Myles Price, CB Isaiah Rodgers and edge Andrew Van Ginkel (season-ending shoulder surgery, to IR); LB Blake Cashman (back) is questionable. Jordan Addison (thumb) has no designation.",
+    "Kirk Cousins starts for Minnesota. The Vikings ruled out WR Myles Price, CB Isaiah Rodgers and edge Andrew Van Ginkel (season-ending shoulder surgery, to IR); LB Blake Cashman (back), questionable, is active. Jordan Addison (thumb) has no designation.",
     "Patriots CB Carlton Davis III and DT Christian Barmore return. WR DeMario Douglas (ankle) has no designation; Romeo Doubs is back from IR. RB TreVeyon Henderson remains on IR, so Rhamondre Stevenson leads the backfield.",
-    "The line moved from Minnesota -6.5/-5.5 early in the week to -4.5 everywhere by Wednesday; the total has held at 39.5."
+    "Inactives (6:45 PM ET): Vikings QB Max Brosmer, QB Carson Wentz, WR Myles Price, CB Isaiah Rodgers, S Jakobe Thomas, edge Andrew Van Ginkel. Patriots QB Drake Maye, WR Kyle Williams (healthy scratch), OT Marcus Bryant, CB Channing Canada, OT Dametrious Crownover, DT Eric Gregory.",
+    "The line moved from Minnesota -6.5/-5.5 early in the week to -4.5 by Wednesday and held there on game day (DraftKings -4.5, -115); the total has held at 39.5."
    ],
    "sources": [
-    {"label": "Spread, total and moneyline: DraftKings (SI, Dec 9)", "url": "https://www.si.com/betting/vikings-vs-patriots-odds-for-nfl-week-14-shift-toward-new-england-ahead-of-thursday-night-football"},
-    {"label": "bet365 Week 14 lines (SportsbookReview, updated Dec 7)", "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"},
-    {"label": "BetMGM preview: lines, yardage props and anytime TD odds (Dec 8)", "url": "https://sports.betmgm.com/en/blog/nfl/vikings-patriots-prediction-odds-player-prop-bets-picks-week-14-jaa/"},
-    {"label": "FanDuel Research TNF picks and props (Dec 9)", "url": "https://www.fanduel.com/research/vikings-vs-patriots-nfl-picks-player-props-thursday-night-football"},
-    {"label": "Vikings final injury report (vikings.com)", "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"},
-    {"label": "Patriots Week 14 injury report (patriots.com, Dec 9)", "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"},
-    {"label": "Patriots injury report analysis: Davis, Barmore return (Dec 9)", "url": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"},
-    {"label": "Vikings rule out three, Cashman questionable (Yahoo, Dec 9)", "url": "https://sports.yahoo.com/nfl/articles/mn-vikings-rule-three-players-230215254.html"},
-    {"label": "WeatherQB game forecast (Dec 9)", "url": "https://weatherqb.com/nfl/game/vikings-at-patriots-dec-10/"},
-    {"label": "NWS point forecast, Foxborough (Dec 9, 10:11 PM)", "url": "https://forecast.weather.gov/MapClick.php?lat=42.0632&lon=-71.2505"}
+    {
+     "label": "Spread, total and moneyline: DraftKings (OutKick, Dec 10 4:23 PM ET)",
+     "url": "https://www.foxnews.com/outkick-betting/tnf-best-bets-player-props-vikings-patriots-five-plays-cold-night-new-england"
+    },
+    {
+     "label": "DraftKings odds and line movement (SI, Dec 9)",
+     "url": "https://www.si.com/betting/vikings-vs-patriots-odds-for-nfl-week-14-shift-toward-new-england-ahead-of-thursday-night-football"
+    },
+    {
+     "label": "Anytime TD best prices by book (OddsShopper, Dec 10)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/minnesota-vikings-vs-new-england-patriots-anytime-td-picks-2026-12-10"
+    },
+    {
+     "label": "BetMGM passing lines (Sports Betting Dime, Dec 10)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/vikings-vs-patriots-player-props-anytime-touchdown-picks-dec-10/"
+    },
+    {
+     "label": "Hard Rock Bet props (Dec 10)",
+     "url": "https://www.hardrock.bet/news/vikings-vs-patriots-best-player-props-and-prop-bets-for-tnf-at-gillette-stadium"
+    },
+    {
+     "label": "Inactives (Roundtable, Dec 10 6:50 PM ET)",
+     "url": "https://roundtable.io/sports/nfl/pats/news/inactives-revealed-for-new-england-patriots-minnesota-vikings-ahead-of-tnf-showdown"
+    },
+    {
+     "label": "Vikings inactives, Cashman active (A to Z Sports, Dec 10)",
+     "url": "https://atozsports.com/nfl/minnesota-vikings-news/minnesota-vikings-inactive-list-doesnt-include-key-player-who-will-help-replace-andrew-van-ginkel/"
+    },
+    {
+     "label": "bet365 Week 14 lines (SportsbookReview, updated Dec 7)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+    },
+    {
+     "label": "BetMGM preview: lines, yardage props and anytime TD odds (Dec 8)",
+     "url": "https://sports.betmgm.com/en/blog/nfl/vikings-patriots-prediction-odds-player-prop-bets-picks-week-14-jaa/"
+    },
+    {
+     "label": "FanDuel Research TNF picks and props (Dec 9)",
+     "url": "https://www.fanduel.com/research/vikings-vs-patriots-nfl-picks-player-props-thursday-night-football"
+    },
+    {
+     "label": "Vikings final injury report (vikings.com)",
+     "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"
+    },
+    {
+     "label": "Patriots Week 14 injury report (patriots.com, Dec 9)",
+     "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"
+    },
+    {
+     "label": "Patriots injury report analysis: Davis, Barmore return (Dec 9)",
+     "url": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"
+    },
+    {
+     "label": "Vikings rule out three, Cashman questionable (Yahoo, Dec 9)",
+     "url": "https://sports.yahoo.com/nfl/articles/mn-vikings-rule-three-players-230215254.html"
+    },
+    {
+     "label": "WeatherQB game forecast (Dec 9)",
+     "url": "https://weatherqb.com/nfl/game/vikings-at-patriots-dec-10/"
+    },
+    {
+     "label": "NWS point forecast, Foxborough (Dec 9, 10:11 PM)",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=42.0632&lon=-71.2505"
+    }
    ]
   }
  }

@@ -1,0 +1,145 @@
+{
+ "games": {
+  "SA@BOS": "Spurs vs Celtics, 8:00 PM ET (NBA Cup final, Hinkle Fieldhouse, Indianapolis; Boston is the designated home team)"
+ },
+ "lines": {
+  "Victor Wembanyama": {
+   "pts": {
+    "line": 29.5,
+    "book": "bet365 (Dec 11)",
+    "o": null,
+    "u": null
+   }
+  },
+  "Dylan Harper": {
+   "pts": {
+    "line": 18.5,
+    "book": "bet365 (Dec 11)",
+    "o": null,
+    "u": null
+   }
+  },
+  "Stephon Castle": {
+   "pts": {
+    "line": 17.5,
+    "book": "BetMGM (Dec 11)",
+    "o": -108,
+    "u": null
+   }
+  },
+  "De'Aaron Fox": {
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 11)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Devin Vassell": {
+   "fg3": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 11)",
+    "o": null,
+    "u": 124
+   }
+  },
+  "Jayson Tatum": {
+   "pts": {
+    "line": 24.5,
+    "book": "bet365 (Dec 11)",
+    "o": null,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "DraftKings (Dec 11)",
+    "o": -138,
+    "u": null
+   }
+  },
+  "Paul George": {
+   "pts": {
+    "line": 16.5,
+    "book": "bet365 (Dec 11)",
+    "o": null,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 11)",
+    "o": -102,
+    "u": null
+   }
+  },
+  "Payton Pritchard": {
+   "pts": {
+    "line": 13.5,
+    "book": "bet365 (Dec 11)",
+    "o": -112,
+    "u": null
+   }
+  },
+  "Mitchell Robinson": {
+   "reb": {
+    "line": 6.5,
+    "book": "bet365 (Dec 11)",
+    "o": -125,
+    "u": null
+   }
+  }
+ },
+ "status": {
+  "Victor Wembanyama": "Questionable (left knee contusion, hurt in Tuesday's semifinal); says he intends to play, decision after pregame testing",
+  "Dylan Harper": "Questionable (right ankle sprain, left Tuesday's semifinal in the first quarter; X-rays negative)",
+  "Keldon Johnson": "Out (right hamstring strain), several weeks",
+  "Luke Kornet": "Out (personal reasons)",
+  "Tobias Harris": "Out (left calf strain), yet to make his season debut",
+  "Jayden Quaintance": "Out (right knee surgery)"
+ },
+ "notes": [
+  "San Antonio lists Victor Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) as questionable after both were hurt in Tuesday's semifinal. Wembanyama says he intends to play, with the call after pregame testing; Harper looks less likely, and Julian Champagnie would start if he sits. Keldon Johnson (hamstring) and Luke Kornet (personal reasons) are out, so their minutes are still in the Spurs averages below, and Tarris Reed Jr. should see more of the backup centre minutes. Boston has nobody on the injury report.",
+  "Game line: Spurs -2.5 (-105), moneyline Spurs -130 and Celtics +110, total 213.5 at DraftKings on Friday morning; bet365 has the Spurs -1.5 with the same moneyline.",
+  "Lines are from Friday previews that name the book. bet365's preview gave points lines without prices (Pritchard's 13.5 is the only one priced). DraftKings' Tatum line is its 3+ threes price at -138, the same bet as over 2.5. BetMGM's own prop posts could not be loaded from this run, and prices from Hard Rock or with no book named were left out. Wembanyama's points line is 29.5 at bet365 but 30.5 at Hard Rock.",
+  "Defense ranks tonight come from our own box scores, not Hashtag Basketball, Steezanomics or xEP (those sites cannot be reached from an unattended run). ESPN only tags players guard, forward or centre, so the grids have three rows instead of five. ESPN tags Wembanyama a forward, so he is matched against Boston's forward defense."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to Dec 10, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Lines: bet365 Spurs vs Celtics NBA Cup final best bets (Dec 11)",
+   "url": "https://news.bet365.com/en-us/article/spurs-vs-celtics-nba-cup-finals-predictions-best-bets/2026121113464237502"
+  },
+  {
+   "label": "Lines: DraftKings most-bet NBA Cup final props (DK Network, Dec 11)",
+   "url": "https://dknetwork.draftkings.com/2026/12/11/todays-most-bet-nba-cup-final-player-props-celtics-vs-spurs/"
+  },
+  {
+   "label": "Lines: BetMGM props quoted by TheLines (Dec 11)",
+   "url": "https://thelines.com/nba/picks/nba-cup-final-prediction-odds-props-spurs-seek-redemption"
+  },
+  {
+   "label": "Game odds via DraftKings and injury report (SI, Dec 11)",
+   "url": "https://www.si.com/betting/spurs-vs-celtics-prediction-odds-and-best-prop-bets-for-nba-cup-championship-2026"
+  },
+  {
+   "label": "Spurs vs Celtics injury report, projected lineups (FanSided, Dec 11)",
+   "url": "https://fansided.com/nba/are-victor-wembanyama-dylan-harper-playing-tonight-full-nba-injury-report-for-spurs-vs-celtics-nba-cup-final"
+  },
+  {
+   "label": "Wembanyama questionable, decision after pregame testing (BasketballNews, Dec 11)",
+   "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-san-antonio-spurs-vs-boston-celtics-injury-report-reveals-victor-wembanyamas-status-for-nba-cup-final/"
+  },
+  {
+   "label": "Injury report with reasons, Celtics none (Fadeaway World via Yardbarker, Dec 11)",
+   "url": "https://www.yardbarker.com/nba/articles/celtics_look_to_hand_spurs_second_straight_nba_cup_final_loss_injury_report_x_factors_and_prediction/s1_16751_44696613"
+  },
+  {
+   "label": "Harper X-rays negative, Hinkle Fieldhouse 8 PM ET (CBS Sports, Dec 11)",
+   "url": "https://www.cbssports.com/betting/news/spurs-vs-celtics-nba-cup-final-picks-dylan-harper-victor-wembanyama-headline-injuries-at-hinkle-fieldhouse/"
+  }
+ ],
+ "headline": "Points will be hard to find on both sides: Boston allows guards the fewest points in the league and San Antonio allows forwards the fewest, so Castle, Harper, Tatum and George all draw a #1 defense.",
+ "dek": "Ranks are per 48 minutes at the position, from this season's box scores. Boston's one soft spot is forward rebounding (#25, #28 over its last 10), though Wembanyama has averaged only 10.0 boards in 4 games against them and no rebound line was found for him. The only posted line where every split agrees is De'Aaron Fox over 3.5 rebounds (BetMGM -105), and only narrowly: he averages 3.7 to 4.0 and has cleared it in 11 of 22 games."
+}

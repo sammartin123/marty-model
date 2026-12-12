@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STAT = [('pts', 'Points'), ('reb', 'Rebounds'), ('ast', 'Assists'), ('fg3', 'Threes')]
 SHORT = {'pts': 'PTS', 'reb': 'REB', 'ast': 'AST', 'fg3': '3PM'}
 POS = ['PG', 'SG', 'SF', 'PF', 'C']
-NAMES = {'ATL': 'Hawks', 'PHI': '76ers', 'SA': 'Spurs', 'DAL': 'Mavericks', 'BOS': 'Celtics', 'DET': 'Pistons', 'MEM': 'Grizzlies', 'POR': 'Trail Blazers'}
+NAMES = {'ATL': 'Hawks', 'PHI': '76ers', 'SA': 'Spurs', 'DAL': 'Mavericks', 'BOS': 'Celtics', 'DET': 'Pistons', 'MEM': 'Grizzlies', 'POR': 'Trail Blazers', 'MIL': 'Bucks', 'CHA': 'Hornets', 'WSH': 'Wizards', 'ORL': 'Magic', 'GS': 'Warriors', 'CLE': 'Cavaliers', 'NY': 'Knicks', 'MIA': 'Heat', 'MIN': 'Timberwolves', 'PHX': 'Suns', 'DEN': 'Nuggets', 'UTAH': 'Jazz'}
 e = lambda s: html.escape(str(s))
 GRIDHOW = {
  'hashtag': "Each cell is what that defense allows per game to players at the position (Hashtag Basketball, whole season, per 48 minutes at the position), with its rank from #1 (allows the least) to #30. The small numbers are the same rank on Steezanomics, and for points also xEP. A tick means every site puts the team in the same third.",
@@ -80,7 +80,7 @@ def agree_rows(A):
         p = r['p']
         vals = ' / '.join(f"{v:.1f}" for _, v in r['vals'])
         rows.append(f"<tr class='{'' if r['ok'] else 'dim'}'><td><b>{e(p['name'])}</b> <span class='mut'>{e(p['team'])} {e(p['pos'])}</span></td>"
-                    f"<td>{r['side']} {r['line']} {SHORT[r['k']]}</td><td class='n'>{am(r['price']) or '–'}</td>"
+                    f"<td>{r['side']} {r['line']} {SHORT[r['k']]}</td><td class='n'>{am(r['price']) or '–'}<br><span class='mut'>{e(r['book'].split(' (')[0])}</span></td>"
                     f"<td class='n'>{vals}</td><td class='n'>{r['cnt']} of {r['n']}</td><td class='n'>#{r['od']}</td><td>{e(r['rule'])}</td></tr>")
     return ''.join(rows)
 
@@ -96,7 +96,7 @@ def player_card(p, opp):
         line = '–'
         if h:
             pr = ' '.join(x for x in [f"o{am(h['o'])}" if h['o'] is not None else '', f"u{am(h['u'])}" if h['u'] is not None else ''] if x)
-            line = f"<b>{h['line']}</b><br><span class='mut'>{pr}</span><br><span class='mut'>{h['over']}/{h['n']} over</span>"
+            line = f"<b>{h['line']}</b><br><span class='mut'>{pr} {e(h['book'].split(' (')[0])}</span><br><span class='mut'>{h['over']}/{h['n']} over</span>"
         rows.append(f"<tr><th>{SHORT[k]}</th><td class='n' style='background:{heat(od['rank'])}'>#{od['rank']}</td>"
                     f"<td class='n'>{fmt(p['season'], k)}</td><td class='n'>{fmt(p['last10'], k)}</td>"
                     f"<td class='n'>{fmt(vs, k)}</td>"

@@ -1,0 +1,592 @@
+{
+ "home": "PHI",
+ "away": "IND",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "PHI": "00-0039398",
+  "IND": "00-0039164"
+ },
+ "out": [
+  "00-0034351",
+  "00-0038394",
+  "00-0041125"
+ ],
+ "status": {
+  "00-0037292": "Questionable",
+  "00-0038394": "Out",
+  "00-0041125": "Out",
+  "00-0034351": "Out",
+  "00-0038555": "Questionable"
+ },
+ "out_json": "out/IND_PHI.json",
+ "meta": {
+  "title": "Colts at Eagles",
+  "home_name": "Eagles",
+  "away_name": "Colts",
+  "home_city": "Philadelphia",
+  "away_city": "Indianapolis",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Lincoln Financial Field, Philadelphia",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 39.901,
+  "lon": -75.168,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": -2.5,
+  "total": 42.5,
+  "ml_home": -155,
+  "ml_away": 130,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Mostly sunny and mild",
+  "precip": 2,
+  "wind": "S 5 to 10 mph",
+  "rain_flag": false,
+  "note": "Philadelphia (Lincoln Financial Field, outdoors), NWS hourly: 55 to 57F, south wind 5 to 10 mph (gusts to 16), 2% rain.",
+  "effect": "None: dry, mild and light wind, so no weather effect is applied.",
+  "temp_f": 56
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": -0.0,
+  "fg_shift": -0.0
+ },
+ "td_odds": {
+  "Jonathan Taylor": {
+   "price": -135,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     -135,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     -135,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     -140,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     -152,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Saquon Barkley": {
+   "price": 105,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -110,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     -105,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     105,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     102,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "DeVonta Smith": {
+   "price": 140,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     135,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     135,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     140,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     138,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Anthony Richardson": {
+   "price": 180,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     160,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     155,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     180,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     180,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Makai Lemon": {
+   "price": 310,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     290,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     280,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     310,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     280,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Joe Milton III": {
+   "price": 310,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     280,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     310,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     250,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     265,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Tyler Warren": {
+   "price": 330,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     310,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     330,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     230,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     235,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Darius Cooper": {
+   "price": 360,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     340,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     320,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     360,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Laquon Treadwell": {
+   "price": 550,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     550,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     525,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     430,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Anthony Gould": {
+   "price": 650,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     410,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Ashton Dulin": {
+   "price": 700,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     540,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Eli Stowers": {
+   "price": 700,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     700,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Will Shipley": {
+   "price": 900,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     900,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     600,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     360,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Zach Ertz": {
+   "price": 850,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     850,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     410,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Deion Burks": {
+   "price": 900,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     850,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     600,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Tank Bigsby": {
+   "price": 850,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     850,
+     "2026-12-12"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Anthony Richardson": [
+   {
+    "stat": "pass",
+    "line": 174.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   },
+   {
+    "stat": "rush",
+    "line": 43.5,
+    "over": -110,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Joe Milton III": [
+   {
+    "stat": "pass",
+    "line": 208.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Jonathan Taylor": [
+   {
+    "stat": "rush",
+    "line": 78.5,
+    "over": -110,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Saquon Barkley": [
+   {
+    "stat": "rush",
+    "line": 56.5,
+    "over": -111,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "DeVonta Smith": [
+   {
+    "stat": "rec",
+    "line": 69.5,
+    "over": -110,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Tyler Warren": [
+   {
+    "stat": "rec",
+    "line": 41.5,
+    "over": -110,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Makai Lemon": [
+   {
+    "stat": "rec",
+    "line": 36.5,
+    "over": -115,
+    "book": "DraftKings (12-12)"
+   }
+  ]
+ },
+ "injuries": [
+  "IND Andrew Ogletree (TE): Questionable, Knee",
+  "IND Will Mallory (TE): Out, Hamstring",
+  "PHI Dallas Goedert (TE): Out, Shoulder",
+  "PHI Tank Bigsby (RB): Questionable, Abdomen",
+  "IND Seth McGowan: Out (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "PHI": "Joe Milton III",
+   "IND": "Anthony Richardson Sr."
+  },
+  "report_final": true,
+  "low_conf": {
+   "IND": "Anthony Richardson Sr. has 29 pass attempts for the Colts this season, so their numbers are low confidence."
+  },
+  "hold_players": {
+   "Will Shipley": "Tank Bigsby was activated from injured reserve Saturday, which should cut into Shipley's carries; the data cannot see it yet."
+  },
+  "notes": [
+   "Anthony Richardson Sr. starts for Indianapolis (Shane Steichen: \"he's our starter\" for the rest of the year), but he has only 29 passes for the Colts this season, so Colts numbers are low confidence: game lines and Colts player calls are held (Eagles player calls stay live).",
+   "Joe Milton III starts again for Philadelphia with Jalen Hurts on injured reserve; he practised fully through a quad injury.",
+   "Colts RB Seth McGowan was downgraded to out Saturday and TE Will Mallory is out; TE Drew Ogletree is questionable. Eagles TE Dallas Goedert is out and RB Tank Bigsby was activated from injured reserve."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), Dec 12 4:51 PM ET",
+   "url": "https://betsharp.com/nfl/game/2026-12-13-indianapolis-colts-at-philadelphia-eagles"
+  },
+  {
+   "label": "McGowan downgraded to out (Dec 12): Horseshoe Heroes",
+   "url": "https://horseshoeheroes.com/colts-latest-injury-update-eliminates-any-excuses-losing-eagles"
+  },
+  {
+   "label": "Bigsby activated: Yahoo Sports (Dec 12)",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-announce-4-roster-moves-211842250.html"
+  },
+  {
+   "label": "Richardson the starter: Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/colts-hc-shane-steichen-reveals-000619497.html"
+  }
+ ],
+ "add": [
+  [
+   "00-0038555",
+   "PHI"
+  ]
+ ]
+}

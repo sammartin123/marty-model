@@ -1,0 +1,178 @@
+{
+ "home": "SF",
+ "away": "LA",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "SF": "00-0037834",
+  "LA": "00-0026498"
+ },
+ "out": [],
+ "status": {
+  "00-0031408": "Questionable",
+  "00-0035719": "Questionable"
+ },
+ "out_json": "out/LA_SF.json",
+ "meta": {
+  "title": "Rams at 49ers",
+  "home_name": "49ers",
+  "away_name": "Rams",
+  "home_city": "San Francisco",
+  "away_city": "Los Angeles",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 4:25 PM ET",
+  "time": "4:25 PM",
+  "venue": "Levi's Stadium, San Francisco",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 37.403,
+  "lon": -121.97,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": -5.5,
+  "total": 46.5,
+  "ml_home": -260,
+  "ml_away": 210,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Sunny and mild",
+  "precip": 0,
+  "wind": "NW 3 to 6 mph",
+  "rain_flag": false,
+  "note": "Santa Clara (Levi's Stadium, outdoors), NWS hourly: 56 to 59F, northwest wind 3 to 6 mph, 0% rain.",
+  "effect": "None: dry, mild and light wind, so no weather effect is applied.",
+  "temp_f": 57
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": -0.0,
+  "fg_shift": -0.0
+ },
+ "td_odds": {
+  "Konata Mumpfield": {
+   "price": 340,
+   "book": "Fanatics",
+   "all": [
+    [
+     "Fanatics",
+     340,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Christian McCaffrey": {
+   "price": -220,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -220,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Blake Corum": {
+   "price": -125,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     -125,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Mike Evans": {
+   "price": 135,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     135,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "George Kittle": {
+   "price": 140,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     140,
+     "2026-12-08"
+    ],
+    [
+     "bet365",
+     135,
+     "2026-12-09"
+    ]
+   ]
+  },
+  "Kyren Williams": {
+   "price": 195,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     195,
+     "2026-12-08"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "SF Mike Evans (WR): Questionable, Achilles",
+  "SF Deebo Samuel Sr. (WR): Questionable, Shoulder"
+ ],
+ "inputs": {
+  "qbs": {
+   "SF": "Brock Purdy",
+   "LA": "Matthew Stafford"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "49ers WRs Mike Evans (Achilles, first limited practice Friday) and Deebo Samuel Sr. (shoulder) are questionable. Rams WRs Davante Adams and Puka Nacua are on injured reserve; TE Tyler Higbee missed Friday practice with no game status.",
+   "Most TD prices here are BetMGM's Tuesday preview (shown as Old price); only Konata Mumpfield has a Saturday quote."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Konata Mumpfield Fanatics (Dec 12): OddsShopper",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/los-angeles-rams-vs-san-francisco-49ers-anytime-td-picks-2026-12-13"
+  },
+  {
+   "label": "BetMGM Rams-49ers preview (Dec 8, old prices)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/rams-49ers-prediction-odds-player-prop-bets-picks-week-14-jaa/"
+  },
+  {
+   "label": "George Kittle bet365 (Dec 9): SportsBettingDime",
+   "url": "https://www.sportsbettingdime.com/news/nfl/week-14-anytime-touchdown-scorer-picks/"
+  }
+ ]
+}

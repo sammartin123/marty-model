@@ -1,0 +1,186 @@
+{
+ "home": "CAR",
+ "away": "NO",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "CAR": "00-0039150",
+  "NO": "00-0039376"
+ },
+ "out": [
+  "00-0040743",
+  "00-0041099",
+  "00-0041326"
+ ],
+ "status": {
+  "00-0031610": "Questionable",
+  "00-0036825": "Questionable",
+  "00-0040743": "Out",
+  "00-0041099": "Out",
+  "00-0041326": "Out"
+ },
+ "out_json": "out/NO_CAR.json",
+ "meta": {
+  "title": "Saints at Panthers",
+  "home_name": "Panthers",
+  "away_name": "Saints",
+  "home_city": "Carolina",
+  "away_city": "New Orleans",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Bank of America Stadium, Carolina",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 35.226,
+  "lon": -80.853,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": -5.5,
+  "total": 45.5,
+  "ml_home": -250,
+  "ml_away": 205,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Mild, clouds, small late shower chance",
+  "precip": 25,
+  "wind": "NE to E 2 to 5 mph",
+  "rain_flag": false,
+  "temp_f": 58,
+  "note": "Charlotte (Bank of America Stadium, outdoors), NWS hourly: 56 to 60F, light wind, rain chance rising from 2% at kickoff to about 25% by 4 PM (scattered showers possible late).",
+  "effect": "Rain chance stays under the 30% line, so no rain effect is applied; worth a radar check before kickoff."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": -0.0,
+  "fg_shift": -0.0
+ },
+ "td_odds": {
+  "Chuba Hubbard": {
+   "price": -180,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     -180,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Travis Etienne": {
+   "price": 165,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     165,
+     "2026-12-10"
+    ]
+   ]
+  },
+  "Chris Olave": {
+   "price": 210,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     210,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     220,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Tommy Tremble": {
+   "price": 350,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     350,
+     "2026-12-12"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Audric Estime": [
+   {
+    "stat": "rush",
+    "line": 36.5,
+    "over": -114,
+    "book": "FanDuel (12-12)"
+   }
+  ]
+ },
+ "injuries": [
+  "CAR Darren Waller (TE): Questionable, Knee",
+  "CAR Feleipe Franks (TE): Questionable, Wrist",
+  "NO Tyler Shough (QB): Out, Shoulder",
+  "NO Barion Brown (WR): Out, Knee",
+  "NO CJ Donaldson (RB): Out, Knee"
+ ],
+ "inputs": {
+  "qbs": {
+   "CAR": "Bryce Young",
+   "NO": "Spencer Rattler"
+  },
+  "report_final": true,
+  "low_conf": {
+   "NO": "Spencer Rattler has 25 pass attempts for the Saints this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Spencer Rattler starts for New Orleans with Tyler Shough (shoulder) out. He has thrown only 25 passes for the Saints this season, so the Saints numbers are low confidence: game lines and Saints player calls are held (Panthers player calls stay live).",
+   "Saints RB CJ Donaldson and WR Barion Brown are out; WR Jalen Cropper was elevated Saturday. Panthers TE Darren Waller (knee, no practice Friday) is questionable.",
+   "Few book TD prices were readable for this game: BetMGM's own page would not load and the odds-comparison table had only exchange prices."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "TD prices: ESPN (DraftKings, Dec 11)",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
+  },
+  {
+   "label": "Chris Olave and Audric Estime: SI Betting (FanDuel, Dec 12)",
+   "url": "https://www.si.com/betting/saints-vs-panthers-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-14-2026"
+  },
+  {
+   "label": "Travis Etienne: SportsbookReview (FanDuel, Dec 10)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-14-2026/"
+  },
+  {
+   "label": "Tommy Tremble: OddsShopper (BetMGM, Dec 12)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/new-orleans-saints-vs-carolina-panthers-anytime-td-picks-2026-12-13"
+  },
+  {
+   "label": "Rattler starts: Field Level Media (Dec 9)",
+   "url": "https://fieldlevelmedia.com/nfl/saints-have-more-than-revenge-in-mind-against-first-place-panthers/"
+  }
+ ]
+}

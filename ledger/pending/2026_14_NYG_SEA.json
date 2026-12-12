@@ -1,0 +1,57 @@
+{
+ "game_id": "2026_14_NYG_SEA",
+ "season": 2026,
+ "week": 14,
+ "away": "NYG",
+ "home": "SEA",
+ "kickoff_utc": "2026-12-13T21:25:00+00:00",
+ "book": "bet365 (Dec 11, via SportsbookReview)",
+ "logged_utc": "2026-12-12T22:33+00:00",
+ "entries": [
+  {
+   "kind": "td",
+   "pid": "00-0039337",
+   "name": "Malik Nabers",
+   "team": "NYG",
+   "price": 360,
+   "book": "Fanatics",
+   "price_date": "2026-12-12",
+   "sim": 0.1934,
+   "mkt": 0.2174,
+   "p_call": 0.2078,
+   "call": "pass",
+   "live": false,
+   "gate": null
+  },
+  {
+   "kind": "spread",
+   "call": "lean",
+   "live": true,
+   "gate": null,
+   "team": "NYG",
+   "line": 8.5,
+   "price": -110,
+   "sim": 0.5633
+  },
+  {
+   "kind": "total",
+   "call": "lean",
+   "live": true,
+   "gate": null,
+   "side": "under",
+   "line": 39.5,
+   "price": -110,
+   "sim": 0.5853
+  },
+  {
+   "kind": "ml",
+   "call": "pass",
+   "shadow": "lean",
+   "live": false,
+   "gate": "Moneyline calls dropped",
+   "team": "NYG",
+   "price": 330,
+   "sim": 0.2842
+  }
+ ]
+}

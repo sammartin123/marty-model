@@ -1,0 +1,273 @@
+{
+ "home": "CIN",
+ "away": "KC",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "CIN": "00-0036442",
+  "KC": "00-0033873"
+ },
+ "out": [],
+ "status": {},
+ "out_json": "out/KC_CIN.json",
+ "meta": {
+  "title": "Chiefs at Bengals",
+  "home_name": "Bengals",
+  "away_name": "Chiefs",
+  "home_city": "Cincinnati",
+  "away_city": "Kansas City",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Paycor Stadium, Cincinnati",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 39.095,
+  "lon": -84.516,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": 2.5,
+  "total": 47.5,
+  "ml_home": 121,
+  "ml_away": -142,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Showers likely, mostly second half",
+  "precip": 65,
+  "wind": "SW to S 3 to 7 mph",
+  "rain_flag": true,
+  "temp_f": 50,
+  "note": "Cincinnati (Paycor, outdoors), NWS hourly: about 50F, rain chance 39% at noon rising to 81% by 4 PM (average about 65% over the game window); totals only a few hundredths of an inch. Light wind.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the rain effect weighted at 65%; wind is not a factor."
+ },
+ "wx_model": {
+  "pass_mult": 0.961,
+  "cr_mult": 0.896,
+  "td_shift": -0.26,
+  "fg_shift": -0.163
+ },
+ "td_odds": {
+  "Kenneth Walker III": {
+   "price": -180,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     -180,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     -190,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Ja'Marr Chase": {
+   "price": 100,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     100,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     -105,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Chase Brown": {
+   "price": 195,
+   "book": "BetRivers",
+   "all": [
+    [
+     "BetRivers",
+     195,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     160,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Tee Higgins": {
+   "price": 165,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     165,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Travis Kelce": {
+   "price": 165,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     165,
+     "2026-12-08"
+    ]
+   ]
+  },
+  "Rashee Rice": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     250,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Samaje Perine": {
+   "price": 275,
+   "book": "Hard Rock",
+   "all": [
+    [
+     "Hard Rock",
+     275,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     260,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Josh Downs": {
+   "price": 230,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     230,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Mike Gesicki": {
+   "price": 400,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     400,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Emmett Johnson": {
+   "price": 470,
+   "book": "FanDuel",
+   "all": [
+    [
+     "FanDuel",
+     470,
+     "2026-12-12"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Kenneth Walker III": [
+   {
+    "stat": "rush",
+    "line": 81.5,
+    "over": -115,
+    "book": "BetMGM (12-12)"
+   }
+  ],
+  "Joe Burrow": [
+   {
+    "stat": "pass",
+    "line": 271.5,
+    "over": -114,
+    "book": "FanDuel (12-12)"
+   }
+  ]
+ },
+ "injuries": [],
+ "inputs": {
+  "qbs": {
+   "CIN": "Joe Burrow",
+   "KC": "Patrick Mahomes"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "hold_players": {
+   "Emmett Johnson": "Kenneth Walker III is back from injury (20 carries to Johnson's 1 in Week 13), but the data still gives Johnson his fill-in share from Weeks 10 to 12."
+  },
+  "notes": [
+   "Kenneth Walker III is back as the lead back (20 carries in Week 13, Emmett Johnson 1), so Johnson's sim share is too high and he gets no call.",
+   "Bengals WR Tee Higgins (hamstring) returns after missing two games: full practices Thursday and Friday and no game status.",
+   "Showers likely from around the second half in Cincinnati: lean away from receiving-yard overs.",
+   "The model's total (41) sits 6.5 under the book's 47.5. Both quarterbacks are confirmed (Mahomes and Burrow practised fully), so the gap comes from the rain adjustment, weighted at the 65% average hourly chance; the forecast calls for only a few hundredths of an inch, mostly late, so the sim may be too low here."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "TD prices: ESPN (DraftKings, Dec 11)",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
+  },
+  {
+   "label": "BetMGM Chiefs-Bengals preview (Dec 8, old prices)",
+   "url": "https://sports.betmgm.com/en/blog/nfl/chiefs-bengals-prediction-odds-player-prop-bets-picks-week-14-jaa/"
+  },
+  {
+   "label": "Chase Brown, Rashee Rice, Samaje Perine: OddsShopper (BetRivers, BetMGM, Hard Rock; Dec 12)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/kansas-city-chiefs-vs-cincinnati-bengals-anytime-td-picks-2026-12-13"
+  },
+  {
+   "label": "Josh Downs, Mike Gesicki, Emmett Johnson: SI Betting (FanDuel, Dec 12)",
+   "url": "https://www.si.com/betting/chiefs-vs-bengals-best-anytime-touchdown-scorer-picks-for-nfl-week-14-bet-on-josh-downs-2026"
+  },
+  {
+   "label": "Perine FanDuel (Dec 11): FanDuel Research",
+   "url": "https://www.fanduel.com/research/touchdown-picks-this-week-td-predictions-week-14"
+  },
+  {
+   "label": "Walker rushing line (BetMGM, Dec 12): SportsbookReview",
+   "url": "https://www.sportsbookreview.com/picks/nfl/chiefs-vs-bengals-player-prop-bets-week-14-2026/"
+  },
+  {
+   "label": "Burrow passing line (FanDuel, Dec 12): SI Betting",
+   "url": "https://www.si.com/betting/chiefs-vs-bengals-best-nfl-prop-bets-for-week-14-bet-on-kenneth-walker-to-torch-bengals-defense-2026"
+  },
+  {
+   "label": "Higgins status: CBS Week 14 injury report (Dec 11)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+  }
+ ]
+}

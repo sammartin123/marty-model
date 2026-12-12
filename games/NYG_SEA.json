@@ -1,0 +1,141 @@
+{
+ "home": "SEA",
+ "away": "NYG",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "SEA": "00-0034869",
+  "NYG": "00-0039923"
+ },
+ "out": [],
+ "status": {
+  "00-0039384": "Questionable"
+ },
+ "out_json": "out/NYG_SEA.json",
+ "meta": {
+  "title": "Giants at Seahawks",
+  "home_name": "Seahawks",
+  "away_name": "Giants",
+  "home_city": "Seattle",
+  "away_city": "New York",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 4:25 PM ET",
+  "time": "4:25 PM",
+  "venue": "Lumen Field, Seattle",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 47.595,
+  "lon": -122.332,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": -8.5,
+  "total": 39.5,
+  "ml_home": -420,
+  "ml_away": 330,
+  "book": "bet365 (Dec 11, via SportsbookReview)",
+  "others": [
+   {
+    "book": "Hard Rock (Dec 11, via VegasInsider)",
+    "spread_home": -7.0,
+    "total": 40.0
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Light rain likely, cool",
+  "precip": 72,
+  "wind": "SE 3 to 6 mph",
+  "rain_flag": true,
+  "temp_f": 47,
+  "note": "Seattle (Lumen Field, open-air), NWS hourly for the 1:25 PM PT kickoff window: 46 to 47F, rain chance 58 to 85% (about 72% average), light rain possibly steady for much of the game. Light wind.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the rain effect weighted at 72%."
+ },
+ "wx_model": {
+  "pass_mult": 0.9568,
+  "cr_mult": 0.8848,
+  "td_shift": -0.288,
+  "fg_shift": -0.18
+ },
+ "td_odds": {
+  "Malik Nabers": {
+   "price": 360,
+   "book": "Fanatics",
+   "all": [
+    [
+     "Fanatics",
+     360,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     280,
+     "2026-12-10"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "NYG Tyrone Tracy Jr.: Questionable (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "SEA": "Sam Darnold",
+   "NYG": "J.J. McCarthy"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Giants RB Tyrone Tracy Jr. was activated from injured reserve Saturday and will play, mostly as a receiver; Cam Skattebo stays the lead rusher. WR Malik Nabers missed Friday practice with no game status.",
+   "Seahawks RB Jadarian Price went on injured reserve Dec 9, leaving Zach Charbonnet and Emanuel Wilson.",
+   "Books disagree on the spread: bet365 Seattle -8.5, Hard Rock -7 (total 40).",
+   "Light rain likely in Seattle for much of the game: lean away from receiving-yard overs.",
+   "Only one Saturday book TD price was readable for this game."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Malik Nabers Fanatics (Dec 12): OddsShopper",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/new-york-giants-vs-seahawks-anytime-td-picks-2026-12-13"
+  },
+  {
+   "label": "Malik Nabers FanDuel (Dec 10): SportsbookReview",
+   "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-14-2026/"
+  },
+  {
+   "label": "Hard Rock line: VegasInsider (Dec 11)",
+   "url": "https://www.vegasinsider.com/nfl/nfl-week-14-odds-2026/"
+  },
+  {
+   "label": "Tracy activated: NBC Sports (Dec 12)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-12/giants-activate-tyrone-tracy-from-ir-to-play-sun"
+  }
+ ],
+ "add": [
+  [
+   "00-0039384",
+   "NYG"
+  ]
+ ]
+}

@@ -1,0 +1,772 @@
+{
+ "home": "BAL",
+ "away": "TB",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "BAL": "00-0033119",
+  "TB": "00-0034855"
+ },
+ "out": [
+  "00-0036550"
+ ],
+ "status": {
+  "00-0036550": "Doubtful",
+  "00-0033921": "Questionable"
+ },
+ "out_json": "out/TB_BAL.json",
+ "meta": {
+  "title": "Buccaneers at Ravens",
+  "home_name": "Ravens",
+  "away_name": "Buccaneers",
+  "home_city": "Baltimore",
+  "away_city": "Tampa Bay",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "M&T Bank Stadium, Baltimore",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 39.278,
+  "lon": -76.623,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": -2.5,
+  "total": 43.5,
+  "ml_home": -136,
+  "ml_away": 116,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Mild and dry",
+  "precip": 4,
+  "wind": "S 8 to 9 mph",
+  "rain_flag": false,
+  "note": "Baltimore (M&T Bank, outdoors), NWS hourly: 53 to 55F, south wind 8 to 9 mph (gusts 13 to 16), 3 to 4% rain.",
+  "effect": "None: dry, mild and light wind, so no weather effect is applied.",
+  "temp_f": 55
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": -0.0,
+  "fg_shift": -0.0
+ },
+ "td_odds": {
+  "Bucky Irving": {
+   "price": -150,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     -165,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     -160,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     -160,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     -182,
+     "2026-12-12"
+    ],
+    [
+     "DraftKings",
+     -150,
+     "2026-12-12"
+    ],
+    [
+     "DraftKings",
+     -155,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Derrick Henry": {
+   "price": -155,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -175,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     -170,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     -155,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     -155,
+     "2026-12-12"
+    ],
+    [
+     "DraftKings",
+     -180,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Zay Flowers": {
+   "price": 180,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     170,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     180,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     145,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     133,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Emeka Egbuka": {
+   "price": 265,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     265,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     260,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     260,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     240,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Justice Hill": {
+   "price": 310,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     310,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     300,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     310,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     265,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Ja'Kobi Lane": {
+   "price": 390,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     390,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     350,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Mark Andrews": {
+   "price": 390,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     370,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     390,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     350,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Ted Hurst III": {
+   "price": 460,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     460,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     360,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     400,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Chris Godwin Jr.": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     450,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     440,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     525,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     460,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Cade Otton": {
+   "price": 475,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     475,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     470,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     400,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     450,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Devontez Walker": {
+   "price": 600,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     600,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     440,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Sean Tucker": {
+   "price": 650,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     600,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     550,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     550,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Baker Mayfield": {
+   "price": 650,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     525,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jacoby Brissett": {
+   "price": 700,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     600,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     450,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jalen McMillan": {
+   "price": 750,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     430,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Tez Johnson": {
+   "price": 950,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     950,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     900,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     950,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     510,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Josh Cuevas": {
+   "price": 1100,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1100,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     850,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     750,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Matthew Hibner": {
+   "price": 1300,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     1100,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1300,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     800,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Bauer Sharp": {
+   "price": 1300,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1300,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1300,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1300,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Elijah Sarratt": {
+   "price": 1550,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     1400,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1200,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1550,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1500,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Rasheen Ali": {
+   "price": 3000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     2500,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     2500,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     3000,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1900,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Nick Vannett": {
+   "price": 3500,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     2800,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     3500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     2500,
+     "2026-12-12"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Baker Mayfield": [
+   {
+    "stat": "pass",
+    "line": 204.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Jacoby Brissett": [
+   {
+    "stat": "pass",
+    "line": 246.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Bucky Irving": [
+   {
+    "stat": "rush",
+    "line": 88.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Derrick Henry": [
+   {
+    "stat": "rush",
+    "line": 60.5,
+    "over": -111,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Zay Flowers": [
+   {
+    "stat": "rec",
+    "line": 80.5,
+    "over": -113,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Emeka Egbuka": [
+   {
+    "stat": "rec",
+    "line": 45.5,
+    "over": -111,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Ted Hurst III": [
+   {
+    "stat": "rec",
+    "line": 31.5,
+    "over": -114,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Mark Andrews": [
+   {
+    "stat": "rec",
+    "line": 25.5,
+    "over": -114,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Cade Otton": [
+   {
+    "stat": "rec",
+    "line": 25.5,
+    "over": -114,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Chris Godwin Jr.": [
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": -115,
+    "book": "DraftKings (12-12, SI)"
+   }
+  ]
+ },
+ "injuries": [
+  "BAL Rashod Bateman (WR): Doubtful, Illness",
+  "TB Chris Godwin Jr. (WR): Questionable, Shoulder"
+ ],
+ "inputs": {
+  "qbs": {
+   "BAL": "Jacoby Brissett",
+   "TB": "Baker Mayfield"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Jacoby Brissett starts again for Baltimore with Lamar Jackson, Tyler Huntley and Skylar Thompson all on injured reserve.",
+   "Ravens WR Rashod Bateman (illness) is doubtful after missing practice all week and is removed. Bucs WR Chris Godwin Jr. (shoulder) is questionable but finished the week with a full practice."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), Dec 12 5:01 PM ET",
+   "url": "https://betsharp.com/nfl/game/2026-12-13-tampa-bay-buccaneers-at-baltimore-ravens"
+  },
+  {
+   "label": "Bucky Irving DraftKings TD price and Godwin receptions: SI Betting (Dec 12)",
+   "url": "https://www.si.com/betting/buccaneers-vs-ravens-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-14-bet-on-bucky-2026"
+  },
+  {
+   "label": "DraftKings TD prices (Dec 11): ESPN Week 14 touchdown props",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
+  }
+ ]
+}

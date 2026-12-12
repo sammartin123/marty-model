@@ -1,0 +1,644 @@
+{
+ "home": "NYJ",
+ "away": "DEN",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "NYJ": "00-0030565",
+  "DEN": "00-0039732"
+ },
+ "out": [],
+ "status": {},
+ "out_json": "out/DEN_NYJ.json",
+ "meta": {
+  "title": "Broncos at Jets",
+  "home_name": "Jets",
+  "away_name": "Broncos",
+  "home_city": "New York",
+  "away_city": "Denver",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "MetLife Stadium, New York",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 40.813,
+  "lon": -74.074,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": 2.5,
+  "total": 42.5,
+  "ml_home": 134,
+  "ml_away": -159,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Sunny and mild",
+  "precip": 2,
+  "wind": "S 7 to 9 mph",
+  "rain_flag": false,
+  "note": "East Rutherford (MetLife, outdoors), NWS hourly: 52 to 55F, south wind 7 to 9 mph (gusts 9 to 16), 1 to 2% rain.",
+  "effect": "None: dry, mild and light wind, so no weather effect is applied.",
+  "temp_f": 54
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": -0.0,
+  "fg_shift": -0.0
+ },
+ "td_odds": {
+  "Jonah Coleman": {
+   "price": -135,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -160,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     -145,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     -135,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     -143,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Breece Hall": {
+   "price": 140,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     135,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     140,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     140,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     128,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Braelon Allen": {
+   "price": 220,
+   "book": "Fanatics",
+   "all": [
+    [
+     "DraftKings",
+     210,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     200,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     175,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     200,
+     "2026-12-12"
+    ],
+    [
+     "Fanatics",
+     220,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Garrett Wilson": {
+   "price": 225,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     205,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     220,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     225,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     195,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jaylen Waddle": {
+   "price": 290,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     290,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     280,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     270,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     200,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "RJ Harvey": {
+   "price": 350,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     320,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     250,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     245,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Courtland Sutton": {
+   "price": 370,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     370,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     360,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     285,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Pat Bryant": {
+   "price": 420,
+   "book": "Fanatics",
+   "all": [
+    [
+     "DraftKings",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     390,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     300,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     225,
+     "2026-12-12"
+    ],
+    [
+     "Fanatics",
+     420,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Omar Cooper Jr.": {
+   "price": 400,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     370,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     400,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     340,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     310,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Adonai Mitchell": {
+   "price": 400,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     400,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     370,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     390,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     330,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Evan Engram": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     400,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     410,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Bo Nix": {
+   "price": 525,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     490,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     525,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     400,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Mason Taylor": {
+   "price": 500,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     420,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Kenyon Sadiq": {
+   "price": 650,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     600,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     475,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Adam Trautman": {
+   "price": 950,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     950,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     900,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     850,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Isaiah Williams": {
+   "price": 1050,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     950,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     950,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1050,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Marvin Mims Jr.": {
+   "price": 1050,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     600,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1050,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Geno Smith": {
+   "price": 1300,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     1100,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1100,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     950,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1300,
+     "2026-12-12"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Bo Nix": [
+   {
+    "stat": "pass",
+    "line": 208.5,
+    "over": -113,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Geno Smith": [
+   {
+    "stat": "pass",
+    "line": 200.5,
+    "over": -113,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Jonah Coleman": [
+   {
+    "stat": "rush",
+    "line": 70.5,
+    "over": -111,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Breece Hall": [
+   {
+    "stat": "rush",
+    "line": 48.5,
+    "over": -114,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Braelon Allen": [
+   {
+    "stat": "rush",
+    "line": 42.5,
+    "over": -109,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Garrett Wilson": [
+   {
+    "stat": "rec",
+    "line": 54.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Pat Bryant": [
+   {
+    "stat": "rec",
+    "line": 38.5,
+    "over": -109,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Jaylen Waddle": [
+   {
+    "stat": "rec",
+    "line": 36.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ]
+ },
+ "injuries": [],
+ "inputs": {
+  "qbs": {
+   "NYJ": "Geno Smith",
+   "DEN": "Bo Nix"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Jets backfield shift: Braelon Allen took 12 of 13 second-half carries in Week 13 and has the edge over Breece Hall, which the season numbers only partly show.",
+   "Neither team has a skill player on the final injury report."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), Dec 12 4:51 PM ET",
+   "url": "https://betsharp.com/nfl/game/2026-12-13-denver-broncos-at-new-york-jets"
+  },
+  {
+   "label": "Braelon Allen and Pat Bryant Fanatics prices (Dec 12): OddsShopper",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/denver-broncos-vs-new-york-jets-anytime-td-picks-2026-12-13"
+  },
+  {
+   "label": "Jets backfield usage: Yahoo Sports (Dec 9)",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-jets-week-14-153100635.html"
+  }
+ ]
+}

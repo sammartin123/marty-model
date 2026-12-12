@@ -1,0 +1,545 @@
+{
+ "home": "MIA",
+ "away": "CHI",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "MIA": "00-0040014",
+  "CHI": "00-0039918"
+ },
+ "out": [
+  "00-0038128",
+  "00-0038728",
+  "00-0040126",
+  "00-0040198"
+ ],
+ "status": {
+  "00-0036275": "Questionable",
+  "00-0040126": "Out",
+  "00-0041170": "Questionable",
+  "00-0038128": "Out",
+  "00-0038728": "Out",
+  "00-0040198": "Doubtful"
+ },
+ "out_json": "out/CHI_MIA.json",
+ "meta": {
+  "title": "Bears at Dolphins",
+  "home_name": "Dolphins",
+  "away_name": "Bears",
+  "home_city": "Miami",
+  "away_city": "Chicago",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Hard Rock Stadium, Miami",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 25.958,
+  "lon": -80.239,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": 15.5,
+  "total": 40.5,
+  "ml_home": 975,
+  "ml_away": -1800,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Hot and windy, rain chance rising late",
+  "precip": 21,
+  "wind": "E/ESE 16 to 20 mph, gusts 29 to 31",
+  "rain_flag": false,
+  "temp_f": 82,
+  "note": "Miami Gardens (Hard Rock, outdoors), NWS hourly: 81 to 82F, east wind 16 to 20 mph with gusts around 30, rain chance 8% at noon rising to 32% by 4 PM (about 21% average).",
+  "effect": "The full measured wind effect is applied (sustained 15+ mph). Rain stays under the 30% line on average, though it nears it late."
+ },
+ "wx_model": {
+  "pass_mult": 0.97,
+  "cr_mult": 0.94,
+  "td_shift": -0.12,
+  "fg_shift": -0.1
+ },
+ "td_odds": {
+  "D'Andre Swift": {
+   "price": -120,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     -120,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     -125,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     -135,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     -124,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Kyle Monangai": {
+   "price": -108,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     -120,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     -115,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     -125,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     -108,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Rome Odunze": {
+   "price": 155,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     155,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     150,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     150,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     163,
+     "2026-12-11"
+    ],
+    [
+     "DraftKings",
+     155,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Luther Burden III": {
+   "price": 180,
+   "book": "Fanatics",
+   "all": [
+    [
+     "DraftKings",
+     160,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     155,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     150,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     175,
+     "2026-12-11"
+    ],
+    [
+     "Fanatics",
+     180,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     170,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jaylen Wright": {
+   "price": 320,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     320,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     320,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     290,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     265,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Kaytron Allen": {
+   "price": 350,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     330,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     350,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     310,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     225,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Kalif Raymond": {
+   "price": 420,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     400,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     370,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     380,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     420,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Caleb Douglas": {
+   "price": 430,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     430,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     300,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     400,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Caleb Williams": {
+   "price": 475,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     475,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     460,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     450,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     450,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Sam Roush": {
+   "price": 540,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     500,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     480,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     525,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     540,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Zavion Thomas": {
+   "price": 550,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     500,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     380,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     500,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Greg Dulcich": {
+   "price": 700,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     525,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     575,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Salvon Ahmed": {
+   "price": 750,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     700,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-11"
+    ],
+    [
+     "BetMGM",
+     700,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     750,
+     "2026-12-11"
+    ]
+   ]
+  },
+  "Roschon Johnson": {
+   "price": 900,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-11"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-11"
+    ],
+    [
+     "BetRivers",
+     850,
+     "2026-12-11"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Caleb Williams": [
+   {
+    "stat": "pass",
+    "line": 226.5,
+    "over": -112,
+    "book": "DraftKings (12-11)"
+   }
+  ],
+  "Kyle Monangai": [
+   {
+    "stat": "rush",
+    "line": 61.5,
+    "over": -112,
+    "book": "DraftKings (12-11)"
+   }
+  ],
+  "D'Andre Swift": [
+   {
+    "stat": "rush",
+    "line": 51.5,
+    "over": -111,
+    "book": "DraftKings (12-11)"
+   }
+  ],
+  "Luther Burden III": [
+   {
+    "stat": "rec",
+    "line": 56.5,
+    "over": -113,
+    "book": "DraftKings (12-11)"
+   }
+  ],
+  "Rome Odunze": [
+   {
+    "stat": "rec",
+    "line": 52.5,
+    "over": -110,
+    "book": "DraftKings (12-11)"
+   }
+  ]
+ },
+ "injuries": [
+  "CHI D'Andre Swift (RB): Questionable, Knee",
+  "CHI Colston Loveland (TE): Out, Knee",
+  "CHI Hayden Large (TE): Questionable, Abdomen",
+  "MIA Jared Wayne (WR): Out, Quadricep",
+  "MIA Ollie Gordon II (RB): Doubtful, Ankle",
+  "MIA Malik Willis: Out (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "MIA": "Kyle McCord",
+   "CHI": "Caleb Williams"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Kyle McCord starts for Miami: the Dolphins did not activate Malik Willis from injured reserve and he is out.",
+   "Bears TE Colston Loveland is out and RB D'Andre Swift (knee, limited all week) is questionable. Dolphins WR Jared Wayne is out and RB Ollie Gordon II is doubtful.",
+   "The full comparison table for this game is from Thursday evening (shown as Old price); only Odunze and Burden have Saturday quotes.",
+   "East wind near 20 mph with gusts around 30 in Miami: passing is trimmed in the sim."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), Dec 11 6:11 PM ET",
+   "url": "https://betsharp.com/nfl/game/2026-12-13-chicago-bears-at-miami-dolphins"
+  },
+  {
+   "label": "Rome Odunze DraftKings (Dec 12): SI Betting",
+   "url": "https://www.si.com/betting/bears-vs-dolphins-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-14-ride-with-rome-2026"
+  },
+  {
+   "label": "Luther Burden III Fanatics (Dec 12): Fantasy Alarm",
+   "url": "https://www.fantasyalarm.com/articles/nfl/props/nfl-anytime-td-picks-today-best-touchdown-scorer-predictions-12-13-2026/199806"
+  },
+  {
+   "label": "Luther Burden III BetRivers (Dec 12): OddsShopper",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/chicago-bears-vs-miami-dolphins-anytime-td-picks-2026-12-13"
+  },
+  {
+   "label": "Willis not activated, McCord starts: Yahoo Sports (Dec 12)",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
+  }
+ ]
+}

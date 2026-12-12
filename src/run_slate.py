@@ -62,6 +62,8 @@ def main(path):
             G['inputs']['report_final'] = bool(ov.get('report_final', S.get('report_final')))
         if ov.get('hold_lines'):   # game lines held for a stated reason the data cannot see yet (player props stay live)
             G['inputs']['hold_lines'] = ov['hold_lines']
+        if ov.get('hold_players'):   # {"Player Name": "reason"}: players whose sim usage is known to be wrong get no call
+            G['inputs'].setdefault('hold_players', {}).update(ov['hold_players'])
         G['inputs']['notes'] = ov.get('notes', [])
         G['out'] = sorted(set(G['out']) | set(ov.get('out', [])))
         G['meta'].setdefault('td_note', S.get('td_note', ''))

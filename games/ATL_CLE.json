@@ -1,0 +1,766 @@
+{
+ "home": "CLE",
+ "away": "ATL",
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-13",
+ "n_sims": 100000,
+ "seed": 20261213,
+ "neutral": false,
+ "qb": {
+  "CLE": "00-0040668",
+  "ATL": "00-0027973"
+ },
+ "out": [
+  "00-0040432",
+  "00-0040784"
+ ],
+ "status": {
+  "00-0036970": "Questionable",
+  "00-0040432": "Out",
+  "00-0040784": "Out"
+ },
+ "out_json": "out/ATL_CLE.json",
+ "meta": {
+  "title": "Falcons at Browns",
+  "home_name": "Browns",
+  "away_name": "Falcons",
+  "home_city": "Cleveland",
+  "away_city": "Atlanta",
+  "kickoff": "Sun Dec 13, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Huntington Bank Field, Cleveland",
+  "generated": "Sat Dec 12, 2026",
+  "roof": "outdoors",
+  "lat": 41.506,
+  "lon": -81.699,
+  "data_through": "Week 14",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 12, plus SI, OddsShopper, Fantasy Alarm, ESPN and Covers where they quoted a named book. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, WynnBET) are not used. Only Dec 12 or Dec 13 quotes can make a call; older ones show as Old price. BetMGM's own Week 14 TD pages would not load, so Saints-Panthers, Chiefs-Bengals, Giants-Seahawks and Rams-49ers have only a few prices. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 11). Yardage lines are DraftKings (Dec 11 to 12) where posted and are projections only."
+ },
+ "market": {
+  "spread_home": -3.5,
+  "total": 35.5,
+  "ml_home": -172,
+  "ml_away": 146,
+  "book": "bet365 (Dec 11, via SportsbookReview)"
+ },
+ "weather": {
+  "summary": "Light rain likely, breezy early",
+  "precip": 74,
+  "wind": "S/SW 12 to 13 mph early easing to 8, gusts 22 to 13",
+  "rain_flag": true,
+  "temp_f": 50,
+  "note": "Cleveland (Huntington Bank Field, outdoors), NWS hourly: about 50F, rain chance 72 to 75% through the window (the NBM model is lower, 33 to 59%), modest totals. Wind 12 to 13 mph early with gusts to 22, easing.",
+  "effect": "Real rain risk: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the rain effect weighted at 74%; sustained wind stays under 15 mph, so no wind effect."
+ },
+ "wx_model": {
+  "pass_mult": 0.9556,
+  "cr_mult": 0.8816,
+  "td_shift": -0.296,
+  "fg_shift": -0.185
+ },
+ "td_odds": {
+  "Bijan Robinson": {
+   "price": -112,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     -115,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     -115,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     -125,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     -112,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Dylan Sampson": {
+   "price": 185,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     185,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     170,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     140,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     155,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Harold Fannin Jr.": {
+   "price": 280,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     260,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     280,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     225,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     240,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Drake London": {
+   "price": 265,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     265,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     250,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     240,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     220,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Raheim Sanders": {
+   "price": 300,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     280,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     250,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     240,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     300,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "KC Concepcion": {
+   "price": 300,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     300,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     300,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     270,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     260,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Denzel Boston": {
+   "price": 340,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     330,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     340,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     310,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     265,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Shedeur Sanders": {
+   "price": 430,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     400,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     350,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     430,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Kyle Pitts": {
+   "price": 550,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     480,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     425,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     475,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jahan Dotson": {
+   "price": 700,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     700,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     575,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     440,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jerry Jeudy": {
+   "price": 750,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     650,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     420,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Austin Hooper": {
+   "price": 1200,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     850,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     850,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1200,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Zachariah Branch": {
+   "price": 1200,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     850,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1200,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Charlie Woerner": {
+   "price": 1200,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1200,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Tylan Wallace": {
+   "price": 2000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     1000,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1100,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     2000,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1900,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Olamide Zaccheaus": {
+   "price": 1550,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     1100,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1400,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1550,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1500,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Jam Miller": {
+   "price": 1400,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     1200,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1400,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Malachi Corley": {
+   "price": 2500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     1500,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1900,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     2500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1700,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Andy Dalton": {
+   "price": 2000,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     1600,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1800,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1350,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     2000,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Blake Whiteheart": {
+   "price": 1600,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1600,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1600,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1350,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     900,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Isaiah Bond": {
+   "price": 2500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     1700,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1900,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     2500,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1300,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Chris Blair": {
+   "price": 2000,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     2000,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     1400,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1550,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1900,
+     "2026-12-12"
+    ]
+   ]
+  },
+  "Khalil Herbert": {
+   "price": 2500,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     2000,
+     "2026-12-12"
+    ],
+    [
+     "FanDuel",
+     2500,
+     "2026-12-12"
+    ],
+    [
+     "BetMGM",
+     1150,
+     "2026-12-12"
+    ],
+    [
+     "BetRivers",
+     1000,
+     "2026-12-12"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Andy Dalton": [
+   {
+    "stat": "pass",
+    "line": 168.5,
+    "over": -113,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Shedeur Sanders": [
+   {
+    "stat": "pass",
+    "line": 178.5,
+    "over": -113,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Bijan Robinson": [
+   {
+    "stat": "rush",
+    "line": 88.5,
+    "over": -111,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Dylan Sampson": [
+   {
+    "stat": "rush",
+    "line": 47.5,
+    "over": -112,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Drake London": [
+   {
+    "stat": "rec",
+    "line": 54.5,
+    "over": -114,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Harold Fannin Jr.": [
+   {
+    "stat": "rec",
+    "line": 40.5,
+    "over": -110,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "KC Concepcion": [
+   {
+    "stat": "rec",
+    "line": 33.5,
+    "over": -115,
+    "book": "DraftKings (12-12)"
+   }
+  ],
+  "Denzel Boston": [
+   {
+    "stat": "rec",
+    "line": 30.5,
+    "over": -109,
+    "book": "DraftKings (12-12)"
+   }
+  ]
+ },
+ "injuries": [
+  "ATL Kyle Pitts (TE): Questionable, Foot",
+  "ATL Beaux Collins (WR): Out, Concussion",
+  "CLE Quinshon Judkins (RB): Out, Concussion"
+ ],
+ "inputs": {
+  "qbs": {
+   "CLE": "Shedeur Sanders",
+   "ATL": "Andy Dalton"
+  },
+  "report_final": true,
+  "low_conf": {
+   "CLE": "Shedeur Sanders has 55 pass attempts for the Browns this season, so their numbers are low confidence.",
+   "ATL": "Andy Dalton has 40 pass attempts for the Falcons this season, so their numbers are low confidence."
+  },
+  "notes": [
+   "Andy Dalton starts for Atlanta (coach-confirmed) with Michael Penix Jr. on injured reserve; Daniel Jones was elevated Saturday as his backup. Dalton has 40 passes for the Falcons this season, so Falcons numbers are low confidence.",
+   "Shedeur Sanders makes his second start for Cleveland (55 passes for the Browns), so Browns numbers are low confidence too: game lines and both teams' player calls are held.",
+   "Browns RB Quinshon Judkins (concussion) is out, so Dylan Sampson leads the backfield; Hassan Haskins was elevated. Falcons WR Beaux Collins is out and TE Kyle Pitts (foot) is questionable.",
+   "Rain likely in Cleveland: lean away from receiving-yard overs.",
+   "The model's total (29) sits 6.5 under the book's 35.5. Both starters are confirmed (Dalton by his coach, Sanders by reports), so the gap comes from two thinly tested backup-level quarterbacks plus the rain adjustment; game lines are held anyway."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 14 odds, updated Dec 11 7:19 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts (National Weather Service hourly tables, kickoff window): mysportsweather.com NFL Week 14",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Kickoff-hour forecast cross-check: ffbeacon.com (read Dec 12)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), Dec 12 2:48 PM ET",
+   "url": "https://betsharp.com/nfl/game/2026-12-13-atlanta-falcons-at-cleveland-browns"
+  },
+  {
+   "label": "Dalton named starter, Jones elevated: RotoWire (Dec 12)",
+   "url": "https://www.rotowire.com/football/headlines/daniel-jones-news-elevated-from-practice-squad-652819"
+  },
+  {
+   "label": "Sampson leads if Judkins sits: DK Network (Dec 9)",
+   "url": "https://dknetwork.draftkings.com/2026/12/09/is-dylan-sampson-a-must-start-if-quinshon-judkins-sits-in-week-14/"
+  }
+ ]
+}

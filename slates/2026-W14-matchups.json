@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-13",
+ "headline": "Detroit gets the softest passing matchup on the board: Tennessee has allowed the most fantasy points to quarterbacks and the most yards to receivers, all season and over the last four games, and with Jahmyr Gibbs unlikely to play, more of the Lions offense should run through Jared Goff and Amon-Ra St. Brown indoors.",
+ "dek": "Carolina has allowed the most fantasy points and touchdowns to running backs, and James Cook draws a Green Bay run defense ranked 31st in yards to backs and last over the last four, on a sub-freezing night at Lambeau. Going the other way, Kansas City has allowed the fewest points to receivers all season and over the last four, a tough spot for Ja'Marr Chase and Tee Higgins with rain likely in Cincinnati. Washington ranks 31st against tight ends and last over the last four, the Chargers rank last over the last four in yards to tight ends with Brock Bowers expected to play, and Kyle Monangai starts for Chicago with D'Andre Swift expected out against a Miami defense ranked 28th in carries allowed to backs. Rain is likely in Cincinnati, Cleveland and Seattle, and an east wind near 20 mph with gusts around 30 hits Miami.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Thursday Dec 10): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Jahmyr Gibbs and D'Andre Swift are both reported unlikely to play (Rapoport and Schefter, Sunday morning), so this morning's projections run without them: Sione Vaki leads Detroit and Kyle Monangai leads Chicago. Vaki's projection runs high because Isiah Pacheco, activated Saturday, is expected to debut and has no Lions games for the sim to size his role. If Gibbs is active at the 11:30 AM ET inactives, the Lions backfield projections are wrong.",
+  "Lines are the latest found with the book and quote date. Yardage lines are DraftKings (Dec 11 to 12) from the Saturday slate, plus Chuba Hubbard's BetMGM rushing line (Dec 12). Lines quoted without a named book, or from exchanges, are left off. Anytime TD prices are the best found from a named US sportsbook on Dec 12 or 13; older ones show as Old price. Game lines are bet365 (Dec 11).",
+  "Starting quarterbacks, injury statuses and model projections come from the Week 14 slate rerun at about 9 AM ET with Sunday-morning news layered on top. Inactives come out 90 minutes before each kickoff (11:30 AM ET for the early games). Low-confidence quarterbacks this week: Spencer Rattler (NO), Andy Dalton (ATL), Shedeur Sanders (CLE) and Anthony Richardson Sr. (IND), all confirmed starters with few passes for their current team.",
+  "Weather is the National Weather Service hourly forecast read Saturday evening; no newer game-window table was found Sunday morning, and the Dec 12 night NFLWeather read for Cincinnati agrees."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 10)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Gibbs unlikely to play, Pacheco poised for debut (CBS Sports / RotoWire, Dec 13 8 AM ET)",
+   "url": "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-poised-for-season-debut/"
+  },
+  {
+   "label": "Swift likely out, Monangai expected to start (ESPN, Dec 13)",
+   "url": "https://espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say"
+  },
+  {
+   "label": "Stafford playing through UCL sprain (ESPN, Dec 13)",
+   "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say"
+  },
+  {
+   "label": "Mike Evans trending toward playing (RotoWire, Dec 13)",
+   "url": "https://www.rotowire.com/football/headlines/mike-evans-injury-trending-toward-playing-sunday-652858"
+  },
+  {
+   "label": "Brock Bowers expected to play (NBC Sports / Pelissero, Dec 13)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/pelissero-brock-bowers-ankle-expected-to-play"
+  },
+  {
+   "label": "Josh Jacobs good to go (CBS Sports / RotoWire, Dec 13 7:06 AM ET)",
+   "url": "https://www.cbssports.com/fantasy/football/news/packers-josh-jacobs-good-to-go-for-week-14/"
+  },
+  {
+   "label": "Josh Jacobs expected to play (NBC Sports / Rapoport, Dec 13)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/jacobs-ankle-finger-expected-to-play-vs-bills"
+  },
+  {
+   "label": "Week 14 injury report, Sunday morning statuses (FantraxHQ, Dec 13 7:33 AM ET)",
+   "url": "https://fantraxhq.com/nfl-injury-report-week-14-2026/"
+  },
+  {
+   "label": "Week 14 inactives watch (ESPN, Dec 12 evening)",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active"
+  },
+  {
+   "label": "CBS Sports Week 14 inactives and injury tracker (Dec 13)",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-14-inactives-injury-tracker-latest-news-updates/live/"
+  },
+  {
+   "label": "Hubbard rushing line, BetMGM (Bettors Insider, Dec 12)",
+   "url": "https://bettorsinsider.com/nfl/2026/12/12/3-nfl-skill-position-props-to-back-this-sunday-8/"
+  },
+  {
+   "label": "bet365 Week 14 lines (SportsbookReview)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-14-odds-betting-lines-2026/"
+  },
+  {
+   "label": "Hourly forecasts, National Weather Service tables (MySportsWeather, read Dec 12 evening)",
+   "url": "https://mysportsweather.com/nfl"
+  },
+  {
+   "label": "Chiefs at Bengals forecast (NFLWeather, read Dec 12 night)",
+   "url": "https://www.nflweather.com/games/2026/week-14/chiefs-at-bengals"
+  },
+  {
+   "label": "Week 14 weather roundup (The Sportscast, Dec 13)",
+   "url": "https://thesportscast.net/2026/12/13/nfl-week-14-weather-forecast-rain-heavy-winds-and-freezing-temperatures-for-key-games/"
+  }
+ ],
+ "games": {
+  "TB_BAL": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 53 to 55F, south wind 8 to 9 mph (gusts 13 to 16), rain 3 to 4%.",
+   "wx_tag": "Dry",
+   "news": [
+    "Jacoby Brissett starts again for Baltimore. Bucs WR Chris Godwin Jr. (shoulder) is still questionable with no Sunday update; he finished the week with a full practice. Ravens WR Rashod Bateman (illness) is doubtful."
+   ],
+   "status": [
+    {
+     "player": "Chris Godwin Jr.",
+     "status": "Questionable (shoulder), full practice Friday, no Sunday update"
+    }
+   ]
+  },
+  "NO_CAR": {
+   "lines": [
+    {
+     "player": "Chuba Hubbard",
+     "stat": "rushing yards",
+     "line": 85.5,
+     "side": "over",
+     "price": -115,
+     "book": "BetMGM (Dec 12, via Bettors Insider)"
+    }
+   ],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 56 to 60F, light wind, rain chance 2% at kickoff rising to 25% by 4 PM.",
+   "wx_tag": "Dry",
+   "news": [
+    "Spencer Rattler starts for New Orleans with Tyler Shough out. Panthers TE Darren Waller (knee) is still questionable after missing Wednesday and Friday practice; no Sunday update."
+   ],
+   "status": [
+    {
+     "player": "Darren Waller",
+     "status": "Questionable (knee), no practice Wed or Fri, no Sunday update"
+    }
+   ]
+  },
+  "KC_CIN": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): about 50F, rain chance 39% at noon rising to 81% by 4 PM, light southwest wind (gusts to 15). NFLWeather (Dec 12 night): 42% at kickoff, 65% by the fourth quarter.",
+   "wx_tag": "Rain",
+   "news": [
+    "Joe Burrow and Tee Higgins will play (ESPN, Dec 12 evening). Kenneth Walker III is back as Kansas City's lead back."
+   ],
+   "status": [
+    {
+     "player": "Tee Higgins",
+     "status": "Will play (hamstring), back after two missed games"
+    }
+   ]
+  },
+  "ATL_CLE": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): about 50F, rain chance 72 to 75% through the game, wind 12 to 13 mph early with gusts to 22, easing to 8 mph.",
+   "wx_tag": "Rain",
+   "news": [
+    "Andy Dalton starts for Atlanta and Shedeur Sanders for Cleveland. Falcons TE Kyle Pitts (foot) is questionable but expected to play (FantraxHQ, Sunday). Browns RB Quinshon Judkins is out, so Dylan Sampson leads the backfield; WR Denzel Boston (quad) is questionable and likely to play."
+   ],
+   "status": [
+    {
+     "player": "Kyle Pitts",
+     "status": "Questionable (foot), expected to play"
+    },
+    {
+     "player": "Denzel Boston",
+     "status": "Questionable (quad), likely to play"
+    }
+   ],
+   "role": [
+    {
+     "player": "Dylan Sampson",
+     "note": "Role change: leads the backfield with Quinshon Judkins out (concussion). His averages come from a change-of-pace role (about 4 carries a game)."
+    }
+   ]
+  },
+  "TEN_DET": {
+   "lines": [],
+   "weather": null,
+   "wx_tag": "Indoors",
+   "news": [
+    "Jahmyr Gibbs (ankle) is considered unlikely to play: the Lions are bracing for him to sit but will test him in warmups (Rapoport and Schefter via RotoWire, 8 AM ET). Sione Vaki is expected to lead the backfield if he sits, and Isiah Pacheco, activated from injured reserve Saturday, is poised for his Lions debut.",
+    "This sheet's projections run without Gibbs. Check the 11:30 AM ET inactives."
+   ],
+   "status": [
+    {
+     "player": "Sione Vaki",
+     "status": "Expected to lead the backfield if Gibbs sits"
+    }
+   ],
+   "role": [
+    {
+     "player": "Sione Vaki",
+     "note": "Role change: in line to lead the backfield with Jahmyr Gibbs unlikely to play. His averages come from a backup role (about 4 carries a game), and Isiah Pacheco should share the work, so the sim's 100-yard projection runs high."
+    }
+   ]
+  },
+  "CHI_MIA": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 81 to 82F, east wind 16 to 20 mph with gusts 29 to 31, rain chance 8% at noon rising to 32% by 4 PM.",
+   "wx_tag": "Wind",
+   "news": [
+    "D'Andre Swift (knee) is not expected to play and Kyle Monangai is expected to start (Rapoport and Schefter via ESPN, 6 AM ET). TE Colston Loveland is out.",
+    "Kyle McCord starts for Miami with Malik Willis out; RB Ollie Gordon II is doubtful."
+   ],
+   "status": [
+    {
+     "player": "Kyle Monangai",
+     "status": "Expected to start (Swift likely out)"
+    }
+   ],
+   "role": [
+    {
+     "player": "Kyle Monangai",
+     "note": "Role change: expected to start with D'Andre Swift likely out. Most of his averages come from sharing the backfield with Swift."
+    }
+   ]
+  },
+  "DEN_NYJ": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 52 to 55F, south wind 8 to 9 mph (gusts to 16), rain 1 to 2%.",
+   "wx_tag": "Dry",
+   "news": [
+    "Neither team has a skill player on the final injury report. Braelon Allen took 12 of 13 second-half carries in Week 13."
+   ],
+   "status": [],
+   "role": [
+    {
+     "player": "Braelon Allen",
+     "note": "Role change: took 12 of 13 second-half carries in Week 13 and has the edge over Breece Hall; his season averages only partly show it."
+    }
+   ]
+  },
+  "IND_PHI": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 55 to 57F, south wind 5 to 10 mph (gusts to 16), rain 2%.",
+   "wx_tag": "Dry",
+   "news": [
+    "Anthony Richardson Sr. starts for Indianapolis and Joe Milton III for Philadelphia. Colts RB Seth McGowan is out; Eagles RB Tank Bigsby was activated from injured reserve. DeVonta Smith is off the report and will play."
+   ],
+   "status": []
+  },
+  "HOU_WAS": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 54 to 57F, south wind 7 to 9 mph (gusts 13 to 17), rain 1 to 2%.",
+   "wx_tag": "Dry",
+   "news": [
+    "Jayden Daniels is expected to play after full practices. Texans WR Tank Dell (shoulder) is questionable with no Sunday update. David Montgomery is on season-ending injured reserve, so Woody Marks is Houston's lead back."
+   ],
+   "status": [
+    {
+     "player": "Tank Dell",
+     "status": "Questionable (shoulder), no Sunday update"
+    }
+   ],
+   "role": [
+    {
+     "player": "Woody Marks",
+     "note": "Role change: lead back with David Montgomery on season-ending injured reserve (Dec 9). His averages come from sharing the work (about 11 carries a game)."
+    }
+   ]
+  },
+  "LAC_LV": {
+   "lines": [],
+   "weather": null,
+   "wx_tag": "Indoors",
+   "news": [
+    "Brock Bowers (ankle) is expected to play (Tom Pelissero, Sunday 8 AM ET). Chargers WR Tre' Harris (back) is questionable; RB Kimani Vidal is out."
+   ],
+   "status": [
+    {
+     "player": "Brock Bowers",
+     "status": "Questionable (ankle), expected to play"
+    }
+   ]
+  },
+  "NYG_SEA": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 46 to 47F, rain chance 58 to 85% through the game (steady light rain likely), light southeast wind.",
+   "wx_tag": "Rain",
+   "news": [
+    "Malik Nabers and Cam Skattebo will play (ESPN, Dec 12 evening). Tyrone Tracy Jr. was activated from injured reserve Saturday."
+   ],
+   "status": [
+    {
+     "player": "Malik Nabers",
+     "status": "Will play (heel), limited in practice"
+    }
+   ]
+  },
+  "LA_SF": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 56 to 59F, northwest wind 5 to 6 mph, 0% rain.",
+   "wx_tag": "Dry",
+   "news": [
+    "Matthew Stafford is playing through a UCL sprain in his throwing elbow and may need surgery after the season if it worsens (Ian Rapoport, ESPN, Sunday). He has not missed a snap and practised fully every week; his passing is down over the last four games (186 yards a game).",
+    "Mike Evans (Achilles) is trending toward playing and will be tested pregame (Schefter via RotoWire); Deebo Samuel Sr. (shoulder) is expected to play. Kyren Williams is off the report."
+   ],
+   "status": [
+    {
+     "player": "Matthew Stafford",
+     "status": "Playing through a UCL sprain (throwing elbow)"
+    },
+    {
+     "player": "Mike Evans",
+     "status": "Questionable (Achilles), expected to play, tested pregame"
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "status": "Questionable (shoulder), expected to play"
+    }
+   ]
+  },
+  "BUF_GB": {
+   "lines": [],
+   "weather": "Latest hourly forecast found (National Weather Service hourly via MySportsWeather, Sat Dec 12 evening; no newer Sunday table was found): 31F at kickoff falling to 27F, light southwest wind (gusts to 12), 0% precipitation.",
+   "wx_tag": "Cold",
+   "news": [
+    "Josh Jacobs (ankle, finger) is good to go (Pelissero and Rapoport, Sunday morning). Christian Watson and Matthew Golden are expected to play."
+   ],
+   "status": [
+    {
+     "player": "Josh Jacobs",
+     "status": "Questionable (ankle, finger), good to go"
+    }
+   ]
+  }
+ }
+}

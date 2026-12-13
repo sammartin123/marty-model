@@ -1,5 +1,5 @@
 {
- "label": "NFL Week 14 \u00b7 Sunday Dec 13, 2026",
+ "label": "NFL Week 14 · Sunday Dec 13, 2026",
  "week": 14,
  "season": 2026,
  "date": "2026-12-13",
@@ -2341,7 +2341,8 @@
    },
    "notes": [
     "Lions RB Jahmyr Gibbs (ankle) is questionable after two missed practices and a limited Friday; RotoWire says he may be in danger of missing. Isiah Pacheco (back) was activated from injured reserve Saturday and is also questionable. Pacheco is left out of the sim because he has no Lions games to size his role from, so if he plays, Gibbs' projection runs high; if Gibbs sits, his projection is meaningless. Gibbs gets no call while questionable: check inactives 90 minutes before kickoff.",
-    "Jared Goff gets no call: the sim's 21% touchdown chance for him is out of line with one rushing TD in 12 games."
+    "Jared Goff gets no call: the sim's 21% touchdown chance for him is out of line with one rushing TD in 12 games.",
+    "Sunday morning: Jahmyr Gibbs is considered unlikely to play (Rapoport and Schefter via RotoWire, 8 AM ET); the Lions are bracing for him to sit but will test him in warmups. The sim now runs without him, with Sione Vaki as the lead back; Isiah Pacheco is expected to debut but has no Lions games, so Vaki's projection runs high."
    ],
    "sources": [
     {
@@ -2363,11 +2364,21 @@
     {
      "label": "Pacheco activated, Gibbs outlook: RotoWire (Dec 12)",
      "url": "https://www.rotowire.com/football/headlines/isiah-pacheco-injury-activated-from-ir-remains-questionable-652820"
+    },
+    {
+     "label": "Gibbs unlikely to play, Pacheco poised for debut (CBS Sports / RotoWire, Dec 13 8 AM ET)",
+     "url": "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-poised-for-season-debut/"
     }
    ],
    "hold_players": {
     "Jared Goff": "The sim gives Goff about a 21% touchdown chance from his sneak share, far above his record (1 rushing TD in 12 games this season, none last season)."
-   }
+   },
+   "out_names": [
+    [
+     "Jahmyr Gibbs",
+     "DET"
+    ]
+   ]
   },
   "CHI_MIA": {
    "td_odds": {
@@ -2814,12 +2825,17 @@
     "Kyle McCord starts for Miami: the Dolphins did not activate Malik Willis from injured reserve and he is out.",
     "Bears TE Colston Loveland is out and RB D'Andre Swift (knee, limited all week) is questionable. Dolphins WR Jared Wayne is out and RB Ollie Gordon II is doubtful.",
     "The full comparison table for this game is from Thursday evening (shown as Old price); only Odunze and Burden have Saturday quotes.",
-    "East wind near 20 mph with gusts around 30 in Miami: passing is trimmed in the sim."
+    "East wind near 20 mph with gusts around 30 in Miami: passing is trimmed in the sim.",
+    "Sunday morning: D'Andre Swift (knee) is not expected to play and Kyle Monangai is expected to start (Rapoport and Schefter via ESPN, 6 AM ET). The sim now runs without Swift."
    ],
    "out_names": [
     [
      "Malik Willis",
      "MIA"
+    ],
+    [
+     "D'Andre Swift",
+     "CHI"
     ]
    ],
    "sources": [
@@ -2854,6 +2870,10 @@
     {
      "label": "Willis not activated, McCord starts: Yahoo Sports (Dec 12)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
+    },
+    {
+     "label": "Swift likely out, Monangai expected to start (ESPN, Dec 13)",
+     "url": "https://espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say"
     }
    ]
   },

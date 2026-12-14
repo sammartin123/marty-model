@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-14",
+ "headline": "Pittsburgh's backs and tight ends run into the stingiest defense in the league at both spots: Jacksonville has allowed the fewest fantasy points to running backs and to tight ends. The opening is outside, where the Jaguars rank 30th in yards allowed to receivers, but steady rain tonight cuts against receiving-yard overs.",
+ "dek": "Jacksonville's defense ranks second in rushing yards allowed to backs and first in touchdowns allowed to them, against a Steelers backfield that ranks last in touchdowns. Going the other way, Pittsburgh ranks fourth against the run but allows the most catches to running backs, so Jacksonville's backs are likelier to pay off as receivers than as runners. The Steelers have also allowed the third fewest passing touchdowns and the second fewest to receivers. With Rudolph's thin record and rain likely all game, the total sits at 37.5.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Sunday Dec 13): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play. The free fantasy sites either publish only their own ratings or put the full table behind a paywall.",
+  "Positions come from nflverse. A player who moves around (a slot receiver listed as a running back, a move tight end) is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. Yardage lines from Bleacher Nation came without prices. DraftKings also had Mason Rudolph to throw an interception at -151, Rudolph under 30.5 pass attempts at -120 and Trevor Lawrence over 32.5 pass attempts at -110 (Dec 14); the sheet has no interception or attempts column.",
+  "Mason Rudolph has only 48 Steelers pass attempts in the data, so Pittsburgh's numbers are low confidence. Starting quarterbacks, injury statuses and model projections come from the slate run this morning, with Monday news layered on top. Inactives come out at 6:45 PM ET, 90 minutes before kickoff."
+ ],
+ "sources": [
+  {"label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 13)", "url": "https://github.com/nflverse/nflverse-data"},
+  {"label": "Game lines by book incl. bet365 (VegasInsider, Dec 13)", "url": "https://www.vegasinsider.com/nfl/matchups/jaguars-vs-steelers/"},
+  {"label": "Monday odds by book and yardage lines (Bleacher Nation, Dec 14)", "url": "https://www.bleachernation.com/betting/2026/12/14/steelers-vs-jaguars-odds/"},
+  {"label": "MNF props, DraftKings odds (SI, Dec 14)", "url": "https://www.si.com/betting/steelers-vs-jaguars-best-nfl-prop-bets-for-monday-night-football-in-week-14-bet-on-dk-metcalf-2026"},
+  {"label": "Tuten status and DraftKings anytime TD price (SI, Dec 14)", "url": "https://www.si.com/betting/bhayshul-tuten-injury-update-betting-impact-for-steelers-vs-jaguars-in-nfl-week-14-2026"},
+  {"label": "Anytime TD best prices and Rudolph attempts pick, DraftKings (OddsShopper, Dec 14)", "url": "https://www.oddsshopper.com/articles/expert-picks/pittsburgh-steelers-vs-jacksonville-jaguars-anytime-td-picks-2026-12-14"},
+  {"label": "Steelers Week 14 injury report (Dec 12)", "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"},
+  {"label": "Jaguars Saturday: Washington ruled out, Dobbins expected to play (Dec 12)", "url": "https://www.jaguars.com/news/jaguars-saturday-washington-ruled-out"},
+  {"label": "Steeler Nation: Dowdle illness, Warren load (Dec 12)", "url": "https://www.steelernation.com/2026/12/12/steelers-night-shift-surprising-dowdle"},
+  {"label": "Rotoballer: Tuten questionable, Jaguars backfield options (Dec 12)", "url": "https://www.rotoballer.com/player-news/bhayshul-tuten-questionable-to-face-steelers/2019958"},
+  {"label": "Hourly forecast for the game window (Athlon, Weather Underground, Dec 14)", "url": "https://athlonsports.com/nfl/jaguars-steelers-weather-forecast-rain-monday-night"},
+  {"label": "Stadium hourly forecast, NBM (MySportsWeather)", "url": "https://mysportsweather.com/nfl"},
+  {"label": "WTAE meteorologist: rain lightening near kickoff, delay possible (Dec 14)", "url": "https://www.wtae.com/article/steelers-jaguars-weather-jacksonville-rain/74695147"},
+  {"label": "NWS forecast and storm timing, Flood Watch (Nacionale, Dec 13)", "url": "https://www.nacionale.com/en/articles/will-storms-delay-steelers-jaguars-monday-night-football-jacksonville-weather-lightning"},
+  {"label": "NWS point forecast, Jacksonville (issued Dec 14)", "url": "https://forecast.weather.gov/MapClick.php?lat=30.33&lon=-81.66"}
+ ],
+ "games": {
+  "PIT_JAX": {
+   "lines": [
+    {"player": "DK Metcalf", "stat": "receptions", "line": 3.5, "side": "over", "price": 115, "book": "DraftKings (Dec 14, via SI)"},
+    {"player": "Trevor Lawrence", "stat": "passing yards", "line": 223.5, "side": "over", "price": null, "book": "BetMGM (Dec 14, via Bleacher Nation)"},
+    {"player": "Jaylen Warren", "stat": "rushing yards", "line": 55.5, "side": "over", "price": null, "book": "BetRivers (Dec 14, via Bleacher Nation)"}
+   ],
+   "weather": "Monday forecast for the 8:15 PM ET kickoff: 66 to 68F, steady rain likely through the game (about 80% across hourly forecasts, NWS 100%), with the heaviest storms possibly before kickoff or early in the first half. Wind 8 to 10 mph, gusts to 16. Flood Watch until 6 AM Tuesday; a lightning delay cannot be ruled out.",
+   "news": [
+    "Bhayshul Tuten (ankle/foot) is questionable after three limited practices but is reported likely to play (Garafolo, via SI, Dec 14). J.K. Dobbins, signed after Denver released him, is expected to make his Jaguars debut, with Chris Rodriguez Jr. and Ameer Abdullah also in the mix.",
+    "Rico Dowdle cleared concussion protocol but missed Saturday's practice with an illness and is questionable. If he sits, more of the work goes to Jaylen Warren.",
+    "Mason Rudolph makes his third start (2-0) since Pittsburgh benched and released Aaron Rodgers, and his first on the road. Trevor Lawrence is coming off 149 yards and three interceptions in the rain at Chicago, behind a line missing both starting tackles for the season.",
+    "Heavy rain soaks the field in the afternoon; forecasters expect storms to ease into steadier, lighter rain around kickoff, though timing can shift by a few hours.",
+    "Inactives are not out yet: they post at 6:45 PM ET."
+   ],
+   "status": [
+    {"player": "Bhayshul Tuten", "status": "Questionable (ankle/foot), reported likely to play"},
+    {"player": "Rico Dowdle", "status": "Questionable (illness; cleared concussion protocol), missed Saturday practice"},
+    {"player": "Parker Washington", "status": "Out (shoulder), third straight game"}
+   ],
+   "role": [
+    {"player": "Mason Rudolph", "note": "Role change: starter for the last two games after Aaron Rodgers was released, so his season and last-4 averages include games he played only in relief. As a starter he threw for 286 yards in Week 13; use the model's 193 projection and the books' 176.5 to 182.5 lines, not his season average."},
+    {"player": "Bhayshul Tuten", "note": "Role change: back from two missed games into a backfield that now includes J.K. Dobbins, so the split is unknown. The model's 36 rushing yards already shares the work with the backups who filled in; treat both his season numbers and the projection loosely."}
+   ],
+   "wx_tag": "Rain"
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "games": {
+  "SA@CLE": "Spurs at Cavaliers, 8:00 PM ET",
+  "DEN@POR": "Nuggets at Trail Blazers, 11:00 PM ET"
+ },
+ "lines": {
+  "Donovan Mitchell": {
+   "pts": {
+    "line": 24.5,
+    "book": "bet365 (Dec 15)",
+    "o": -112,
+    "u": null
+   }
+  },
+  "Victor Wembanyama": {
+   "pts": {
+    "line": 32.5,
+    "book": "bet365 (Dec 15)",
+    "o": -115,
+    "u": null
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "bet365 (Dec 15)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "James Harden": {
+   "pts": {
+    "line": 16.5,
+    "book": "bet365 (Dec 15)",
+    "o": -120,
+    "u": null
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "bet365 (Dec 15)",
+    "o": -120,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 15)",
+    "o": 110,
+    "u": null
+   }
+  },
+  "Sam Merrill": {
+   "pts": {
+    "line": 7.5,
+    "book": "bet365 (Dec 15)",
+    "o": -112,
+    "u": null
+   }
+  },
+  "Devin Vassell": {
+   "pts": {
+    "line": 11.5,
+    "book": "FanDuel (Dec 15)",
+    "o": null,
+    "u": -118
+   }
+  },
+  "Stephon Castle": {
+   "pts": {
+    "line": 17.5,
+    "book": "DraftKings (Dec 15)",
+    "o": -108,
+    "u": null
+   }
+  },
+  "Peyton Watson": {
+   "reb": {
+    "line": 4.5,
+    "book": "bet365 (Dec 15)",
+    "o": 130,
+    "u": null
+   }
+  },
+  "Tobias Harris": {
+   "reb": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 15)",
+    "o": null,
+    "u": -118
+   }
+  },
+  "Nikola Jokic": {
+   "reb": {
+    "line": 11.5,
+    "book": "DraftKings (Dec 15)",
+    "o": null,
+    "u": -106
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 15)",
+    "o": null,
+    "u": -125
+   }
+  },
+  "Aaron Gordon": {
+   "pts": {
+    "line": 9.5,
+    "book": "bet365 (Dec 15)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Toumani Camara": {
+   "fg3": {
+    "line": 2.5,
+    "book": "DraftKings (Dec 15)",
+    "o": -134,
+    "u": null
+   }
+  },
+  "Deni Avdija": {
+   "ast": {
+    "line": 7.5,
+    "book": "bet365 (Dec 15)",
+    "o": 105,
+    "u": null
+   }
+  },
+  "Jamal Murray": {
+   "ast": {
+    "line": 5.5,
+    "book": "FanDuel (Dec 15)",
+    "o": null,
+    "u": -154
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 15)",
+    "o": null,
+    "u": -115
+   }
+  },
+  "Cameron Johnson": {
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 15)",
+    "o": -200,
+    "u": null
+   }
+  },
+  "Julian Strawther": {
+   "pts": {
+    "line": 8.5,
+    "book": "bet365 (Dec 15)",
+    "o": -115,
+    "u": null
+   }
+  },
+  "DeMar DeRozan": {
+   "pts": {
+    "line": 9.5,
+    "book": "bet365 (Dec 15)",
+    "o": -125,
+    "u": null
+   }
+  }
+ },
+ "status": {
+  "De'Aaron Fox": "Out (right hamstring strain)",
+  "Keldon Johnson": "Out (right hamstring strain)",
+  "Luke Kornet": "Out (personal reasons)",
+  "Jayden Quaintance": "Out (right knee surgery)",
+  "Dylan Harper": "Questionable (right ankle soreness)",
+  "Nae'Qwan Tomlin": "Out (low back stress reaction)",
+  "Khalifa Diop": "Out (G League assignment)",
+  "Ernest Udeh Jr.": "Out (G League two-way)",
+  "Spencer Jones": "Out (left thumb sprain)",
+  "DaRon Holmes II": "Out (G League assignment)",
+  "Bryce Hopkins": "Out (G League two-way)",
+  "Cam Whitmore": "Out (G League two-way)",
+  "Jrue Holiday": "Out (left shoulder strain)",
+  "Shaedon Sharpe": "Out (right meniscus surgery)",
+  "Vit Krejci": "Out (left ankle fracture)",
+  "Hansen Yang": "Out (left ankle sprain)",
+  "Damian Lillard": "Doubtful (right calf injury management; has missed the last seven games)",
+  "Toumani Camara": "Questionable (illness)"
+ },
+ "notes": [
+  "San Antonio is without De'Aaron Fox and Keldon Johnson (both hamstring strains) and Luke Kornet (personal reasons), and Dylan Harper is questionable with right ankle soreness, so Fox's and Johnson's minutes are still inside the Spurs averages below. Wembanyama is off the injury report. Cleveland lists only Nae'Qwan Tomlin plus two G League players, so Mitchell, Harden, Mobley and Allen are all expected. Book lines: Spurs -4.5, total 226.5, Spurs -194 on the DraftKings moneyline.",
+  "Portland is without Jrue Holiday (shoulder), Shaedon Sharpe, Vit Krejci and Hansen Yang, lists Damian Lillard doubtful (calf, out the last seven games) and Toumani Camara questionable with illness. Denver is missing only Spencer Jones (thumb) plus G League players. Book lines: Nuggets -1.5, total 233.5, Nuggets -124 on the DraftKings moneyline.",
+  "No posted points line was found for Jokic, Murray or Avdija, and Wembanyama's points line varies by book (31.5 at FanDuel, 32.5 at bet365 and DraftKings). The Covers odds tables were read through a summarising fetch, so recheck any price there before relying on it."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to Dec 14, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Lines: Spurs at Cavaliers props by book, bet365/DraftKings/FanDuel (Covers, Dec 15)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388852/picks"
+  },
+  {
+   "label": "Lines: Nuggets at Trail Blazers props by book, bet365/DraftKings/FanDuel (Covers, Dec 15)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388853/picks"
+  },
+  {
+   "label": "Lines: Castle points (DraftKings), Spurs-Cavaliers game lines and injury report (StatsBench, Dec 15)",
+   "url": "https://blog.statsbench.com/spurs-vs-cavaliers-prediction-props-2026-12-15/"
+  },
+  {
+   "label": "Lines: DraftKings Camara threes, Gordon and Jokic; Camara, Holiday and Lillard status (DK Network, Dec 15)",
+   "url": "https://dknetwork.draftkings.com/2026/12/15/nba-prop-bets-trail-blazers-vs-nuggets-best-bets-for-tuesday-12-15-26/"
+  },
+  {
+   "label": "Game lines: Nuggets-Trail Blazers via DraftKings, injury list (SI, Dec 15)",
+   "url": "https://www.si.com/betting/nuggets-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-15-2026"
+  },
+  {
+   "label": "Injury report, both games, 7:45 AM ET update (TalkBasket, Dec 15)",
+   "url": "https://www.talkbasket.net/234205-nba-injury-report-harper-lillard-listed-on-tuesday-december-15"
+  },
+  {
+   "label": "Injury report: Nuggets at Trail Blazers (Athlon)",
+   "url": "https://athlonsports.com/nba/portland-trail-blazers/denver-nuggets-vs-portland-trail-blazers-injury-report-december-15-2026"
+  },
+  {
+   "label": "Injury report: Spurs at Cavaliers (iHeart, Dec 15)",
+   "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/"
+  }
+ ],
+ "headline": "Cleveland allows forwards the 26th most points and is last over its last 10 games, setting up a Wembanyama averaging 37.6 lately, while Denver allows forwards the most points in the league for Deni Avdija and San Antonio is without Fox and Keldon Johnson.",
+ "dek": "Ranks are per 48 minutes at the position, from this season's box scores. Wembanyama's bet365 32.5 sits on his 32.1 season average and he has cleared it in 7 of his last 10. The strongest agreement inside the price band is James Harden: over 16.5 points (bet365 -120) at 18.7 for the season, 21.0 over his last 10 and over in all 4 games against San Antonio, and over 2.5 threes (bet365 +110), though the Spurs rank 9th against guard scoring. Jokic under 11.5 rebounds (DraftKings -106) also agrees on every split, at 10.7 for the season."
+}

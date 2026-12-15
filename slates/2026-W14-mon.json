@@ -13,20 +13,87 @@
     "ml_away": 235,
     "book": "bet365 (Dec 13, via VegasInsider)",
     "others": [
-     {"book": "DraftKings (Dec 14, via Bleacher Nation)", "spread_home": -6.0, "total": 37.5, "ml_home": -280, "ml_away": null},
-     {"book": "FanDuel (Dec 14, via Bleacher Nation)", "spread_home": -6.5, "total": 37.5, "ml_home": -290, "ml_away": null},
-     {"book": "DraftKings (Dec 13, via VegasInsider)", "spread_home": -6.5, "total": 37.5, "ml_home": -285, "ml_away": 233},
-     {"book": "BetMGM (Dec 13, via VegasInsider)", "spread_home": -6.5, "total": 37.5, "ml_home": -295, "ml_away": 240}
+     {
+      "book": "DraftKings (Dec 14, via Bleacher Nation)",
+      "spread_home": -6.0,
+      "total": 37.5,
+      "ml_home": -280,
+      "ml_away": null
+     },
+     {
+      "book": "FanDuel (Dec 14, via Bleacher Nation)",
+      "spread_home": -6.5,
+      "total": 37.5,
+      "ml_home": -290,
+      "ml_away": null
+     },
+     {
+      "book": "DraftKings (Dec 13, via VegasInsider)",
+      "spread_home": -6.5,
+      "total": 37.5,
+      "ml_home": -285,
+      "ml_away": 233
+     },
+     {
+      "book": "BetMGM (Dec 13, via VegasInsider)",
+      "spread_home": -6.5,
+      "total": 37.5,
+      "ml_home": -295,
+      "ml_away": 240
+     }
     ]
    },
    "td_odds": {
-    "Bhayshul Tuten": {"price": 135, "book": "Fanatics", "all": [["DraftKings", 115, "2026-12-14"], ["Fanatics", 135, "2026-12-14"]]},
-    "Jakobi Meyers": {"price": 188, "book": "BetRivers", "all": [["BetRivers", 188, "2026-12-14"]]}
+    "Bhayshul Tuten": {
+     "price": 135,
+     "book": "Fanatics",
+     "all": [
+      [
+       "DraftKings",
+       115,
+       "2026-12-14"
+      ],
+      [
+       "Fanatics",
+       135,
+       "2026-12-14"
+      ]
+     ]
+    },
+    "Jakobi Meyers": {
+     "price": 188,
+     "book": "BetRivers",
+     "all": [
+      [
+       "BetRivers",
+       188,
+       "2026-12-14"
+      ]
+     ]
+    }
    },
    "yard_lines": {
-    "Mason Rudolph": [{"stat": "pass", "line": 176.5, "book": "BetMGM (12-14)"}],
-    "Trevor Lawrence": [{"stat": "pass", "line": 228.5, "book": "DraftKings (12-14)"}],
-    "Jaylen Warren": [{"stat": "rush", "line": 57.5, "book": "DraftKings (12-14)"}]
+    "Mason Rudolph": [
+     {
+      "stat": "pass",
+      "line": 176.5,
+      "book": "BetMGM (12-14)"
+     }
+    ],
+    "Trevor Lawrence": [
+     {
+      "stat": "pass",
+      "line": 228.5,
+      "book": "DraftKings (12-14)"
+     }
+    ],
+    "Jaylen Warren": [
+     {
+      "stat": "rush",
+      "line": 57.5,
+      "book": "DraftKings (12-14)"
+     }
+    ]
    },
    "weather": {
     "summary": "Steady rain likely, storms possible early",
@@ -44,26 +111,82 @@
     "fg_shift": -0.2
    },
    "out_names": [
-    ["Parker Washington", "JAX"]
+    [
+     "Parker Washington",
+     "JAX"
+    ],
+    [
+     "Chris Rodriguez Jr.",
+     "JAX"
+    ],
+    [
+     "C.J. Williams",
+     "JAX"
+    ],
+    [
+     "Kaden Wetjen",
+     "PIT"
+    ]
    ],
    "notes": [
     "Mason Rudolph makes his third start (2-0) after Pittsburgh benched and then released Aaron Rodgers; it is his first road start. With only 48 Steelers pass attempts in the data, the Steelers numbers are low confidence: game lines and Steelers player calls are held (Jaguars player calls stay live). Trevor Lawrence starts for Jacksonville after a 149-yard, three-interception game in the rain at Chicago.",
-    "Jaguars WR Parker Washington (shoulder) is out for a third straight game, so the receiver snaps go to Jakobi Meyers, Brian Thomas Jr. and Josh Cameron. RB Bhayshul Tuten (ankle/foot) is questionable but reported likely to play (Garafolo); J.K. Dobbins, signed after his release by Denver, is expected to make his Jaguars debut. Both starting tackles (Anton Harrison, Walker Little) are out for the season; Cole Van Lanen (knee) practiced fully Saturday.",
-    "Steelers RB Rico Dowdle cleared concussion protocol but missed Saturday's practice with an illness and is questionable; if he sits, more of the work goes to Jaylen Warren. LB Jack Sawyer and CBs Brandin Echols and Donte Kent are out. TE Darnell Washington (knee) practiced fully.",
+    "Jaguars WR Parker Washington (shoulder) is out for a third straight game, so the receiver snaps go to Jakobi Meyers, Brian Thomas Jr. and Josh Cameron. RB Bhayshul Tuten (ankle/foot) is active and J.K. Dobbins makes his Jaguars debut; Chris Rodriguez Jr. is a healthy scratch. Both starting tackles (Anton Harrison, Walker Little) are out for the season; Cole Van Lanen (knee) practiced fully Saturday.",
+    "Steelers RB Rico Dowdle (questionable, concussion/illness) is active behind Jaylen Warren. LB Jack Sawyer and CBs Brandin Echols and Donte Kent are out. TE Darnell Washington (knee) practiced fully.",
     "The total has fallen from about 41.5 to 37.5 on the Jaguars' line injuries and the rain forecast. Books split between Jacksonville -6 (DraftKings) and -6.5 (bet365, FanDuel, BetMGM)."
    ],
    "sources": [
-    {"label": "Spread, total and moneyline by book incl. bet365 (VegasInsider, Dec 13)", "url": "https://www.vegasinsider.com/nfl/matchups/jaguars-vs-steelers/"},
-    {"label": "Monday odds by book, yardage lines, Rudolph background (Bleacher Nation, Dec 14)", "url": "https://www.bleachernation.com/betting/2026/12/14/steelers-vs-jaguars-odds/"},
-    {"label": "Tuten status and DraftKings anytime TD price (SI, Dec 14)", "url": "https://www.si.com/betting/bhayshul-tuten-injury-update-betting-impact-for-steelers-vs-jaguars-in-nfl-week-14-2026"},
-    {"label": "Anytime TD best prices by book (OddsShopper, Dec 14)", "url": "https://www.oddsshopper.com/articles/expert-picks/pittsburgh-steelers-vs-jacksonville-jaguars-anytime-td-picks-2026-12-14"},
-    {"label": "Steelers Week 14 injury report (Dec 12)", "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"},
-    {"label": "Jaguars Saturday: Washington ruled out (Dec 12)", "url": "https://www.jaguars.com/news/jaguars-saturday-washington-ruled-out"},
-    {"label": "Steeler Nation: Dowdle illness, Warren load (Dec 12)", "url": "https://www.steelernation.com/2026/12/12/steelers-night-shift-surprising-dowdle"},
-    {"label": "Hourly forecast for the game window (Athlon, Weather Underground, Dec 14)", "url": "https://athlonsports.com/nfl/jaguars-steelers-weather-forecast-rain-monday-night"},
-    {"label": "Stadium hourly forecast, NBM (MySportsWeather)", "url": "https://mysportsweather.com/nfl"},
-    {"label": "NWS forecast and storm timing, Flood Watch (Nacionale, Dec 13)", "url": "https://www.nacionale.com/en/articles/will-storms-delay-steelers-jaguars-monday-night-football-jacksonville-weather-lightning"},
-    {"label": "NWS point forecast, Jacksonville (issued Dec 14)", "url": "https://forecast.weather.gov/MapClick.php?lat=30.33&lon=-81.66"}
+    {
+     "label": "Spread, total and moneyline by book incl. bet365 (VegasInsider, Dec 13)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/jaguars-vs-steelers/"
+    },
+    {
+     "label": "Monday odds by book, yardage lines, Rudolph background (Bleacher Nation, Dec 14)",
+     "url": "https://www.bleachernation.com/betting/2026/12/14/steelers-vs-jaguars-odds/"
+    },
+    {
+     "label": "Tuten status and DraftKings anytime TD price (SI, Dec 14)",
+     "url": "https://www.si.com/betting/bhayshul-tuten-injury-update-betting-impact-for-steelers-vs-jaguars-in-nfl-week-14-2026"
+    },
+    {
+     "label": "Anytime TD best prices by book (OddsShopper, Dec 14)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/pittsburgh-steelers-vs-jacksonville-jaguars-anytime-td-picks-2026-12-14"
+    },
+    {
+     "label": "Steelers Week 14 injury report (Dec 12)",
+     "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
+    },
+    {
+     "label": "Jaguars Saturday: Washington ruled out (Dec 12)",
+     "url": "https://www.jaguars.com/news/jaguars-saturday-washington-ruled-out"
+    },
+    {
+     "label": "Steeler Nation: Dowdle illness, Warren load (Dec 12)",
+     "url": "https://www.steelernation.com/2026/12/12/steelers-night-shift-surprising-dowdle"
+    },
+    {
+     "label": "Hourly forecast for the game window (Athlon, Weather Underground, Dec 14)",
+     "url": "https://athlonsports.com/nfl/jaguars-steelers-weather-forecast-rain-monday-night"
+    },
+    {
+     "label": "Stadium hourly forecast, NBM (MySportsWeather)",
+     "url": "https://mysportsweather.com/nfl"
+    },
+    {
+     "label": "NWS forecast and storm timing, Flood Watch (Nacionale, Dec 13)",
+     "url": "https://www.nacionale.com/en/articles/will-storms-delay-steelers-jaguars-monday-night-football-jacksonville-weather-lightning"
+    },
+    {
+     "label": "NWS point forecast, Jacksonville (issued Dec 14)",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.33&lon=-81.66"
+    },
+    {
+     "label": "Jaguars inactives: Tuten active, Rodriguez and Washington inactive (Dec 14, 6:45 PM)",
+     "url": "https://www.jaguars.com/news/in-and-out-2026-week-14-tuten-active-washington-inactive-for-jaguars-vs-steelers"
+    },
+    {
+     "label": "Steelers inactives, Dowdle active (Athlon, Dec 14, 7:51 PM)",
+     "url": "https://athlonsports.com/nfl/steelers-jaguars-inactives-rico-dowdle-brandin-echols-week-14"
+    }
    ]
   }
  }

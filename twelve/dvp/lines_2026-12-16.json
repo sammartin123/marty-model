@@ -1,0 +1,2102 @@
+{
+ "games": {
+  "LAL@MIN": "Lakers at Timberwolves, 9:30 PM ET",
+  "MIL@HOU": "Bucks at Rockets, 8:30 PM ET",
+  "UTAH@CHI": "Jazz at Bulls, 8:00 PM ET",
+  "MIA@MEM": "Heat at Grizzlies, 8:00 PM ET",
+  "NY@NO": "Knicks at Pelicans, 8:00 PM ET",
+  "SAC@OKC": "Kings at Thunder, 8:00 PM ET",
+  "DAL@BKN": "Mavericks at Nets, 7:30 PM ET",
+  "SA@TOR": "Spurs at Raptors, 7:30 PM ET",
+  "WSH@BOS": "Wizards at Celtics, 7:00 PM ET",
+  "LAC@CHA": "Clippers at Hornets, 7:00 PM ET",
+  "PHX@DET": "Suns at Pistons, 7:00 PM ET",
+  "GS@IND": "Warriors at Pacers, 7:00 PM ET",
+  "CLE@ORL": "Cavaliers at Magic, 7:00 PM ET"
+ },
+ "lines": {
+  "Jonathan Kuminga": {
+   "pts": {
+    "line": 14.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -102
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -128
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -158,
+    "u": null
+   }
+  },
+  "LaMelo Ball": {
+   "pts": {
+    "line": 17.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -110,
+    "u": null
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -136,
+    "u": null
+   },
+   "fg3": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -125
+   }
+  },
+  "Ayo Dosunmu": {
+   "pts": {
+    "line": 16.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -109
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -112,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -140,
+    "u": null
+   }
+  },
+  "Walker Kessler": {
+   "pts": {
+    "line": 12.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -122
+   }
+  },
+  "Luka Doncic": {
+   "pts": {
+    "line": 32.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -110
+   },
+   "ast": {
+    "line": 7.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -135
+   },
+   "fg3": {
+    "line": 3.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -135,
+    "u": null
+   }
+  },
+  "Jaden McDaniels": {
+   "pts": {
+    "line": 17.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -116
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -136
+   }
+  },
+  "Bones Hyland": {
+   "pts": {
+    "line": 10.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -170
+   }
+  },
+  "Matisse Thybulle": {
+   "pts": {
+    "line": 5.5,
+    "book": "bet365 (Dec 16)",
+    "o": -112,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -185
+   }
+  },
+  "Jake LaRavia": {
+   "pts": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -115
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -130
+   }
+  },
+  "Terrence Shannon Jr.": {
+   "reb": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": 124,
+    "u": null
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": 146,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -226,
+    "u": null
+   }
+  },
+  "Rudy Gobert": {
+   "reb": {
+    "line": 10.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -102
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -131,
+    "u": null
+   }
+  },
+  "Austin Reaves": {
+   "reb": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -140
+   }
+  },
+  "Sandro Mamukelashvili": {
+   "reb": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": -135,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -210,
+    "u": null
+   }
+  },
+  "Trey Lyles": {
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -190
+   }
+  },
+  "Ziaire Williams": {
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -225,
+    "u": null
+   }
+  },
+  "Darius Acuff Jr.": {
+   "pts": {
+    "line": 24.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -114
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -102
+   },
+   "ast": {
+    "line": 7.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "De'Andre Hunter": {
+   "pts": {
+    "line": 14.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -106
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -155,
+    "u": null
+   }
+  },
+  "Ajay Mitchell": {
+   "pts": {
+    "line": 18.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -104
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -154
+   }
+  },
+  "Kenrich Williams": {
+   "pts": {
+    "line": 7.5,
+    "book": "bet365 (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -125
+   }
+  },
+  "Shai Gilgeous-Alexander": {
+   "pts": {
+    "line": 31.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -115
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -170,
+    "u": null
+   }
+  },
+  "Jared McCain": {
+   "pts": {
+    "line": 15.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -116
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -164
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": 102,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -115
+   }
+  },
+  "Isaiah Hartenstein": {
+   "pts": {
+    "line": 8.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -106
+   },
+   "reb": {
+    "line": 11.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -114
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "Keegan Murray": {
+   "pts": {
+    "line": 12.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -124
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -128
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -110
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Domantas Sabonis": {
+   "pts": {
+    "line": 11.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -108,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -136
+   }
+  },
+  "Zach LaVine": {
+   "pts": {
+    "line": 17.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -114
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": 110,
+    "u": null
+   }
+  },
+  "Alex Caruso": {
+   "pts": {
+    "line": 10.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -109
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -140
+   }
+  },
+  "Aday Mara": {
+   "reb": {
+    "line": 8.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -105
+   }
+  },
+  "Precious Achiuwa": {
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -270
+   }
+  },
+  "Aaron Nesmith": {
+   "pts": {
+    "line": 14.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -124
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -150
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -146
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -158
+   }
+  },
+  "Pascal Siakam": {
+   "pts": {
+    "line": 22.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -111
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": 100
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": 125,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -135,
+    "u": null
+   }
+  },
+  "Ivica Zubac": {
+   "pts": {
+    "line": 13.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -113
+   },
+   "reb": {
+    "line": 11.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -118
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -165,
+    "u": null
+   }
+  },
+  "Charles Bassey": {
+   "pts": {
+    "line": 8.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": 100
+   }
+  },
+  "Tyrese Haliburton": {
+   "pts": {
+    "line": 15.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -124
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -159
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -180
+   }
+  },
+  "Obi Toppin": {
+   "reb": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "Yaxel Lendeborg": {
+   "ast": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -165
+   }
+  },
+  "Gui Santos": {
+   "ast": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -144
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -215,
+    "u": null
+   }
+  },
+  "Georges Niang": {
+   "ast": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -230,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -210
+   }
+  },
+  "Draymond Green": {
+   "fg3": {
+    "line": 0.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -155,
+    "u": null
+   }
+  },
+  "Andrew Nembhard": {
+   "fg3": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -148,
+    "u": null
+   }
+  },
+  "Saddiq Bey": {
+   "pts": {
+    "line": 7.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -135,
+    "u": null
+   }
+  },
+  "Landry Shamet": {
+   "pts": {
+    "line": 9.5,
+    "book": "bet365 (Dec 16)",
+    "o": -115,
+    "u": null
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": 125,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": 102,
+    "u": null
+   }
+  },
+  "Jalen Green": {
+   "pts": {
+    "line": 14.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -115
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 16)",
+    "o": 100,
+    "u": null
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -165
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": 100,
+    "u": null
+   }
+  },
+  "Jalen Brunson": {
+   "pts": {
+    "line": 26.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -110
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -140,
+    "u": null
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -115
+   }
+  },
+  "Karl-Anthony Towns": {
+   "pts": {
+    "line": 20.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -103,
+    "u": null
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Zion Williamson": {
+   "pts": {
+    "line": 20.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -115,
+    "u": null
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -114
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -170
+   }
+  },
+  "Herbert Jones": {
+   "reb": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": 130,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": 102,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -180,
+    "u": null
+   }
+  },
+  "Derik Queen": {
+   "reb": {
+    "line": 7.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -140
+   }
+  },
+  "Michael Porter Jr.": {
+   "reb": {
+    "line": 6.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -110
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": 125
+   }
+  },
+  "Jeremiah Fears": {
+   "reb": {
+    "line": 3.5,
+    "book": "FanDuel (Dec 16)",
+    "o": 104,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -136,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -235,
+    "u": null
+   }
+  },
+  "Mikal Bridges": {
+   "reb": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": 100,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -130,
+    "u": null
+   }
+  },
+  "Josh Hart": {
+   "reb": {
+    "line": 7.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -125
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -104,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -120
+   }
+  },
+  "OG Anunoby": {
+   "reb": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -144
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -155
+   }
+  },
+  "Yves Missi": {
+   "reb": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -124,
+    "u": null
+   }
+  },
+  "Cedric Coward": {
+   "pts": {
+    "line": 21.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -114,
+    "u": -112
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -154
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -105
+   }
+  },
+  "Giannis Antetokounmpo": {
+   "pts": {
+    "line": 28.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -114
+   },
+   "reb": {
+    "line": 12.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -122
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -120
+   }
+  },
+  "Davion Mitchell": {
+   "pts": {
+    "line": 12.5,
+    "book": "bet365 (Dec 16)",
+    "o": -112,
+    "u": null
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "Fanatics (Dec 16)",
+    "o": 105,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   }
+  },
+  "Bam Adebayo": {
+   "pts": {
+    "line": 18.5,
+    "book": "bet365 (Dec 16)",
+    "o": -105,
+    "u": null
+   },
+   "reb": {
+    "line": 9.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -144
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": 128,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -215
+   }
+  },
+  "Klay Thompson": {
+   "pts": {
+    "line": 12.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -114,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -156,
+    "u": null
+   },
+   "fg3": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "Pelle Larsson": {
+   "pts": {
+    "line": 9.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -114,
+    "u": null
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": 105,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -177,
+    "u": null
+   }
+  },
+  "Cam Spencer": {
+   "pts": {
+    "line": 16.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": 110,
+    "u": null
+   }
+  },
+  "Kris Murray": {
+   "pts": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 16)",
+    "o": 100,
+    "u": null
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Zach Edey": {
+   "reb": {
+    "line": 6.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -140,
+    "u": null
+   }
+  },
+  "Jerami Grant": {
+   "reb": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -170,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -112,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Jaylen Wells": {
+   "reb": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Andrew Wiggins": {
+   "reb": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": 100,
+    "u": null
+   }
+  },
+  "Bobby Portis": {
+   "ast": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -190,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -190
+   }
+  },
+  "Isaiah Stewart": {
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Ryan Conwell": {
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -110,
+    "u": null
+   }
+  },
+  "Daniel Gafford": {
+   "pts": {
+    "line": 13.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -104
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -140,
+    "u": null
+   }
+  },
+  "Jordan Poole": {
+   "pts": {
+    "line": 9.5,
+    "book": "bet365 (Dec 16)",
+    "o": 100,
+    "u": null
+   }
+  },
+  "Julius Randle": {
+   "pts": {
+    "line": 22.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -120
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -109
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -110,
+    "u": null
+   }
+  },
+  "Egor Demin": {
+   "pts": {
+    "line": 8.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -114,
+    "u": null
+   },
+   "reb": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -195,
+    "u": null
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": 110,
+    "u": null
+   }
+  },
+  "Cooper Flagg": {
+   "pts": {
+    "line": 27.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -108
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": 100
+   },
+   "ast": {
+    "line": 7.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": 102
+   }
+  },
+  "Zaccharie Risacher": {
+   "pts": {
+    "line": 9.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -115
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -140,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -160
+   }
+  },
+  "Caleb Martin": {
+   "pts": {
+    "line": 7.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -123
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -114,
+    "u": null
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -164,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -220
+   }
+  },
+  "Mikel Brown Jr.": {
+   "pts": {
+    "line": 15.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -105
+   }
+  },
+  "Trey Murphy III": {
+   "pts": {
+    "line": 16.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -114
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -112
+   }
+  },
+  "Day'Ron Sharpe": {
+   "pts": {
+    "line": 9.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "reb": {
+    "line": 8.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Danny Wolf": {
+   "pts": {
+    "line": 8.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Kyrie Irving": {
+   "reb": {
+    "line": 3.5,
+    "book": "FanDuel (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -135,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": 125
+   }
+  },
+  "Santi Aldama": {
+   "ast": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -105
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -155
+   }
+  },
+  "Naji Marshall": {
+   "ast": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": 115,
+    "u": null
+   }
+  },
+  "Noah Clowney": {
+   "ast": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -150
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -110
+   }
+  },
+  "Tari Eason": {
+   "pts": {
+    "line": 11.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -120
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -105
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "Ryan Rollins": {
+   "pts": {
+    "line": 13.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -121
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": 102
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -160,
+    "u": null
+   }
+  },
+  "Kevin Durant": {
+   "pts": {
+    "line": 23.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -120
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -125
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -138
+   }
+  },
+  "Kel'el Ware": {
+   "pts": {
+    "line": 13.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -122
+   },
+   "reb": {
+    "line": 9.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -120
+   }
+  },
+  "Fred VanVleet": {
+   "pts": {
+    "line": 11.5,
+    "book": "bet365 (Dec 16)",
+    "o": -110,
+    "u": null
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": 100,
+    "u": null
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -132,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -120
+   }
+  },
+  "Kyle Kuzma": {
+   "pts": {
+    "line": 12.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -120
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "Caesars (Dec 16)",
+    "o": null,
+    "u": -130
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -171
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -112
+   }
+  },
+  "Jabari Smith Jr.": {
+   "pts": {
+    "line": 14.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -113
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -120
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -165
+   }
+  },
+  "Alperen Sengun": {
+   "pts": {
+    "line": 20.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   },
+   "reb": {
+    "line": 9.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -130
+   },
+   "ast": {
+    "line": 7.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": 102
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -140,
+    "u": null
+   }
+  },
+  "Brayden Burries": {
+   "pts": {
+    "line": 11.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "reb": {
+    "line": 4.5,
+    "book": "bet365 (Dec 16)",
+    "o": -112,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -190
+   }
+  },
+  "Marcus Smart": {
+   "pts": {
+    "line": 7.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "Fanatics (Dec 16)",
+    "o": 115,
+    "u": null
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -142
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -140
+   }
+  },
+  "Nate Ament": {
+   "reb": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -108
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -225
+   }
+  },
+  "Reed Sheppard": {
+   "reb": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -170,
+    "u": null
+   }
+  },
+  "AJ Green": {
+   "reb": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -112,
+    "u": null
+   }
+  },
+  "Amen Thompson": {
+   "reb": {
+    "line": 6.5,
+    "book": "bet365 (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 3.5,
+    "book": "FanDuel (Dec 16)",
+    "o": 118,
+    "u": null
+   }
+  },
+  "Tyler Herro": {
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": 100
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -110
+   }
+  },
+  "Ousmane Dieng": {
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -220,
+    "u": null
+   }
+  },
+  "John Collins": {
+   "pts": {
+    "line": 12.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -115,
+    "u": null
+   },
+   "reb": {
+    "line": 5.5,
+    "book": "DraftKings (Dec 16)",
+    "o": 116,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -190
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -130
+   }
+  },
+  "Devin Booker": {
+   "pts": {
+    "line": 24.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -110
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -162
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -190
+   }
+  },
+  "Miles Bridges": {
+   "pts": {
+    "line": 14.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -112
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "DraftKings (Dec 16)",
+    "o": null,
+    "u": -111
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   }
+  },
+  "Dejounte Murray": {
+   "pts": {
+    "line": 12.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -105,
+    "u": null
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "Fanatics (Dec 16)",
+    "o": -140,
+    "u": null
+   },
+   "ast": {
+    "line": 4.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": 100
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": -220,
+    "u": null
+   }
+  },
+  "Ausar Thompson": {
+   "pts": {
+    "line": 10.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -125,
+    "u": null
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -119,
+    "u": null
+   },
+   "ast": {
+    "line": 5.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": 105
+   }
+  },
+  "Kevin Huerter": {
+   "pts": {
+    "line": 8.5,
+    "book": "BetMGM (Dec 16)",
+    "o": -110,
+    "u": null
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": null,
+    "u": -160
+   }
+  },
+  "Duncan Robinson": {
+   "reb": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": 125,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 16)",
+    "o": -135,
+    "u": null
+   }
+  },
+  "Oso Ighodaro": {
+   "reb": {
+    "line": 4.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -125
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -150,
+    "u": null
+   }
+  },
+  "Dillon Brooks": {
+   "reb": {
+    "line": 3.5,
+    "book": "bet365 (Dec 16)",
+    "o": 105,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -155,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 16)",
+    "o": -145,
+    "u": null
+   }
+  },
+  "Jalen Duren": {
+   "ast": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 16)",
+    "o": 108,
+    "u": null
+   }
+  },
+  "Khaman Maluach": {
+   "ast": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 16)",
+    "o": null,
+    "u": -195
+   }
+  },
+  "Jordan Goodwin": {
+   "ast": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 16)",
+    "o": null,
+    "u": -102
+   }
+  },
+  "Daniss Jenkins": {
+   "ast": {
+    "line": 4.5,
+    "book": "bet365 (Dec 16)",
+    "o": -120,
+    "u": null
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -160
+   }
+  },
+  "Isaiah Joe": {
+   "fg3": {
+    "line": 3.5,
+    "book": "BetMGM (Dec 16)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "Ronald Holland II": {
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 16)",
+    "o": 120,
+    "u": null
+   }
+  },
+  "Victor Wembanyama": {
+   "pts": {
+    "line": 32.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Keyonte George": {
+   "pts": {
+    "line": 18.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -111,
+    "u": null
+   }
+  },
+  "Darius Garland": {
+   "fg3": {
+    "line": 2.5,
+    "book": "DraftKings (Dec 16)",
+    "o": 136,
+    "u": null
+   }
+  },
+  "Jalen Suggs": {
+   "pts": {
+    "line": 14.5,
+    "book": "DraftKings (Dec 16)",
+    "o": -104,
+    "u": null
+   }
+  }
+ },
+ "status": {
+  "Paolo Banchero": "Out (right high ankle sprain)",
+  "Jonathan Isaac": "Out (left knee injury management)",
+  "Franz Wagner": "Out (left ankle sprain)",
+  "Noah Penda": "Out (right hamstring)",
+  "Izaiyah Nelson": "Out (left ankle injury recovery)",
+  "Nae'Qwan Tomlin": "Out (low back; Cavaliers report for tonight not yet submitted at 11:45 AM ET)",
+  "Jimmy Butler III": "Out (right ACL surgery)",
+  "Moses Moody": "Out (left patellar tendon surgery)",
+  "Kristaps Porzingis": "Out (not with team)",
+  "Stephen Curry": "Questionable (right elbow inflammation, added late morning)",
+  "Draymond Green": "Questionable (right shoulder impingement)",
+  "Tyrese Haliburton": "Questionable (right calf tightness)",
+  "Johnny Furphy": "Out (reconditioning)",
+  "Quenton Jackson": "Out (left foot fracture)",
+  "Ben Sheppard": "Out (left meniscus surgery)",
+  "Bradley Beal": "Out (right knee injury management)",
+  "Jordan Miller": "Out (left rotator cuff surgery)",
+  "Yanic Konan Niederhauser": "Out (right toe)",
+  "Kon Knueppel": "Out (left hamstring strain)",
+  "Liam McNeeley": "Out (G League assignment)",
+  "PJ Hall": "Out (G League two-way)",
+  "Collin Gillespie": "Out (right ankle sprain)",
+  "Luke Kennard": "Doubtful (cervical thoracic sprain)",
+  "Koa Peat": "Out (left ankle)",
+  "Mark Williams": "Out (left shoulder surgery)",
+  "Cade Cunningham": "Out (right knee tendinopathy)",
+  "Jalen Duren": "Questionable (right hamstring strain, left ankle sprain)",
+  "Javonte Green": "Out (left adductor strain)",
+  "Taurean Prince": "Out (right knee arthroscopy)",
+  "Paul Reed": "Out (right ankle sprain)",
+  "Justin Champagnie": "Out (right foot surgery)",
+  "Alex Sarr": "Questionable (left foot soreness)",
+  "Tristan Vukcevic": "Out (left hip impingement)",
+  "Jamir Watkins": "Out (left ACL surgery)",
+  "Payton Pritchard": "Probable (personal reasons)",
+  "Derrick White": "Doubtful (rest)",
+  "Tarik Biberovic": "Out (right heel bursitis)",
+  "Sergio de Larrea": "Doubtful (right knee sprain)",
+  "Jett Howard": "Questionable (right knee sprain)",
+  "Kyrie Irving": "Questionable (left thumb splint)",
+  "Dereck Lively II": "Out (right foot surgery)",
+  "Caleb Martin": "Available (right thumb splint)",
+  "P.J. Washington": "Doubtful (left fourth finger sprain)",
+  "Day'Ron Sharpe": "Probable (left knee soreness)",
+  "Nolan Traore": "Out (right hamstring strain)",
+  "Moritz Wagner": "Out (left knee injury management)",
+  "Drake Powell": "Out (G League assignment)",
+  "Ben Saraf": "Out (G League assignment)",
+  "De'Aaron Fox": "Out (right hamstring strain; Spurs report for tonight not yet submitted at 11:45 AM ET)",
+  "Keldon Johnson": "Out (right hamstring strain)",
+  "Jayden Quaintance": "Out (right knee surgery)",
+  "Dylan Harper": "Questionable (right ankle; sat out Dec 15)",
+  "Luke Kornet": "Day-to-day (personal reasons; out Dec 15)",
+  "Kawhi Leonard": "Out (left knee injury management)",
+  "Trayce Jackson-Davis": "Out (left ankle sprain)",
+  "Collin Murray-Boyles": "Questionable (left shin contusion)",
+  "Nikola Jovic": "Questionable (left elbow soreness)",
+  "Pelle Larsson": "Available (left ankle sprain)",
+  "Cameron Boozer": "Out (right ankle sprain)",
+  "GG Jackson": "Out (left foot fracture)",
+  "Ty Jerome": "Out (right hamstring strain)",
+  "Karim Lopez": "Out (right hamstring strain)",
+  "Richie Saunders": "Out (right knee surgery)",
+  "Jordan Clarkson": "Out (right plantar fasciitis)",
+  "Mohamed Diawara": "Out (left calf strain)",
+  "Miles McBride": "Out (left athletic pubalgia)",
+  "Bennedict Mathurin": "Out (left plantar fasciitis)",
+  "Karlo Matkovic": "Out (left Achilles tendinitis)",
+  "Keegan Murray": "Questionable (left ankle injury management)",
+  "Ben Simmons": "Out (right Achilles surgery)",
+  "Isaiah Hartenstein": "Questionable (low back spasms)",
+  "Chet Holmgren": "Out (right knee)",
+  "Thomas Sorber": "Out (right knee surgery)",
+  "Cason Wallace": "Out (left shoulder surgery)",
+  "Jalen Williams": "Out (left ankle surgery)",
+  "Josh Green": "Out (right ankle sprain)",
+  "Darryn Peterson": "Out (right adductor strain)",
+  "Kobe Bufkin": "Out (G League two-way)",
+  "Leonard Miller": "Questionable (illness)",
+  "Caleb Wilson": "Out (right hand fracture)",
+  "Nate Ament": "Questionable (lumbar spine spasm)",
+  "Jaime Jaquez Jr.": "Out (left ankle inflammation)",
+  "Kyle Kuzma": "Probable (right adductor)",
+  "Myles Turner": "Out (right MCL sprain)",
+  "Kasparas Jakucionis": "Out (G League assignment)",
+  "Kam Jones": "Out (G League two-way)",
+  "Bogoljub Markovic": "Out (G League assignment)",
+  "Alperen Sengun": "Questionable (illness)",
+  "Luka Doncic": "Questionable (right calf contusion)",
+  "Bronny James": "Out (illness)",
+  "Quentin Grimes": "Available (right finger splint)",
+  "Joan Beringer": "Questionable (left knee sprain)",
+  "Jaylen Clark": "Questionable (right hamstring strain)",
+  "Donte DiVincenzo": "Out (right Achilles surgery)",
+  "Anthony Edwards": "Out (right knee arthroscopy)",
+  "Terrence Shannon Jr.": "Questionable (left wrist contusion)"
+ },
+ "notes": [
+  "Injuries are from the official 6:45 AM ET report plus the 11:45 AM ET TalkBasket update. Cleveland and San Antonio had still not filed tonight's report, and both are on the second night of a back-to-back. Fox and Keldon Johnson (hamstrings) were out on Dec 15 and are treated as out; Harper (ankle) sat that game. Orlando is without Banchero and Franz Wagner, Minnesota without Anthony Edwards, Detroit without Cade Cunningham, Oklahoma City without Holmgren and Jalen Williams, Charlotte without Knueppel and Toronto without Kawhi Leonard.",
+  "Late calls to watch: Curry was added as questionable (right elbow) late morning, Haliburton and Draymond Green are questionable, Doncic is questionable (calf, has not played since Dec 6), Sengun is questionable with illness, Duren is questionable, Kyrie Irving is questionable (thumb) with P.J. Washington doubtful, and Derrick White is doubtful for rest.",
+  "Game lines (FanDuel, early Dec 16): MIN -2.5/224.5, HOU -14.5/229.5, CHI -1.5/236.5, NY -6.5/220.5, OKC -14.5/224.5, DAL -3.5/225.5, BOS -11.5/216.5, CHA -2.5/213.5. DraftKings (via SI, midday): MIA -1.5/226.5, IND -3.5/229.5, DET -5.5/214.5. No line was found for Spurs at Raptors or Cavaliers at Magic.",
+  "Player lines are the best-priced side shown on each Covers matchup card at about 11:30 AM ET (one side per prop, book named), read through a summarising fetch, so recheck before relying on any price. No player line was found for Wizards at Celtics, and only one DraftKings line each for Spurs at Raptors, Jazz at Bulls, Clippers at Hornets and Cavaliers at Magic (the BetMGM prop posts would not load). BetRivers, theScore and Hard Rock prices, and lines with no named book, are left out.",
+  "Trey Murphy III and Jordan Poole now play for Brooklyn and Michael Porter Jr. for New Orleans; their season and last-10 numbers include games for their former team."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to Dec 15, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Official NBA injury report, Dec 16, 6:45 AM ET",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_45AM.pdf"
+  },
+  {
+   "label": "Injury report update, 11:45 AM ET (TalkBasket, Dec 16)",
+   "url": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
+  },
+  {
+   "label": "Sengun questionable, illness (Yahoo/ClutchPoints, Dec 16)",
+   "url": "https://sports.yahoo.com/nba/articles/alperen-sengun-playing-tonight-rockets-161607388.html"
+  },
+  {
+   "label": "Curry questionable, elbow (Yahoo, Dec 16)",
+   "url": "https://sports.yahoo.com/nba/articles/steph-curry-injury-warriors-announce-154636462.html"
+  },
+  {
+   "label": "Spurs injury list (iHeart, Dec 16)",
+   "url": "https://khey1380.iheart.com/content/2026-12-16-spurs-vs-raptors-injury-report-dec-16/"
+  },
+  {
+   "label": "Lines: Lakers at Timberwolves props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388866/picks"
+  },
+  {
+   "label": "Lines: Kings at Thunder props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388863/picks"
+  },
+  {
+   "label": "Lines: Warriors at Pacers props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388857/picks"
+  },
+  {
+   "label": "Lines: Knicks at Pelicans props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388861/picks"
+  },
+  {
+   "label": "Lines: Heat at Grizzlies props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388862/picks"
+  },
+  {
+   "label": "Lines: Mavericks at Nets props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388859/picks"
+  },
+  {
+   "label": "Lines: Bucks at Rockets props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388865/picks"
+  },
+  {
+   "label": "Lines: Suns at Pistons props by book (Covers, Dec 16)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388855/picks"
+  },
+  {
+   "label": "Lines: DraftKings props for Wembanyama, George, Garland, Suggs, VanVleet, Ausar Thompson (SI, Dec 16)",
+   "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-victor-wembanyama-jalen-brunson-trey-murphy-ii-much-more-2026"
+  },
+  {
+   "label": "Heat at Grizzlies: DraftKings game line, Coward points (SI, Dec 16)",
+   "url": "https://www.si.com/betting/heat-vs-grizzlies-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026"
+  },
+  {
+   "label": "Warriors at Pacers: DraftKings game line (SI, Dec 16)",
+   "url": "https://www.si.com/betting/warriors-vs-pacers-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026"
+  },
+  {
+   "label": "Suns at Pistons: DraftKings game line (SI, Dec 16)",
+   "url": "https://www.si.com/betting/suns-vs-pistons-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026"
+  },
+  {
+   "label": "Game lines for the slate (FanDuel Research, Dec 16)",
+   "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
+  }
+ ],
+ "headline": "New Orleans allows guards the most points in the league for Jalen Brunson, Milwaukee gives forwards and centres the 29th most for Durant and a questionable Sengun, and Phoenix is last against centres with Cade Cunningham out for Detroit.",
+ "dek": "Ranks are per 48 minutes at the position, from box scores through Dec 15. The clearest agreement in the price band is Keyonte George over 18.5 points (DraftKings -111): 21.0 this season, 20.8 over his last 10, 26.8 in 4 games against Chicago and 25.5 against defenses like the Bulls'. Brunson's BetMGM line is 26.5 against a 25.3 average, and Wembanyama's 32.5 (DraftKings -120) sits on his 32.3 season mark with San Antonio's report still unfiled."
+}

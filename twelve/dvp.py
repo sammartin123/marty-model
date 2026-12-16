@@ -85,6 +85,7 @@ def main(date, matchups, min_mpg=15.0):
     cur_season = int(b.season.max())
     cur = b[(b.season == cur_season) & (b.season_type == 2)]
     Dix = D.set_index(['POS', 'team'])
+    now_team = cur.sort_values('date').groupby('pid').team.last()   # traded players belong to their new team only
     out = {'date': date, 'box_through': str(cur.date.max().date()), 'games': [], 'notes': L.get('notes', []),
            'positions': list(POSL), 'dvp_source': 'box' if own else 'hashtag',
            'headline': L.get('headline', ''), 'dek': L.get('dek', ''),
@@ -105,11 +106,11 @@ def main(date, matchups, min_mpg=15.0):
             recent = set(tg[tg.game_id.isin(last5)].pid)
             rows = []
             for pid, h in tg.groupby('pid'):
-                h = h.sort_values('date'); name = h.name.iloc[-1]
+                h = cur[cur.pid == pid].sort_values('date'); name = h.name.iloc[-1]   # whole season, incl. games for a former team
                 st = status.get(name, '')
                 if (pid not in recent and not st) or h['min'].mean() < min_mpg:
                     continue
-                if st.lower().startswith('out'):
+                if st.lower().startswith('out') or now_team.get(pid) != t:
                     continue
                 pos_raw = h.epos.iloc[-1] if own else X['positions'].get(name)
                 if not pos_raw:

@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STAT = [('pts', 'Points'), ('reb', 'Rebounds'), ('ast', 'Assists'), ('fg3', 'Threes')]
 SHORT = {'pts': 'PTS', 'reb': 'REB', 'ast': 'AST', 'fg3': '3PM'}
 POS = ['PG', 'SG', 'SF', 'PF', 'C']
-NAMES = {'ATL': 'Hawks', 'PHI': '76ers', 'SA': 'Spurs', 'DAL': 'Mavericks', 'BOS': 'Celtics', 'DET': 'Pistons', 'MEM': 'Grizzlies', 'POR': 'Trail Blazers', 'MIL': 'Bucks', 'CHA': 'Hornets', 'WSH': 'Wizards', 'ORL': 'Magic', 'GS': 'Warriors', 'CLE': 'Cavaliers', 'NY': 'Knicks', 'MIA': 'Heat', 'MIN': 'Timberwolves', 'PHX': 'Suns', 'DEN': 'Nuggets', 'UTAH': 'Jazz'}
+NAMES = {'ATL': 'Hawks', 'PHI': '76ers', 'SA': 'Spurs', 'DAL': 'Mavericks', 'BOS': 'Celtics', 'DET': 'Pistons', 'MEM': 'Grizzlies', 'POR': 'Trail Blazers', 'MIL': 'Bucks', 'CHA': 'Hornets', 'WSH': 'Wizards', 'ORL': 'Magic', 'GS': 'Warriors', 'CLE': 'Cavaliers', 'NY': 'Knicks', 'MIA': 'Heat', 'MIN': 'Timberwolves', 'PHX': 'Suns', 'DEN': 'Nuggets', 'UTAH': 'Jazz', 'LAL': 'Lakers', 'HOU': 'Rockets', 'CHI': 'Bulls', 'NO': 'Pelicans', 'SAC': 'Kings', 'OKC': 'Thunder', 'BKN': 'Nets', 'TOR': 'Raptors', 'LAC': 'Clippers', 'IND': 'Pacers'}
 e = lambda s: html.escape(str(s))
 GRIDHOW = {
  'hashtag': "Each cell is what that defense allows per game to players at the position (Hashtag Basketball, whole season, per 48 minutes at the position), with its rank from #1 (allows the least) to #30. The small numbers are the same rank on Steezanomics, and for points also xEP. A tick means every site puts the team in the same third.",

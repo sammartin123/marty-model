@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-17",
+ "headline": "Christian McCaffrey has the best matchup on the board: the Chargers rank 26th in fantasy points allowed to running backs, 27th in running back touchdowns allowed and 30th in rushing yards allowed to backs over the last four games, against a 49ers backfield that leads the league in touchdowns.",
+ "dek": "George Kittle draws a Chargers defense that ranks 29th in tight end receiving yards allowed this season and last over the last four games, though it has allowed the fewest tight end touchdowns. The other way is harder: San Francisco ranks fifth against running backs and second in running back touchdowns allowed, which is a tough spot for Omarion Hampton, and it has allowed the fewest quarterback rushing yards in the league against Justin Herbert's 25.5 rushing line. The Chargers' receiver defense ranks 18th on the season but has tightened to fourth over the last four, a caution for Mike Evans, who is questionable with an Achilles injury. Indoors at SoFi.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Monday Dec 14): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Los Angeles's quarterback offense row covers the whole season, including DJ Uiagalelei's start while Justin Herbert was out with a concussion. Herbert's own card is the better guide; his best game of the year came last week (272 passing yards, three TDs, 57 rushing yards) in Shane Day's first game calling plays.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. Yardage lines are DraftKings (via ESPN's odds page, Dec 16). Anytime TD prices are the best found from a named US sportsbook on game day (BetMGM, BetRivers, PointsBet via OddsShopper), else DraftKings Dec 16; offshore books, prediction markets and exchanges are not used. Game line: bet365 San Francisco -10.5, total 50.5, moneyline -750 / +525 (Dec 16); DraftKings had -10.5 and 50.5 on game day (-610 / +452).",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run on Thursday morning. Inactives are not out yet (about 6:45 PM ET): check Mike Evans, Deebo Samuel Sr. and Tre Harris before kickoff."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 14)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "bet365 lines (bet365 News, Dec 16)",
+   "url": "https://news.bet365.com/en-us/article/tnf-steelers-jaguars-predictions-player-props-odds/2026121613330097071"
+  },
+  {
+   "label": "DraftKings odds and line movement (SI, Dec 17 7:56 AM ET)",
+   "url": "https://www.si.com/betting/49ers-vs-chargers-odds-san-francisco-set-as-double-digit-favorite-despite-movement-towards-la-2026"
+  },
+  {
+   "label": "DraftKings lines, anytime TD and yardage props (ESPN odds page, Dec 16)",
+   "url": "https://www.espn.com/nfl/odds/_/gameId/401873124"
+  },
+  {
+   "label": "Anytime TD best prices by book (OddsShopper, Dec 17)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/san-francisco-49ers-vs-los-angeles-chargers-anytime-td-picks-2026-12-17"
+  },
+  {
+   "label": "BetMGM lines (Sports Betting Dime, Dec 16)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/49ers-chargers-picks-expert-predictions-tnf-dec-17/"
+  },
+  {
+   "label": "Circa lines, Herbert's Week 14, Shane Day calling plays (VSiN, Dec 16)",
+   "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/"
+  },
+  {
+   "label": "Chargers offense changes under Shane Day (TheLines, Dec 17)",
+   "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/"
+  },
+  {
+   "label": "Final injury report and practice tables for both teams (chargers.com, Dec 16)",
+   "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+  },
+  {
+   "label": "NFL Week 15 injury report (NFL.com)",
+   "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+  },
+  {
+   "label": "49ers final injury report (A to Z Sports, Dec 16)",
+   "url": "https://atozsports.com/nfl/san-francisco-49ers-news/49ers-final-injury-report-chargers-week-15/"
+  },
+  {
+   "label": "Chargers final injury report (Bolt Beat, Dec 16)",
+   "url": "https://boltbeat.com/derwin-james-potential-return-headlines-chargers-final-week-15-injury-report-vs-49ers"
+  }
+ ],
+ "games": {
+  "SF_LAC": {
+   "lines": [
+    {
+     "player": "Justin Herbert",
+     "stat": "passing yards",
+     "line": 217.5,
+     "side": "under",
+     "price": -111,
+     "book": "DraftKings (Dec 16, via ESPN)"
+    }
+   ],
+   "weather": "Indoors: SoFi Stadium has a fixed translucent roof, so weather is not a factor.",
+   "news": [
+    "Brock Purdy and Justin Herbert start; neither is on the injury report. Herbert is coming off his best game of the season in a 41-18 win over Las Vegas, the first with interim offensive coordinator Shane Day calling plays.",
+    "49ers: CB Deommodore Lenoir (knee) is out, a hit to the secondary. WR Mike Evans (Achilles; did not practice Monday, then limited) and WR Deebo Samuel Sr. (shoulder, limited all week) are questionable, along with G Dominick Puni and LB Dre Greenlaw. Both receivers were questionable last week and played.",
+    "Chargers: RB Kimani Vidal (knee) is out for a third straight game, so Keaton Mitchell stays the backup to Omarion Hampton. LB Daiyan Henley (knee) is out. WR Tre Harris (back) is questionable after not practicing Wednesday; he was a late scratch last week, when Quentin Johnston drew eight targets.",
+    "S Derwin James Jr. (hamstring) is questionable to return from injured reserve; he has played only three games this season. TE David Njoku (shoulder) practiced limited all week and has no designation.",
+    "The line opened San Francisco -12.5 and has come in to -10.5 at every book found; the total has held at 50.5. Inactives are due about 6:45 PM ET."
+   ],
+   "status": [
+    {
+     "player": "Mike Evans",
+     "status": "Questionable (Achilles): DNP, limited, limited"
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "status": "Questionable (shoulder): limited all week"
+    },
+    {
+     "player": "Tre Harris",
+     "status": "Questionable (back): limited, limited, DNP; late scratch last week"
+    },
+    {
+     "player": "David Njoku",
+     "status": "No designation (shoulder): limited all week"
+    }
+   ],
+   "wx_tag": "Indoors"
+  }
+ }
+}

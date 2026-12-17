@@ -1,0 +1,186 @@
+{
+ "label": "NFL Week 15 · Thursday Dec 17, 2026",
+ "week": 15,
+ "season": 2026,
+ "date": "2026-12-17",
+ "td_note": "Anytime TD prices are the best found from a named US sportsbook: game day (Thu Dec 17) via OddsShopper's best-book table (BetMGM, BetRivers, PointsBet), plus DraftKings via ESPN's odds page (Wed Dec 16). Offshore books, prediction markets and exchanges (Bet105, ProphetX, Polymarket, Novig) are not used, so Christian McCaffrey's price is DraftKings -280. bet365 News showed a scorer table (McCaffrey +290, Kittle +700) that reads like first TD prices, so it is not used for anytime. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game line is bet365 (Dec 16, bet365 News); DraftKings had the same spread and total on game day. Yardage lines are DraftKings via ESPN (Dec 16) and are projections only.",
+ "games": {
+  "SF_LAC": {
+   "market": {
+    "spread_home": 10.5,
+    "total": 50.5,
+    "ml_home": 525,
+    "ml_away": -750,
+    "book": "bet365 (Dec 16, bet365 News)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 17, via SI)",
+      "spread_home": 10.5,
+      "total": 50.5,
+      "ml_home": 452,
+      "ml_away": -610
+     },
+     {
+      "book": "DraftKings (Dec 16, ESPN odds page)",
+      "spread_home": 10.5,
+      "total": 50.5,
+      "ml_home": 441,
+      "ml_away": -591
+     },
+     {
+      "book": "BetMGM (Dec 15, via Sports Betting Dime)",
+      "spread_home": 10.5,
+      "total": 50.5,
+      "ml_home": 500,
+      "ml_away": -667
+     },
+     {
+      "book": "Circa Sports (Dec 15, via VSiN)",
+      "spread_home": 10.5,
+      "total": 50.5,
+      "ml_home": 455,
+      "ml_away": -600
+     }
+    ]
+   },
+   "td_odds": {
+    "Christian McCaffrey": {
+     "price": -280,
+     "book": "DraftKings",
+     "all": [
+      ["DraftKings", -280, "2026-12-16"]
+     ]
+    },
+    "Omarion Hampton": {
+     "price": 125,
+     "book": "BetMGM",
+     "all": [
+      ["DraftKings", 110, "2026-12-16"],
+      ["BetMGM", 125, "2026-12-17"]
+     ]
+    },
+    "George Kittle": {
+     "price": 125,
+     "book": "BetRivers",
+     "all": [
+      ["DraftKings", 105, "2026-12-16"],
+      ["BetRivers", 125, "2026-12-17"]
+     ]
+    },
+    "Mike Evans": {
+     "price": 140,
+     "book": "PointsBet",
+     "all": [
+      ["DraftKings", 130, "2026-12-16"],
+      ["PointsBet", 140, "2026-12-17"]
+     ]
+    },
+    "Ladd McConkey": {
+     "price": 190,
+     "book": "DraftKings",
+     "all": [
+      ["DraftKings", 190, "2026-12-16"]
+     ]
+    },
+    "Deebo Samuel Sr.": {
+     "price": 215,
+     "book": "BetRivers",
+     "all": [
+      ["DraftKings", 210, "2026-12-16"],
+      ["BetRivers", 215, "2026-12-17"]
+     ]
+    },
+    "Keenan Allen": {
+     "price": 290,
+     "book": "DraftKings",
+     "all": [
+      ["DraftKings", 290, "2026-12-16"],
+      ["BetRivers", 275, "2026-12-17"]
+     ]
+    },
+    "Kaelon Black": {
+     "price": 300,
+     "book": "BetMGM",
+     "all": [
+      ["DraftKings", 265, "2026-12-16"],
+      ["BetMGM", 300, "2026-12-17"]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Brock Purdy": [
+     {"stat": "pass", "line": 264.5, "over": -112, "book": "DraftKings (12-16)"}
+    ],
+    "Justin Herbert": [
+     {"stat": "pass", "line": 217.5, "over": -113, "book": "DraftKings (12-16)"},
+     {"stat": "rush", "line": 25.5, "over": -109, "book": "DraftKings (12-16)"}
+    ],
+    "Christian McCaffrey": [
+     {"stat": "rush", "line": 64.5, "over": -110, "book": "DraftKings (12-16)"},
+     {"stat": "rec", "line": 32.5, "over": -111, "book": "DraftKings (12-16)"}
+    ],
+    "Omarion Hampton": [
+     {"stat": "rush", "line": 58.5, "over": -112, "book": "DraftKings (12-16)"}
+    ],
+    "Kaelon Black": [
+     {"stat": "rush", "line": 30.5, "over": -114, "book": "DraftKings (12-16)"}
+    ],
+    "Ladd McConkey": [
+     {"stat": "rec", "line": 64.5, "over": -112, "book": "DraftKings (12-16)"}
+    ],
+    "Mike Evans": [
+     {"stat": "rec", "line": 56.5, "over": -110, "book": "DraftKings (12-16)"}
+    ],
+    "George Kittle": [
+     {"stat": "rec", "line": 53.5, "over": -114, "book": "DraftKings (12-16)"}
+    ],
+    "Deebo Samuel Sr.": [
+     {"stat": "rec", "line": 35.5, "over": -115, "book": "DraftKings (12-16)"}
+    ],
+    "Quentin Johnston": [
+     {"stat": "rec", "line": 32.5, "over": -110, "book": "DraftKings (12-16)"}
+    ]
+   },
+   "weather": {
+    "summary": "Indoors (dome)",
+    "precip": null,
+    "wind": null,
+    "rain_flag": false,
+    "note": "SoFi Stadium has a fixed translucent roof; play is indoors.",
+    "effect": "None: indoor conditions."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "out_names": [
+    ["Kimani Vidal", "LAC"]
+   ],
+   "q_names": [
+    ["Tre Harris", "LAC"],
+    ["Mike Evans", "SF"],
+    ["Deebo Samuel Sr.", "SF"]
+   ],
+   "notes": [
+    "Brock Purdy and Justin Herbert start; neither is on the Week 15 injury report. Herbert, back from a concussion that cost him a late-November start, threw for 272 yards and three TDs and ran for 57 and a TD in last week's 41-18 win over Las Vegas under new play-caller Shane Day.",
+    "49ers: CB Deommodore Lenoir (knee) is out. WR Mike Evans (Achilles, DNP then two limited) and WR Deebo Samuel Sr. (shoulder, limited all week) are questionable, as are G Dominick Puni and LB Dre Greenlaw; both receivers were questionable last week and played. Backup QB Mac Jones (ankle) was a full participant Wednesday.",
+    "Chargers: RB Kimani Vidal (knee) and LB Daiyan Henley (knee) are out. WR Tre Harris (back) is questionable after a DNP Wednesday; he was a late scratch last week. S Derwin James Jr. (hamstring, designated to return from IR) is questionable. TE David Njoku (shoulder) practiced limited and carries no designation.",
+    "The line opened San Francisco -12.5 and has settled at -10.5 across books; the total has held at 50.5."
+   ],
+   "sources": [
+    {"label": "bet365 lines and props (bet365 News, Dec 16)", "url": "https://news.bet365.com/en-us/article/tnf-steelers-jaguars-predictions-player-props-odds/2026121613330097071"},
+    {"label": "DraftKings odds and line movement (SI, Dec 17 7:56 AM ET)", "url": "https://www.si.com/betting/49ers-vs-chargers-odds-san-francisco-set-as-double-digit-favorite-despite-movement-towards-la-2026"},
+    {"label": "DraftKings lines, anytime TD and yardage props (ESPN odds page, Dec 16)", "url": "https://www.espn.com/nfl/odds/_/gameId/401873124"},
+    {"label": "Anytime TD best prices by book (OddsShopper, Dec 17)", "url": "https://www.oddsshopper.com/articles/expert-picks/san-francisco-49ers-vs-los-angeles-chargers-anytime-td-picks-2026-12-17"},
+    {"label": "BetMGM lines (Sports Betting Dime, Dec 16)", "url": "https://www.sportsbettingdime.com/news/nfl/49ers-chargers-picks-expert-predictions-tnf-dec-17/"},
+    {"label": "Circa lines, Herbert's Week 14 (VSiN, Dec 16)", "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/"},
+    {"label": "Chargers final injury report with both teams' practice tables (chargers.com, Dec 16)", "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"},
+    {"label": "NFL Week 15 injury report (NFL.com)", "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"},
+    {"label": "49ers final injury report (A to Z Sports, Dec 16)", "url": "https://atozsports.com/nfl/san-francisco-49ers-news/49ers-final-injury-report-chargers-week-15/"},
+    {"label": "Chargers final injury report (Bolt Beat, Dec 16)", "url": "https://boltbeat.com/derwin-james-potential-return-headlines-chargers-final-week-15-injury-report-vs-49ers"}
+   ]
+  }
+ }
+}

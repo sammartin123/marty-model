@@ -6,8 +6,8 @@
   "Everything on the sheet is this regular season only (games through Monday Dec 14): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
   "Los Angeles's quarterback offense row covers the whole season, including DJ Uiagalelei's start while Justin Herbert was out with a concussion. Herbert's own card is the better guide; his best game of the year came last week (272 passing yards, three TDs, 57 rushing yards) in Shane Day's first game calling plays.",
   "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
-  "Lines are the latest found with the book and quote date. Yardage lines are DraftKings (via ESPN's odds page, Dec 16). Anytime TD prices are the best found from a named US sportsbook on game day (BetMGM, BetRivers, PointsBet via OddsShopper), else DraftKings Dec 16; offshore books, prediction markets and exchanges are not used. Game line: bet365 San Francisco -10.5, total 50.5, moneyline -750 / +525 (Dec 16); DraftKings had -10.5 and 50.5 on game day (-610 / +452).",
-  "Starting quarterbacks, injury statuses and model projections come from the slate run on Thursday morning. Inactives are not out yet (about 6:45 PM ET): check Mike Evans, Deebo Samuel Sr. and Tre Harris before kickoff."
+  "Lines are the latest found with the book and quote date. Yardage lines are DraftKings (via ESPN's odds page, Dec 16), except Deebo Samuel Sr.'s receiving line, which DraftKings moved to 37.5 on game day (via SI). Anytime TD prices are the best found from a named US sportsbook on game day (BetMGM, BetRivers, PointsBet via OddsShopper), else DraftKings Dec 16; offshore books, prediction markets and exchanges are not used. Game line: bet365 San Francisco -10.5, total 50.5, moneyline -750 / +525 (Dec 16); DraftKings had -10.5 and 50.5 on game day (-610 / +452).",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run on Thursday morning, with news through 1 PM ET layered on top. Inactives are not out yet (about 6:45 PM ET): check Mike Evans, Deebo Samuel Sr. and Tre Harris before kickoff."
  ],
  "sources": [
   {
@@ -21,6 +21,22 @@
   {
    "label": "DraftKings odds and line movement (SI, Dec 17 7:56 AM ET)",
    "url": "https://www.si.com/betting/49ers-vs-chargers-odds-san-francisco-set-as-double-digit-favorite-despite-movement-towards-la-2026"
+  },
+  {
+   "label": "Mike Evans status and expectation to play (SI, Dec 17)",
+   "url": "https://www.si.com/betting/mike-evans-injury-update-betting-impact-for-49ers-vs-chargers-in-nfl-week-15-2026"
+  },
+  {
+   "label": "Deebo Samuel Sr. status and DraftKings 37.5 receiving line (SI, Dec 17)",
+   "url": "https://www.si.com/betting/deebo-samuel-sr-injury-update-betting-impact-for-49ers-vs-chargers-in-nfl-week-15-2026"
+  },
+  {
+   "label": "Derwin James questionable to be activated (PFT, Dec 16)",
+   "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-questionable-to-be-activated-thursday-night"
+  },
+  {
+   "label": "Tre Harris DNP Wednesday, questionable (FantasyPros, Dec 16)",
+   "url": "https://www.fantasypros.com/nfl/news/627058/tre-harris-back-listed-questionable-week-15.php"
   },
   {
    "label": "DraftKings lines, anytime TD and yardage props (ESPN odds page, Dec 16)",
@@ -69,10 +85,19 @@
      "side": "under",
      "price": -111,
      "book": "DraftKings (Dec 16, via ESPN)"
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "stat": "receiving yards",
+     "line": 37.5,
+     "side": "over",
+     "price": -111,
+     "book": "DraftKings (Dec 17, via SI)"
     }
    ],
    "weather": "Indoors: SoFi Stadium has a fixed translucent roof, so weather is not a factor.",
    "news": [
+    "Thursday update (1 PM ET): Mike Evans and Deebo Samuel Sr. are still questionable but expected to play (Underdog NFL report, Dec 16, via SI on Thursday morning). Evans has played the last four games while listed questionable. Derwin James Jr. had not been activated from injured reserve as of early afternoon. Inactives are due about 6:45 PM ET.",
     "Brock Purdy and Justin Herbert start; neither is on the injury report. Herbert is coming off his best game of the season in a 41-18 win over Las Vegas, the first with interim offensive coordinator Shane Day calling plays.",
     "49ers: CB Deommodore Lenoir (knee) is out, a hit to the secondary. WR Mike Evans (Achilles; did not practice Monday, then limited) and WR Deebo Samuel Sr. (shoulder, limited all week) are questionable, along with G Dominick Puni and LB Dre Greenlaw. Both receivers were questionable last week and played.",
     "Chargers: RB Kimani Vidal (knee) is out for a third straight game, so Keaton Mitchell stays the backup to Omarion Hampton. LB Daiyan Henley (knee) is out. WR Tre Harris (back) is questionable after not practicing Wednesday; he was a late scratch last week, when Quentin Johnston drew eight targets.",
@@ -82,11 +107,11 @@
    "status": [
     {
      "player": "Mike Evans",
-     "status": "Questionable (Achilles): DNP, limited, limited"
+     "status": "Questionable (Achilles), expected to play: DNP, limited, limited"
     },
     {
      "player": "Deebo Samuel Sr.",
-     "status": "Questionable (shoulder): limited all week"
+     "status": "Questionable (shoulder), expected to play: limited all week"
     },
     {
      "player": "Tre Harris",

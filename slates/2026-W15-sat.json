@@ -1,0 +1,377 @@
+{
+ "label": "NFL Week 15 \u00b7 Saturday Dec 19, 2026",
+ "week": 15,
+ "season": 2026,
+ "date": "2026-12-19",
+ "td_note": "Anytime TD prices are bet365 (bet365 News; Seattle at Philadelphia quoted Dec 17, Chicago at Buffalo Dec 18) and DraftKings (via SI, Dec 18). No game-day TD prices were found. Prediction markets and exchanges are not used. Confirm the price in your own book first: a call only holds at the price shown or longer.",
+ "games": {
+  "SEA_PHI": {
+   "market": {
+    "spread_home": 11.5,
+    "total": 39.5,
+    "ml_home": 500,
+    "ml_away": -700,
+    "book": "bet365 (Dec 17, bet365 News)",
+    "others": []
+   },
+   "td_odds": {
+    "Zach Charbonnet": {
+     "price": -155,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -155,
+       "2026-12-17"
+      ]
+     ]
+    },
+    "Jaxon Smith-Njigba": {
+     "price": -130,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -130,
+       "2026-12-17"
+      ],
+      [
+       "DraftKings",
+       -130,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "AJ Barner": {
+     "price": 155,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       155,
+       "2026-12-17"
+      ]
+     ]
+    },
+    "Saquon Barkley": {
+     "price": 195,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       195,
+       "2026-12-17"
+      ]
+     ]
+    },
+    "DeVonta Smith": {
+     "price": 310,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       310,
+       "2026-12-17"
+      ],
+      [
+       "DraftKings",
+       275,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "Emanuel Wilson": {
+     "price": 375,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       375,
+       "2026-12-17"
+      ]
+     ]
+    },
+    "Cooper Kupp": {
+     "price": 500,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       500,
+       "2026-12-17"
+      ],
+      [
+       "DraftKings",
+       500,
+       "2026-12-18"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Jaxon Smith-Njigba": [
+     {
+      "stat": "rec",
+      "line": 103.5,
+      "over": -111,
+      "book": "DraftKings (12-18)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Chilly, mostly dry",
+    "precip": null,
+    "wind": "NW 10 to 15 mph, gusts near 20 (one forecast has 3 to 6 mph)",
+    "rain_flag": false,
+    "temp_f": 41,
+    "note": "Philadelphia (Lincoln Financial Field, outdoors). Saturday morning forecast: low to mid 40s at the 5 PM kickoff, falling into the upper 30s after dark, low precipitation chance, northwest wind 10 to 15 mph with gusts near 20 (Sports Betting Dime, Dec 19). Earlier forecasts had about 39 to 40F with light northwest wind. No hourly NWS forecast could be loaded this run.",
+    "effect": "Rain chance under the 30% line and wind under 15 mph sustained. Half the measured cold effect, since it drops below 40F only in the second half."
+   },
+   "wx_model": {
+    "pass_mult": 0.988,
+    "cr_mult": 0.968,
+    "td_shift": -0.043,
+    "fg_shift": -0.027
+   },
+   "out_names": [
+    [
+     "Dallas Goedert",
+     "PHI"
+    ],
+    [
+     "Darius Cooper",
+     "PHI"
+    ]
+   ],
+   "q_names": [
+    [
+     "Zach Charbonnet",
+     "SEA"
+    ]
+   ],
+   "notes": [
+    "Joe Milton III starts for Philadelphia: Nick Sirianni confirmed Tuesday that Milton stays the starter after being pulled late in the 27-0 loss to Indianapolis, when Tanner McKee finished. Jalen Hurts is on injured reserve (blood clots in his lungs). Sam Darnold starts for Seattle.",
+    "Eagles: TE Dallas Goedert (shoulder, third straight game), WR Darius Cooper (knee), CB Riq Woolen (quad) and CB Kelee Ringo (hamstring) are out; CB Jonathan Jones, CB Mac McWilliams and C Drew Kendall are questionable. Zach Ertz takes the tight end work.",
+    "Seahawks: RB Zach Charbonnet (knee) is questionable after missing Tuesday and practicing limited Wednesday and Thursday; he is expected to play, with Emanuel Wilson next up. DL DeMarcus Lawrence, S Ty Okada and CB Nehemiah Pritchett are out.",
+    "The line opened Seattle -8.5 to -10 and is -11.5 everywhere found; the total has held at 39.5."
+   ],
+   "sources": [
+    {
+     "label": "bet365 lines and anytime TD prices (bet365 News, Dec 17)",
+     "url": "https://news.bet365.com/en-us/article/nfl-seahawks-eagles-predictions-player-props-odds/2026121715121939763"
+    },
+    {
+     "label": "DraftKings props (SI, Dec 18)",
+     "url": "https://www.si.com/betting/seahawks-vs-eagles-best-nfl-prop-bets-for-saturday-in-week-15-target-jsn-fade-saquon-barkley-2026"
+    },
+    {
+     "label": "DraftKings anytime TD prices (SI, Dec 18)",
+     "url": "https://www.si.com/betting/seahawks-vs-eagles-best-anytime-touchdown-scorer-picks-for-nfl-week-15-air-attack-in-philly-2026"
+    },
+    {
+     "label": "DraftKings and FanDuel spread, injury report (Philadelphia Inquirer, Dec 19)",
+     "url": "https://www.inquirer.com/eagles/eagles-seahawks-week-15-preview-odds-injury-report-braden-mann-20261219.html"
+    },
+    {
+     "label": "Novig lines, opening line, weather (Sports Betting Dime, Dec 17)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/seahawks-eagles-expert-picks-predictions-weather-forecast-saturday-dec-19/"
+    },
+    {
+     "label": "Saturday weather report (Sports Betting Dime, Dec 19)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/weather-report-saturday-dec-19-forecasts-seahawks-eagles-bears-bills/"
+    },
+    {
+     "label": "Joe Milton stays the starter (PFT, Dec 15)",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-will-remain-the-eagles-starting-quarterback"
+    },
+    {
+     "label": "Eagles-Seahawks injury report with analysis (PhillyVoice, Dec 17)",
+     "url": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/"
+    },
+    {
+     "label": "Eagles rule out Goedert, Woolen (Athlon via Yahoo, Dec 17)",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-rule-dallas-goedert-riq-230500224.html"
+    },
+    {
+     "label": "Seahawks injury report, Charbonnet (ClutchPoints via Yahoo, Dec 18)",
+     "url": "https://sports.yahoo.com/fantasy/articles/seahawks-week-15-injury-report-020053705.html"
+    }
+   ]
+  },
+  "CHI_BUF": {
+   "market": {
+    "spread_home": -2.5,
+    "total": 56.5,
+    "ml_home": -158,
+    "ml_away": 133,
+    "book": "bet365 (Dec 18, bet365 News)",
+    "others": [
+     {
+      "book": "FanDuel (Dec 14, via SI)",
+      "spread_home": -2.5,
+      "total": 55.5,
+      "ml_home": -142,
+      "ml_away": 120
+     }
+    ]
+   },
+   "td_odds": {
+    "James Cook": {
+     "price": -205,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -205,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "Josh Allen": {
+     "price": -185,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -185,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "D'Andre Swift": {
+     "price": -115,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -115,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "Kyle Monangai": {
+     "price": 100,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       100,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "Rome Odunze": {
+     "price": 115,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       115,
+       "2026-12-18"
+      ]
+     ]
+    },
+    "DJ Moore": {
+     "price": 135,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       135,
+       "2026-12-18"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "James Cook": [
+     {
+      "stat": "rush",
+      "line": 90.5,
+      "over": -111,
+      "book": "DraftKings (12-19)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Cold, mostly dry, light wind",
+    "precip": 12,
+    "wind": "SSW 5 mph, gusts to 12",
+    "rain_flag": false,
+    "temp_f": 30,
+    "note": "Orchard Park (Highmark Stadium, outdoors). NWS-based hourly forecasts for the 8:20 PM kickoff: 30F, feels like 25F, SSW wind 5 mph with gusts to 12, 9 to 12% chance of precipitation (WeatherQB, Sat 8:35 AM; SnapRadar, Dec 18). Sports Betting Dime's Saturday note is harsher (40 to 50% chance of lake-effect snow squalls, west wind 12 to 18 mph, gusts near 25), so check before kickoff.",
+    "effect": "Full measured cold effect (under 40F): pass yards -4%, TDs -3%. Precipitation and wind under the thresholds in the hourly forecasts."
+   },
+   "wx_model": {
+    "pass_mult": 0.976,
+    "cr_mult": 0.936,
+    "td_shift": -0.086,
+    "fg_shift": -0.054
+   },
+   "out_names": [
+    [
+     "Colston Loveland",
+     "CHI"
+    ],
+    [
+     "Keleki Latu",
+     "BUF"
+    ]
+   ],
+   "q_names": [
+    [
+     "Hayden Large",
+     "CHI"
+    ]
+   ],
+   "notes": [
+    "Caleb Williams and Josh Allen start; neither is on the injury report.",
+    "Bears: TE Colston Loveland (knee) is out for a third straight game, along with DB Cam Lewis, DB Clark Phillips III and OL Ozzy Trapilo. RB D'Andre Swift (knee) practiced fully all week and returns after missing Week 14. TE Hayden Large and S Coby Bryant are questionable and must be activated from injured reserve; DL Austin Booker is questionable.",
+    "Bills: TE Keleki Latu (thumb) is out. WR DJ Moore (knee) was added Thursday as limited but has no designation and is expected to start against his old team. OLB Greg Rousseau (knee) is questionable, trending toward playing. CB Dee Alford is on injured reserve.",
+    "The total has moved up from 54.5 at open to 56.5 at bet365; Buffalo is -2.5 to -3."
+   ],
+   "sources": [
+    {
+     "label": "bet365 lines and anytime TD prices (bet365 News, Dec 18)",
+     "url": "https://news.bet365.com/en-us/article/bears-vs-bills-predictions-player-props-and-best-bets/2026121814573261848"
+    },
+    {
+     "label": "DraftKings props (SI, Dec 19)",
+     "url": "https://www.si.com/betting/bears-vs-bills-best-nfl-prop-bets-for-saturday-night-in-week-15-target-james-cook-caleb-williams-2026"
+    },
+    {
+     "label": "FanDuel lines and injury list (SI, Dec 14)",
+     "url": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0"
+    },
+    {
+     "label": "Opening and current lines (WagerTalk, Dec 16)",
+     "url": "https://www.wagertalk.com/news/nfl/bears-vs-bills-predictions-picks-and-odds-december-19-2026/"
+    },
+    {
+     "label": "Kickoff forecast (WeatherQB, Dec 19 8:35 AM)",
+     "url": "https://weatherqb.com/nfl/game/bears-at-bills-dec-19/"
+    },
+    {
+     "label": "NWS hourly kickoff forecast (SnapRadar, Dec 18)",
+     "url": "https://snapradarsports.com/nfl/weather/bears-at-bills"
+    },
+    {
+     "label": "Saturday weather report (Sports Betting Dime, Dec 19)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/weather-report-saturday-dec-19-forecasts-seahawks-eagles-bears-bills/"
+    },
+    {
+     "label": "Bills final injury report (SI Bills On SI, Dec 18)",
+     "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-final-bills-bears-dj-moore-added-greg-rousseau-questionable"
+    },
+    {
+     "label": "Bears final injury report (Athlon, Dec 17)",
+     "url": "https://athlonsports.com/nfl/bears-week-15-final-injury-report-whos-in-whos-out-for-trip-to-bills"
+    },
+    {
+     "label": "Bears injury report (On Tap Sports Net via Yardbarker, Dec 17)",
+     "url": "https://www.yardbarker.com/nfl/articles/bears_injury_report_lewis_loveland_phillips_trapilo_out_at_bills/s1_16931_44727323"
+    }
+   ]
+  }
+ }
+}

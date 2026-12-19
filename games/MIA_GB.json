@@ -1,0 +1,874 @@
+{
+ "home": "GB",
+ "away": "MIA",
+ "season": 2026,
+ "week": 15,
+ "asof": "2026-12-20",
+ "n_sims": 100000,
+ "seed": 20261220,
+ "neutral": false,
+ "qb": {
+  "GB": "00-0036264",
+  "MIA": "00-0038128"
+ },
+ "out": [],
+ "status": {
+  "00-0038090": "Questionable",
+  "00-0038128": "Questionable",
+  "00-0040198": "Questionable"
+ },
+ "out_json": "out/MIA_GB.json",
+ "meta": {
+  "title": "Dolphins at Packers",
+  "home_name": "Packers",
+  "away_name": "Dolphins",
+  "home_city": "Green Bay",
+  "away_city": "Miami",
+  "kickoff": "Sun Dec 20, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Lambeau Field, Green Bay",
+  "generated": "Sat Dec 19, 2026",
+  "roof": "outdoors",
+  "lat": 44.501,
+  "lon": -88.062,
+  "data_through": "Week 15",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 19, plus OddsShopper (Fanatics, BetMGM, BetRivers, FanDuel) and SI Betting (FanDuel, DraftKings) where they quoted a named book on Dec 19. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, Bet105, Onyx, PointsBet, LeoVegas, betPARX) are not used. Prices are Saturday quotes, so they count as fresh for Sunday; most were read around 12:30 PM ET, Jets-Cardinals and Lions-Vikings around 5 PM ET. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 18) except Bengals-Panthers (DraftKings) and Saints-Bucs (bet365, Dec 19). Yardage lines are DraftKings (Dec 19) and are projections only."
+ },
+ "market": {
+  "spread_home": -13.5,
+  "total": 42.5,
+  "ml_home": -950,
+  "ml_away": 625,
+  "book": "bet365 (Dec 18, via SportsbookReview)",
+  "others": [
+   {
+    "book": "DraftKings (Dec 18, via ESPN)",
+    "spread_home": -13.5,
+    "total": 42.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Cold, chance of light snow or a rain/snow mix",
+  "precip": 40,
+  "wind": "W/WSW about 10 mph, gusts 20 to 25",
+  "rain_flag": true,
+  "temp_f": 37,
+  "note": "Green Bay (Lambeau Field, outdoors). No true hourly table was readable. NWS forecast via NFLWeather: 37F at kickoff rising to 39F, WSW wind 6 to 10 mph with gusts to 22, 40% chance of precipitation, little or no snow accumulation (its quarter-by-quarter blocks show only 2 to 6%). NWS via ffbeacon (Dec 19, 4 PM ET): 32F, 57% chance of rain and snow, only 0.02 in expected over the game. RotoWire (Forecast.io): 36F, 35% chance of snow at kickoff. WBAY (Dec 19): scattered rain/snow showers may linger into the start of the game, upper 30s, W wind 10 to 15 mph with gusts to 25.",
+  "effect": "Real factor: cold (upper 30s) plus a 35 to 57% chance of light snow or a rain/snow mix. Steer away from receiving-yard overs, especially secondary targets, toward rushing volume, receptions or unders. The sim applies the cold effect and the rain effect weighted at 40%. Amounts look light, so this is a nudge rather than a washout."
+ },
+ "wx_model": {
+  "pass_mult": 0.952,
+  "cr_mult": 0.872,
+  "td_shift": -0.246,
+  "fg_shift": -0.154
+ },
+ "td_odds": {
+  "Bo Melton": {
+   "price": 750,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     725,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     700,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Caleb Douglas": {
+   "price": 400,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     400,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     360,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     350,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     300,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Chris Bell": {
+   "price": 600,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     600,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     425,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     480,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Christian Watson": {
+   "price": -118,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -130,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -125,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -118,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -155,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Chris Brooks": {
+   "price": 850,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     800,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     850,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     575,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     430,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Greg Dulcich": {
+   "price": 600,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     600,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     575,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     480,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jalen Tolbert": {
+   "price": 1800,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1800,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1700,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1150,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1400,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jonnu Smith": {
+   "price": 600,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     350,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     400,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     600,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jordan Love": {
+   "price": 950,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     800,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     800,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     950,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Josh Jacobs": {
+   "price": -175,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -180,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -185,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -175,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -186,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Kaleb Johnson": {
+   "price": 1100,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1100,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1100,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     750,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Kevin Coleman Jr.": {
+   "price": 950,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     800,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     950,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     550,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Mark Redman": {
+   "price": 1000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     700,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Matthew Golden": {
+   "price": -118,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -125,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -130,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -118,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -157,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Savion Williams": {
+   "price": 300,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     280,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     300,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     290,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     240,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "DJ Herman": {
+   "price": 3000,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     3000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     3000,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     2200,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1700,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jaylen Wright": {
+   "price": 850,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     850,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     600,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Kaytron Allen": {
+   "price": 430,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     390,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     430,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Malik Willis": {
+   "price": 480,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     475,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     480,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     425,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     450,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "MarShawn Lloyd": {
+   "price": 950,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     850,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     850,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     950,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Skyy Moore": {
+   "price": 1000,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     900,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Will Kacmarek": {
+   "price": 2200,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     1700,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1600,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1350,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     2200,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Ollie Gordon II": {
+   "price": 200,
+   "book": "BetRivers",
+   "all": [
+    [
+     "BetMGM",
+     155,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     200,
+     "2026-12-19"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Jordan Love": [
+   {
+    "stat": "pass",
+    "line": 280.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rush",
+    "line": 1.5,
+    "over": -116,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Malik Willis": [
+   {
+    "stat": "pass",
+    "line": 171.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rush",
+    "line": 28.5,
+    "over": -110,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Josh Jacobs": [
+   {
+    "stat": "rush",
+    "line": 66.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 18.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": 132,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Savion Williams": [
+   {
+    "stat": "rush",
+    "line": 7.5,
+    "over": -119,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 23.5,
+    "over": -116,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 102,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Christian Watson": [
+   {
+    "stat": "rec",
+    "line": 78.5,
+    "over": -114,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 4.5,
+    "over": -150,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Jonnu Smith": [
+   {
+    "stat": "rec",
+    "line": 15.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -142,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Matthew Golden": [
+   {
+    "stat": "rec",
+    "line": 79.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 5.5,
+    "over": -104,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Caleb Douglas": [
+   {
+    "stat": "rec",
+    "line": 43.5,
+    "over": -110,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": -115,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Chris Bell": [
+   {
+    "stat": "rec",
+    "line": 24.5,
+    "over": -110,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 112,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Greg Dulcich": [
+   {
+    "stat": "rec",
+    "line": 21.5,
+    "over": -109,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": -105,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Kevin Coleman Jr.": [
+   {
+    "stat": "rec",
+    "line": 13.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -139,
+    "book": "DraftKings (12-19)"
+   }
+  ]
+ },
+ "injuries": [
+  "GB Skyy Moore (WR): Questionable, Rib",
+  "MIA Malik Willis (QB): Questionable, Groin",
+  "MIA Ollie Gordon II (RB): Questionable, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "GB": "Jordan Love",
+   "MIA": "Malik Willis"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "hold_players": {
+   "MarShawn Lloyd": "3 snaps in his last game (Week 12) and none since; the sim overstates his role now Josh Jacobs is back.",
+   "Kaleb Johnson": "2 snaps in Week 14 with Josh Jacobs back; the sim still counts the weeks Jacobs missed.",
+   "Chris Brooks": "Used on passing downs with one or two carries a game since Josh Jacobs returned; the sim overstates his touchdown chance."
+  },
+  "notes": [
+   "Malik Willis starts for Miami: activated off injured reserve Saturday with no injury designation, ahead of Kyle McCord. He has 206 Dolphins passes this season but has not played since Week 9.",
+   "Packers TE Tucker Kraft tore his MCL in Week 14 (NBC Sports) and is out. Dolphins RB Ollie Gordon II (ankle) is questionable.",
+   "Cold with a chance of light snow or a rain/snow mix in Green Bay: lean away from receiving-yard overs, especially secondary targets."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 15 odds, updated Dec 18 8:27 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-15-odds-betting-lines-2026/"
+  },
+  {
+   "label": "DraftKings lines cross-check: ESPN Week 15 odds (Dec 18)",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), updated 12:41 PM ET Dec 19",
+   "url": "https://betsharp.com/nfl/game/2026-12-20-miami-dolphins-at-green-bay-packers"
+  },
+  {
+   "label": "Willis activated from IR, starting: CBS Sports",
+   "url": "https://www.cbssports.com/fantasy/football/news/dolphins-malik-willis-officially-off-ir-starting-sunday/"
+  },
+  {
+   "label": "Willis activated, no injury designation: NFL.com Saturday roundup (Dec 19)",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-19"
+  },
+  {
+   "label": "Game forecast (NWS): NFLWeather",
+   "url": "https://www.nflweather.com/games/2026/week-15/dolphins-at-packers"
+  },
+  {
+   "label": "Local forecast: WBAY (Dec 19)",
+   "url": "https://www.wbay.com/2026/12/19/wintry-precip-this-weekend-unsettled-holiday-travel-forecast/"
+  },
+  {
+   "label": "Kickoff forecast cross-check: RotoWire weather",
+   "url": "https://www.rotowire.com/football/weather.php"
+  },
+  {
+   "label": "Kraft MCL tear: NBC Sports Week 15 injury report",
+   "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed"
+  }
+ ]
+}

@@ -1,0 +1,941 @@
+{
+ "home": "PIT",
+ "away": "BAL",
+ "season": 2026,
+ "week": 15,
+ "asof": "2026-12-20",
+ "n_sims": 100000,
+ "seed": 20261220,
+ "neutral": false,
+ "qb": {
+  "PIT": "00-0034771",
+  "BAL": "00-0033119"
+ },
+ "out": [
+  "00-0039792"
+ ],
+ "status": {
+  "00-0039792": "Out"
+ },
+ "out_json": "out/BAL_PIT.json",
+ "meta": {
+  "title": "Ravens at Steelers",
+  "home_name": "Steelers",
+  "away_name": "Ravens",
+  "home_city": "Pittsburgh",
+  "away_city": "Baltimore",
+  "kickoff": "Sun Dec 20, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Acrisure Stadium, Pittsburgh",
+  "generated": "Sat Dec 19, 2026",
+  "roof": "outdoors",
+  "lat": 40.447,
+  "lon": -80.016,
+  "data_through": "Week 15",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 19, plus OddsShopper (Fanatics, BetMGM, BetRivers, FanDuel) and SI Betting (FanDuel, DraftKings) where they quoted a named book on Dec 19. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, Bet105, Onyx, PointsBet, LeoVegas, betPARX) are not used. Prices are Saturday quotes, so they count as fresh for Sunday; most were read around 12:30 PM ET, Jets-Cardinals and Lions-Vikings around 5 PM ET. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 18) except Bengals-Panthers (DraftKings) and Saints-Bucs (bet365, Dec 19). Yardage lines are DraftKings (Dec 19) and are projections only."
+ },
+ "market": {
+  "spread_home": -2.5,
+  "total": 39.5,
+  "ml_home": -142,
+  "ml_away": 121,
+  "book": "bet365 (Dec 18, via SportsbookReview)",
+  "others": [
+   {
+    "book": "DraftKings (Dec 18, via ESPN)",
+    "spread_home": -2.5,
+    "total": 39.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Partly sunny and cold, breezy",
+  "precip": 4,
+  "wind": "SW 12 mph, gusts 21",
+  "rain_flag": false,
+  "temp_f": 42,
+  "note": "Pittsburgh (Acrisure Stadium, outdoors), NWS forecast via ffbeacon (read Dec 19, 4 PM ET), kickoff window: 42F (feels like 36), SW wind 12 mph (gusts 21), 4% precipitation. SportsbookReview had 15% rain midweek; RotoWire 4%. Sustained wind stays under 15 mph.",
+  "effect": "None: dry, light to moderate wind and not below 40F, so no weather effect is applied."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "DK Metcalf": {
+   "price": 250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     240,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     240,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     250,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     180,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Darnell Washington": {
+   "price": 600,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     425,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     470,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     475,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     600,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Derrick Henry": {
+   "price": -103,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     -130,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -135,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -135,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -103,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Germie Bernard": {
+   "price": 500,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     450,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     460,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     420,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Ja'Kobi Lane": {
+   "price": 650,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     650,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     625,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     525,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jacoby Brissett": {
+   "price": 1200,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     800,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     850,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1200,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jaylen Warren": {
+   "price": 110,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     105,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     110,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     105,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     106,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Josh Cuevas": {
+   "price": 1400,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     1100,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1400,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     775,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1050,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Justice Hill": {
+   "price": 380,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     370,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     360,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     380,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     360,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Mark Andrews": {
+   "price": 550,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     480,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Mason Rudolph": {
+   "price": 1300,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1300,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1200,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1150,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1200,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Matthew Hibner": {
+   "price": 1000,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     950,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     950,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Max Hurleman": {
+   "price": 950,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     950,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     825,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     650,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Michael Pittman": {
+   "price": 850,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     650,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     850,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     550,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Pat Freiermuth": {
+   "price": 300,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     280,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     300,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     290,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     195,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Rashod Bateman": {
+   "price": 600,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     600,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     510,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Rico Dowdle": {
+   "price": 320,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     320,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     310,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     240,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     255,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Roman Wilson": {
+   "price": 1000,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     600,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Zay Flowers": {
+   "price": 200,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     180,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     200,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     180,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     160,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Lew Nichols III": {
+   "price": 3300,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     3000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     2500,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     3300,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     900,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Robert Tonyan": {
+   "price": 3300,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     3000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     3300,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     3300,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     2900,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Rasheen Ali": {
+   "price": 4000,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     4000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     4000,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     3000,
+     "2026-12-19"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Jacoby Brissett": [
+   {
+    "stat": "pass",
+    "line": 232.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rush",
+    "line": 4.5,
+    "over": -107,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Mason Rudolph": [
+   {
+    "stat": "pass",
+    "line": 201.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rush",
+    "line": 4.5,
+    "over": -120,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Derrick Henry": [
+   {
+    "stat": "rush",
+    "line": 60.5,
+    "over": -114,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 7.5,
+    "over": -108,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -134,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Jaylen Warren": [
+   {
+    "stat": "rush",
+    "line": 59.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 17.5,
+    "over": -108,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": 129,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Rico Dowdle": [
+   {
+    "stat": "rush",
+    "line": 29.5,
+    "over": -110,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 8.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -107,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "DK Metcalf": [
+   {
+    "stat": "rec",
+    "line": 49.5,
+    "over": -114,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": -119,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Darnell Washington": [
+   {
+    "stat": "rec",
+    "line": 15.5,
+    "over": -108,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -106,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Germie Bernard": [
+   {
+    "stat": "rec",
+    "line": 21.5,
+    "over": -109,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 111,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Ja'Kobi Lane": [
+   {
+    "stat": "rec",
+    "line": 19.5,
+    "over": -109,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Josh Cuevas": [
+   {
+    "stat": "rec",
+    "line": 11.5,
+    "over": -109,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": 100,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Justice Hill": [
+   {
+    "stat": "rec",
+    "line": 18.5,
+    "over": -109,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": -162,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Mark Andrews": [
+   {
+    "stat": "rec",
+    "line": 19.5,
+    "over": -110,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 101,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Pat Freiermuth": [
+   {
+    "stat": "rec",
+    "line": 27.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": -174,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Rashod Bateman": [
+   {
+    "stat": "rec",
+    "line": 21.5,
+    "over": -115,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -139,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Zay Flowers": [
+   {
+    "stat": "rec",
+    "line": 79.5,
+    "over": -114,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 5.5,
+    "over": -136,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Matthew Hibner": [
+   {
+    "stat": "rec",
+    "line": 10.5,
+    "over": -116,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": 107,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Michael Pittman": [
+   {
+    "stat": "rec",
+    "line": 10.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": 134,
+    "book": "DraftKings (12-19)"
+   }
+  ]
+ },
+ "injuries": [
+  "BAL Devontez Walker (WR): Out, Knee"
+ ],
+ "inputs": {
+  "qbs": {
+   "PIT": "Mason Rudolph",
+   "BAL": "Jacoby Brissett"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Quarterbacks from the depth chart: Jacoby Brissett for Baltimore and Mason Rudolph for Pittsburgh (no change reported this week). Ravens WR Devontez Walker is out."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 15 odds, updated Dec 18 8:27 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-15-odds-betting-lines-2026/"
+  },
+  {
+   "label": "DraftKings lines cross-check: ESPN Week 15 odds (Dec 18)",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), updated 12:31 PM ET Dec 19",
+   "url": "https://betsharp.com/nfl/game/2026-12-20-baltimore-ravens-at-pittsburgh-steelers"
+  },
+  {
+   "label": "Derrick Henry DraftKings cross-check: SI Betting (Dec 19)",
+   "url": "https://www.si.com/betting/ravens-vs-steelers-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-15-don-t-doubt-dk-01ma63wpff9b"
+  },
+  {
+   "label": "Rain chance midweek: SportsbookReview Week 15 weather",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-15-weather-report-2026/"
+  },
+  {
+   "label": "NWS kickoff forecasts: ffbeacon (read Dec 19, 4 PM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Kickoff forecast cross-check: RotoWire weather",
+   "url": "https://www.rotowire.com/football/weather.php"
+  }
+ ]
+}

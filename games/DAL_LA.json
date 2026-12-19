@@ -1,0 +1,916 @@
+{
+ "home": "LA",
+ "away": "DAL",
+ "season": 2026,
+ "week": 15,
+ "asof": "2026-12-20",
+ "n_sims": 100000,
+ "seed": 20261220,
+ "neutral": false,
+ "qb": {
+  "LA": "00-0026498",
+  "DAL": "00-0033077"
+ },
+ "out": [],
+ "status": {
+  "00-0037801": "Questionable",
+  "00-0038041": "Questionable"
+ },
+ "out_json": "out/DAL_LA.json",
+ "meta": {
+  "title": "Cowboys at Rams",
+  "home_name": "Rams",
+  "away_name": "Cowboys",
+  "home_city": "Los Angeles",
+  "away_city": "Dallas",
+  "kickoff": "Sun Dec 20, 2026 \u00b7 4:25 PM ET",
+  "time": "4:25 PM",
+  "venue": "SoFi Stadium, Los Angeles",
+  "generated": "Sat Dec 19, 2026",
+  "roof": "dome",
+  "lat": 33.953,
+  "lon": -118.339,
+  "data_through": "Week 15",
+  "td_note": "Market = the best anytime TD price found from a named US sportsbook. Mainly BetSharp's per-game odds comparison (DraftKings, FanDuel, BetMGM, BetRivers) read Sat Dec 19, plus OddsShopper (Fanatics, BetMGM, BetRivers, FanDuel) and SI Betting (FanDuel, DraftKings) where they quoted a named book on Dec 19. Prediction markets, exchanges, offshore books and smaller books (Circa, Bally Bet, Bet105, Onyx, PointsBet, LeoVegas, betPARX) are not used. Prices are Saturday quotes, so they count as fresh for Sunday; most were read around 12:30 PM ET, Jets-Cardinals and Lions-Vikings around 5 PM ET. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 18) except Bengals-Panthers (DraftKings) and Saints-Bucs (bet365, Dec 19). Yardage lines are DraftKings (Dec 19) and are projections only."
+ },
+ "market": {
+  "spread_home": -3.5,
+  "total": 51.5,
+  "ml_home": -210,
+  "ml_away": 175,
+  "book": "bet365 (Dec 18, via SportsbookReview)",
+  "others": [
+   {
+    "book": "DraftKings (Dec 18, via ESPN)",
+    "spread_home": -3.5,
+    "total": 51.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors (fixed roof)",
+  "precip": null,
+  "wind": null,
+  "rain_flag": false,
+  "note": "SoFi Stadium has a fixed translucent roof.",
+  "effect": "None: indoor conditions."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Blake Corum": {
+   "price": -250,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     -280,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -280,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -250,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -278,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Brevyn Spann-Ford": {
+   "price": 575,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     575,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     500,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "CJ Daniels": {
+   "price": 675,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     600,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     675,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     475,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "CeeDee Lamb": {
+   "price": -115,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     -120,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -115,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -118,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -132,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Colby Parkinson": {
+   "price": 270,
+   "book": "Fanatics",
+   "all": [
+    [
+     "DraftKings",
+     260,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     260,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     260,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     230,
+     "2026-12-19"
+    ],
+    [
+     "Fanatics",
+     270,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Dak Prescott": {
+   "price": 750,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     750,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "George Pickens": {
+   "price": 140,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     130,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     130,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     140,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     117,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Javonte Williams": {
+   "price": -162,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     -185,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     -175,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     -165,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     -162,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Konata Mumpfield": {
+   "price": 210,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     210,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     200,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     210,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     148,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Kyren Williams": {
+   "price": 108,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     100,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     100,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     105,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     108,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Matthew Stafford": {
+   "price": 1200,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1200,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1200,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1150,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1050,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Max Klare": {
+   "price": 700,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     650,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     600,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     700,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     450,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Ryan Flournoy": {
+   "price": 390,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     390,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     370,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     340,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     310,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Tutu Atwell": {
+   "price": 550,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     550,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     500,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Tyler Higbee": {
+   "price": 220,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     215,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     220,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     220,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     163,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Xavier Smith": {
+   "price": 750,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     750,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     650,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     430,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Camden Brown": {
+   "price": 1900,
+   "book": "BetRivers",
+   "all": [
+    [
+     "DraftKings",
+     1000,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1100,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1900,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Hunter Luepke": {
+   "price": 1900,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1900,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1600,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1300,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1000,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jake Ferguson": {
+   "price": 500,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     500,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     450,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Jonathan Mingo": {
+   "price": 1900,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1900,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1500,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1750,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1400,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "KaVontae Turpin": {
+   "price": 1100,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     900,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1100,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     1050,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     800,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Ronnie Rivers": {
+   "price": 2800,
+   "book": "BetMGM",
+   "all": [
+    [
+     "DraftKings",
+     2500,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     2200,
+     "2026-12-19"
+    ],
+    [
+     "BetMGM",
+     2800,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1000,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "James Mitchell": {
+   "price": 3000,
+   "book": "FanDuel",
+   "all": [
+    [
+     "DraftKings",
+     2800,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     3000,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1700,
+     "2026-12-19"
+    ]
+   ]
+  },
+  "Luke Schoonmaker": {
+   "price": 1600,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     1600,
+     "2026-12-19"
+    ],
+    [
+     "FanDuel",
+     1500,
+     "2026-12-19"
+    ],
+    [
+     "BetRivers",
+     1600,
+     "2026-12-19"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Dak Prescott": [
+   {
+    "stat": "pass",
+    "line": 255.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rush",
+    "line": 10.5,
+    "over": -105,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Matthew Stafford": [
+   {
+    "stat": "pass",
+    "line": 235.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Blake Corum": [
+   {
+    "stat": "rush",
+    "line": 96.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 13.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": -154,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Javonte Williams": [
+   {
+    "stat": "rush",
+    "line": 61.5,
+    "over": -109,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 10.5,
+    "over": -118,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 103,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Kyren Williams": [
+   {
+    "stat": "rush",
+    "line": 37.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "rec",
+    "line": 15.5,
+    "over": -116,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": 113,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "CeeDee Lamb": [
+   {
+    "stat": "rec",
+    "line": 90.5,
+    "over": -114,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 7.5,
+    "over": 107,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Colby Parkinson": [
+   {
+    "stat": "rec",
+    "line": 27.5,
+    "over": -110,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": 115,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "George Pickens": [
+   {
+    "stat": "rec",
+    "line": 63.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 5.5,
+    "over": 108,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Ryan Flournoy": [
+   {
+    "stat": "rec",
+    "line": 28.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 2.5,
+    "over": -168,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Tutu Atwell": [
+   {
+    "stat": "rec",
+    "line": 18.5,
+    "over": -116,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": 107,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Tyler Higbee": [
+   {
+    "stat": "rec",
+    "line": 37.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": -114,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "Konata Mumpfield": [
+   {
+    "stat": "rec",
+    "line": 49.5,
+    "over": -111,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 3.5,
+    "over": -113,
+    "book": "DraftKings (12-19)"
+   }
+  ],
+  "CJ Daniels": [
+   {
+    "stat": "rec",
+    "line": 11.5,
+    "over": -112,
+    "book": "DraftKings (12-19)"
+   },
+   {
+    "stat": "recs",
+    "line": 1.5,
+    "over": 171,
+    "book": "DraftKings (12-19)"
+   }
+  ]
+ },
+ "injuries": [
+  "DAL KaVontae Turpin (WR): Questionable, Toe",
+  "DAL Jake Ferguson (TE): Questionable, Knee"
+ ],
+ "inputs": {
+  "qbs": {
+   "LA": "Matthew Stafford",
+   "DAL": "Dak Prescott"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "hold_players": {
+   "Ronnie Rivers": "Two games all season, with Kyren Williams and Blake Corum both healthy; the sim overstates his role."
+  },
+  "notes": [
+   "Cowboys TE Jake Ferguson and WR KaVontae Turpin are questionable."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 (SportsbookReview Week 15 odds, updated Dec 18 8:27 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-15-odds-betting-lines-2026/"
+  },
+  {
+   "label": "DraftKings lines cross-check: ESPN Week 15 odds (Dec 18)",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+  },
+  {
+   "label": "Anytime TD and yardage prices: BetSharp odds comparison (DraftKings, FanDuel, BetMGM, BetRivers), updated 12:41 PM ET Dec 19",
+   "url": "https://betsharp.com/nfl/game/2026-12-20-dallas-cowboys-at-los-angeles-rams"
+  },
+  {
+   "label": "Colby Parkinson Fanatics price: OddsShopper (Dec 19)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/dallas-cowboys-vs-los-angeles-rams-anytime-td-picks-2026-12-20"
+  }
+ ]
+}

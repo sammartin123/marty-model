@@ -3,7 +3,7 @@
  "week": 15,
  "season": 2026,
  "date": "2026-12-19",
- "td_note": "Anytime TD prices are bet365 (bet365 News; Seattle at Philadelphia quoted Dec 17, Chicago at Buffalo Dec 18) and DraftKings (via SI, Dec 18). No game-day TD prices were found. Prediction markets and exchanges are not used. Confirm the price in your own book first: a call only holds at the price shown or longer.",
+ "td_note": "Anytime TD prices are the best found from a named sportsbook: FanDuel on game day (via Bleacher Nation) and bet365 Dec 18 for Chicago at Buffalo; bet365 (Dec 17) and DraftKings (via SI, Dec 18) for Seattle at Philadelphia. Prediction markets and exchanges are not used. Confirm the price in your own book first: a call only holds at the price shown or longer.",
  "games": {
   "SEA_PHI": {
    "market": {
@@ -119,13 +119,13 @@
     ]
    },
    "weather": {
-    "summary": "Chilly, mostly dry",
-    "precip": null,
-    "wind": "NW 10 to 15 mph, gusts near 20 (one forecast has 3 to 6 mph)",
+    "summary": "Cool, dry, light wind",
+    "precip": 0,
+    "wind": "NW 5 mph",
     "rain_flag": false,
-    "temp_f": 41,
-    "note": "Philadelphia (Lincoln Financial Field, outdoors). Saturday morning forecast: low to mid 40s at the 5 PM kickoff, falling into the upper 30s after dark, low precipitation chance, northwest wind 10 to 15 mph with gusts near 20 (Sports Betting Dime, Dec 19). Earlier forecasts had about 39 to 40F with light northwest wind. No hourly NWS forecast could be loaded this run.",
-    "effect": "Rain chance under the 30% line and wind under 15 mph sustained. Half the measured cold effect, since it drops below 40F only in the second half."
+    "temp_f": 39,
+    "note": "Philadelphia (Lincoln Financial Field, outdoors). Hourly forecast for the 5 PM kickoff: 39F, partly sunny, NW wind 5 mph, 0% precipitation, falling to 36F at 6 PM and 34F at 7 PM (DraftKings Network, Dec 19). Earlier reports of 10 to 15 mph wind did not hold up.",
+    "effect": "Half the measured cold effect: about 39F at kickoff, mid 30s later. No wind or rain effect."
    },
    "wx_model": {
     "pass_mult": 0.988,
@@ -143,16 +143,11 @@
      "PHI"
     ]
    ],
-   "q_names": [
-    [
-     "Zach Charbonnet",
-     "SEA"
-    ]
-   ],
+   "q_names": [],
    "notes": [
     "Joe Milton III starts for Philadelphia: Nick Sirianni confirmed Tuesday that Milton stays the starter after being pulled late in the 27-0 loss to Indianapolis, when Tanner McKee finished. Jalen Hurts is on injured reserve (blood clots in his lungs). Sam Darnold starts for Seattle.",
     "Eagles: TE Dallas Goedert (shoulder, third straight game), WR Darius Cooper (knee), CB Riq Woolen (quad) and CB Kelee Ringo (hamstring) are out; CB Jonathan Jones, CB Mac McWilliams and C Drew Kendall are questionable. Zach Ertz takes the tight end work.",
-    "Seahawks: RB Zach Charbonnet (knee) is questionable after missing Tuesday and practicing limited Wednesday and Thursday; he is expected to play, with Emanuel Wilson next up. DL DeMarcus Lawrence, S Ty Okada and CB Nehemiah Pritchett are out.",
+    "Seahawks: RB Zach Charbonnet (knee) was questionable and is active. DL DeMarcus Lawrence, S Ty Okada and CB Nehemiah Pritchett are out.",
     "The line opened Seattle -8.5 to -10 and is -11.5 everywhere found; the total has held at 39.5."
    ],
    "sources": [
@@ -195,6 +190,14 @@
     {
      "label": "Seahawks injury report, Charbonnet (ClutchPoints via Yahoo, Dec 18)",
      "url": "https://sports.yahoo.com/fantasy/articles/seahawks-week-15-injury-report-020053705.html"
+    },
+    {
+     "label": "Charbonnet active (Fantasy Footballers, Dec 19)",
+     "url": "https://www.thefantasyfootballers.com/news/654052/zach-charbonnet-active-saturday-as-expected/"
+    },
+    {
+     "label": "Hourly forecasts for both games (DraftKings Network, Dec 19)",
+     "url": "https://dknetwork.draftkings.com/2026/12/19/nfl-week-15-saturday-weather-forecast/"
     }
    ]
   },
@@ -207,6 +210,13 @@
     "book": "bet365 (Dec 18, bet365 News)",
     "others": [
      {
+      "book": "FanDuel (Dec 19, via Bleacher Nation)",
+      "spread_home": -2.5,
+      "total": 56.5,
+      "ml_home": -152,
+      "ml_away": 128
+     },
+     {
       "book": "FanDuel (Dec 14, via SI)",
       "spread_home": -2.5,
       "total": 55.5,
@@ -217,24 +227,34 @@
    },
    "td_odds": {
     "James Cook": {
-     "price": -205,
-     "book": "bet365",
+     "price": -200,
+     "book": "FanDuel",
      "all": [
       [
        "bet365",
        -205,
        "2026-12-18"
+      ],
+      [
+       "FanDuel",
+       -200,
+       "2026-12-19"
       ]
      ]
     },
     "Josh Allen": {
-     "price": -185,
-     "book": "bet365",
+     "price": -180,
+     "book": "FanDuel",
      "all": [
       [
        "bet365",
        -185,
        "2026-12-18"
+      ],
+      [
+       "FanDuel",
+       -180,
+       "2026-12-19"
       ]
      ]
     },
@@ -246,17 +266,27 @@
        "bet365",
        -115,
        "2026-12-18"
+      ],
+      [
+       "FanDuel",
+       -115,
+       "2026-12-19"
       ]
      ]
     },
     "Kyle Monangai": {
-     "price": 100,
-     "book": "bet365",
+     "price": 105,
+     "book": "FanDuel",
      "all": [
       [
        "bet365",
        100,
        "2026-12-18"
+      ],
+      [
+       "FanDuel",
+       105,
+       "2026-12-19"
       ]
      ]
     },
@@ -268,6 +298,11 @@
        "bet365",
        115,
        "2026-12-18"
+      ],
+      [
+       "FanDuel",
+       115,
+       "2026-12-19"
       ]
      ]
     },
@@ -279,6 +314,110 @@
        "bet365",
        135,
        "2026-12-18"
+      ],
+      [
+       "FanDuel",
+       130,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Luther Burden III": {
+     "price": 150,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       150,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Dalton Kincaid": {
+     "price": 230,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       230,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Kalif Raymond": {
+     "price": 260,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       260,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Khalil Shakir": {
+     "price": 270,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       270,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Sam Roush": {
+     "price": 310,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       310,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Caleb Williams": {
+     "price": 470,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       470,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Keon Coleman": {
+     "price": 470,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       470,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Dawson Knox": {
+     "price": 480,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       480,
+       "2026-12-19"
+      ]
+     ]
+    },
+    "Zavion Thomas": {
+     "price": 650,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       650,
+       "2026-12-19"
       ]
      ]
     }
@@ -294,13 +433,13 @@
     ]
    },
    "weather": {
-    "summary": "Cold, mostly dry, light wind",
-    "precip": 12,
-    "wind": "SSW 5 mph, gusts to 12",
+    "summary": "Cold, slight chance of snow showers",
+    "precip": 20,
+    "wind": "SW 5 to 10 mph, gusts under 20",
     "rain_flag": false,
-    "temp_f": 30,
-    "note": "Orchard Park (Highmark Stadium, outdoors). NWS-based hourly forecasts for the 8:20 PM kickoff: 30F, feels like 25F, SSW wind 5 mph with gusts to 12, 9 to 12% chance of precipitation (WeatherQB, Sat 8:35 AM; SnapRadar, Dec 18). Sports Betting Dime's Saturday note is harsher (40 to 50% chance of lake-effect snow squalls, west wind 12 to 18 mph, gusts near 25), so check before kickoff.",
-    "effect": "Full measured cold effect (under 40F): pass yards -4%, TDs -3%. Precipitation and wind under the thresholds in the hourly forecasts."
+    "temp_f": 29,
+    "note": "Orchard Park (Highmark Stadium, outdoors). NWS Buffalo, via the Democrat and Chronicle Saturday: 29 to 30F at kickoff, wind chill 20 to 22, southwest wind 5 to 10 mph with gusts under 20, mostly cloudy with a slight chance of snow showers and little or no accumulation. Hourly 8 to 11 PM: 29F, S to SW 5 to 7 mph, snow chance 14 to 21% (DraftKings Network). Sports Betting Dime's late update had 32F, light snow and WNW wind 13 mph.",
+    "effect": "Full measured cold effect (under 40F): pass yards -4%, TDs -3%. Snow chance and wind under the thresholds."
    },
    "wx_model": {
     "pass_mult": 0.976,
@@ -314,26 +453,61 @@
      "CHI"
     ],
     [
+     "Salvon Ahmed",
+     "CHI"
+    ],
+    [
      "Keleki Latu",
+     "BUF"
+    ],
+    [
+     "Skyler Bell",
      "BUF"
     ]
    ],
-   "q_names": [
-    [
-     "Hayden Large",
-     "CHI"
-    ]
-   ],
+   "q_names": [],
    "notes": [
-    "Caleb Williams and Josh Allen start; neither is on the injury report.",
-    "Bears: TE Colston Loveland (knee) is out for a third straight game, along with DB Cam Lewis, DB Clark Phillips III and OL Ozzy Trapilo. RB D'Andre Swift (knee) practiced fully all week and returns after missing Week 14. TE Hayden Large and S Coby Bryant are questionable and must be activated from injured reserve; DL Austin Booker is questionable.",
-    "Bills: TE Keleki Latu (thumb) is out. WR DJ Moore (knee) was added Thursday as limited but has no designation and is expected to start against his old team. OLB Greg Rousseau (knee) is questionable, trending toward playing. CB Dee Alford is on injured reserve.",
-    "The total has moved up from 54.5 at open to 56.5 at bet365; Buffalo is -2.5 to -3."
+    "Caleb Williams and Josh Allen start.",
+    "Inactive for Chicago: TE Colston Loveland, RB Salvon Ahmed, DE Austin Booker, DBs Cam Lewis and Clark Phillips III, DT Jordan van den Berg and third QB Case Keenum. TE Hayden Large was activated from injured reserve and is active; S Coby Bryant was not activated. OT Ozzy Trapilo went to injured reserve.",
+    "Inactive for Buffalo: OLB Greg Rousseau (knee), the team's sack leader, plus TE Keleki Latu, WR Skyler Bell, S Jaylon Kilgore, OL Jude Bowry and DL T.J. Sanders. DJ Moore, D'Andre Swift and Dalton Kincaid are not on either inactive list.",
+    "Buffalo is -2.5 at bet365 and FanDuel; the total is 56.5 at both, up from a 53.5 to 54.5 open."
    ],
    "sources": [
     {
      "label": "bet365 lines and anytime TD prices (bet365 News, Dec 18)",
      "url": "https://news.bet365.com/en-us/article/bears-vs-bills-predictions-player-props-and-best-bets/2026121814573261848"
+    },
+    {
+     "label": "FanDuel lines and anytime TD prices (Bleacher Nation, Dec 19)",
+     "url": "https://www.bleachernation.com/betting/2026/12/19/bears-vs-bills-odds-week-15/"
+    },
+    {
+     "label": "Bears and Bills inactives (Bears On SI, Dec 19 6:55 PM ET)",
+     "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-buffalo-bills-inactives-who-in-out-week-15"
+    },
+    {
+     "label": "Bears-Bills inactives (Windy City Gridiron via Yahoo, Dec 19)",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-bills-inactives-austin-booker-235403906.html"
+    },
+    {
+     "label": "Rousseau officially inactive (PFT, Dec 19)",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
+    },
+    {
+     "label": "Bears roster moves: Large activated, Bryant not (A to Z Sports, Dec 19)",
+     "url": "https://atozsports.com/nfl/chicago-bears-news/bears-roster-moves-week-15-bills-austin-booker-coby-bryant/"
+    },
+    {
+     "label": "NWS Buffalo kickoff forecast (Democrat and Chronicle via Yahoo, Dec 19)",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-weather-cold-110052848.html"
+    },
+    {
+     "label": "Hourly forecasts for both games (DraftKings Network, Dec 19)",
+     "url": "https://dknetwork.draftkings.com/2026/12/19/nfl-week-15-saturday-weather-forecast/"
+    },
+    {
+     "label": "DraftKings opening line, late weather (Sports Betting Dime, Dec 19)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/weather-forecast-closing-odds-last-minute-bears-bills-predictions-saturday-night/"
     },
     {
      "label": "DraftKings props (SI, Dec 19)",

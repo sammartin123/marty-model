@@ -1,14 +1,14 @@
 {
  "date": "2026-12-19",
- "headline": "Jaxon Smith-Njigba has the best matchup on the board: Philadelphia ranks 31st in receiving yards allowed to wide receivers (182.5 a game) and 30th in receiver touchdowns, and it plays without cornerbacks Riq Woolen and Kelee Ringo against a receiver averaging 119 yards a game.",
- "dek": "The other side of that game is the toughest spot on the slate: Seattle allows the fewest passing yards to quarterbacks, the fewest rushing yards to running backs and the fewest receiving yards to wide receivers, a hard draw for Joe Milton III, Saquon Barkley and DeVonta Smith (Barkley has topped 13.5 carries in only 3 of 11 games). In Buffalo, Chicago's run defense has slipped to 26th against backs over the last four games ahead of James Cook, who averages 102 rushing yards against a DraftKings line of 90.5, while the Bills' receiver defense has tightened to fourth over the last four, a caution for Rome Odunze. Both games are cold, about 30F at kickoff in Orchard Park.",
+ "headline": "Bears at Bills is the game still to come: James Cook (102 rushing yards a game) gets a Chicago run defense that has slipped to 26th against running backs over the last four games, and Buffalo's sack leader Greg Rousseau is inactive.",
+ "dek": "Chicago plays without TE Colston Loveland and DE Austin Booker; Hayden Large was activated from injured reserve and is active. The Bills' receiver defense has tightened to fourth in yards allowed over the last four games, a caution for Rome Odunze, while Dalton Kincaid's 43.5 receiving line sits above his model projection. It is about 29F at kickoff with a slight chance of snow showers and light wind. Earlier, Seattle at Philadelphia kicked off at 5 PM: Jaxon Smith-Njigba drew an Eagles defense that ranks 31st in receiving yards allowed to wide receivers, and Zach Charbonnet was active.",
  "notes": [
   "Everything on the sheet is this regular season only (games through Thursday Dec 17): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
   "Philadelphia's quarterback offense row covers the whole season, including Jalen Hurts and Tanner McKee's starts. Joe Milton III's own card (five starts) is the better guide.",
   "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
-  "Lines are the latest found with the book and quote date. Game lines and anytime TD prices are bet365 (bet365 News, Dec 17 for Seattle at Philadelphia, Dec 18 for Chicago at Buffalo), with DraftKings TD prices via SI on Dec 18. Yardage, carries and passing TD lines are DraftKings via SI (Dec 18 and 19). No game-day TD prices were found. Prediction markets and exchanges are not used.",
-  "Weather: no NWS hourly page could be loaded directly this run. Buffalo uses NWS-based hourly snapshots (WeatherQB Saturday 8:35 AM, SnapRadar Friday); Philadelphia uses Sports Betting Dime's Saturday morning forecast, which has more wind than earlier forecasts.",
-  "Starting quarterbacks, injury statuses and model projections come from the slate run on Saturday morning. Inactives are not out yet (about 3:30 PM ET for Seattle at Philadelphia, 6:50 PM ET for Chicago at Buffalo): check Zach Charbonnet and Greg Rousseau."
+  "Lines are the latest found with the book and quote date. Bears at Bills: bet365 game line (Dec 18), FanDuel on game day (Buffalo -2.5, total 56.5, moneyline -152 / +128), anytime TD prices the best of FanDuel (Dec 19) and bet365 (Dec 18). Seattle at Philadelphia: bet365 game line and TD prices (Dec 17), DraftKings TD prices (Dec 18). Yardage, carries and passing TD lines are DraftKings via SI (Dec 18 and 19). Prediction markets and exchanges are not used.",
+  "Weather: Buffalo from the NWS Buffalo forecast as reported Saturday, with DraftKings Network's hourly table; Philadelphia from DraftKings Network's hourly table.",
+  "Starting quarterbacks, statuses and model projections come from a rerun at 7:30 PM ET with both teams' inactives for Chicago at Buffalo."
  ],
  "sources": [
   {
@@ -56,8 +56,44 @@
    "url": "https://sports.yahoo.com/fantasy/articles/seahawks-week-15-injury-report-020053705.html"
   },
   {
+   "label": "Charbonnet active (Fantasy Footballers, Dec 19)",
+   "url": "https://www.thefantasyfootballers.com/news/654052/zach-charbonnet-active-saturday-as-expected/"
+  },
+  {
+   "label": "Hourly forecasts for both games (DraftKings Network, Dec 19)",
+   "url": "https://dknetwork.draftkings.com/2026/12/19/nfl-week-15-saturday-weather-forecast/"
+  },
+  {
    "label": "bet365 lines and anytime TD prices (bet365 News, Dec 18)",
    "url": "https://news.bet365.com/en-us/article/bears-vs-bills-predictions-player-props-and-best-bets/2026121814573261848"
+  },
+  {
+   "label": "FanDuel lines and anytime TD prices (Bleacher Nation, Dec 19)",
+   "url": "https://www.bleachernation.com/betting/2026/12/19/bears-vs-bills-odds-week-15/"
+  },
+  {
+   "label": "Bears and Bills inactives (Bears On SI, Dec 19 6:55 PM ET)",
+   "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-buffalo-bills-inactives-who-in-out-week-15"
+  },
+  {
+   "label": "Bears-Bills inactives (Windy City Gridiron via Yahoo, Dec 19)",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-bills-inactives-austin-booker-235403906.html"
+  },
+  {
+   "label": "Rousseau officially inactive (PFT, Dec 19)",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
+  },
+  {
+   "label": "Bears roster moves: Large activated, Bryant not (A to Z Sports, Dec 19)",
+   "url": "https://atozsports.com/nfl/chicago-bears-news/bears-roster-moves-week-15-bills-austin-booker-coby-bryant/"
+  },
+  {
+   "label": "NWS Buffalo kickoff forecast (Democrat and Chronicle via Yahoo, Dec 19)",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-weather-cold-110052848.html"
+  },
+  {
+   "label": "DraftKings opening line, late weather (Sports Betting Dime, Dec 19)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/weather-forecast-closing-odds-last-minute-bears-bills-predictions-saturday-night/"
   },
   {
    "label": "DraftKings props (SI, Dec 19)",
@@ -112,9 +148,10 @@
      "book": "DraftKings (Dec 18, via SI)"
     }
    ],
-   "weather": "Outdoors, chilly and mostly dry: low to mid 40s at the 5 PM kickoff, falling into the upper 30s after dark, northwest wind 10 to 15 mph with gusts near 20, low precipitation chance (Sports Betting Dime, Saturday morning). Not enough to change much; a small cold adjustment is applied.",
+   "weather": "Outdoors: 39F at the 5 PM kickoff, partly sunny, NW wind 5 mph, 0% precipitation, falling to the mid 30s (DraftKings Network hourly). A small cold adjustment is applied.",
    "wx_tag": "Cold",
    "news": [
+    "In progress: kicked off at 5 PM ET, so this game's cards are the pre-game view. Zach Charbonnet (knee) was active.",
     "Joe Milton III starts for Philadelphia. He was pulled late in last week's 27-0 loss to Indianapolis, but Nick Sirianni said Tuesday Milton stays the starter. Jalen Hurts is on injured reserve. Sam Darnold starts for Seattle.",
     "Eagles: TE Dallas Goedert (shoulder) misses a third straight game, so Zach Ertz keeps the tight end work. WR Darius Cooper (knee), CB Riq Woolen (quad) and CB Kelee Ringo (hamstring) are out, and CBs Jonathan Jones and Mac McWilliams are questionable, which leaves the secondary thin against Jaxon Smith-Njigba.",
     "Seahawks: RB Zach Charbonnet (knee) is questionable after missing Tuesday and practicing limited Wednesday and Thursday. He is expected to play; Emanuel Wilson is next up if not. DL DeMarcus Lawrence, S Ty Okada and CB Nehemiah Pritchett are out.",
@@ -123,7 +160,7 @@
    "status": [
     {
      "player": "Zach Charbonnet",
-     "status": "Questionable (knee), expected to play: DNP, limited, limited"
+     "status": "Active (knee): was questionable, DNP, limited, limited"
     }
    ]
   },
@@ -146,22 +183,22 @@
      "book": "DraftKings (Dec 19, via SI)"
     }
    ],
-   "weather": "Outdoors and cold: about 30F at the 8:20 PM kickoff, feels like 25F, light SSW wind around 5 mph with gusts to 12, about a 10% chance of precipitation in the NWS-based hourly forecasts. One Saturday report calls for lake-effect snow squalls and gusts near 25, so check before kickoff. The full cold adjustment is applied.",
+   "weather": "Outdoors and cold: 29 to 30F at the 8:20 PM kickoff, wind chill 20 to 22, southwest wind 5 to 10 mph with gusts under 20, mostly cloudy with a slight chance of snow showers (14 to 21% by hour) and little or no accumulation (NWS Buffalo, via the Democrat and Chronicle; hourly via DraftKings Network). The full cold adjustment is applied.",
    "wx_tag": "Cold",
    "news": [
-    "Caleb Williams and Josh Allen start; neither is on the injury report.",
-    "Bears: TE Colston Loveland (knee) is out for a third straight game, along with DBs Cam Lewis and Clark Phillips III and OL Ozzy Trapilo. RB D'Andre Swift (knee) practiced fully all week and is back after missing Week 14, so Kyle Monangai goes back to sharing. TE Hayden Large and S Coby Bryant must be activated from injured reserve today to play.",
-    "Bills: WR DJ Moore (knee) was added to the report Thursday as limited but carries no designation and is expected to start against his old team. OLB Greg Rousseau (knee), the team's sack leader, is questionable and trending toward playing. TE Keleki Latu (thumb) is out and CB Dee Alford is on injured reserve.",
-    "Buffalo is -2.5 at bet365 and the total has climbed from 54.5 at open to 56.5. Inactives are due about 6:50 PM ET."
+    "Evening update (7:30 PM ET): inactives are in. Chicago: TE Colston Loveland, RB Salvon Ahmed, DE Austin Booker, DBs Cam Lewis and Clark Phillips III, DT Jordan van den Berg and third QB Case Keenum. TE Hayden Large was activated from injured reserve and is active, with Sam Roush and Qadir Ismail the other tight ends; S Coby Bryant was not activated.",
+    "Buffalo inactives: OLB Greg Rousseau (knee), the team's sack leader, plus TE Keleki Latu, WR Skyler Bell, S Jaylon Kilgore, OL Jude Bowry and DL T.J. Sanders. DJ Moore, D'Andre Swift and Dalton Kincaid are not on either list.",
+    "Caleb Williams and Josh Allen start. D'Andre Swift is back from his Week 14 absence, so Kyle Monangai goes back to sharing the backfield.",
+    "Buffalo is -2.5 at bet365 and FanDuel (game day), with the total at 56.5 at both, up from a 53.5 to 54.5 open."
    ],
    "status": [
     {
      "player": "D'Andre Swift",
-     "status": "No designation (knee): full all week, back after missing Week 14"
+     "status": "Active (knee): full all week, back after missing Week 14"
     },
     {
      "player": "DJ Moore",
-     "status": "No designation (knee): added Thursday, limited; expected to start"
+     "status": "Active (knee): added Thursday as limited, no designation"
     }
    ]
   }

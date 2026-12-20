@@ -1,5 +1,5 @@
 {
- "label": "NFL Week 15 \u00b7 Sunday Dec 20, 2026",
+ "label": "NFL Week 15 · Sunday Dec 20, 2026",
  "week": 15,
  "season": 2026,
  "date": "2026-12-20",
@@ -1696,7 +1696,7 @@
    },
    "notes": [
     "Malik Willis starts for Miami: activated off injured reserve Saturday with no injury designation, ahead of Kyle McCord. He has 206 Dolphins passes this season but has not played since Week 9.",
-    "Packers TE Tucker Kraft tore his MCL in Week 14 (NBC Sports) and is out. Dolphins RB Ollie Gordon II (ankle) is questionable.",
+    "Packers TE Tucker Kraft tore his MCL in Week 14 (NBC Sports) and is out. Dolphins RB Ollie Gordon II (ankle), officially questionable, is not expected to play (Ian Rapoport, Sunday morning), so Kaytron Allen and Jaylen Wright carry the load as they did in Week 14.",
     "Cold with a chance of light snow or a rain/snow mix in Green Bay: lean away from receiving-yard overs, especially secondary targets."
    ],
    "sources": [
@@ -1735,6 +1735,10 @@
     {
      "label": "Kraft MCL tear: NBC Sports Week 15 injury report",
      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed"
+    },
+    {
+     "label": "Ollie Gordon not expected to play, per Rapoport (NBC Sports, Dec 20)",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/ollie-gordon-ankle-not-expected-to-play-vs-gb"
     }
    ],
    "qb_names": {
@@ -1744,7 +1748,13 @@
     "MarShawn Lloyd": "3 snaps in his last game (Week 12) and none since; the sim overstates his role now Josh Jacobs is back.",
     "Kaleb Johnson": "2 snaps in Week 14 with Josh Jacobs back; the sim still counts the weeks Jacobs missed.",
     "Chris Brooks": "Used on passing downs with one or two carries a game since Josh Jacobs returned; the sim overstates his touchdown chance."
-   }
+   },
+   "out_names": [
+    [
+     "Ollie Gordon II",
+     "MIA"
+    ]
+   ]
   },
   "JAX_HOU": {
    "market": {
@@ -7726,7 +7736,7 @@
    },
    "notes": [
     "Kedon Slovis makes his second start for Arizona (Mike LaFleur, Dec 16); Carson Beck (back) is questionable as the backup. Slovis has 34 passes for the Cardinals, so Cardinals numbers are low confidence: game lines and Cardinals player calls are held.",
-    "Cardinals RB Jeremiyah Love (ankle) is questionable; local reports on Dec 16 said he was expected back against the Jets.",
+    "Cardinals RB Jeremiyah Love (ankle) was not activated from injured reserve and is ruled out (NBC Sports, Dec 19), so Tyler Allgeier stays the lead back.",
     "Prices for this game were read Saturday evening (BetSharp updated 5:20 PM ET); yardage lines are left out because they could not be read cleanly."
    ],
    "sources": [
@@ -7753,7 +7763,17 @@
     {
      "label": "Love expected back: AZFamily (Dec 16)",
      "url": "https://www.azfamily.com/2026/12/16/cardinals-start-slovis-quarterback-rookie-jeremiyah-love-expected-back-vs-jets/"
+    },
+    {
+     "label": "Jeremiyah Love not activated, ruled out (NBC Sports, Dec 19)",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/jeremiyah-love-not-activated-ruled-out-for-sunday"
     }
+   ],
+   "out_names": [
+    [
+     "Jeremiyah Love",
+     "ARI"
+    ]
    ]
   },
   "DAL_LA": {

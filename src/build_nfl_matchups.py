@@ -68,7 +68,7 @@ def agreements(O):
             for p in ps:
                 for k, h in p['lines'].items():
                     ln = h['line']
-                    if p['similar'][k]['n'] < 3 or p['adj'].get(k) is None:
+                    if k not in p['similar'] or p['similar'][k]['n'] < 3 or p['adj'].get(k) is None:   # e.g. a WR's rushing line: not on his card
                         continue
                     vals = [('season', p['season'][k]), ('last 4', p['last4'][k]), ('adjusted', p['adj'][k]),
                             ('similar D', p['similar'][k]['avg'])]

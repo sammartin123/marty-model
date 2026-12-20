@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-20",
+ "headline": "Bengals at Panthers has the highest total on the board (55.5) and the softest spots for the offense: Carolina has allowed the most touchdowns to running backs this season and ranks last in receiving yards to wide receivers over the last four games, good for Chase Brown and Ja'Marr Chase on a dry, 50F afternoon.",
+ "dek": "Dallas ranks 30th or worse against quarterbacks and wide receivers and 31st in rushing yards to backs, a good draw for the Rams and Blake Corum (121 rushing yards a game over his last four, line 96.5). Going the other way, the Rams have allowed the fourth-fewest fantasy points to wide receivers and the second-fewest to tight ends, a tough spot for CeeDee Lamb (line 90.5). Tennessee has allowed the most fantasy points to quarterbacks all season and over the last four, though the Colts' quarterback production ranks last. Atlanta ranks 31st against running backs for Jacory Croskey-Merritt, and Green Bay is 30th or worse in rushing yards to backs, where Kaytron Allen and Jaylen Wright split Miami's work with Ollie Gordon II not expected to play. Arizona is without Jeremiyah Love, Tampa Bay without Bucky Irving, and Jahmyr Gibbs is back for Detroit. Every outdoor game is dry; Green Bay is the cold one at 37F with a 23% chance of light rain or snow, down from Saturday.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Saturday Dec 19): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Late changes run into the projections: Ollie Gordon II (MIA) is not expected to play (Ian Rapoport, Sunday morning) and Jeremiyah Love (ARI) was not activated from injured reserve, so both are treated as out. Role-change flags: Kaytron Allen and Jaylen Wright (MIA), Raheim Sanders (CLE), Sean Tucker (TB) and Woody Marks (HOU); their season averages come from smaller roles than today's.",
+  "Lines are the latest found with the book and quote date. Yardage lines are DraftKings (Dec 19) from the Saturday slate, plus Tony Pollard's FanDuel rushing line (Dec 19 evening). Anytime TD prices are the best found from a named US sportsbook on Dec 19; older ones show as Old price. Game lines are bet365 (Dec 18 or 19) except Bengals-Panthers (DraftKings). Lines quoted without a named book are left off.",
+  "Starting quarterbacks, injury statuses and model projections come from the Week 15 slate rerun Sunday morning. Inactives come out 90 minutes before kickoff (11:30 AM ET for the early games), after this sheet was built. Low-confidence quarterbacks: Quinn Ewers (JAX) and Kedon Slovis (ARI), both starters with few passes for their team.",
+  "Weather is the National Weather Service forecast for the kickoff window as read by FF Beacon at 8:45 AM ET Sunday. Sports Betting Dime's Sunday table runs colder and wetter for Green Bay, Pittsburgh and Nashville than the NWS; the NWS figures are used. The Houston and Arizona roof positions were not announced; it is mild and dry outside both."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 19)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Ollie Gordon not expected to play, per Rapoport (NBC Sports, Dec 20)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/ollie-gordon-ankle-not-expected-to-play-vs-gb"
+  },
+  {
+   "label": "Dolphins backfield and Willis start (Sportswire Miami via Yahoo, Dec 19)",
+   "url": "https://sports.yahoo.com/nfl/articles/malik-willis-returns-starter-dolphins-001600730.html"
+  },
+  {
+   "label": "Packers vs. Dolphins: who's in, who's out (Packers Wire via Yahoo, Dec 20)",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-whos-whos-131503271.html"
+  },
+  {
+   "label": "Jeremiyah Love not activated, ruled out (NBC Sports, Dec 19)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/jeremiyah-love-not-activated-ruled-out-for-sunday"
+  },
+  {
+   "label": "T.J. Hockenson expected to play, per Pelissero (RotoWire, Dec 20)",
+   "url": "https://www.rotowire.com/football/headlines/tj-hockenson-injury-expected-to-play-sunday-night-654170"
+  },
+  {
+   "label": "Hockenson status (The Big Lead via Yahoo, Dec 20)",
+   "url": "https://sports.yahoo.com/nfl/articles/t-j-hockenson-injury-reveals-114846772.html"
+  },
+  {
+   "label": "Week 15 injury report, all games (NFL.com)",
+   "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+  },
+  {
+   "label": "Saturday news roundup (NFL.com, Dec 19)",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-19"
+  },
+  {
+   "label": "Week 15 inactives watch (ESPN, Dec 18)",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
+  },
+  {
+   "label": "Tony Pollard rushing line, FanDuel (FanDuel Research, Dec 19)",
+   "url": "https://www.fanduel.com/research/3-best-nfl-player-props-for-week-15-sunday"
+  },
+  {
+   "label": "Kickoff forecasts, National Weather Service (FF Beacon, read Dec 20 8:45 AM ET)",
+   "url": "https://ffbeacon.com/season/weather"
+  },
+  {
+   "label": "Dolphins at Packers forecast (NFLWeather, Dec 20)",
+   "url": "https://www.nflweather.com/games/2026/week-15/dolphins-at-packers"
+  },
+  {
+   "label": "Sunday weather reports (Sports Betting Dime, Dec 20)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/weather-reports-sunday-forecasts-before-betting-dec-20/"
+  }
+ ],
+ "games": {
+  "CIN_CAR": {
+   "lines": [],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 50F at kickoff, sunny, southwest wind 7 mph (gusts 16), 0% precipitation. Sports Betting Dime (Sun morning) has mid-50s and under 10% rain.",
+   "wx_tag": "Dry",
+   "news": [
+    "Joe Burrow (ribs) is good to go. Bengals RB Samaje Perine (hip) is questionable after missing practice; Chase Brown gets more work if he sits. Panthers TE Darren Waller (knee) is doubtful, officially a game-time decision, with Tommy Tremble expected to start."
+   ],
+   "status": [
+    {
+     "player": "Samaje Perine",
+     "status": "Questionable (hip), no practice all week"
+    },
+    {
+     "player": "Darren Waller",
+     "status": "Doubtful (knee), game-time decision"
+    }
+   ]
+  },
+  "MIA_GB": {
+   "lines": [],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 37F at kickoff (feels like 31), west wind 8 mph (gusts 22), 23% chance of light rain with 0.00 in. expected. NFLWeather (Sun) also has 23% at kickoff, mixing to a chance of snow in the third quarter. That is lower than Saturday's 40 to 57%. Sports Betting Dime has low-to-mid 20s with snow squalls, which no other source shows.",
+   "wx_tag": "Cold",
+   "news": [
+    "Malik Willis starts for Miami against his old team (activated from injured reserve Saturday, no designation). Dolphins RB Ollie Gordon II (ankle) is not expected to play (Ian Rapoport, Sunday morning), so Kaytron Allen and Jaylen Wright split the backfield again, as in Week 14. Packers RB Josh Jacobs has no designation and will play; TE Tucker Kraft is out for the season (MCL), so Jonnu Smith steps in."
+   ],
+   "status": [
+    {
+     "player": "Ollie Gordon II",
+     "status": "Not expected to play (ankle), per Rapoport"
+    },
+    {
+     "player": "Josh Jacobs",
+     "status": "Will play (finger, quad, illness), no designation"
+    }
+   ],
+   "role": [
+    {
+     "player": "Kaytron Allen",
+     "note": "Role change: shares the lead job with Ollie Gordon II out for a second straight game. He had 15 carries in Week 14; before that he was a backup (0 to 4 carries a game)."
+    },
+    {
+     "player": "Jaylen Wright",
+     "note": "Role change: shares the backfield with Ollie Gordon II out. His averages come mostly from a backup role (2 to 5 carries a game before Week 14's 9)."
+    }
+   ]
+  },
+  "JAX_HOU": {
+   "lines": [],
+   "weather": "NRG Stadium has a retractable roof and no source states its position; outside it is mild and dry, so conditions are neutral either way.",
+   "wx_tag": "Roof",
+   "news": [
+    "Quinn Ewers starts for Jacksonville with Trevor Lawrence (concussion) out. Bhayshul Tuten (ankle, foot) and WR Parker Washington (shoulder) are off the report and play. Texans TE Marlin Klein (concussion) is out; Woody Marks leads Houston's backfield."
+   ],
+   "status": [
+    {
+     "player": "Parker Washington",
+     "status": "Will play (shoulder), off the injury report"
+    }
+   ],
+   "role": [
+    {
+     "player": "Woody Marks",
+     "note": "Role change: lead back with David Montgomery on season-ending injured reserve. Most of his averages come from sharing the work."
+    }
+   ]
+  },
+  "CLE_NYG": {
+   "lines": [],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 41F (feels like 35), sunny, west wind 9 mph (gusts 16), 0% precipitation. Sports Betting Dime has upper 30s with a 20% chance of sleet or sprinkles and gusts to 26.",
+   "wx_tag": "Dry",
+   "news": [
+    "Browns RB Quinshon Judkins (concussion) is out again. Raheim Sanders took 24 carries in Week 14 and is expected to handle most of the ground work, with Dylan Sampson in the passing game. WR Denzel Boston is questionable but cleared the concussion protocol and practised Friday. Giants WR Darnell Mooney is out."
+   ],
+   "status": [
+    {
+     "player": "Denzel Boston",
+     "status": "Questionable (quad), cleared concussion protocol, likely to play"
+    }
+   ],
+   "role": [
+    {
+     "player": "Raheim Sanders",
+     "note": "Role change: lead back with Quinshon Judkins out for a second straight game. Most of his season sample is Week 14's 24 carries; before that he barely played."
+    }
+   ]
+  },
+  "BAL_PIT": {
+   "lines": [],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 42F (feels like 36), partly sunny, southwest wind 12 mph (gusts 21), 3% precipitation. Sports Betting Dime has low 30s with a 40% chance of snow showers, which the NWS read does not show.",
+   "wx_tag": "Dry",
+   "news": [
+    "Jacoby Brissett starts for Baltimore and Mason Rudolph for Pittsburgh. Ravens WR Devontez Walker is out. Steelers K Chris Boswell (back) is questionable, with Michael Badgley signed as cover."
+   ],
+   "status": []
+  },
+  "NO_TB": {
+   "lines": [],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 64F, partly sunny, northeast wind 6 mph (gusts 10), 0% precipitation.",
+   "wx_tag": "Dry",
+   "news": [
+    "Spencer Rattler starts for New Orleans with Tyler Shough (shoulder) out; Saints WR Barion Brown is also out. Bucs RB Bucky Irving (ankle, personal) is out, so Sean Tucker leads with Josh Williams, and the offensive coordinator called the rotation fluid."
+   ],
+   "status": [],
+   "role": [
+    {
+     "player": "Sean Tucker",
+     "note": "Role change: leads the backfield with Bucky Irving out. Irving had 15 to 30 carries a game through Week 14; Tucker's averages come from a backup role (4 carries in Week 14)."
+    }
+   ]
+  },
+  "IND_TEN": {
+   "lines": [
+    {
+     "player": "Tony Pollard",
+     "stat": "rushing yards",
+     "line": 76.5,
+     "side": "under",
+     "price": -114,
+     "book": "FanDuel (Dec 19 evening, via FanDuel Research)"
+    }
+   ],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 54F, sunny, southwest wind 10 mph (gusts 18), 0% precipitation. Sports Betting Dime has overcast skies and a 35% chance of second-half rain, which the NWS read does not show.",
+   "wx_tag": "Dry",
+   "news": [
+    "Anthony Richardson Sr. starts for Indianapolis and Cam Ward for Tennessee. Colts TEs Drew Ogletree and Will Mallory (injured reserve) are out; Sean McKeon was elevated. Titans RB Tony Pollard carries no game status."
+   ],
+   "status": []
+  },
+  "ATL_WAS": {
+   "lines": [],
+   "weather": "Latest forecast (National Weather Service via FF Beacon, read Sun Dec 20 8:45 AM ET): 46F (feels like 42), mostly sunny, southwest wind 7 mph (gusts 13), 1% precipitation.",
+   "wx_tag": "Dry",
+   "news": [
+    "Andy Dalton starts for Atlanta per the depth chart. Commanders WR Antonio Williams (knee) is questionable after a full Friday practice, calling it a pain-tolerance call; WR Dyami Brown is out, and Brandon Aiyuk will not debut."
+   ],
+   "status": [
+    {
+     "player": "Antonio Williams",
+     "status": "Questionable (knee), full practice Friday"
+    }
+   ]
+  },
+  "NYJ_ARI": {
+   "lines": [],
+   "weather": "State Farm Stadium has a retractable roof and no source states its position; outside it is clear and mild, so conditions are neutral either way.",
+   "wx_tag": "Roof",
+   "news": [
+    "Kedon Slovis makes his second start for Arizona; Carson Beck (back) is questionable as the backup. Cardinals RB Jeremiyah Love (ankle) was not activated from injured reserve and is out, so Tyler Allgeier stays the lead back (50 carries over the last two games)."
+   ],
+   "status": []
+  },
+  "DAL_LA": {
+   "lines": [],
+   "weather": "SoFi Stadium has a fixed roof: indoor conditions.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Cowboys TE Jake Ferguson (knee, ankle) is questionable after limited practices all week and could see less work than usual in his first game back. WR KaVontae Turpin (toe) is questionable. Rams edge Myles Garrett (knee) is questionable."
+   ],
+   "status": [
+    {
+     "player": "Jake Ferguson",
+     "status": "Questionable (knee, ankle), limited all week, may be eased in"
+    }
+   ]
+  },
+  "DEN_LV": {
+   "lines": [],
+   "weather": "Allegiant Stadium is a fixed-roof dome: indoor conditions.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Raiders TE Brock Bowers (ankle) will play and should see more snaps than last week (Klint Kubiak). WR Jack Bech (concussion, neck) is questionable after missing practice. Broncos OLB Jonathon Cooper is out."
+   ],
+   "status": [
+    {
+     "player": "Brock Bowers",
+     "status": "Will play (ankle), more snaps expected"
+    },
+    {
+     "player": "Jack Bech",
+     "status": "Questionable (concussion, neck), no practice"
+    }
+   ]
+  },
+  "DET_MIN": {
+   "lines": [],
+   "weather": "U.S. Bank Stadium has a fixed roof: indoor conditions.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Jahmyr Gibbs (ankle) is back for Detroit, and with Isiah Pacheco and Sione Vaki (concussion) both out he should carry a full load. WR DeAndre Carter is out. Vikings TE T.J. Hockenson (chest, illness) is questionable but expected to play (Tom Pelissero and Ian Rapoport, Sunday morning). Kirk Cousins starts for Minnesota."
+   ],
+   "status": [
+    {
+     "player": "T.J. Hockenson",
+     "status": "Questionable (chest, illness), expected to play"
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "status": "Will play (ankle), back after missing Week 14"
+    }
+   ]
+  }
+ }
+}

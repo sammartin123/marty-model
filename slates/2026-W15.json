@@ -915,11 +915,21 @@
     {
      "label": "Kickoff forecast cross-check: RotoWire weather",
      "url": "https://www.rotowire.com/football/weather.php"
+    },
+    {
+     "label": "Panthers inactives, Waller out (Joe Person via RotoBaller, Dec 20 11:35 AM ET); Perine active (Mike Petraglia, 11:32 AM ET)",
+     "url": "https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789"
     }
    ],
    "hold_players": {
     "Trevor Etienne": "No snaps since Week 12 and about 10% before that; the sim overstates his role."
-   }
+   },
+   "out_names": [
+    [
+     "Darren Waller",
+     "CAR"
+    ]
+   ]
   },
   "MIA_GB": {
    "market": {
@@ -1739,6 +1749,10 @@
     {
      "label": "Ollie Gordon not expected to play, per Rapoport (NBC Sports, Dec 20)",
      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/ollie-gordon-ankle-not-expected-to-play-vs-gb"
+    },
+    {
+     "label": "Dolphins inactives: Ollie Gordon II, MarShawn Lloyd (Schefter and Cameron Wolfe via RotoBaller, Dec 20 11:34 AM ET)",
+     "url": "https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789"
     }
    ],
    "qb_names": {
@@ -1752,6 +1766,10 @@
    "out_names": [
     [
      "Ollie Gordon II",
+     "MIA"
+    ],
+    [
+     "MarShawn Lloyd",
      "MIA"
     ]
    ]
@@ -2710,7 +2728,17 @@
     {
      "label": "Outside conditions: footballdb weather",
      "url": "https://www.footballdb.com/games/weather.html"
+    },
+    {
+     "label": "Texans inactives: Kayshon Boutte (Texans official post via RotoBaller, Dec 20 11:31 AM ET)",
+     "url": "https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789"
     }
+   ],
+   "out_names": [
+    [
+     "Kayshon Boutte",
+     "HOU"
+    ]
    ]
   },
   "CLE_NYG": {
@@ -4480,7 +4508,21 @@
     {
      "label": "Kickoff forecast cross-check: RotoWire weather",
      "url": "https://www.rotowire.com/football/weather.php"
+    },
+    {
+     "label": "Steelers vs Ravens inactives (Steelers Depot, Dec 20 11:35 AM)",
+     "url": "https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/"
     }
+   ],
+   "out_names": [
+    [
+     "Eli Heidenreich",
+     "PIT"
+    ],
+    [
+     "Kaden Wetjen",
+     "PIT"
+    ]
    ]
   },
   "NO_TB": {

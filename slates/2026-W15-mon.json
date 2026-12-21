@@ -1,0 +1,293 @@
+{
+ "label": "NFL Week 15 \u00b7 Monday Dec 21, 2026",
+ "week": 15,
+ "season": 2026,
+ "date": "2026-12-21",
+ "td_note": "Anytime TD prices are from named US sportsbooks on game day (Mon Dec 21): FanDuel via Bleacher Nation, and DraftKings via SI and BettingPros. Novig and Polymarket prices are not used. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 20, via VegasInsider), checked against DraftKings on Monday morning (via SI). Yardage lines are DraftKings (Dec 21, via SI) and are projections only.",
+ "games": {
+  "NE_KC": {
+   "market": {
+    "spread_home": -10.5,
+    "total": 37.5,
+    "ml_home": -650,
+    "ml_away": 475,
+    "book": "bet365 (Dec 20, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 21, via SI)",
+      "spread_home": -10.5,
+      "total": 37.5,
+      "ml_home": -597,
+      "ml_away": 444
+     },
+     {
+      "book": "FanDuel (Dec 20, via VegasInsider)",
+      "spread_home": -10.5,
+      "total": 36.5,
+      "ml_home": -620,
+      "ml_away": 460
+     },
+     {
+      "book": "BetMGM (Dec 20, via VegasInsider)",
+      "spread_home": -10.5,
+      "total": 37.0,
+      "ml_home": -625,
+      "ml_away": 475
+     },
+     {
+      "book": "Caesars (Dec 20, via VegasInsider)",
+      "spread_home": -11.0,
+      "total": 37.0,
+      "ml_home": -675,
+      "ml_away": 450
+     }
+    ]
+   },
+   "td_odds": {
+    "Kenneth Walker III": {
+     "price": -165,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       -165,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Rhamondre Stevenson": {
+     "price": 165,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       165,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Travis Kelce": {
+     "price": 235,
+     "book": "DraftKings",
+     "all": [
+      [
+       "FanDuel",
+       230,
+       "2026-12-21"
+      ],
+      [
+       "DraftKings",
+       235,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Josh Downs": {
+     "price": 240,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       240,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Rashee Rice": {
+     "price": 260,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       260,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Emmett Johnson": {
+     "price": 500,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       500,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Cyrus Allen": {
+     "price": 550,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       550,
+       "2026-12-21"
+      ],
+      [
+       "DraftKings",
+       550,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Xavier Worthy": {
+     "price": 600,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       600,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Noah Gray": {
+     "price": 600,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       600,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Romeo Doubs": {
+     "price": 650,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       650,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Mack Hollins": {
+     "price": 650,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       650,
+       "2026-12-21"
+      ]
+     ]
+    },
+    "Hunter Henry": {
+     "price": 650,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       650,
+       "2026-12-21"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Kenneth Walker III": [
+     {
+      "stat": "rush",
+      "line": 89.5,
+      "book": "DraftKings (12-21)"
+     }
+    ],
+    "Rhamondre Stevenson": [
+     {
+      "stat": "recs",
+      "line": 2.5,
+      "over": -149,
+      "book": "DraftKings (12-21)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Mostly cloudy, mild and very windy",
+    "precip": 0,
+    "wind": "S 20 to 21 mph, gusts over 30",
+    "rain_flag": false,
+    "temp_f": 56,
+    "note": "Kansas City (GEHA Field at Arrowhead Stadium, outdoors). Kickoff-time forecasts for 8:15 PM ET (7:15 PM local): 54F, mostly cloudy, S wind 20 mph, 0% precipitation (FootballDB, updated Dec 20, 11:20 PM ET); 56F, clouds, S wind 21 mph, 0% rain (OverUnderWeather); 58F with gusts over 30 mph (The Big Lead, Dec 20). KCTV5 (Dec 21, 6:24 AM CT) calls for near-record warmth and wind. No full hourly table for the game window could be read, so the kickoff-hour figures stand in for it.",
+    "effect": "Sustained wind of 20 mph or more is a real factor: steer away from deep passing and receiving-yard overs, and expect kicking to be harder. The sim applies the full measured wind effect (15+ mph). No rain, and it is too warm for the cold effect."
+   },
+   "wx_model": {
+    "pass_mult": 0.971,
+    "cr_mult": 0.948,
+    "td_shift": -0.12,
+    "fg_shift": -0.1
+   },
+   "out_names": [
+    [
+     "TreVeyon Henderson",
+     "NE"
+    ]
+   ],
+   "notes": [
+    "Tommy DeVito (chest/ribs, questionable, limited all week) is expected to start his fourth game for New England in place of Drake Maye (fibula, out); seventh-round rookie Behren Morton is next up if he cannot go. Patrick Mahomes (hamstring) practiced fully all week and Andy Reid expects no limits.",
+    "Patriots RB TreVeyon Henderson was downgraded to out (illness) on Saturday. He has not played since Week 6, so the backfield stays Rhamondre Stevenson's with Corey Kiner behind him. WR DeMario Douglas (ankle/hip) is questionable after three limited practices and may not be decided until inactives; if he sits, Mack Hollins, Efton Chism III and Kyle Williams pick up the snaps.",
+    "Wind is the story: sustained southerly wind around 20 mph with gusts over 30 at kickoff. The total has dropped from 39.5 to 37.5 (36.5 at DraftKings and FanDuel on Sunday) while the spread has held at Kansas City -10.5."
+   ],
+   "sources": [
+    {
+     "label": "Game lines by book incl. bet365 (VegasInsider, Dec 20)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-15-odds-2026/"
+    },
+    {
+     "label": "DraftKings game lines, Monday (SI, Dec 21)",
+     "url": "https://www.si.com/betting/patriots-vs-chiefs-score-prediction-for-nfl-week-15-can-kc-cover-big-spread-01ma3jqbt1ar"
+    },
+    {
+     "label": "FanDuel anytime TD prices (Bleacher Nation, Dec 21)",
+     "url": "https://www.bleachernation.com/betting/2026/12/21/pats-chiefs-td-odds/"
+    },
+    {
+     "label": "DraftKings Kelce TD, Stevenson receptions, Walker rushing (SI, Dec 21)",
+     "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-today-how-to-bet-patriots-vs-chiefs-on-monday-night-football-in-nfl-week-15-2026"
+    },
+    {
+     "label": "DraftKings TD prices, Cyrus Allen snaps (BettingPros, Dec 21)",
+     "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-anytime-first-td-scorers-week-15-2026/"
+    },
+    {
+     "label": "Patriots injury report, Henderson downgraded to out (Dec 20)",
+     "url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs"
+    },
+    {
+     "label": "Chiefs Week 15 injury report (Dec 19)",
+     "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
+    },
+    {
+     "label": "DeVito expected to play, Henderson out (Dec 21)",
+     "url": "https://wire.report/article/patriots-qb-tommy-devito-expected-to-play-vs-chiefs-rb-treve-2026-12-21"
+    },
+    {
+     "label": "Douglas questionable, outlook (RotoWire, Dec 20)",
+     "url": "https://www.rotowire.com/football/headlines/demario-douglas-injury-questionable-to-play-kansas-city-654051"
+    },
+    {
+     "label": "Mahomes hamstring, Reid expects no limits (KCTV5, Dec 17)",
+     "url": "https://www.kctv5.com/2026/12/17/chiefs-expect-mahomes-be-unimpacted-by-hamstring-injury-against-patriots/"
+    },
+    {
+     "label": "Kickoff forecast (FootballDB, updated Dec 20, 11:20 PM ET)",
+     "url": "https://www.footballdb.com/games/weather.html"
+    },
+    {
+     "label": "Kickoff forecast (OverUnderWeather)",
+     "url": "https://overunderweather.com/nfl/stadium-weather/arrowhead-stadium"
+    },
+    {
+     "label": "Week 15 weather report, wind gusts over 30 mph (The Big Lead, Dec 20)",
+     "url": "https://www.thebiglead.com/nfl-weather-report-week-15-chiefs-patriots-extreme-winds/"
+    },
+    {
+     "label": "KCTV5 weather: warm and windy (Dec 21)",
+     "url": "https://www.kctv5.com/video/2026/12/21/hold-your-hats-tailgates-if-youre-heading-chiefs-game/"
+    }
+   ]
+  }
+ }
+}

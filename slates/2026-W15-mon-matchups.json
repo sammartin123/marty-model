@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-21",
+ "headline": "Kansas City allows the fewest points to wide receivers and the fewest passing touchdowns, so in a 20 mph wind New England's opening is Hunter Henry: the Chiefs rank 29th in catches allowed to tight ends.",
+ "dek": "Going the other way, New England has been soft against running backs lately: 31st in fantasy points allowed to backs over the last four games and 30th in receiving yards allowed to them, against a Chiefs backfield that ranks fourth in fantasy points this season. Travis Kelce leads a tight end group that ranks second in yards, but the Patriots have held tight ends to the eighth fewest yards. New England ranks 27th in yards allowed to receivers on the season but 15th over the last four. With wind gusting past 30 mph the total has fallen to 37.5.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Sunday Dec 20): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play. The free fantasy sites either publish only their own ratings or put the full table behind a paywall.",
+  "Positions come from nflverse. A player who moves around (a slot receiver listed as a running back, a move tight end) is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. The Walker rushing line came with only the under price. Covers also had Kelce and Josh Downs over 3.5 receptions at -155 and VSiN had DeVito over 159.5 passing yards at -105, but neither named a sportsbook, so they are left off.",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run this morning (Mon Dec 21), with Monday news layered on top. Inactives are not out yet: they come about 90 minutes before the 8:15 PM ET kickoff, and DeMario Douglas is the one to watch."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 20)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Game lines by book incl. bet365 (VegasInsider, Dec 20)",
+   "url": "https://www.vegasinsider.com/nfl/nfl-week-15-odds-2026/"
+  },
+  {
+   "label": "DraftKings game lines, Monday (SI, Dec 21)",
+   "url": "https://www.si.com/betting/patriots-vs-chiefs-score-prediction-for-nfl-week-15-can-kc-cover-big-spread-01ma3jqbt1ar"
+  },
+  {
+   "label": "FanDuel anytime TD prices (Bleacher Nation, Dec 21)",
+   "url": "https://www.bleachernation.com/betting/2026/12/21/pats-chiefs-td-odds/"
+  },
+  {
+   "label": "DraftKings Kelce TD, Stevenson receptions, Walker rushing (SI, Dec 21)",
+   "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-today-how-to-bet-patriots-vs-chiefs-on-monday-night-football-in-nfl-week-15-2026"
+  },
+  {
+   "label": "DraftKings TD prices, Cyrus Allen snaps (BettingPros, Dec 21)",
+   "url": "https://www.bettingpros.com/articles/patriots-vs-chiefs-nfl-monday-night-football-anytime-first-td-scorers-week-15-2026/"
+  },
+  {
+   "label": "Patriots injury report, Henderson downgraded to out (Dec 20)",
+   "url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs"
+  },
+  {
+   "label": "Chiefs Week 15 injury report (Dec 19)",
+   "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
+  },
+  {
+   "label": "DeVito expected to play, Henderson out (Dec 21)",
+   "url": "https://wire.report/article/patriots-qb-tommy-devito-expected-to-play-vs-chiefs-rb-treve-2026-12-21"
+  },
+  {
+   "label": "Douglas questionable, outlook (RotoWire, Dec 20)",
+   "url": "https://www.rotowire.com/football/headlines/demario-douglas-injury-questionable-to-play-kansas-city-654051"
+  },
+  {
+   "label": "Mahomes hamstring, Reid expects no limits (KCTV5, Dec 17)",
+   "url": "https://www.kctv5.com/2026/12/17/chiefs-expect-mahomes-be-unimpacted-by-hamstring-injury-against-patriots/"
+  },
+  {
+   "label": "Kickoff forecast (FootballDB, updated Dec 20, 11:20 PM ET)",
+   "url": "https://www.footballdb.com/games/weather.html"
+  },
+  {
+   "label": "Kickoff forecast (OverUnderWeather)",
+   "url": "https://overunderweather.com/nfl/stadium-weather/arrowhead-stadium"
+  },
+  {
+   "label": "Week 15 weather report, wind gusts over 30 mph (The Big Lead, Dec 20)",
+   "url": "https://www.thebiglead.com/nfl-weather-report-week-15-chiefs-patriots-extreme-winds/"
+  },
+  {
+   "label": "KCTV5 weather: warm and windy (Dec 21)",
+   "url": "https://www.kctv5.com/video/2026/12/21/hold-your-hats-tailgates-if-youre-heading-chiefs-game/"
+  },
+  {
+   "label": "Douglas questionable, the overlooked concern (NESN, Dec 20)",
+   "url": "https://nesn.com/new-england-patriots/news/patriots-overlooked-injury-concern-could-loom-large-against-chiefs/05ab9a3f3987fbffc8995a3d"
+  },
+  {
+   "label": "Walker since his return, Morton next up (NBC Boston, Dec 17)",
+   "url": "https://www.nbcboston.com/news/local/patrick-mahomes-stats-patriots-week-15-kenneth-walker/4065624/"
+  }
+ ],
+ "games": {
+  "NE_KC": {
+   "lines": [
+    {
+     "player": "Kenneth Walker III",
+     "stat": "rushing yards",
+     "line": 89.5,
+     "side": "under",
+     "price": -115,
+     "book": "DraftKings (Dec 21, via SI)"
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "stat": "receptions",
+     "line": 2.5,
+     "side": "over",
+     "price": -149,
+     "book": "DraftKings (Dec 21, via SI)"
+    }
+   ],
+   "weather": "Read Mon Dec 21 morning: 54 to 58F at kickoff, mostly cloudy, 0% rain, south wind 20 to 21 mph with gusts over 30 (FootballDB, OverUnderWeather, The Big Lead). KCTV5 calls for near-record warmth and a windy evening. Sustained wind over 15 mph has cut passing yards about 9% and touchdowns about 8% in our measurements, and gusts this strong make long kicks harder.",
+   "wx_tag": "Wind",
+   "news": [
+    "Tommy DeVito (chest/ribs) is expected to start despite being questionable and limited all week (Dec 21 reports); he did not throw at Thursday's practice per Covers. Behren Morton, a seventh-round rookie with three career snaps, is next up. Drake Maye (fibula) is out but traveled with the team.",
+    "Patrick Mahomes hurt his hamstring scrambling late in the loss to Cincinnati but practiced fully all week; Andy Reid expects no limits. He has five turnovers when pressured over the last two games (NBC Boston).",
+    "TreVeyon Henderson was downgraded to out (illness) on Saturday; he has not played since Week 6, so nothing changes in New England's backfield. DeMario Douglas (ankle/hip) is a game-time decision after three limited practices.",
+    "Kenneth Walker III has 119 rushing yards at 3.0 a carry over his last two games since returning from a groin injury (NBC Boston); DraftKings has his rushing line at 89.5. Cyrus Allen played a career-high 52% of snaps last week (BettingPros).",
+    "Chiefs questionables are all on defense or the line: LB Jeff Bassa, OL Jaylon Moore, DTs Omarr Norman-Lott and Bryson Eason, CB L'Jarius Sneed. No Kansas City skill player is on the report."
+   ],
+   "status": [
+    {
+     "player": "Tommy DeVito",
+     "status": "Questionable (chest/ribs), expected to start"
+    },
+    {
+     "player": "DeMario Douglas",
+     "status": "Questionable (ankle/hip), game-time decision"
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "status": "Out (illness), downgraded Saturday"
+    }
+   ],
+   "role": [
+    {
+     "player": "Tommy DeVito",
+     "note": "Role change: starter since Week 12 in place of Drake Maye, so his season average includes two relief appearances. As a starter he has thrown for 188, 265 and 163 yards; use the last-4 column and the model's projection, not the season line."
+    }
+   ]
+  }
+ }
+}

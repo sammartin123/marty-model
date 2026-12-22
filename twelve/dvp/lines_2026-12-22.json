@@ -1,0 +1,382 @@
+{
+ "games": {
+  "TOR@WSH": "Raptors at Wizards, 7:00 PM ET",
+  "DET@OKC": "Pistons at Thunder, 8:00 PM ET",
+  "DAL@GS": "Mavericks at Warriors, 10:30 PM ET"
+ },
+ "lines": {
+  "Immanuel Quickley": {
+   "pts": {
+    "line": 19.5,
+    "book": "DraftKings (Dec 22)",
+    "o": null,
+    "u": -115
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "DraftKings (Dec 22)",
+    "o": -140,
+    "u": null
+   }
+  },
+  "Anthony Davis": {
+   "pts": {
+    "line": 23.5,
+    "book": "DraftKings (Dec 22)",
+    "o": -108,
+    "u": -107
+   },
+   "reb": {
+    "line": 11.5,
+    "book": "DraftKings (Dec 22)",
+    "o": null,
+    "u": -138
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "BetMGM (Dec 22)",
+    "o": null,
+    "u": -120
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "DraftKings (Dec 22)",
+    "o": 139,
+    "u": null
+   }
+  },
+  "RJ Barrett": {
+   "pts": {
+    "line": 23.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -120
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "BetMGM (Dec 22)",
+    "o": null,
+    "u": -110
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 22)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Jakob Poeltl": {
+   "pts": {
+    "line": 10.5,
+    "book": "bet365 (Dec 22)",
+    "o": -112,
+    "u": null
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "FanDuel (Dec 22)",
+    "o": 102,
+    "u": null
+   },
+   "ast": {
+    "line": 1.5,
+    "book": "FanDuel (Dec 22)",
+    "o": 102,
+    "u": null
+   }
+  },
+  "Collin Murray-Boyles": {
+   "pts": {
+    "line": 13.5,
+    "book": "DraftKings (Dec 22)",
+    "o": null,
+    "u": 101
+   },
+   "reb": {
+    "line": 6.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -112
+   }
+  },
+  "Will Riley": {
+   "pts": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 22)",
+    "o": null,
+    "u": -110
+   },
+   "reb": {
+    "line": 2.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -150
+   }
+  },
+  "Jamal Shead": {
+   "pts": {
+    "line": 9.5,
+    "book": "FanDuel (Dec 22)",
+    "o": null,
+    "u": -118
+   },
+   "ast": {
+    "line": 6.5,
+    "book": "bet365 (Dec 22)",
+    "o": 102,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "Caesars (Dec 22)",
+    "o": -218,
+    "u": null
+   }
+  },
+  "Trae Young": {
+   "pts": {
+    "line": 17.5,
+    "book": "DraftKings (Dec 22)",
+    "o": null,
+    "u": -120
+   },
+   "ast": {
+    "line": 8.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -130
+   },
+   "fg3": {
+    "line": 2.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -160
+   }
+  },
+  "Bilal Coulibaly": {
+   "pts": {
+    "line": 5.5,
+    "book": "bet365 (Dec 22)",
+    "o": -105,
+    "u": null
+   },
+   "ast": {
+    "line": 0.5,
+    "book": "bet365 (Dec 22)",
+    "o": -125,
+    "u": null
+   }
+  },
+  "AJ Dybantsa": {
+   "pts": {
+    "line": 17.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -112
+   },
+   "reb": {
+    "line": 7.5,
+    "book": "BetMGM (Dec 22)",
+    "o": null,
+    "u": -140
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "FanDuel (Dec 22)",
+    "o": -154,
+    "u": null
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "DraftKings (Dec 22)",
+    "o": null,
+    "u": -182
+   }
+  },
+  "Ja'Kobe Walter": {
+   "pts": {
+    "line": 11.5,
+    "book": "bet365 (Dec 22)",
+    "o": -105,
+    "u": null
+   },
+   "reb": {
+    "line": 3.5,
+    "book": "bet365 (Dec 22)",
+    "o": -145,
+    "u": null
+   },
+   "ast": {
+    "line": 2.5,
+    "book": "bet365 (Dec 22)",
+    "o": null,
+    "u": -135
+   },
+   "fg3": {
+    "line": 1.5,
+    "book": "bet365 (Dec 22)",
+    "o": -180,
+    "u": null
+   }
+  },
+  "Allen Graves": {
+   "reb": {
+    "line": 5.5,
+    "book": "bet365 (Dec 22)",
+    "o": -125,
+    "u": null
+   },
+   "ast": {
+    "line": 0.5,
+    "book": "bet365 (Dec 22)",
+    "o": -230,
+    "u": null
+   },
+   "fg3": {
+    "line": 0.5,
+    "book": "bet365 (Dec 22)",
+    "o": -220,
+    "u": null
+   }
+  },
+  "Kyshawn George": {
+   "pts": {
+    "line": 14.5,
+    "book": "bet365 (Dec 22)",
+    "o": -120,
+    "u": null
+   }
+  },
+  "Jamison Battle": {
+   "fg3": {
+    "line": 1.5,
+    "book": "Fanatics (Dec 22)",
+    "o": -135,
+    "u": null
+   }
+  },
+  "Stephen Curry": {
+   "pts": {
+    "line": 25.5,
+    "book": "FanDuel (Dec 22)",
+    "o": -102,
+    "u": null
+   }
+  },
+  "Duncan Robinson": {
+   "fg3": {
+    "line": 3.5,
+    "book": "DraftKings (Dec 22)",
+    "o": 154,
+    "u": null
+   }
+  }
+ },
+ "status": {
+  "Kawhi Leonard": "Out (left knee surgery)",
+  "Scottie Barnes": "Out (right knee strain)",
+  "Trayce Jackson-Davis": "Out (left ankle sprain)",
+  "Jakob Poeltl": "Questionable (right oblique strain)",
+  "Jaden Bradley": "Out (G League assignment)",
+  "Justin Champagnie": "Out (right foot surgery)",
+  "Tristan Vukcevic": "Out (left hip impingement)",
+  "Jamir Watkins": "Out (left ACL surgery)",
+  "Tre Johnson": "Questionable (right knee bone bruise)",
+  "Will Riley": "Questionable (right toe soreness)",
+  "Cade Cunningham": "Out (right knee tendinopathy)",
+  "Jalen Duren": "Out (right hamstring injury management)",
+  "Taurean Prince": "Out (right knee arthroscopy)",
+  "Isaac Jones": "Out (G League two-way)",
+  "Ugonna Onyenso": "Out (G League two-way)",
+  "Ajay Mitchell": "Out (left torn ACL/MCL)",
+  "Alex Caruso": "Out (left ankle sprain)",
+  "Chet Holmgren": "Out (right knee injury recovery)",
+  "Jalen Williams": "Out (left ankle surgery)",
+  "Cason Wallace": "Out (left shoulder surgery)",
+  "Thomas Sorber": "Out (right knee surgery)",
+  "Jaylin Williams": "Questionable (low back spasms)",
+  "Kyrie Irving": "Out (left knee injury management)",
+  "Dereck Lively II": "Out (right foot surgery)",
+  "P.J. Washington": "Out (left fourth finger sprain)",
+  "Jett Howard": "Out (right knee sprain)",
+  "Tarik Biberovic": "Doubtful (right heel bursitis)",
+  "Naji Marshall": "Questionable (right shoulder stinger)",
+  "Tobi Lawal": "Questionable (G League two-way)",
+  "Sergio de Larrea": "Probable (right knee sprain)",
+  "Caleb Martin": "Available (right thumb splint)",
+  "Jimmy Butler III": "Out (right ACL surgery)",
+  "Moses Moody": "Out (left patellar tendon surgery)",
+  "Kristaps Porzingis": "Out (not with team)",
+  "Stephen Curry": "Questionable (right elbow injury management; first night of a back-to-back)",
+  "Draymond Green": "Questionable (left abdominal injury management)",
+  "Al Horford": "Questionable (bilateral low back injury management)",
+  "De'Anthony Melton": "Questionable (left knee injury management)",
+  "Gary Payton II": "Questionable (left ankle sprain)"
+ },
+ "notes": [
+  "Injuries are from TalkBasket's 9:45 AM ET update of the official report, matched by SI, Athlon and Predictem (which checked the 11 AM ET report). The big absences: Kawhi Leonard and Scottie Barnes for Toronto, Cade Cunningham and Jalen Duren for Detroit, Holmgren, Jalen Williams, Caruso, Wallace and Ajay Mitchell (torn ACL) for Oklahoma City, Kyrie Irving, P.J. Washington and Lively for Dallas, and Butler, Moody and Porzingis for Golden State. Anthony Davis is off the Washington report after a back spasm on Sunday.",
+  "Late calls to watch: Curry, Draymond Green, Horford, Melton and Payton II are all questionable on the first night of a Warriors back-to-back (at the Clippers Wednesday), so rest is possible and the 10:30 PM tip means the call comes late. Poeltl is questionable (oblique), Tre Johnson and Will Riley are questionable for Washington, Jaylin Williams is questionable for Oklahoma City and Naji Marshall for Dallas.",
+  "Game lines (DraftKings via SI, Dec 22 morning): WSH -1.5/221.5, OKC -1.5/219.5 (moneyline OKC -122), GS -3.5/227.5 (moneyline GS -155).",
+  "Raptors at Wizards player lines are the best-priced side on the Covers matchup card at about 11:30 AM ET (one side per prop, book named), plus the other side of Anthony Davis points from DraftKings Network. Rows the fetch could only summarise, and BetRivers, theScore and Hard Rock prices, are left out. RJ Barrett points sit at 23.5 at bet365 but 21.5 at DraftKings, so shop that one. For the other two games only two lines with a named book were found: Stephen Curry over 25.5 points (FanDuel, via Action Network; BetMGM had 24.5 at -125 per SBR) and Duncan Robinson 4+ threes (+154 DraftKings, via BettingPros, shown as over 3.5). The BetMGM prop posts would not load, so Pistons and Thunder players and the rest of the Mavericks and Warriors show averages without prices. Morez Johnson Jr. under 19.5 points, rebounds and assists (-120 bet365, per SBR) is not shown because the sheet has no combined-stat column."
+ ],
+ "sources": [
+  {
+   "label": "Defense vs position and player splits: box scores 2024-25 to Dec 21, 2026 (ESPN via sportsdataverse)",
+   "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+  },
+  {
+   "label": "Injury report update, 9:45 AM ET (TalkBasket, Dec 22)",
+   "url": "https://www.talkbasket.net/235696-nba-injury-report-curry-green-listed-on-tuesday-december-22"
+  },
+  {
+   "label": "Mavericks and Warriors injury report (Athlon, Dec 22)",
+   "url": "https://athlonsports.com/nba/golden-state-warriors/dallas-mavericks-vs-golden-state-warriors-injury-report-december-22-2026"
+  },
+  {
+   "label": "Warriors injury report (Heavy via Yahoo, Dec 22)",
+   "url": "https://sports.yahoo.com/nba/articles/golden-state-warriors-release-lengthy-070228399.html"
+  },
+  {
+   "label": "Injury check against the 11 AM ET report (Predictem, Dec 22)",
+   "url": "https://www.predictem.com/nba/tuesday-nba-player-props-picks-best-bets-for-dec-22/"
+  },
+  {
+   "label": "Lines: Raptors at Wizards props by book (Covers, Dec 22)",
+   "url": "https://www.covers.com/sport/basketball/nba/matchup/388906/picks"
+  },
+  {
+   "label": "Lines: Wizards vs Raptors DraftKings props (DraftKings Network, Dec 22)",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nba-prop-bets-wizards-vs-raptors-best-bets-for-tuesday-12-22-26/"
+  },
+  {
+   "label": "Raptors at Wizards: DraftKings game line, injuries (SI, Dec 22)",
+   "url": "https://www.si.com/betting/raptors-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-22-2026"
+  },
+  {
+   "label": "Pistons at Thunder: DraftKings game line, injuries (SI, Dec 22)",
+   "url": "https://www.si.com/betting/pistons-vs-thunder-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-22-2026"
+  },
+  {
+   "label": "Mavericks at Warriors: DraftKings game line, injuries (SI, Dec 22)",
+   "url": "https://www.si.com/betting/mavericks-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-22-2026"
+  },
+  {
+   "label": "Lines: Curry points at FanDuel (Action Network via Yahoo, Dec 22)",
+   "url": "https://sports.yahoo.com/betting/articles/mavericks-vs-warriors-prediction-pick-142948427.html"
+  },
+  {
+   "label": "Lines: Curry points at BetMGM, Morez Johnson Jr. PRA at bet365 (SBR, Dec 22)",
+   "url": "https://www.sportsbookreview.com/picks/nba/mavericks-vs-warriors-prediction-odds-dec-22-2026/"
+  },
+  {
+   "label": "Lines: Duncan Robinson threes at DraftKings (BettingPros, Dec 22)",
+   "url": "https://www.bettingpros.com/articles/best-pistons-vs-thunder-nba-props-picks-predictions-tuesday-december-22-2026/"
+  },
+  {
+   "label": "BetMGM prop posts (would not load here)",
+   "url": "https://sports.betmgm.com/en/blog/nba/pistons-thunder-player-prop-bets-picks-nba-dec-22-jaa/"
+  }
+ ],
+ "headline": "Washington ranks 28th against centres and 27th against forwards in points and 29th against guard assists for Toronto, Detroit is second against guard scoring and first against guard threes for Shai Gilgeous-Alexander, and Stephen Curry is one of five questionable Warriors on a back-to-back.",
+ "dek": "Ranks are per 48 minutes at the position, from box scores through Dec 21. The clearest agreement in the price band is Jakob Poeltl over 7.5 rebounds (FanDuel +102): 7.2 this season, 7.6 over his last 10, 8.7 in 7 games against Washington (over in 6) and 8.6 against defenses like the Wizards', who rank 26th against centres, but he is questionable with an oblique strain. Lines with a named book were found for Raptors at Wizards; Pistons at Thunder and Mavericks at Warriors have only one priced line each."
+}

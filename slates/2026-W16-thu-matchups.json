@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-24",
+ "headline": "Nico Collins and the Houston receivers draw one of the league's softest pass defenses: the Eagles rank 31st in fantasy points allowed to wide receivers on the season and over the last four, 31st in receiver yards and 30th in receiver touchdowns, but a 95% rain chance at the Linc argues for catches over yards.",
+ "dek": "The Texans' receiver room ranks fourth in points and first in catches and targets over the last four, and Philadelphia ranks 28th against quarterbacks (32nd over the last four), so C.J. Stroud has the better side of this game. The other way is hard for Tanner McKee's fourth start: Houston ranks 10th against quarterbacks and fourth over the last four, and has allowed the second-fewest points to receivers in that span, a caution for DeVonta Smith. Philadelphia's opening is on the ground, where Houston ranks 29th in running back rushing yards allowed over the last four and Tank Bigsby takes over from Saquon Barkley. Woody Marks faces a defense that has seen the most running back carries per game, but Houston's run game ranks 31st. Rain all game, total 36.5.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Monday Dec 21): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Philadelphia's quarterback offense row covers the whole season, mostly Jalen Hurts and Joe Milton III. Tanner McKee's card is the guide: in his three starts (Weeks 6 to 8) he threw 34 to 45 times for 211 to 215 yards each game; his season averages are dragged down by two short relief appearances.",
+  "Philadelphia's running back rows are mostly Saquon Barkley, who is out for the season. Tank Bigsby's season and last-4 numbers come from a backup job (about five carries a game), so use the model's projection, not his averages; the agree list sets his rows aside.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. Bigsby's rushing line and Marvin Harrison Jr.'s receptions line are FanDuel (Dec 23, via Yahoo Sports). Anytime TD prices are the best found from a named US sportsbook on game day (DraftKings via SI; Fanatics, Circa and betPARX via OddsShopper) or Wednesday (FanDuel, Caesars via Yahoo); prediction markets and exchanges are not used, so Nico Collins has no TD price on the sheet. Game line: bet365 Houston -7.5, total 36.5, moneyline -370 / +290 (Dec 23); every other US book listed had Houston -7, and DraftKings had the total at 35.5 Wednesday evening.",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run on Thursday morning, with news through about 8 AM ET layered on top. Inactives are not out yet (about 6:45 PM ET): check Tank Dell and whether the Eagles elevate a back from the practice squad before kickoff."
+ ],
+ "sources": [
+  {"label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 21)", "url": "https://github.com/nflverse/nflverse-data"},
+  {"label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (VegasInsider, Dec 23)", "url": "https://www.vegasinsider.com/nfl/matchups/eagles-vs-texans/"},
+  {"label": "DraftKings lines (ClutchPoints, Dec 23 6:27 PM ET)", "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"},
+  {"label": "Anytime TD best prices by book (OddsShopper, Dec 24)", "url": "https://www.oddsshopper.com/articles/expert-picks/houston-texans-vs-philadelphia-eagles-anytime-td-picks-2026-12-24"},
+  {"label": "FanDuel and Caesars TD prices, FanDuel Bigsby and Harrison props (Yahoo Sports, Dec 23 evening)", "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"},
+  {"label": "Barkley to IR, Bigsby DraftKings TD price (SI, Dec 24)", "url": "https://www.si.com/betting/saquon-barkley-injury-update-betting-impact-for-texans-vs-eagles-in-nfl-week-16-2026"},
+  {"label": "Eagles final injury report, Goedert back, Bigsby to start (Inquirer, Dec 23)", "url": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html"},
+  {"label": "Injury report with both teams' practice tables (philadelphiaeagles.com, Dec 23)", "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"},
+  {"label": "Texans final injury report, McKee's fourth start, run-game push (Athlon, Dec 24)", "url": "https://athlonsports.com/nfl/texans-final-week-16-injury-report-for-christmas-eve-game"},
+  {"label": "Tanner McKee to start, Milton high ankle sprain (Field Level Media via Yardbarker, Dec 22)", "url": "https://www.yardbarker.com/nfl/articles/eagles_turn_to_tanner_mckee_in_christmas_eve_clash_with_texans/s1_17049_44750220"},
+  {"label": "NWS forecast, Philadelphia (updated Dec 23, 6:18 PM ET)", "url": "https://forecast.weather.gov/MapClick.php?lat=39.94888&lon=-75.15002400000003"},
+  {"label": "Kickoff forecast: 57F, 96 to 99% rain (Delaware News Journal via Yahoo, Dec 23)", "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-christmas-eve-114821170.html"},
+  {"label": "Kickoff forecast and line movement (Covers, Dec 23)", "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-dec-24-2026"}
+ ],
+ "games": {
+  "HOU_PHI": {
+   "lines": [],
+   "weather": "Read Thu Dec 24 morning: rain all game. About 57F at kickoff with a 95 to 96% rain chance rising to 99%, falling into the 30s by the finish as a strong cold front passes (Delaware News Journal, Covers); NWS has a 100% chance Thursday night with a half to three-quarters of an inch, west wind 10 to 15 mph and gusts to 30, and a Flood Watch through Friday morning. No hourly table could be read. Rain has cut passing yards about 10% and touchdowns about 14% in our measurements, so lean toward rushing volume and catches, away from receiving-yard overs.",
+   "wx_tag": "Rain",
+   "news": [
+    "Tanner McKee makes his fourth start of the season for Philadelphia, with rookie Cole Payton backing up: Jalen Hurts is on injured reserve and Joe Milton III is out with a high ankle sprain. C.J. Stroud starts for Houston.",
+    "Eagles: RB Saquon Barkley (neck) is out and headed to injured reserve, ending his season. RB Will Shipley (abdomen), WR Darius Cooper (knee), CB Riq Woolen (quad) and DT Byron Young (pectoral) are also out. Tank Bigsby is in line to start, with AJ Dillon now on the active roster and Carson Steele a practice-squad option.",
+    "TE Dallas Goedert (shoulder) returns after missing three games and practiced fully, as did WR DeVonta Smith (glute). DT Jalen Carter (neck) did not practice all week and is questionable; CBs Jonathan Jones and Kelee Ringo are also questionable, which leaves the Eagles thin at corner against Houston's receivers.",
+    "Texans: TE Marlin Klein (concussion), G Ed Ingram (ankle), DT Tommy Togiai (hip) and LB Henry To'oTo'o (hand/shoulder) are out. WR Tank Dell (abdomen) is questionable after three limited practices. DeMeco Ryans pushed the run game and play-action in practice this week, with Woody Marks the lead back since David Montgomery went to injured reserve.",
+    "The line opened Philadelphia -2.5, flipped to Houston -8.5 after the Eagles' quarterback injuries and has settled at -7 (bet365 -7.5). The total has fallen from 41.5 to 36.5 with the storm. Inactives are due about 6:45 PM ET."
+   ],
+   "status": [
+    {"player": "Tank Dell", "status": "Questionable (abdomen): limited all week"},
+    {"player": "Dallas Goedert", "status": "Active, no designation (shoulder): full practice, first game since Week 12"},
+    {"player": "DeVonta Smith", "status": "No designation (glute): full practice"},
+    {"player": "Tank Bigsby", "status": "Expected starter: Barkley and Shipley out"}
+   ],
+   "role": [
+    {"player": "Tank Bigsby", "note": "Role change: takes over as the lead back with Saquon Barkley (injured reserve) and Will Shipley out. His season and last-4 numbers come from about five carries a game as a backup; use the model's projection (about 66 rushing yards) and the 57.5 line, not his averages."},
+    {"player": "AJ Dillon", "note": "Role change: on the active roster this week and the likely second back behind Bigsby; he has had about three carries a game in limited work this season."},
+    {"player": "Tanner McKee", "note": "Role change: starter again in place of Joe Milton III. His season and last-4 averages include two short relief appearances; in his three starts (Weeks 6 to 8) he threw for 211 to 215 yards each game. Use the model's projection, not the season line."}
+   ]
+  }
+ }
+}

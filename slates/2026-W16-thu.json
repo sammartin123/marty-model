@@ -3,7 +3,7 @@
  "week": 16,
  "season": 2026,
  "date": "2026-12-24",
- "td_note": "Anytime TD prices are the best found from a named US sportsbook on game day (Thu Dec 24: DraftKings via SI; Fanatics, Circa and betPARX via OddsShopper's best-book table) or the day before (Wed Dec 23: FanDuel and Caesars via Yahoo Sports). Prediction markets and exchanges (DraftKings Predictions, ProphetX, Rebet, Kalshi, Novig, Polymarket) are not used, so Nico Collins has no price: his only quote found was DraftKings Predictions +178. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game line is bet365 (Dec 23, via VegasInsider's odds table); every other US book there had Houston -7. Yardage and reception lines are FanDuel (Dec 23, via Yahoo Sports) and are projections only.",
+ "td_note": "Anytime TD prices are the best found from a named US sportsbook on game day (Thu Dec 24: DraftKings via ESPN's betting preview; Fanatics, Circa and betPARX via OddsShopper's best-book table) or the day before (Wed Dec 23: FanDuel and Caesars via Yahoo Sports). Prediction markets and exchanges (DraftKings Predictions, ProphetX, Novig, Polymarket, Kalshi) are not used. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game line is bet365 (Dec 23, via VegasInsider), Sam's preferred book; on game day DraftKings and FanDuel had Houston -7 with the total down to 35.5. Yardage lines are DraftKings (Dec 24, via ESPN) and Marvin Harrison Jr.'s receptions line is FanDuel (Dec 23); all are projections only.",
  "games": {
   "HOU_PHI": {
    "market": {
@@ -13,61 +13,385 @@
     "ml_away": -370,
     "book": "bet365 (Dec 23, via VegasInsider)",
     "others": [
-     {"book": "DraftKings (Dec 23 evening, via ClutchPoints)", "spread_home": 7, "total": 35.5, "ml_home": 288, "ml_away": -359},
-     {"book": "DraftKings (Dec 23, via VegasInsider)", "spread_home": 7, "total": 36.5, "ml_home": 296, "ml_away": -371},
-     {"book": "FanDuel (Dec 23, via VegasInsider)", "spread_home": 7, "total": 36.5, "ml_home": 310, "ml_away": -390},
-     {"book": "BetMGM (Dec 23, via VegasInsider)", "spread_home": 7, "total": 36.5, "ml_home": 290, "ml_away": -350},
-     {"book": "Caesars (Dec 23, via VegasInsider)", "spread_home": 7, "total": 36.5, "ml_home": 285, "ml_away": -360}
+     {
+      "book": "DraftKings (Dec 24, via ESPN)",
+      "spread_home": 7,
+      "total": 35.5,
+      "ml_home": 287,
+      "ml_away": -359
+     },
+     {
+      "book": "FanDuel (Dec 24 morning, via SI)",
+      "spread_home": 7,
+      "total": 35.5,
+      "ml_home": 280,
+      "ml_away": -350
+     },
+     {
+      "book": "DraftKings (Dec 23 evening, via ClutchPoints)",
+      "spread_home": 7,
+      "total": 35.5,
+      "ml_home": 288,
+      "ml_away": -359
+     },
+     {
+      "book": "DraftKings (Dec 23, via VegasInsider)",
+      "spread_home": 7,
+      "total": 36.5,
+      "ml_home": 296,
+      "ml_away": -371
+     },
+     {
+      "book": "FanDuel (Dec 23, via VegasInsider)",
+      "spread_home": 7,
+      "total": 36.5,
+      "ml_home": 310,
+      "ml_away": -390
+     },
+     {
+      "book": "BetMGM (Dec 23, via VegasInsider)",
+      "spread_home": 7,
+      "total": 36.5,
+      "ml_home": 290,
+      "ml_away": -350
+     },
+     {
+      "book": "Caesars (Dec 23, via VegasInsider)",
+      "spread_home": 7,
+      "total": 36.5,
+      "ml_home": 285,
+      "ml_away": -360
+     }
     ]
    },
    "td_odds": {
-    "Tank Bigsby": {"price": 220, "book": "DraftKings", "all": [["DraftKings", 220, "2026-12-24"], ["Fanatics", 180, "2026-12-24"], ["Caesars", 175, "2026-12-23"]]},
-    "Woody Marks": {"price": 190, "book": "Circa", "all": [["Circa", 190, "2026-12-24"], ["FanDuel", 170, "2026-12-23"]]},
-    "DeVonta Smith": {"price": 285, "book": "Fanatics", "all": [["Fanatics", 285, "2026-12-24"]]},
-    "Marvin Harrison Jr.": {"price": 380, "book": "betPARX", "all": [["betPARX", 380, "2026-12-24"]]},
-    "C.J. Stroud": {"price": 700, "book": "FanDuel", "all": [["FanDuel", 700, "2026-12-23"]]}
+    "Tank Bigsby": {
+     "price": 180,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       180,
+       "2026-12-24"
+      ],
+      [
+       "Caesars",
+       175,
+       "2026-12-23"
+      ],
+      [
+       "DraftKings",
+       170,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Woody Marks": {
+     "price": 190,
+     "book": "Circa",
+     "all": [
+      [
+       "Circa",
+       190,
+       "2026-12-24"
+      ],
+      [
+       "DraftKings",
+       175,
+       "2026-12-24"
+      ],
+      [
+       "FanDuel",
+       170,
+       "2026-12-23"
+      ]
+     ]
+    },
+    "DeVonta Smith": {
+     "price": 285,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       285,
+       "2026-12-24"
+      ],
+      [
+       "DraftKings",
+       245,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Marvin Harrison Jr.": {
+     "price": 380,
+     "book": "betPARX",
+     "all": [
+      [
+       "betPARX",
+       380,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "C.J. Stroud": {
+     "price": 700,
+     "book": "FanDuel",
+     "all": [
+      [
+       "FanDuel",
+       700,
+       "2026-12-23"
+      ]
+     ]
+    },
+    "Nico Collins": {
+     "all": [
+      [
+       "DraftKings",
+       165,
+       "2026-12-24"
+      ]
+     ],
+     "price": 165,
+     "book": "DraftKings"
+    },
+    "Xavier Hutchinson": {
+     "all": [
+      [
+       "DraftKings",
+       360,
+       "2026-12-24"
+      ]
+     ],
+     "price": 360,
+     "book": "DraftKings"
+    },
+    "Tank Dell": {
+     "all": [
+      [
+       "DraftKings",
+       380,
+       "2026-12-24"
+      ]
+     ],
+     "price": 380,
+     "book": "DraftKings"
+    },
+    "Makai Lemon": {
+     "all": [
+      [
+       "DraftKings",
+       550,
+       "2026-12-24"
+      ]
+     ],
+     "price": 550,
+     "book": "DraftKings"
+    },
+    "Dallas Goedert": {
+     "all": [
+      [
+       "DraftKings",
+       550,
+       "2026-12-24"
+      ]
+     ],
+     "price": 550,
+     "book": "DraftKings"
+    }
    },
    "yard_lines": {
-    "Tank Bigsby": [{"stat": "rush", "line": 57.5, "over": -114, "book": "FanDuel (12-23)"}],
-    "Marvin Harrison Jr.": [{"stat": "recs", "line": 2.5, "over": -114, "book": "FanDuel (12-23)"}]
+    "C.J. Stroud": [
+     {
+      "stat": "pass",
+      "line": 218.5,
+      "over": -111,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Tanner McKee": [
+     {
+      "stat": "pass",
+      "line": 174.5,
+      "over": -113,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Tank Bigsby": [
+     {
+      "stat": "rush",
+      "line": 55.5,
+      "over": -110,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Woody Marks": [
+     {
+      "stat": "rush",
+      "line": 37.5,
+      "over": -112,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "DeVonta Smith": [
+     {
+      "stat": "rec",
+      "line": 55.5,
+      "over": -114,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Nico Collins": [
+     {
+      "stat": "rec",
+      "line": 52.5,
+      "over": -111,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Tank Dell": [
+     {
+      "stat": "rec",
+      "line": 29.5,
+      "over": -115,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Xavier Hutchinson": [
+     {
+      "stat": "rec",
+      "line": 29.5,
+      "over": -109,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Makai Lemon": [
+     {
+      "stat": "rec",
+      "line": 28.5,
+      "over": -113,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Dallas Goedert": [
+     {
+      "stat": "rec",
+      "line": 27.5,
+      "over": -114,
+      "book": "DraftKings (12-24)"
+     }
+    ],
+    "Marvin Harrison Jr.": [
+     {
+      "stat": "recs",
+      "line": 2.5,
+      "over": -114,
+      "book": "FanDuel (12-23)"
+     }
+    ]
    },
    "weather": {
-    "summary": "Rain, mild at kickoff then turning colder; breezy",
-    "precip": 95,
-    "wind": "W/WSW 10 to 15 mph, gusts 24 to 30",
+    "summary": "Steady rain all game, mild and breezy",
+    "precip": 90,
+    "wind": "NW 10 to 12 mph, gusts 20 to 25",
     "rain_flag": true,
-    "temp_f": 56,
-    "note": "Philadelphia (Lincoln Financial Field, outdoors). NWS Thursday night period (updated Dec 23, 6:18 PM ET): rain, 100% chance, a half to three-quarters of an inch, mainly before 5 AM, west wind 10 to 15 mph with gusts to 30, low 34F as a strong cold front passes. Flood Watch through 7 AM Friday; the Wind Advisory ends at noon Thursday, before kickoff. Kickoff-time figures: 57F with a 96% rain chance rising to 99% during the game, wind 10 to 20 mph, falling into the 30s by the finish (Delaware News Journal, Dec 23); about 95% chance of rain, mid-50s, WSW wind up to 15 mph, gusts to 24 (Covers, Dec 23). No hourly table for the game window could be read, so these period and kickoff figures stand in for it.",
-    "effect": "Rain is a real factor: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the measured rain effect weighted at 95% plus half the wind effect (sustained wind sits around the 15 mph mark, with strong gusts). Temperatures drop toward the 30s late, so the cold effect may show up in the second half, but it is not applied."
+    "temp_f": 57,
+    "note": "Philadelphia (Lincoln Financial Field, outdoors). Game-day forecasts: DraftKings Network (Dec 24, 1 PM ET) hourly: 8 PM 57F, 9 PM 54F, 10 PM 52F, 11 PM 49F, light rain with an 86% chance every hour, NW wind 10 mph. OverUnderWeather by quarter: 65F falling to 62F, rain 100%, about 5 mm (0.2 in) over the game, wind WSW turning NW 10 to 12 mph, gusts 21 to 22. MySportsWeather via The Big Lead (Dec 24, 11:33 AM ET): about 57F at kickoff, consistent moderate rain throughout, wind 10 to 15 mph with gusts 20 to 25. NWS Flood Watch through Friday morning. Sources disagree on temperature (49 to 65F late) and on rain intensity (light to moderate), not on rain.",
+    "effect": "Rain is a real factor: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the measured rain effect weighted at 90%. Game-day forecasts put sustained wind at 10 to 12 mph, under the 15 mph mark, so the half wind effect used this morning is dropped; temperatures stay above 40F, so no cold effect."
    },
    "wx_model": {
-    "pass_mult": 0.929,
-    "cr_mult": 0.826,
-    "td_shift": -0.44,
-    "fg_shift": -0.29
+    "pass_mult": 0.946,
+    "cr_mult": 0.856,
+    "td_shift": -0.36,
+    "fg_shift": -0.225
    },
    "q_names": [
-    ["Tank Dell", "HOU"]
+    [
+     "Tank Dell",
+     "HOU"
+    ]
    ],
    "notes": [
     "Tanner McKee starts for Philadelphia (Nick Sirianni, Tuesday) with rookie Cole Payton as the backup: Jalen Hurts is on injured reserve and Joe Milton III (high ankle sprain) is out. McKee started Weeks 6 to 8 this season (34 to 45 attempts, 211 to 215 yards each time). C.J. Stroud starts for Houston and is not on the injury report.",
     "Eagles: RB Saquon Barkley (neck) is out and headed to injured reserve, ending his season; RB Will Shipley (abdomen), WR Darius Cooper (knee), CB Riq Woolen (quad) and DT Byron Young (pectoral) are also out. Tank Bigsby is in line to start at running back, with AJ Dillon on the active roster and Carson Steele a practice-squad option. TE Dallas Goedert (shoulder) returns after missing three games. DT Jalen Carter (neck, no practice all week) and CBs Jonathan Jones and Kelee Ringo are questionable.",
     "Texans: TE Marlin Klein (concussion), G Ed Ingram, DT Tommy Togiai and LB Henry To'oTo'o are out. WR Tank Dell (abdomen, limited) is questionable. Woody Marks remains the lead back with David Montgomery on injured reserve.",
-    "The line opened Philadelphia -2.5 before the Eagles' quarterback injuries and flipped to Houston -8.5, then came back to -7 at most books (bet365 -7.5). The total opened 41.5 and is down to 36.5 (DraftKings 35.5) with heavy rain in the forecast."
+    "The line opened Philadelphia -2.5 before the Eagles' quarterback injuries, flipped to Houston -8.5 and has settled at -7 at DraftKings and FanDuel on game day (bet365 -7.5 on Wednesday). The total opened 41.5 and is down to 35.5 at DraftKings and FanDuel with rain in the forecast.",
+    "Jawhar Jordan is on Houston's practice squad. He was elevated for Weeks 14 and 15, and DraftKings has posted a rushing line (35.5) and a TD price (+360) for him tonight, but no elevation had been reported as of 6 PM ET, so he is not in the model."
    ],
    "sources": [
-    {"label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (VegasInsider, Dec 23)", "url": "https://www.vegasinsider.com/nfl/matchups/eagles-vs-texans/"},
-    {"label": "DraftKings lines (ClutchPoints, Dec 23 6:27 PM ET)", "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"},
-    {"label": "Anytime TD best prices by book (OddsShopper, Dec 24)", "url": "https://www.oddsshopper.com/articles/expert-picks/houston-texans-vs-philadelphia-eagles-anytime-td-picks-2026-12-24"},
-    {"label": "FanDuel and Caesars TD prices, FanDuel props, weather (Yahoo Sports, Dec 23 evening)", "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"},
-    {"label": "Barkley to IR, Bigsby DraftKings TD price (SI, Dec 24)", "url": "https://www.si.com/betting/saquon-barkley-injury-update-betting-impact-for-texans-vs-eagles-in-nfl-week-16-2026"},
-    {"label": "Eagles final injury report, Goedert back, Bigsby to start (Inquirer, Dec 23)", "url": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html"},
-    {"label": "Injury report with both teams' practice tables (philadelphiaeagles.com, Dec 23)", "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"},
-    {"label": "Texans game statuses (TeamRankings)", "url": "https://www.teamrankings.com/nfl/matchup/texans-eagles-week-16-2026/injuries"},
-    {"label": "Tanner McKee to start (Fantasy Footballers, Dec 22)", "url": "https://www.thefantasyfootballers.com/news/654665/tanner-mckee-set-to-start-thursday/"},
-    {"label": "NWS forecast, Philadelphia (updated Dec 23, 6:18 PM ET)", "url": "https://forecast.weather.gov/MapClick.php?lat=39.94888&lon=-75.15002400000003"},
-    {"label": "Kickoff forecast: 57F, 96 to 99% rain (Delaware News Journal via Yahoo, Dec 23)", "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-christmas-eve-114821170.html"},
-    {"label": "Kickoff forecast and line movement (Covers, Dec 23)", "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-dec-24-2026"}
+    {
+     "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (VegasInsider, Dec 23)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/eagles-vs-texans/"
+    },
+    {
+     "label": "DraftKings lines, yardage props and anytime TD prices (ESPN betting preview, Dec 24)",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props"
+    },
+    {
+     "label": "FanDuel lines (SI Texans preview, Dec 24)",
+     "url": "https://www.si.com/nfl/texans/onsi/texans-vs-eagles-on-thursday-night-football-how-to-watch-game-preview"
+    },
+    {
+     "label": "DraftKings lines (ClutchPoints, Dec 23 6:27 PM ET)",
+     "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"
+    },
+    {
+     "label": "Anytime TD best prices by book (OddsShopper, Dec 24)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/houston-texans-vs-philadelphia-eagles-anytime-td-picks-2026-12-24"
+    },
+    {
+     "label": "FanDuel and Caesars TD prices, FanDuel props, weather (Yahoo Sports, Dec 23 evening)",
+     "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"
+    },
+    {
+     "label": "Barkley to IR, Bigsby DraftKings TD price (SI, Dec 24)",
+     "url": "https://www.si.com/betting/saquon-barkley-injury-update-betting-impact-for-texans-vs-eagles-in-nfl-week-16-2026"
+    },
+    {
+     "label": "Eagles final injury report, Goedert back, Bigsby to start (Inquirer, Dec 23)",
+     "url": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html"
+    },
+    {
+     "label": "Injury report with both teams' practice tables (philadelphiaeagles.com, Dec 23)",
+     "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
+    },
+    {
+     "label": "Texans game statuses (TeamRankings)",
+     "url": "https://www.teamrankings.com/nfl/matchup/texans-eagles-week-16-2026/injuries"
+    },
+    {
+     "label": "Tanner McKee to start (Fantasy Footballers, Dec 22)",
+     "url": "https://www.thefantasyfootballers.com/news/654665/tanner-mckee-set-to-start-thursday/"
+    },
+    {
+     "label": "NWS forecast, Philadelphia (updated Dec 23, 6:18 PM ET)",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.94888&lon=-75.15002400000003"
+    },
+    {
+     "label": "Kickoff forecast: 57F, 96 to 99% rain (Delaware News Journal via Yahoo, Dec 23)",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-christmas-eve-114821170.html"
+    },
+    {
+     "label": "Kickoff forecast and line movement (Covers, Dec 23)",
+     "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-dec-24-2026"
+    },
+    {
+     "label": "Hourly forecast (DraftKings Network, Dec 24 1 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/24/texans-vs-eagles-weather-forecast-tnf/"
+    },
+    {
+     "label": "Quarter-by-quarter forecast (OverUnderWeather)",
+     "url": "https://overunderweather.com/nfl/thursday-night-football-weather"
+    },
+    {
+     "label": "MySportsWeather forecast (The Big Lead via Yahoo, Dec 24)",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-weather-report-week-16-153300347.html"
+    },
+    {
+     "label": "Jawhar Jordan elevated for Week 15 (Fantasy Footballers)",
+     "url": "https://www.thefantasyfootballers.com/news/654141/jawhar-jordan-elevated-for-week-15/"
+    }
    ]
   }
  }

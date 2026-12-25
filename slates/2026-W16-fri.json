@@ -1,0 +1,758 @@
+{
+ "label": "NFL Week 16 · Friday Dec 25, 2026 (Christmas Day)",
+ "week": 16,
+ "season": 2026,
+ "date": "2026-12-25",
+ "td_note": "Anytime TD prices are the best found from a named US sportsbook on game day (Fri Dec 25: BetMGM via SI, DraftKings via BettingPros, BetRivers, Fanatics and DraftKings via OddsShopper's best-book table) or the day before (Thu Dec 24: bet365 via bet365 News). Rams and Seahawks bet365 prices are from Wed Dec 23 and show as Old price. Prediction markets, exchanges and offshore books (DraftKings Predictions, Kalshi, Bet105) are not used. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 24, via VegasInsider), Sam's preferred book. Yardage lines are bet365 (Dec 24) and are projections only.",
+ "games": {
+  "GB_CHI": {
+   "market": {
+    "spread_home": -3.5,
+    "total": 48.5,
+    "ml_home": -180,
+    "ml_away": 150,
+    "book": "bet365 (Dec 24, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 48.5,
+      "ml_home": -172,
+      "ml_away": 145
+     },
+     {
+      "book": "FanDuel (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 48.5,
+      "ml_home": -180,
+      "ml_away": 152
+     },
+     {
+      "book": "BetMGM (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 48.0,
+      "ml_home": -185,
+      "ml_away": 155
+     },
+     {
+      "book": "Caesars (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 48.0,
+      "ml_home": -190,
+      "ml_away": 155
+     }
+    ]
+   },
+   "td_odds": {
+    "Josh Jacobs": {
+     "price": -145,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -145,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "D'Andre Swift": {
+     "price": 105,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       105,
+       "2026-12-24"
+      ],
+      [
+       "BetRivers",
+       105,
+       "2026-12-25"
+      ],
+      [
+       "DraftKings",
+       105,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Christian Watson": {
+     "price": 125,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       125,
+       "2026-12-25"
+      ],
+      [
+       "bet365",
+       115,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Matthew Golden": {
+     "price": 125,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       125,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Kyle Monangai": {
+     "price": 140,
+     "book": "BetRivers",
+     "all": [
+      [
+       "BetRivers",
+       140,
+       "2026-12-25"
+      ],
+      [
+       "bet365",
+       135,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Rome Odunze": {
+     "price": 175,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       175,
+       "2026-12-25"
+      ],
+      [
+       "bet365",
+       145,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Luther Burden III": {
+     "price": 200,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       200,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Colston Loveland": {
+     "price": 225,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       225,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Savion Williams": {
+     "price": 500,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       500,
+       "2026-12-25"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Luther Burden III": [
+     {
+      "stat": "rec",
+      "line": 51.5,
+      "over": -115,
+      "book": "bet365 (12-24)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Cold, dry and windy",
+    "precip": 0,
+    "wind": "About 20 mph for the first three hours, easing to 15 late, gusts 25 to 30",
+    "rain_flag": false,
+    "temp_f": 29,
+    "note": "Chicago (Soldier Field, outdoors). MySportsWeather's Kevin Roth via The Big Lead (Dec 25, 7:50 AM ET): 29F at kickoff rising to about 34F by the end, 0% rain, sustained wind about 20 mph for the first three hours then about 15 mph, gusts around 30 early and in the 20s later; he expects the wind to hit kicking more than passing. Sportsbook Review's older forecast (via NFLWeather, Tuesday) had 27F and SW 13 mph. No full hourly table was found.",
+    "effect": "Wind of 15 to 20 mph plus temperatures under 40F: the sim applies the full measured wind effect and the full cold effect. Expect harder kicking and fewer deep shots; lean away from long receiving-yard overs. No rain."
+   },
+   "wx_model": {
+    "pass_mult": 0.947,
+    "cr_mult": 0.88,
+    "td_shift": -0.206,
+    "fg_shift": -0.154
+   },
+   "out_names": [
+    [
+     "Zavier Scott",
+     "CHI"
+    ]
+   ],
+   "notes": [
+    "Starting quarterbacks: Jordan Love for Green Bay and Caleb Williams for Chicago (back from a hamstring injury in Week 15). Neither is on the injury report.",
+    "Bears: TE Colston Loveland returns from an MCL sprain after missing three games (full practice Wednesday and Thursday, no designation). CBs Kyler Gordon and Clark Phillips III, S Elijah Hicks (to injured reserve) and LB Buddy Johnson are out; S Coby Bryant and RB Zavier Scott were downgraded to out. S Dillon Thieneman cleared the concussion protocol and CB C.J. Gardner-Johnson was elevated from the practice squad.",
+    "Packers: CBs Brandon Cisse and Kamal Hadden and EDGE Collin Oliver are out; DT Warren Brinson (on injured reserve, groin) is questionable. RB Josh Jacobs (illness, finger) and WR Christian Watson (quad) were limited but carry no designation, and Micah Parsons practiced fully."
+   ],
+   "sources": [
+    {
+     "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Packers at Bears, VegasInsider, Dec 24)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/bears-vs-packers/"
+    },
+    {
+     "label": "bet365 anytime TD prices, Burden receiving line (bet365 News, Dec 24)",
+     "url": "https://news.bet365.com/en-us/article/nfl-packers-bears-predictions-player-props-odds/2026122416005673406"
+    },
+    {
+     "label": "Anytime TD best prices by book (OddsShopper, Dec 25)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/green-bay-packers-vs-chicago-bears-anytime-td-picks-2026-12-25"
+    },
+    {
+     "label": "DraftKings anytime TD prices (BettingPros, Dec 25)",
+     "url": "https://www.bettingpros.com/articles/packers-vs-bears-nfl-anytime-first-td-scorers-predictions-christmas-day-week-16-2026/"
+    },
+    {
+     "label": "Weather and Bears downgrades (The Big Lead, Dec 25 7:50 AM ET)",
+     "url": "https://www.thebiglead.com/nfl-weather-report-week-16-packers-bears-heavy-wind-threat-christmas/"
+    },
+    {
+     "label": "Packers and Bears final injury report (packers.com, Dec 24)",
+     "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
+    },
+    {
+     "label": "Loveland returns, Bryant out, Thieneman cleared (ESPN, Dec 24)",
+     "url": "https://espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers"
+    },
+    {
+     "label": "Watson and Jacobs active (ClutchPoints via Yahoo, Dec 24)",
+     "url": "https://sports.yahoo.com/nfl/articles/packers-christian-watson-josh-jacobs-202950918.html"
+    }
+   ]
+  },
+  "BUF_DEN": {
+   "market": {
+    "spread_home": 3.5,
+    "total": 52.5,
+    "ml_home": 148,
+    "ml_away": -176,
+    "book": "bet365 (Dec 24, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 25, via Bleacher Nation)",
+      "spread_home": 3,
+      "total": 52.5,
+      "ml_home": 150,
+      "ml_away": -179
+     },
+     {
+      "book": "FanDuel (Dec 24, via VegasInsider)",
+      "spread_home": 3,
+      "total": 52.5,
+      "ml_home": 140,
+      "ml_away": -168
+     },
+     {
+      "book": "BetMGM (Dec 24, via VegasInsider)",
+      "spread_home": 3.5,
+      "total": 52.5,
+      "ml_home": 145,
+      "ml_away": -175
+     },
+     {
+      "book": "Caesars (Dec 24, via VegasInsider)",
+      "spread_home": 3,
+      "total": 52.5,
+      "ml_home": 146,
+      "ml_away": -173
+     }
+    ]
+   },
+   "td_odds": {
+    "James Cook": {
+     "price": -165,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -165,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Josh Allen": {
+     "price": -140,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -140,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Jonah Coleman": {
+     "price": -135,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -135,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "DJ Moore": {
+     "price": 155,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       155,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Pat Bryant": {
+     "price": 170,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       170,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "RJ Harvey": {
+     "price": 200,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       200,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Khalil Shakir": {
+     "price": 230,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       230,
+       "2026-12-24"
+      ],
+      [
+       "BetMGM",
+       200,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Jaylen Waddle": {
+     "price": 250,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       250,
+       "2026-12-25"
+      ],
+      [
+       "bet365",
+       230,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Dalton Kincaid": {
+     "price": 245,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       245,
+       "2026-12-24"
+      ],
+      [
+       "BetMGM",
+       240,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Courtland Sutton": {
+     "price": 290,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       290,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Bo Nix": {
+     "price": 350,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       350,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Keon Coleman": {
+     "price": 375,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       375,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Evan Engram": {
+     "price": 390,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       390,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Dawson Knox": {
+     "price": 500,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       500,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Ty Johnson": {
+     "price": 650,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       650,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Adam Trautman": {
+     "price": 700,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       700,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Nate Adkins": {
+     "price": 750,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       750,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Marvin Mims": {
+     "price": 750,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       750,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Troy Franklin": {
+     "price": 800,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       800,
+       "2026-12-24"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Dalton Kincaid": [
+     {
+      "stat": "rec",
+      "line": 40.5,
+      "over": -105,
+      "book": "bet365 (12-24)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Dry, partly cloudy, cooling through the game",
+    "precip": 10,
+    "wind": "NNE 6 to 11 mph, little gusting",
+    "rain_flag": false,
+    "temp_f": 42,
+    "note": "Denver (Empower Field at Mile High, outdoors). Sports Betting Dime (Dec 24, 10:09 PM ET): low 40s at kickoff under partly cloudy skies, dropping to the mid-to-upper 30s as the sun sets, precipitation under 15%, NNE wind 6 to 11 mph with minimal gusts. Covers (Dec 24 morning) had the upper 40s, a 10% snow chance and wind under 5 mph. No game-day hourly table was found.",
+    "effect": "Half the measured cold effect: it starts above 40F and falls below it in the second half. Wind and snow chance are under the thresholds."
+   },
+   "wx_model": {
+    "pass_mult": 0.988,
+    "cr_mult": 0.968,
+    "td_shift": -0.043,
+    "fg_shift": -0.027
+   },
+   "notes": [
+    "Starting quarterbacks: Josh Allen for Buffalo and Bo Nix for Denver; neither is on the injury report.",
+    "Bills: TE Keleki Latu (thumb) and DLs Greg Gaines, Landon Jackson (concussion) and Zane Durant are out; OLB Greg Rousseau (knee) is questionable after missing two games.",
+    "Broncos: LB Alex Singleton (ankle, NFL tackles leader) had surgery, per ESPN, and LB Jonathon Cooper (ankle) did not practice; T Mike McGlinchey (ankle) was limited. An illness hit the defensive line this week (D.J. Jones, Malcolm Roach, Tyler Onyedim among those listed). No skill-position player is listed."
+   ],
+   "sources": [
+    {
+     "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Bills at Broncos, VegasInsider, Dec 24)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/bills-vs-broncos/"
+    },
+    {
+     "label": "DraftKings lines (Bleacher Nation, Dec 25)",
+     "url": "https://www.bleachernation.com/betting/2026/12/25/bills-vs-broncos-oddsw16/"
+    },
+    {
+     "label": "bet365 anytime TD and passing TD prices (bet365 News, Dec 24)",
+     "url": "https://news.bet365.com/en-us/article/touchdown-scorer-odds-for-bills-vs-broncos-on-christmas-anytime-first-multiple-passing/2026122416113274445"
+    },
+    {
+     "label": "bet365 Kincaid receiving line (bet365 News, Dec 24)",
+     "url": "https://news.bet365.com/en-us/article/nfl-bills-broncos-predictions-player-props-odds/2026122417230660569"
+    },
+    {
+     "label": "BetMGM anytime TD prices (SI, Dec 25)",
+     "url": "https://www.si.com/betting/bills-vs-broncos-best-anytime-touchdown-scorer-picks-for-christmas-day-in-nfl-week-16-2026"
+    },
+    {
+     "label": "Forecast (Sports Betting Dime, Dec 24 10:09 PM ET)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/expert-picks-predictions-weather-forecast-for-bills-vs-broncos-on-xmas/"
+    },
+    {
+     "label": "Forecast (Covers, Dec 24)",
+     "url": "https://www.covers.com/nfl/bills-vs-broncos-prediction-picks-odds-dec-25-2026"
+    },
+    {
+     "label": "Week 16 injury report, both teams (denverbroncos.com)",
+     "url": "https://denverbroncos.com/team/injury-report"
+    },
+    {
+     "label": "Bills injury report, Rousseau update (SI, Dec 23)",
+     "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+    }
+   ]
+  },
+  "LA_SEA": {
+   "market": {
+    "spread_home": -3.5,
+    "total": 39.5,
+    "ml_home": -200,
+    "ml_away": 165,
+    "book": "bet365 (Dec 24, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 39.5,
+      "ml_home": -209,
+      "ml_away": 174
+     },
+     {
+      "book": "FanDuel (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 40.5,
+      "ml_home": -205,
+      "ml_away": 172
+     },
+     {
+      "book": "BetMGM (Dec 24, via VegasInsider)",
+      "spread_home": -4,
+      "total": 40.0,
+      "ml_home": -200,
+      "ml_away": 165
+     },
+     {
+      "book": "Caesars (Dec 24, via VegasInsider)",
+      "spread_home": -3.5,
+      "total": 39.5,
+      "ml_home": -193,
+      "ml_away": 161
+     }
+    ]
+   },
+   "td_odds": {
+    "Emanuel Wilson": {
+     "price": -120,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -120,
+       "2026-12-23"
+      ]
+     ]
+    },
+    "Jaxon Smith-Njigba": {
+     "price": -105,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       -105,
+       "2026-12-25"
+      ],
+      [
+       "bet365",
+       -115,
+       "2026-12-23"
+      ]
+     ]
+    },
+    "Blake Corum": {
+     "price": 100,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       100,
+       "2026-12-23"
+      ]
+     ]
+    },
+    "Kyren Williams": {
+     "price": 235,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       235,
+       "2026-12-23"
+      ]
+     ]
+    },
+    "Konata Mumpfield": {
+     "price": 295,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       295,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Colby Parkinson": {
+     "price": 310,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       310,
+       "2026-12-25"
+      ]
+     ]
+    },
+    "Cooper Kupp": {
+     "price": 350,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       350,
+       "2026-12-25"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Mostly cloudy and cool, slight chance of rain",
+    "precip": 20,
+    "wind": "S around 7 to 10 mph, gusts to 20 in the day",
+    "rain_flag": false,
+    "temp_f": 45,
+    "note": "Seattle (Lumen Field, outdoors). NWS Seattle (issued Dec 23, 3 PM PST): Christmas Day rain mainly before 10 AM, high near 47, south wind around 10 mph with gusts to 20; Christmas night mostly cloudy with a slight chance of rain before 10 PM (game window 5:15 to about 8:30 PM PT), low around 41, rain likely after 4 AM. Sportsbook Review (via NFLWeather, Tuesday): 45F, 14% rain, S wind 7 mph. No game-day hourly forecast was found, so check the sky before betting yardage.",
+    "effect": "The sim applies the measured rain effect weighted at 20%, matching the slight chance in the forecast. Under the 30% line, so no rain warning; wind under 15 mph and temperatures above 40F."
+   },
+   "wx_model": {
+    "pass_mult": 0.988,
+    "cr_mult": 0.968,
+    "td_shift": -0.08,
+    "fg_shift": -0.05
+   },
+   "notes": [
+    "Starting quarterbacks: Matthew Stafford for the Rams (right elbow, full practice, no designation) and Sam Darnold for Seattle.",
+    "Seahawks: RB Zach Charbonnet (concussion), CB Josh Jobe (knee) and CB Julian Neal (hamstring) are out; WR Irvin Charles (ribs) is questionable. Emanuel Wilson leads the backfield, as he did in Weeks 4 to 7 when Charbonnet and Jadarian Price were both out (at least 58% of backfield touches every game).",
+    "Rams: WR Davante Adams (hamstring) is out despite returning to practice from injured reserve; Puka Nacua, TEs Terrance Ferguson and Davis Allen remain on injured reserve, leaving Konata Mumpfield, Tutu Atwell and the tight ends as Stafford's main targets. LB Omar Speights is out and LB Myles Garrett (knee) is questionable."
+   ],
+   "sources": [
+    {
+     "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Rams at Seahawks, VegasInsider, Dec 24)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/rams-vs-seahawks/"
+    },
+    {
+     "label": "bet365 anytime TD prices (bet365 News, Dec 23)",
+     "url": "https://news.bet365.com/en-us/article/nfl-rams-seahawks-predictions-player-props-odds/2026122318043143855"
+    },
+    {
+     "label": "BetMGM anytime TD prices (SI, Dec 25)",
+     "url": "https://www.si.com/betting/rams-vs-seahawks-best-anytime-touchdown-scorer-picks-for-christmas-night-in-nfl-week-16-2026"
+    },
+    {
+     "label": "DraftKings Mumpfield TD price, Wilson usage (BettingPros, Dec 25)",
+     "url": "https://www.bettingpros.com/articles/rams-vs-seahawks-nfl-anytime-first-td-scorers-predictions-christmas-day-week-16-2026/"
+    },
+    {
+     "label": "Seahawks and Rams injury report with designations (seahawks.com, Dec 24)",
+     "url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
+    },
+    {
+     "label": "Rams rule out Davante Adams (ESPN, Dec 23)",
+     "url": "https://espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
+    },
+    {
+     "label": "Rams injured reserve list (SI, Dec 21)",
+     "url": "https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+    },
+    {
+     "label": "NWS Seattle forecast (issued Dec 23, 3 PM PST)",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=47.60620882800049&lon=-122.33206857399972"
+    },
+    {
+     "label": "Forecasts for every outdoor game (Sportsbook Review, Dec 24)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    }
+   ]
+  }
+ }
+}

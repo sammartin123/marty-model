@@ -198,12 +198,21 @@
     [
      "Zavier Scott",
      "CHI"
+    ],
+    [
+     "Salvon Ahmed",
+     "CHI"
+    ],
+    [
+     "Kaleb Johnson",
+     "GB"
     ]
    ],
    "notes": [
     "Starting quarterbacks: Jordan Love for Green Bay and Caleb Williams for Chicago (back from a hamstring injury in Week 15). Neither is on the injury report.",
     "Bears: TE Colston Loveland returns from an MCL sprain after missing three games (full practice Wednesday and Thursday, no designation). CBs Kyler Gordon and Clark Phillips III, S Elijah Hicks (to injured reserve) and LB Buddy Johnson are out; S Coby Bryant and RB Zavier Scott were downgraded to out. S Dillon Thieneman cleared the concussion protocol and CB C.J. Gardner-Johnson was elevated from the practice squad.",
-    "Packers: CBs Brandon Cisse and Kamal Hadden and EDGE Collin Oliver are out; DT Warren Brinson (on injured reserve, groin) is questionable. RB Josh Jacobs (illness, finger) and WR Christian Watson (quad) were limited but carry no designation, and Micah Parsons practiced fully."
+    "Packers: CBs Brandon Cisse and Kamal Hadden and EDGE Collin Oliver are out; DT Warren Brinson (on injured reserve, groin) is questionable. RB Josh Jacobs (illness, finger) and WR Christian Watson (quad) were limited but carry no designation, and Micah Parsons practiced fully.",
+    "Inactives (about 10:30 to 11:36 AM ET): Packers RB Kaleb Johnson (benched for MarShawn Lloyd) is inactive with CBs Brandon Cisse and Kamal Hadden; Lloyd, Josh Jacobs and Christian Watson are not on the list. Bears RB Salvon Ahmed and emergency third QB Case Keenum are inactive along with CBs Kyler Gordon and Clark Phillips III; Colston Loveland and Dillon Thieneman play."
    ],
    "sources": [
     {
@@ -237,6 +246,22 @@
     {
      "label": "Watson and Jacobs active (ClutchPoints via Yahoo, Dec 24)",
      "url": "https://sports.yahoo.com/nfl/articles/packers-christian-watson-josh-jacobs-202950918.html"
+    },
+    {
+     "label": "Packers and Bears inactives (packers.com, Dec 25)",
+     "url": "https://www.packers.com/news/packers-bears-week-16-inactives-dec-25-2026"
+    },
+    {
+     "label": "Bears inactives, full list (Windy City Gridiron via Yahoo, Dec 25 11:36 AM ET)",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-packers-inactives-dillon-thieneman-163616542.html"
+    },
+    {
+     "label": "Lloyd active, Kaleb Johnson benched (Acme Packing Company via Yahoo, Dec 25)",
+     "url": "https://sports.yahoo.com/nfl/articles/packers-inactives-marshawn-lloyd-aaron-163825655.html"
+    },
+    {
+     "label": "Bears secondary and Loveland's return (Chicago Sun-Times, Dec 25)",
+     "url": "https://chicago.suntimes.com/bears/2026/12/25/bears-packers-inactives-secondary-looking-relatively-solid-for-christmas-day-game"
     }
    ]
   },
@@ -531,7 +556,7 @@
    },
    "notes": [
     "Starting quarterbacks: Josh Allen for Buffalo and Bo Nix for Denver; neither is on the injury report.",
-    "Bills: TE Keleki Latu (thumb) and DLs Greg Gaines, Landon Jackson (concussion) and Zane Durant are out; OLB Greg Rousseau (knee) is questionable after missing two games.",
+    "Bills: TE Keleki Latu (thumb), DL Landon Jackson (concussion) and DL Zane Durant (neck) are out and DL Greg Gaines went to injured reserve; OLB Greg Rousseau (knee) is questionable, and Joe Brady will give him until game time. CB Tre'Davious White and DL Phidarian Mathis were elevated from the practice squad.",
     "Broncos: LB Alex Singleton (ankle, NFL tackles leader) had surgery, per ESPN, and LB Jonathon Cooper (ankle) did not practice; T Mike McGlinchey (ankle) was limited. An illness hit the defensive line this week (D.J. Jones, Malcolm Roach, Tyler Onyedim among those listed). No skill-position player is listed."
    ],
    "sources": [
@@ -570,6 +595,10 @@
     {
      "label": "Bills injury report, Rousseau update (SI, Dec 23)",
      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+    },
+    {
+     "label": "Bills final injury report and elevations (buffalobills.com, Dec 24)",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16"
     }
    ]
   },
@@ -713,7 +742,8 @@
    "notes": [
     "Starting quarterbacks: Matthew Stafford for the Rams (right elbow, full practice, no designation) and Sam Darnold for Seattle.",
     "Seahawks: RB Zach Charbonnet (concussion), CB Josh Jobe (knee) and CB Julian Neal (hamstring) are out; WR Irvin Charles (ribs) is questionable. Emanuel Wilson leads the backfield, as he did in Weeks 4 to 7 when Charbonnet and Jadarian Price were both out (at least 58% of backfield touches every game).",
-    "Rams: WR Davante Adams (hamstring) is out despite returning to practice from injured reserve; Puka Nacua, TEs Terrance Ferguson and Davis Allen remain on injured reserve, leaving Konata Mumpfield, Tutu Atwell and the tight ends as Stafford's main targets. LB Omar Speights is out and LB Myles Garrett (knee) is questionable."
+    "Rams: WR Davante Adams (hamstring) is out despite returning to practice from injured reserve; Puka Nacua, TEs Terrance Ferguson and Davis Allen remain on injured reserve, leaving Konata Mumpfield, Tutu Atwell and the tight ends as Stafford's main targets. LB Omar Speights is out and LB Myles Garrett (knee) is questionable.",
+    "Joe Mixon is reported to be elevated from the practice squad and start (NBC Sports and Pro Football Talk via Field Level Media and Yahoo, Dec 25 morning); Mike Florio says Seattle could rotate him with Emanuel Wilson. Mixon, 30, has not played since January 2025 and joined the practice squad on Dec 9. The sim has no Seattle games for him, so it still gives Wilson the lead role: Wilson's projection is too high if Mixon starts, and his calls are held."
    ],
    "sources": [
     {
@@ -751,8 +781,23 @@
     {
      "label": "Forecasts for every outdoor game (Sportsbook Review, Dec 24)",
      "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    },
+    {
+     "label": "Mixon to be elevated and start (Field Level Media via WHTC, Dec 25)",
+     "url": "https://whtc.com/2026/12/25/reports-rb-joe-mixon-to-be-elevated-start-friday-for-seahawks/"
+    },
+    {
+     "label": "Seahawks plan to start Mixon (Yahoo Sports, Dec 25)",
+     "url": "https://sports.yahoo.com/nfl/article/seahawks-reportedly-plan-to-start-rb-joe-mixon-after-activating-him-from-practice-squad-145125188.html"
+    },
+    {
+     "label": "Florio: Seattle could rotate Mixon and Wilson (The Big Lead via Yahoo, Dec 25)",
+     "url": "https://sports.yahoo.com/nfl/articles/surprising-joe-mixon-news-emerges-150631738.html"
     }
-   ]
+   ],
+   "hold_players": {
+    "Emanuel Wilson": "Joe Mixon is reported to start; the sim has no Seattle games for Mixon and gives Wilson the whole lead-back role."
+   }
   }
  }
 }

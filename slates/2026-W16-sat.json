@@ -3,7 +3,7 @@
  "week": 16,
  "season": 2026,
  "date": "2026-12-26",
- "td_note": "Anytime TD prices are from named US sportsbooks only: Fanatics (Dec 26, via OddsShopper) and DraftKings (Dec 26, via SI) on game day, and bet365 (Dec 24, via bet365 News) for Commanders-Vikings, which show as Old price. Prediction markets and exchanges (DraftKings Predictions, Kalshi) are not used, so most Bengals and Colts players have no price. Prices move: confirm the price in your own book first. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book.",
+ "td_note": "Anytime TD prices are from named US sportsbooks only: DraftKings (Dec 26, via Bleacher Nation and SI) and Fanatics (Dec 26, via OddsShopper) on game day, and bet365 (Dec 24, via bet365 News) for Commanders-Vikings, which show as Old price. Prediction markets and exchanges (DraftKings Predictions, Kalshi) are not used (Novig, a sportsbook-style exchange, is also left out). Prices move: confirm the price in your own book first. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book.",
  "games": {
   "CIN_IND": {
    "market": {
@@ -14,11 +14,11 @@
     "book": "bet365 (Dec 25, via VegasInsider)",
     "others": [
      {
-      "book": "DraftKings (Dec 25, via VegasInsider)",
-      "spread_home": 8.5,
+      "book": "DraftKings (Dec 26, via Bleacher Nation)",
+      "spread_home": 7.5,
       "total": 53.5,
-      "ml_home": 319,
-      "ml_away": -404
+      "ml_home": 305,
+      "ml_away": -384
      },
      {
       "book": "FanDuel (Dec 25, via VegasInsider)",
@@ -54,14 +54,58 @@
        "2026-12-26"
       ]
      ]
+    },
+    "Ja'Marr Chase": {
+     "price": -220,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       -220,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Samaje Perine": {
+     "price": -175,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       -175,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Jonathan Taylor": {
+     "price": -155,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       -155,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Tee Higgins": {
+     "price": -130,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       -130,
+       "2026-12-26"
+      ]
+     ]
     }
    },
    "weather": {
-    "summary": "Indoors (retractable roof)",
+    "summary": "Indoors (roof closed)",
     "precip": null,
     "wind": null,
     "rain_flag": false,
-    "note": "Lucas Oil Stadium has a retractable roof. No roof announcement for this game was found; treated as closed for a late-December game, as in earlier Colts home games on this sheet.",
+    "note": "Lucas Oil Stadium's retractable roof is closed for this game (Fox59 via Bengals Wire, Dec 25); outside it is about 48F with wind up to 10 mph.",
     "effect": "No weather adjustment."
    },
    "wx_model": {
@@ -72,8 +116,8 @@
    },
    "notes": [
     "Starting quarterbacks: Joe Burrow for Cincinnati (ribs, limited all week, Zac Taylor says sore not hurt; he plays) and Anthony Richardson Sr. for Indianapolis (his 19th NFL start).",
-    "Bengals: RB Chase Brown (ankle) is questionable after a full practice Thursday and is trending toward playing; Samaje Perine is the next back. WR Colbie Young (ribs) is questionable. S Kyle Dugger, LB Swayze Bozeman and DE Cedric Johnson are out.",
-    "Colts: WR Alec Pierce, TEs Will Mallory and Mo Alie-Cox and CB Sauce Gardner are on injured reserve; CB Justin Walley is in the concussion protocol."
+    "Bengals inactives (3 PM ET): RB Chase Brown (ankle) and WR Colbie Young (ribs) are out, along with LB Swayze Bozeman, DE Cedric Johnson, G Brian Parker II, G Jacob Bayer and DT Landon Robinson. Samaje Perine takes over as the lead back with Tahj Brooks in a change-of-pace role; Kendall Milton was elevated Friday. S Kyle Dugger is out; LB Oren Burks was activated from injured reserve.",
+    "Colts inactives (3 PM ET): QB Shane Buechele (third QB), G Easton Kilty, T Wanya Morris, DE C.J. Ravenell and CB Justin Walley (concussion). WR Alec Pierce, TEs Will Mallory and Mo Alie-Cox and CB Sauce Gardner are on injured reserve."
    ],
    "sources": [
     {
@@ -103,7 +147,37 @@
     {
      "label": "Colts injuries, game preview (AP via Fox Sports, Dec 24)",
      "url": "https://www.foxsports.com/articles/nfl/bengals-see-week-16-matchup-against-colts-as-the-start-of-their-playoff-drive"
+    },
+    {
+     "label": "Bengals inactives (Athlon Sports, Dec 26, 3:17 PM ET)",
+     "url": "https://athlonsports.com/nfl/is-chase-brown-playing-week-16-bengals-inactives-colts"
+    },
+    {
+     "label": "Chase Brown ruled out, Perine lead back (NBC Sports, Dec 26)",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/chase-brown-ankle-ruled-out-for-week-16"
+    },
+    {
+     "label": "Colts inactives (Colts.com, Dec 26, 3:02 PM)",
+     "url": "https://www.colts.com/news/colts-announce-5-inactive-players-for-week-16-v-bengals"
+    },
+    {
+     "label": "DraftKings game line and anytime TD prices (Bleacher Nation, Dec 26)",
+     "url": "https://www.bleachernation.com/betting/2026/12/26/bengals-vs-colts-oddsw16/"
+    },
+    {
+     "label": "Roof closed (Bengals Wire via Yahoo, citing Fox59, Dec 25)",
+     "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-colts-updated-weather-160105383.html"
     }
+   ],
+   "out_names": [
+    [
+     "Chase Brown",
+     "CIN"
+    ],
+    [
+     "Colbie Young",
+     "CIN"
+    ]
    ]
   },
   "WAS_MIN": {
@@ -308,6 +382,10 @@
     {
      "label": "Usage and matchup worksheet (Sharp Football Analysis, Dec 22)",
      "url": "https://www.sharpfootballanalysis.com/fantasy/commanders-vikings-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/amp/"
+    },
+    {
+     "label": "Final designations, BetMGM Diggs and Hockenson receiving lines (Sports Betting Dime, Dec 26, 3:19 PM ET)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/vikings-vs-commanders-injury-reports-final-injury-designations/"
     }
    ]
   }

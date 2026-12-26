@@ -1,0 +1,42 @@
+{
+ "game_id": "2026_16_TEN_LV",
+ "season": 2026,
+ "week": 16,
+ "away": "TEN",
+ "home": "LV",
+ "kickoff_utc": "2026-12-27T21:05:00+00:00",
+ "book": "bet365 (Dec 25, via VegasInsider)",
+ "logged_utc": "2026-12-26T22:22+00:00",
+ "entries": [
+  {
+   "kind": "spread",
+   "call": "pass",
+   "live": false,
+   "gate": null,
+   "team": "LV",
+   "line": -2.5,
+   "price": -110,
+   "sim": 0.5197
+  },
+  {
+   "kind": "total",
+   "call": "lean",
+   "live": true,
+   "gate": null,
+   "side": "under",
+   "line": 51.5,
+   "price": -110,
+   "sim": 0.5539
+  },
+  {
+   "kind": "ml",
+   "call": "pass",
+   "shadow": "pass",
+   "live": false,
+   "gate": "Moneyline calls dropped",
+   "team": "TEN",
+   "price": 131,
+   "sim": 0.4234
+  }
+ ]
+}

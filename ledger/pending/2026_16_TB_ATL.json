@@ -1,0 +1,102 @@
+{
+ "game_id": "2026_16_TB_ATL",
+ "season": 2026,
+ "week": 16,
+ "away": "TB",
+ "home": "ATL",
+ "kickoff_utc": "2026-12-27T18:00:00+00:00",
+ "book": "bet365 (Dec 25, via VegasInsider)",
+ "logged_utc": "2026-12-26T22:20+00:00",
+ "entries": [
+  {
+   "kind": "td",
+   "pid": "00-0037741",
+   "name": "Jahan Dotson",
+   "team": "ATL",
+   "price": 370,
+   "book": "DraftKings",
+   "price_date": "2026-12-26",
+   "sim": 0.2442,
+   "mkt": 0.2128,
+   "p_call": 0.2254,
+   "call": "pass",
+   "live": false,
+   "gate": "QB unclear"
+  },
+  {
+   "kind": "td",
+   "pid": "00-0041044",
+   "name": "Zachariah Branch",
+   "team": "ATL",
+   "price": 400,
+   "book": "DraftKings",
+   "price_date": "2026-12-26",
+   "sim": 0.1479,
+   "mkt": 0.2,
+   "p_call": 0.1791,
+   "call": "pass",
+   "live": false,
+   "gate": "QB unclear"
+  },
+  {
+   "kind": "td",
+   "pid": "00-0039855",
+   "name": "Jalen McMillan",
+   "team": "TB",
+   "price": 380,
+   "book": "BetMGM",
+   "price_date": "2026-12-26",
+   "sim": 0.1446,
+   "mkt": 0.2083,
+   "p_call": 0.1828,
+   "call": "pass",
+   "live": false,
+   "gate": null
+  },
+  {
+   "kind": "td",
+   "pid": "00-0041048",
+   "name": "Ted Hurst III",
+   "team": "TB",
+   "price": 290,
+   "book": "BetMGM",
+   "price_date": "2026-12-26",
+   "sim": 0.2669,
+   "mkt": 0.2564,
+   "p_call": 0.2606,
+   "call": "pass",
+   "live": false,
+   "gate": null
+  },
+  {
+   "kind": "spread",
+   "call": "pass",
+   "live": false,
+   "gate": "QB unclear",
+   "team": "ATL",
+   "line": 3.5,
+   "price": -110,
+   "sim": 0.5319
+  },
+  {
+   "kind": "total",
+   "call": "pass",
+   "live": false,
+   "gate": "QB unclear",
+   "side": "under",
+   "line": 41.5,
+   "price": -110,
+   "sim": 0.5319
+  },
+  {
+   "kind": "ml",
+   "call": "pass",
+   "shadow": "pass",
+   "live": false,
+   "gate": "Moneyline calls dropped",
+   "team": "ATL",
+   "price": 147,
+   "sim": 0.4233
+  }
+ ]
+}

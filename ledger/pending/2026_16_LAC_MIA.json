@@ -1,0 +1,42 @@
+{
+ "game_id": "2026_16_LAC_MIA",
+ "season": 2026,
+ "week": 16,
+ "away": "LAC",
+ "home": "MIA",
+ "kickoff_utc": "2026-12-27T18:00:00+00:00",
+ "book": "bet365 (Dec 25, via VegasInsider)",
+ "logged_utc": "2026-12-26T22:21+00:00",
+ "entries": [
+  {
+   "kind": "spread",
+   "call": "lean",
+   "live": true,
+   "gate": null,
+   "team": "MIA",
+   "line": 4.5,
+   "price": -110,
+   "sim": 0.6271
+  },
+  {
+   "kind": "total",
+   "call": "pass",
+   "live": false,
+   "gate": null,
+   "side": "over",
+   "line": 41.5,
+   "price": -110,
+   "sim": 0.5101
+  },
+  {
+   "kind": "ml",
+   "call": "pass",
+   "shadow": "lean",
+   "live": false,
+   "gate": "Moneyline calls dropped",
+   "team": "MIA",
+   "price": 185,
+   "sim": 0.4855
+  }
+ ]
+}

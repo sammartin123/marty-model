@@ -1,0 +1,165 @@
+{
+ "home": "ATL",
+ "away": "TB",
+ "season": 2026,
+ "week": 16,
+ "asof": "2026-12-27",
+ "n_sims": 100000,
+ "seed": 20261227,
+ "neutral": false,
+ "qb": {
+  "ATL": "00-0035710",
+  "TB": "00-0034855"
+ },
+ "out": [
+  "00-0037238",
+  "00-0038542",
+  "00-0039361"
+ ],
+ "status": {
+  "00-0037238": "Out",
+  "00-0038542": "Out",
+  "00-0039361": "Out"
+ },
+ "out_json": "out/TB_ATL.json",
+ "meta": {
+  "title": "Buccaneers at Falcons",
+  "home_name": "Falcons",
+  "away_name": "Buccaneers",
+  "home_city": "Atlanta",
+  "away_city": "Tampa Bay",
+  "kickoff": "Sun Dec 27, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Mercedes-Benz Stadium, Atlanta",
+  "generated": "Sat Dec 26, 2026",
+  "roof": "retractable",
+  "lat": 33.755,
+  "lon": -84.401,
+  "data_through": "Week 16",
+  "td_note": "Anytime TD prices are Saturday (Dec 26) quotes from major named US sportsbooks only, so they count as fresh for Sunday: bet365 for 49ers-Chiefs (via bet365 News), and DraftKings, BetMGM and Fanatics where OddsShopper's best-book board named one of them. Prediction markets and exchanges (DraftKings Predictions, Novig, ProphetX, Kalshi) and smaller books (Circa, PointsBet, LeoVegas, betPARX, Onyx) are not used, which leaves few prices; OddsShopper's Cardinals-Saints, Panthers-Steelers and Titans-Raiders boards could not be read or had no major-book price. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book. The McCaffrey receiving line is bet365 (Dec 26) and is a projection only."
+ },
+ "market": {
+  "spread_home": 3.5,
+  "total": 41.5,
+  "ml_home": 147,
+  "ml_away": -174,
+  "book": "bet365 (Dec 25, via VegasInsider)",
+  "others": [
+   {
+    "book": "bet365 (Dec 25 morning, via Fox Sports)",
+    "spread_home": 2.5,
+    "total": 42.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": 0,
+  "wind": null,
+  "rain_flag": false,
+  "note": "Mercedes-Benz Stadium has a retractable roof; RotoBaller lists the game among dome games. Roof decision not announced, but no weather effect is applied either way.",
+  "effect": "None: indoor conditions."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Ted Hurst III": {
+   "price": 290,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     290,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Jahan Dotson": {
+   "price": 370,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     370,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Jalen McMillan": {
+   "price": 380,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     380,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Zachariah Branch": {
+   "price": 400,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     400,
+     "2026-12-26"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "ATL Drake London (WR): Out, Concussion",
+  "ATL Bijan Robinson (RB): Out, Knee",
+  "TB Bucky Irving (RB): Out, Ankle"
+ ],
+ "inputs": {
+  "qbs": {
+   "ATL": "Daniel Jones",
+   "TB": "Baker Mayfield"
+  },
+  "report_final": true,
+  "low_conf": {
+   "ATL": "Daniel Jones makes his first start for Atlanta (elevated from the practice squad, no pass attempts for the Falcons), so their numbers are low confidence."
+  },
+  "notes": [
+   "Daniel Jones starts for Atlanta over Andy Dalton (team announcement Dec 22); he has not thrown a pass for the Falcons, so this game gets no calls.",
+   "Falcons RB Bijan Robinson and WR Drake London are out, and Michael Penix Jr. is on IR. Bucs RB Bucky Irving is out."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+   "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+  },
+  {
+   "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Anytime TD prices: OddsShopper best-book board (published Dec 26); only prices from major named US sportsbooks are used",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/tampa-bay-buccaneers-vs-atlanta-falcons-anytime-td-picks-2026-12-27"
+  },
+  {
+   "label": "Daniel Jones to start: CBS News Atlanta (Dec 22)",
+   "url": "https://www.cbsnews.com/atlanta/news/falcons-switch-andy-dalton-for-daniel-jones-in-starting-quarterback-position-before-week-16-game/"
+  },
+  {
+   "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+  },
+  {
+   "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+   "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+  }
+ ]
+}

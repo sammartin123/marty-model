@@ -1,0 +1,124 @@
+{
+ "home": "MIA",
+ "away": "LAC",
+ "season": 2026,
+ "week": 16,
+ "asof": "2026-12-27",
+ "n_sims": 100000,
+ "seed": 20261227,
+ "neutral": false,
+ "qb": {
+  "MIA": "00-0038128",
+  "LAC": "00-0036355"
+ },
+ "out": [
+  "00-0036387",
+  "00-0040727"
+ ],
+ "status": {
+  "00-0033885": "Questionable",
+  "00-0039391": "Questionable",
+  "00-0040727": "Out",
+  "00-0036387": "Out"
+ },
+ "out_json": "out/LAC_MIA.json",
+ "meta": {
+  "title": "Chargers at Dolphins",
+  "home_name": "Dolphins",
+  "away_name": "Chargers",
+  "home_city": "Miami",
+  "away_city": "Los Angeles",
+  "kickoff": "Sun Dec 27, 2026 \u00b7 1:00 PM ET",
+  "time": "1:00 PM",
+  "venue": "Hard Rock Stadium, Miami",
+  "generated": "Sat Dec 26, 2026",
+  "roof": "outdoors",
+  "lat": 25.958,
+  "lon": -80.239,
+  "data_through": "Week 16",
+  "td_note": "Anytime TD prices are Saturday (Dec 26) quotes from major named US sportsbooks only, so they count as fresh for Sunday: bet365 for 49ers-Chiefs (via bet365 News), and DraftKings, BetMGM and Fanatics where OddsShopper's best-book board named one of them. Prediction markets and exchanges (DraftKings Predictions, Novig, ProphetX, Kalshi) and smaller books (Circa, PointsBet, LeoVegas, betPARX, Onyx) are not used, which leaves few prices; OddsShopper's Cardinals-Saints, Panthers-Steelers and Titans-Raiders boards could not be read or had no major-book price. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book. The McCaffrey receiving line is bet365 (Dec 26) and is a projection only."
+ },
+ "market": {
+  "spread_home": 4.5,
+  "total": 41.5,
+  "ml_home": 185,
+  "ml_away": -230,
+  "book": "bet365 (Dec 25, via VegasInsider)",
+  "others": [
+   {
+    "book": "bet365 (Dec 25 morning, via Fox Sports)",
+    "spread_home": 4.5,
+    "total": 41.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Partly sunny, mid 70s",
+  "precip": 17,
+  "wind": "NE 12 mph, gusts 20",
+  "rain_flag": false,
+  "temp_f": 74,
+  "note": "Miami (Hard Rock Stadium, outdoors). Daily forecasts only: SBR (Dec 24) 74F, NE 12 mph, gusts 20, 17% rain; RotoBaller (Dec 23) mid-70s, about 7 mph, gusts just over 15.",
+  "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {},
+ "yard_lines": {},
+ "injuries": [
+  "LAC David Njoku (TE): Questionable, Foot",
+  "LAC Kimani Vidal (RB): Questionable, Knee",
+  "LAC Tre Harris (WR): Out, Back",
+  "MIA Jalen Reagor (WR): Out, Groin"
+ ],
+ "inputs": {
+  "qbs": {
+   "MIA": "Malik Willis",
+   "LAC": "Justin Herbert"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Malik Willis starts for Miami (Jeff Hafley, Dec 23) despite a lingering groin/core injury. Chargers WR Tre Harris is out; TE David Njoku and RB Kimani Vidal are questionable.",
+   "No anytime TD price from a major named sportsbook was found for this game (the best prices listed were from prediction markets and smaller books)."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+   "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+  },
+  {
+   "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Willis to start: The Fantasy Footballers (Dec 23)",
+   "url": "https://www.thefantasyfootballers.com/news/654833/malik-willis-set-to-start-sundays-game/"
+  },
+  {
+   "label": "Willis injury context: Heavy (Dec 23)",
+   "url": "https://heavy.com/sports/nfl/miami-dolphins/dolphins-malik-willis-injury-update-chargers/"
+  },
+  {
+   "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+  },
+  {
+   "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+   "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+  },
+  {
+   "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+  }
+ ]
+}

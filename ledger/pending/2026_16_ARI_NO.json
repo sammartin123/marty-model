@@ -1,0 +1,42 @@
+{
+ "game_id": "2026_16_ARI_NO",
+ "season": 2026,
+ "week": 16,
+ "away": "ARI",
+ "home": "NO",
+ "kickoff_utc": "2026-12-27T18:00:00+00:00",
+ "book": "bet365 (Dec 25, via VegasInsider)",
+ "logged_utc": "2026-12-26T22:21+00:00",
+ "entries": [
+  {
+   "kind": "spread",
+   "call": "lean",
+   "live": false,
+   "gate": "QB unclear",
+   "team": "NO",
+   "line": -6.5,
+   "price": -110,
+   "sim": 0.672
+  },
+  {
+   "kind": "total",
+   "call": "pass",
+   "live": false,
+   "gate": "QB unclear",
+   "side": "over",
+   "line": 44.5,
+   "price": -110,
+   "sim": 0.525
+  },
+  {
+   "kind": "ml",
+   "call": "pass",
+   "shadow": "lean",
+   "live": false,
+   "gate": "Moneyline calls dropped",
+   "team": "NO",
+   "price": -280,
+   "sim": 0.8387
+  }
+ ]
+}

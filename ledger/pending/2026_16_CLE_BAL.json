@@ -1,0 +1,72 @@
+{
+ "game_id": "2026_16_CLE_BAL",
+ "season": 2026,
+ "week": 16,
+ "away": "CLE",
+ "home": "BAL",
+ "kickoff_utc": "2026-12-27T18:00:00+00:00",
+ "book": "bet365 (Dec 25, via VegasInsider)",
+ "logged_utc": "2026-12-26T22:21+00:00",
+ "entries": [
+  {
+   "kind": "td",
+   "pid": "00-0040870",
+   "name": "Ja'Kobi Lane",
+   "team": "BAL",
+   "price": 360,
+   "book": "Fanatics",
+   "price_date": "2026-12-26",
+   "sim": 0.2488,
+   "mkt": 0.2174,
+   "p_call": 0.23,
+   "call": "pass",
+   "live": false,
+   "gate": null
+  },
+  {
+   "kind": "td",
+   "pid": "00-0041037",
+   "name": "Denzel Boston",
+   "team": "CLE",
+   "price": 330,
+   "book": "DraftKings",
+   "price_date": "2026-12-26",
+   "sim": 0.1563,
+   "mkt": 0.2326,
+   "p_call": 0.2021,
+   "call": "pass",
+   "live": false,
+   "gate": null
+  },
+  {
+   "kind": "spread",
+   "call": "lean",
+   "live": true,
+   "gate": null,
+   "team": "CLE",
+   "line": 3.5,
+   "price": -110,
+   "sim": 0.5839
+  },
+  {
+   "kind": "total",
+   "call": "pass",
+   "live": false,
+   "gate": null,
+   "side": "under",
+   "line": 41.5,
+   "price": -110,
+   "sim": 0.5239
+  },
+  {
+   "kind": "ml",
+   "call": "pass",
+   "shadow": "lean",
+   "live": false,
+   "gate": "Moneyline calls dropped",
+   "team": "CLE",
+   "price": 137,
+   "sim": 0.4768
+  }
+ ]
+}

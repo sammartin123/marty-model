@@ -1,0 +1,178 @@
+{
+ "home": "DAL",
+ "away": "JAX",
+ "season": 2026,
+ "week": 16,
+ "asof": "2026-12-27",
+ "n_sims": 100000,
+ "seed": 20261227,
+ "neutral": false,
+ "qb": {
+  "DAL": "00-0033077",
+  "JAX": "00-0036971"
+ },
+ "out": [
+  "00-0040238",
+  "00-0040930"
+ ],
+ "status": {
+  "00-0037120": "Questionable",
+  "00-0040930": "Out",
+  "00-0040238": "Out",
+  "00-0040718": "Questionable"
+ },
+ "out_json": "out/JAX_DAL.json",
+ "meta": {
+  "title": "Jaguars at Cowboys",
+  "home_name": "Cowboys",
+  "away_name": "Jaguars",
+  "home_city": "Dallas",
+  "away_city": "Jacksonville",
+  "kickoff": "Sun Dec 27, 2026 \u00b7 8:20 PM ET",
+  "time": "8:20 PM",
+  "venue": "AT&T Stadium, Dallas",
+  "generated": "Sat Dec 26, 2026",
+  "roof": "retractable",
+  "lat": 32.748,
+  "lon": -97.093,
+  "data_through": "Week 16",
+  "td_note": "Anytime TD prices are Saturday (Dec 26) quotes from major named US sportsbooks only, so they count as fresh for Sunday: bet365 for 49ers-Chiefs (via bet365 News), and DraftKings, BetMGM and Fanatics where OddsShopper's best-book board named one of them. Prediction markets and exchanges (DraftKings Predictions, Novig, ProphetX, Kalshi) and smaller books (Circa, PointsBet, LeoVegas, betPARX, Onyx) are not used, which leaves few prices; OddsShopper's Cardinals-Saints, Panthers-Steelers and Titans-Raiders boards could not be read or had no major-book price. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book. The McCaffrey receiving line is bet365 (Dec 26) and is a projection only."
+ },
+ "market": {
+  "spread_home": 3.5,
+  "total": 54.5,
+  "ml_home": 175,
+  "ml_away": -210,
+  "book": "bet365 (Dec 25, via VegasInsider)",
+  "others": [
+   {
+    "book": "bet365 (Dec 25 morning, via Fox Sports)",
+    "spread_home": 3.5,
+    "total": 54.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Indoors",
+  "precip": 0,
+  "wind": null,
+  "rain_flag": false,
+  "note": "AT&T Stadium has a retractable roof; RotoBaller lists the game among dome games. Roof decision not announced, but no weather effect is applied either way.",
+  "effect": "None: indoor conditions."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "CeeDee Lamb": {
+   "price": 100,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     100,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Parker Washington": {
+   "price": 115,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     115,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "George Pickens": {
+   "price": 140,
+   "book": "Fanatics",
+   "all": [
+    [
+     "Fanatics",
+     140,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Jakobi Meyers": {
+   "price": 180,
+   "book": "BetMGM",
+   "all": [
+    [
+     "BetMGM",
+     180,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Brenton Strange": {
+   "price": 340,
+   "book": "DraftKings",
+   "all": [
+    [
+     "DraftKings",
+     340,
+     "2026-12-26"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {},
+ "injuries": [
+  "DAL Tyler Goodson (RB): Questionable, Knee",
+  "DAL Camden Brown (WR): Out, Collarbone",
+  "JAX LeQuint Allen Jr. (RB): Out, Shoulder",
+  "JAX Travis Hunter: Questionable (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "DAL": "Dak Prescott",
+   "JAX": "Trevor Lawrence"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "Trevor Lawrence cleared concussion protocol and starts. Jaguars WR Travis Hunter (thumb) is questionable after missing practice Wednesday and Thursday, so he gets no call. Cowboys activated RB Tyler Goodson from IR Saturday."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+   "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+  },
+  {
+   "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Anytime TD prices: OddsShopper best-book board (published Dec 26); only prices from major named US sportsbooks are used",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/jacksonville-jaguars-vs-dallas-cowboys-anytime-td-picks-2026-12-27"
+  },
+  {
+   "label": "Travis Hunter practice status and questionable tag: The Fantasy Footballers (Dec 24)",
+   "url": "https://www.thefantasyfootballers.com/news/654988/travis-hunter-not-present-at-practice-thursday/"
+  },
+  {
+   "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+  },
+  {
+   "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+  },
+  {
+   "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+   "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+  }
+ ]
+}

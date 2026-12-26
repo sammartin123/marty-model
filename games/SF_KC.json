@@ -1,0 +1,198 @@
+{
+ "home": "KC",
+ "away": "SF",
+ "season": 2026,
+ "week": 16,
+ "asof": "2026-12-27",
+ "n_sims": 100000,
+ "seed": 20261227,
+ "neutral": false,
+ "qb": {
+  "KC": "00-0033873",
+  "SF": "00-0037834"
+ },
+ "out": [
+  "00-0031408",
+  "00-0035719",
+  "00-0039363"
+ ],
+ "status": {
+  "00-0031408": "Out",
+  "00-0035719": "Out",
+  "00-0039363": "Out"
+ },
+ "out_json": "out/SF_KC.json",
+ "meta": {
+  "title": "49ers at Chiefs",
+  "home_name": "Chiefs",
+  "away_name": "49ers",
+  "home_city": "Kansas City",
+  "away_city": "San Francisco",
+  "kickoff": "Sun Dec 27, 2026 \u00b7 4:25 PM ET",
+  "time": "4:25 PM",
+  "venue": "GEHA Field at Arrowhead Stadium, Kansas City",
+  "generated": "Sat Dec 26, 2026",
+  "roof": "outdoors",
+  "lat": 39.049,
+  "lon": -94.484,
+  "data_through": "Week 16",
+  "td_note": "Anytime TD prices are Saturday (Dec 26) quotes from major named US sportsbooks only, so they count as fresh for Sunday: bet365 for 49ers-Chiefs (via bet365 News), and DraftKings, BetMGM and Fanatics where OddsShopper's best-book board named one of them. Prediction markets and exchanges (DraftKings Predictions, Novig, ProphetX, Kalshi) and smaller books (Circa, PointsBet, LeoVegas, betPARX, Onyx) are not used, which leaves few prices; OddsShopper's Cardinals-Saints, Panthers-Steelers and Titans-Raiders boards could not be read or had no major-book price. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book. The McCaffrey receiving line is bet365 (Dec 26) and is a projection only."
+ },
+ "market": {
+  "spread_home": 2.5,
+  "total": 47.5,
+  "ml_home": 133,
+  "ml_away": -158,
+  "book": "bet365 (Dec 25 to 26, via VegasInsider and bet365 News)",
+  "others": [
+   {
+    "book": "bet365 (Dec 25 morning, via Fox Sports)",
+    "spread_home": 3.5,
+    "total": 47.5
+   }
+  ]
+ },
+ "weather": {
+  "summary": "Clear to mostly cloudy, mid 40s",
+  "precip": 8,
+  "wind": "SW 6 to 9 mph, gusts 13",
+  "rain_flag": false,
+  "temp_f": 45,
+  "note": "Kansas City (Arrowhead, outdoors, 4:25 PM ET). Daily forecasts only: SBR (Dec 24) 45F, SW 6 mph, clear; RotoBaller (Dec 23) mid-40s, 8% precipitation, about 9 mph gusting 13.",
+  "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+ },
+ "wx_model": {
+  "pass_mult": 1.0,
+  "cr_mult": 1.0,
+  "td_shift": 0.0,
+  "fg_shift": 0.0
+ },
+ "td_odds": {
+  "Christian McCaffrey": {
+   "price": -170,
+   "book": "bet365",
+   "all": [
+    [
+     "bet365",
+     -170,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Kenneth Walker III": {
+   "price": -180,
+   "book": "bet365",
+   "all": [
+    [
+     "bet365",
+     -180,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "George Kittle": {
+   "price": 125,
+   "book": "bet365",
+   "all": [
+    [
+     "bet365",
+     125,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Keenan Allen": {
+   "price": 190,
+   "book": "bet365",
+   "all": [
+    [
+     "bet365",
+     190,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Travis Kelce": {
+   "price": 190,
+   "book": "bet365",
+   "all": [
+    [
+     "bet365",
+     190,
+     "2026-12-26"
+    ]
+   ]
+  },
+  "Josh Downs": {
+   "price": 280,
+   "book": "bet365",
+   "all": [
+    [
+     "bet365",
+     280,
+     "2026-12-26"
+    ]
+   ]
+  }
+ },
+ "yard_lines": {
+  "Christian McCaffrey": [
+   {
+    "stat": "rec",
+    "line": 39.5,
+    "over": -115,
+    "book": "bet365 (12-26)"
+   }
+  ]
+ },
+ "injuries": [
+  "SF Mike Evans (WR): Out, Achilles",
+  "SF Deebo Samuel Sr. (WR): Out, Shoulder",
+  "SF Isaac Guerendo: Out (late change, from news reports)"
+ ],
+ "inputs": {
+  "qbs": {
+   "KC": "Patrick Mahomes",
+   "SF": "Brock Purdy"
+  },
+  "report_final": true,
+  "low_conf": {},
+  "notes": [
+   "49ers WRs Mike Evans and Deebo Samuel Sr. are out; RB Isaac Guerendo was downgraded to out Saturday. Quarterbacks Brock Purdy and Patrick Mahomes, no change."
+  ]
+ },
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, depth charts, injuries, schedule (nflverse)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+   "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+  },
+  {
+   "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+  },
+  {
+   "label": "Anytime TD prices, McCaffrey receiving line and game line: bet365 News 49ers vs Chiefs props (Dec 26)",
+   "url": "https://news.bet365.com/en-us/article/nfl-49ers-chiefs-predictions-player-props-odds/2026122609223410190"
+  },
+  {
+   "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+   "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+  },
+  {
+   "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+   "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+  },
+  {
+   "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+  },
+  {
+   "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+  }
+ ]
+}

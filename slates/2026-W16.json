@@ -1,0 +1,773 @@
+{
+ "label": "NFL Week 16 \u00b7 Sunday Dec 27, 2026",
+ "week": 16,
+ "season": 2026,
+ "date": "2026-12-27",
+ "td_note": "Anytime TD prices are Saturday (Dec 26) quotes from major named US sportsbooks only, so they count as fresh for Sunday: bet365 for 49ers-Chiefs (via bet365 News), and DraftKings, BetMGM and Fanatics where OddsShopper's best-book board named one of them. Prediction markets and exchanges (DraftKings Predictions, Novig, ProphetX, Kalshi) and smaller books (Circa, PointsBet, LeoVegas, betPARX, Onyx) are not used, which leaves few prices; OddsShopper's Cardinals-Saints, Panthers-Steelers and Titans-Raiders boards could not be read or had no major-book price. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book. The McCaffrey receiving line is bet365 (Dec 26) and is a projection only.",
+ "games": {
+  "TB_ATL": {
+   "market": {
+    "spread_home": 3.5,
+    "total": 41.5,
+    "ml_home": 147,
+    "ml_away": -174,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": 2.5,
+      "total": 42.5
+     }
+    ]
+   },
+   "td_odds": {
+    "Ted Hurst III": {
+     "price": 290,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       290,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Jahan Dotson": {
+     "price": 370,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       370,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Jalen McMillan": {
+     "price": 380,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       380,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Zachariah Branch": {
+     "price": 400,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       400,
+       "2026-12-26"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Indoors",
+    "precip": 0,
+    "wind": null,
+    "rain_flag": false,
+    "note": "Mercedes-Benz Stadium has a retractable roof; RotoBaller lists the game among dome games. Roof decision not announced, but no weather effect is applied either way.",
+    "effect": "None: indoor conditions."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "qb_names": {
+    "ATL": "Daniel Jones"
+   },
+   "low_conf": {
+    "ATL": "Daniel Jones makes his first start for Atlanta (elevated from the practice squad, no pass attempts for the Falcons), so their numbers are low confidence."
+   },
+   "notes": [
+    "Daniel Jones starts for Atlanta over Andy Dalton (team announcement Dec 22); he has not thrown a pass for the Falcons, so this game gets no calls.",
+    "Falcons RB Bijan Robinson and WR Drake London are out, and Michael Penix Jr. is on IR. Bucs RB Bucky Irving is out."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Anytime TD prices: OddsShopper best-book board (published Dec 26); only prices from major named US sportsbooks are used",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/tampa-bay-buccaneers-vs-atlanta-falcons-anytime-td-picks-2026-12-27"
+    },
+    {
+     "label": "Daniel Jones to start: CBS News Atlanta (Dec 22)",
+     "url": "https://www.cbsnews.com/atlanta/news/falcons-switch-andy-dalton-for-daniel-jones-in-starting-quarterback-position-before-week-16-game/"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    }
+   ]
+  },
+  "CLE_BAL": {
+   "market": {
+    "spread_home": -3.5,
+    "total": 41.5,
+    "ml_home": -162,
+    "ml_away": 137,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": -3.5,
+      "total": 41.5
+     }
+    ]
+   },
+   "td_odds": {
+    "Denzel Boston": {
+     "price": 330,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       330,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Ja'Kobi Lane": {
+     "price": 360,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       360,
+       "2026-12-26"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Cloudy, mid to upper 40s",
+    "precip": 23,
+    "wind": "NW 5 mph (SBR); about 14 mph, gusts 16 (RotoBaller)",
+    "rain_flag": false,
+    "temp_f": 49,
+    "note": "Baltimore (M&T Bank Stadium, outdoors). Daily forecasts only, no hourly read: SBR (Dec 24) 49F, NW 5 mph, cloudy; RotoBaller/AccuWeather (Dec 23) mid-40s, 23% precipitation, about 14 mph gusting 16. The two disagree on wind; neither reaches 15 mph sustained.",
+    "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Quarterbacks: Jacoby Brissett for Baltimore (Lamar Jackson on IR) and Shedeur Sanders for Cleveland (Deshaun Watson on IR). Ravens downgraded CB Nate Wiggins and S Jaylinn Hawkins to out Saturday."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Anytime TD prices: OddsShopper best-book board (published Dec 26); only prices from major named US sportsbooks are used",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/cleveland-browns-vs-baltimore-ravens-anytime-td-picks-2026-12-27"
+    },
+    {
+     "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    },
+    {
+     "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+    }
+   ]
+  },
+  "LAC_MIA": {
+   "market": {
+    "spread_home": 4.5,
+    "total": 41.5,
+    "ml_home": 185,
+    "ml_away": -230,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": 4.5,
+      "total": 41.5
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Partly sunny, mid 70s",
+    "precip": 17,
+    "wind": "NE 12 mph, gusts 20",
+    "rain_flag": false,
+    "temp_f": 74,
+    "note": "Miami (Hard Rock Stadium, outdoors). Daily forecasts only: SBR (Dec 24) 74F, NE 12 mph, gusts 20, 17% rain; RotoBaller (Dec 23) mid-70s, about 7 mph, gusts just over 15.",
+    "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Malik Willis starts for Miami (Jeff Hafley, Dec 23) despite a lingering groin/core injury. Chargers WR Tre Harris is out; TE David Njoku and RB Kimani Vidal are questionable.",
+    "No anytime TD price from a major named sportsbook was found for this game (the best prices listed were from prediction markets and smaller books)."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Willis to start: The Fantasy Footballers (Dec 23)",
+     "url": "https://www.thefantasyfootballers.com/news/654833/malik-willis-set-to-start-sundays-game/"
+    },
+    {
+     "label": "Willis injury context: Heavy (Dec 23)",
+     "url": "https://heavy.com/sports/nfl/miami-dolphins/dolphins-malik-willis-injury-update-chargers/"
+    },
+    {
+     "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    }
+   ]
+  },
+  "ARI_NO": {
+   "market": {
+    "spread_home": -6.5,
+    "total": 44.5,
+    "ml_home": -280,
+    "ml_away": 230,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": -6.5,
+      "total": 44.5
+     }
+    ]
+   },
+   "notes": [
+    "Carson Beck starts for Arizona (Mike LaFleur, Dec 21) with Kedon Slovis out; Beck has about 40 pass attempts this season, so this game gets no calls. Spencer Rattler starts again for New Orleans with Tyler Shough out.",
+    "Jeremiyah Love is back from IR on a pitch count. No anytime TD price from a major named sportsbook was found for this game."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Beck to start: Arizona Sports (Dec 21, updated Dec 22)",
+     "url": "https://arizonasports.com/nfl/arizona-cardinals/report-carson-beck-to-start-in-week-16-vs-saints"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    }
+   ]
+  },
+  "NE_NYJ": {
+   "market": {
+    "spread_home": -2.5,
+    "total": 40.5,
+    "ml_home": -151,
+    "ml_away": 126,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": -2.5,
+      "total": 40.5
+     }
+    ]
+   },
+   "td_odds": {
+    "Eli Raridon": {
+     "price": 450,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       450,
+       "2026-12-26"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Mostly cloudy, mid to upper 40s",
+    "precip": 25,
+    "wind": "NW 5 to 6 mph, gusts 12",
+    "rain_flag": false,
+    "temp_f": 48,
+    "note": "East Rutherford (MetLife Stadium, outdoors). Daily forecasts only: SBR (Dec 24) 48F, NW 5 mph, cloudy; RotoBaller (Dec 23) mid-40s, 25% precipitation, about 6 mph gusting 12. Rain chance is close to, but under, the 30% line.",
+    "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Tommy DeVito (questionable, chest and ribs, limited all week) is expected to start with Drake Maye out (fractured fibula). Rhamondre Stevenson is questionable and TreVeyon Henderson is out, so the Patriots backfield is uncertain.",
+    "Game lines held: the model makes New England a 61% winner against the book's 42%, a gap too big to trust with DeVito banged up and Stevenson uncertain."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Anytime TD price: OddsShopper best-book board (published Dec 26)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/new-england-patriots-vs-new-york-jets-anytime-td-picks-2026-12-27"
+    },
+    {
+     "label": "Stevenson and DeVito context: Heavy (Dec 24)",
+     "url": "https://heavy.com/sports/nfl/new-england-patriots/patriots-rhamondre-stevenson-update-jets-game/"
+    },
+    {
+     "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    }
+   ],
+   "hold_lines": "The model is 19 points away from the market on the winner, and the likely causes are things the data cannot see yet: Tommy DeVito playing through a chest and rib injury and Rhamondre Stevenson's questionable knee."
+  },
+  "CAR_PIT": {
+   "market": {
+    "spread_home": 2.5,
+    "total": 42.5,
+    "ml_home": 132,
+    "ml_away": -157,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": 2.5,
+      "total": 42.5
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Cloudy, low 40s",
+    "precip": 23,
+    "wind": "SW 8 to 9 mph",
+    "rain_flag": false,
+    "temp_f": 42,
+    "note": "Pittsburgh (Acrisure Stadium, outdoors). Daily forecasts only: SBR (Dec 24) 42F, SW 8 mph, 23% rain; RotoBaller (Dec 23) lower 40s, about 9 mph, about 0.02 inches of precipitation.",
+    "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "out_names": [
+    [
+     "Pat Freiermuth",
+     "PIT"
+    ]
+   ],
+   "notes": [
+    "Will Howard makes his first NFL start for Pittsburgh with Mason Rudolph out (hamstring), so this game gets no calls. Pittsburgh signed Cooper Rush to the active roster Saturday.",
+    "Steelers TE Pat Freiermuth was downgraded to out Saturday and is removed. Panthers TE Darren Waller is doubtful and WR Jalen Coker questionable. No anytime TD price from a major named sportsbook was found for this game."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Howard to start, final Steelers injury report: Steelers.com (Dec 25)",
+     "url": "https://steelers.com/news/week-16-injury-report-panthers"
+    },
+    {
+     "label": "Freiermuth downgraded to out: XFN Football (Dec 26, 12:29 PM ET)",
+     "url": "https://www.xfnfootball.com/news/steelers-rule-out-pat-freiermuth-clear-chris-boswell-nick-herbig-panthers/"
+    },
+    {
+     "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+    },
+    {
+     "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    }
+   ]
+  },
+  "TEN_LV": {
+   "market": {
+    "spread_home": -2.5,
+    "total": 51.5,
+    "ml_home": -156,
+    "ml_away": 131,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": -2.5,
+      "total": 51.5
+     }
+    ]
+   },
+   "notes": [
+    "Titans WR Carnell Tate and Raiders TE Michael Mayer are out; Brock Bowers has no designation. No anytime TD price from a major named sportsbook was found for this game."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    },
+    {
+     "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+    }
+   ]
+  },
+  "SF_KC": {
+   "market": {
+    "spread_home": 2.5,
+    "total": 47.5,
+    "ml_home": 133,
+    "ml_away": -158,
+    "book": "bet365 (Dec 25 to 26, via VegasInsider and bet365 News)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": 3.5,
+      "total": 47.5
+     }
+    ]
+   },
+   "td_odds": {
+    "Christian McCaffrey": {
+     "price": -170,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -170,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Kenneth Walker III": {
+     "price": -180,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -180,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "George Kittle": {
+     "price": 125,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       125,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Keenan Allen": {
+     "price": 190,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       190,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Travis Kelce": {
+     "price": 190,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       190,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Josh Downs": {
+     "price": 280,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       280,
+       "2026-12-26"
+      ]
+     ]
+    }
+   },
+   "yard_lines": {
+    "Christian McCaffrey": [
+     {
+      "stat": "rec",
+      "line": 39.5,
+      "over": -115,
+      "book": "bet365 (12-26)"
+     }
+    ]
+   },
+   "weather": {
+    "summary": "Clear to mostly cloudy, mid 40s",
+    "precip": 8,
+    "wind": "SW 6 to 9 mph, gusts 13",
+    "rain_flag": false,
+    "temp_f": 45,
+    "note": "Kansas City (Arrowhead, outdoors, 4:25 PM ET). Daily forecasts only: SBR (Dec 24) 45F, SW 6 mph, clear; RotoBaller (Dec 23) mid-40s, 8% precipitation, about 9 mph gusting 13.",
+    "effect": "None: rain chance under the 30% line, sustained wind under 15 mph and not below 40F, so no weather effect is applied."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "out_names": [
+    [
+     "Isaac Guerendo",
+     "SF"
+    ]
+   ],
+   "notes": [
+    "49ers WRs Mike Evans and Deebo Samuel Sr. are out; RB Isaac Guerendo was downgraded to out Saturday. Quarterbacks Brock Purdy and Patrick Mahomes, no change."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Anytime TD prices, McCaffrey receiving line and game line: bet365 News 49ers vs Chiefs props (Dec 26)",
+     "url": "https://news.bet365.com/en-us/article/nfl-49ers-chiefs-predictions-player-props-odds/2026122609223410190"
+    },
+    {
+     "label": "Midweek forecast: SportsbookReview Week 16 weather report (updated Dec 24, 9 AM ET)",
+     "url": "https://www.sportsbookreview.com/picks/nfl/week-16-weather-report-2026/"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    },
+    {
+     "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+    }
+   ]
+  },
+  "JAX_DAL": {
+   "market": {
+    "spread_home": 3.5,
+    "total": 54.5,
+    "ml_home": 175,
+    "ml_away": -210,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "bet365 (Dec 25 morning, via Fox Sports)",
+      "spread_home": 3.5,
+      "total": 54.5
+     }
+    ]
+   },
+   "td_odds": {
+    "CeeDee Lamb": {
+     "price": 100,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       100,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Parker Washington": {
+     "price": 115,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       115,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "George Pickens": {
+     "price": 140,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       140,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Jakobi Meyers": {
+     "price": 180,
+     "book": "BetMGM",
+     "all": [
+      [
+       "BetMGM",
+       180,
+       "2026-12-26"
+      ]
+     ]
+    },
+    "Brenton Strange": {
+     "price": 340,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       340,
+       "2026-12-26"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Indoors",
+    "precip": 0,
+    "wind": null,
+    "rain_flag": false,
+    "note": "AT&T Stadium has a retractable roof; RotoBaller lists the game among dome games. Roof decision not announced, but no weather effect is applied either way.",
+    "effect": "None: indoor conditions."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "q_names": [
+    [
+     "Travis Hunter",
+     "JAX"
+    ]
+   ],
+   "notes": [
+    "Trevor Lawrence cleared concussion protocol and starts. Jaguars WR Travis Hunter (thumb) is questionable after missing practice Wednesday and Thursday, so he gets no call. Cowboys activated RB Tyler Goodson from IR Saturday."
+   ],
+   "sources": [
+    {
+     "label": "Spread, total and moneyline: bet365 column of VegasInsider's Week 16 odds grid (last updated Dec 25, 11:41 PM ET)",
+     "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+    },
+    {
+     "label": "bet365 lines cross-check: Fox Sports Week 16 odds (updated Dec 25, 10:43 AM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+    },
+    {
+     "label": "Anytime TD prices: OddsShopper best-book board (published Dec 26); only prices from major named US sportsbooks are used",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/jacksonville-jaguars-vs-dallas-cowboys-anytime-td-picks-2026-12-27"
+    },
+    {
+     "label": "Travis Hunter practice status and questionable tag: The Fantasy Footballers (Dec 24)",
+     "url": "https://www.thefantasyfootballers.com/news/654988/travis-hunter-not-present-at-practice-thursday/"
+    },
+    {
+     "label": "Week 16 injury report and QB news: DraftKings Network (updated Fri Dec 25, 7:51 PM ET)",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    },
+    {
+     "label": "Saturday roster moves and downgrades: NFL.com news roundup (Sat Dec 26)",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26"
+    },
+    {
+     "label": "Forecast cross-check: RotoBaller Week 16 weather (AccuWeather, Dec 23)",
+     "url": "https://www.rotoballer.com/week-16-nfl-weather-fantasy-football-start-sit-decisions-2026/2027591"
+    }
+   ]
+  }
+ }
+}

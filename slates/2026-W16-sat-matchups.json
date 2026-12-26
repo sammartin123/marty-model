@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-26",
+ "headline": "Tyler Warren draws the softest matchup on the Saturday slate: Cincinnati has allowed the most tight end receiving yards in the NFL (73 a game, 27th over the last four), and the model has him at 57 yards against a 38-yard season average.",
+ "dek": "Cincinnati also gives up the most quarterback rushing yards (31 a game), a lane for Anthony Richardson Sr., while Indianapolis has allowed the third-fewest catches to running backs (fewest over the last four), which caps Chase Brown's receiving if his ankle lets him play. In Minnesota, Jayden Daniels faces the defense that allows the fewest quarterback fantasy points and passing touchdowns after averaging 108 passing yards over his last four games; Washington's soft spot is tight ends (31st in catches and yards allowed), good for T.J. Hockenson, and Justin Jefferson has averaged 14 targets over his last four.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Friday Dec 25): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Starting quarterbacks match the depth charts and no one is flagged low confidence: Joe Burrow (ribs, plays) and Anthony Richardson Sr. in Indianapolis, Jayden Daniels and Kirk Cousins in Minnesota. No role-change flags this week.",
+  "The model is much less sure of Cincinnati than the market: it gives the Colts 42% to win against about 23% implied by bet365 (Bengals -7.5, 53.5), and projects a 27-24 game. Nothing in the news explains the gap, so read the Bengals cards against the line, not the model's game score. Commanders-Vikings is close to the market (model Minnesota 77%, bet365 about 74%), though the model's total of 39 sits under the 42.5 posted.",
+  "Lines are the latest found with the book and quote date. Game lines are bet365 (Dec 25, via VegasInsider); DraftKings has the Bengals -8.5 and the Vikings -7. Anytime TD prices: Commanders-Vikings from bet365 (Dec 24, via bet365 News, shown as Old price) and DraftKings (Daniels, Dec 26); for Bengals-Colts only Richardson's Fanatics price (Dec 26) came from a named sportsbook, as the other prices found were from DraftKings Predictions, a prediction market the sheet does not use. The only player lines found from a named book are DraftKings reception lines for Justin Jefferson and Antonio Williams (Dec 26, via SI). No yardage lines were found from a named book.",
+  "Both games are indoors: U.S. Bank Stadium has a fixed roof, and no roof announcement for Lucas Oil Stadium was found, so it is treated as closed. No weather adjustment.",
+  "Built Saturday morning before inactives (about 90 minutes before each kickoff). Chase Brown is questionable and is the main status to watch."
+ ],
+ "sources": [
+  {
+   "label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 25)",
+   "url": "https://github.com/nflverse/nflverse-data"
+  },
+  {
+   "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Bengals at Colts, VegasInsider, Dec 25)",
+   "url": "https://www.vegasinsider.com/nfl/matchups/bengals-vs-colts/"
+  },
+  {
+   "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Commanders at Vikings, VegasInsider, Dec 25)",
+   "url": "https://www.vegasinsider.com/nfl/matchups/commanders-vs-vikings/"
+  },
+  {
+   "label": "bet365 anytime TD prices, Commanders at Vikings (bet365 News, Dec 24)",
+   "url": "https://news.bet365.com/en-us/article/touchdown-scorer-odds-for-commanders-vs-vikings-anytime-first-multiple-passing/2026122317125571342"
+  },
+  {
+   "label": "DraftKings Jefferson and Williams reception lines, Daniels TD price (SI, Dec 26)",
+   "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-for-commanders-vs-vikings-on-saturday-night-in-nfl-week-16-bet-the-under-2026"
+  },
+  {
+   "label": "Fanatics Richardson anytime TD price (OddsShopper, Dec 26)",
+   "url": "https://www.oddsshopper.com/articles/expert-picks/cincinnati-bengals-vs-indianapolis-colts-anytime-td-picks-2026-12-26"
+  },
+  {
+   "label": "Chase Brown full practice, questionable (NBC Sports, Dec 24)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable"
+  },
+  {
+   "label": "Chase Brown conflicting reports (Newsweek, Dec 24)",
+   "url": "https://newsweek.com/sports/nfl/nfl-insider-bengals-give-conflicting-chase-brown-injury-updates-for-colts-game-12871059"
+  },
+  {
+   "label": "Bengals final injury report (A to Z Sports, Dec 24)",
+   "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-thursday-injury-report-at-colts-nfl-week-16-joe-burrow-boye-mafe-chase-brown/"
+  },
+  {
+   "label": "Richardson start preview (Colts.com, Dec 24)",
+   "url": "https://www.colts.com/news/colts-vs-bengals-preview-how-anthony-richardson-sr-s-steady-demeanor-can-help-qb-bounce-back-in-week-16/"
+  },
+  {
+   "label": "Colts injuries and preview (AP via Fox Sports, Dec 24)",
+   "url": "https://www.foxsports.com/articles/nfl/bengals-see-week-16-matchup-against-colts-as-the-start-of-their-playoff-drive"
+  },
+  {
+   "label": "Taylor and McGowan Week 15 usage (SI, Dec 24)",
+   "url": "https://www.si.com/nfl/colts/onsi/3-matchups-to-watch-in-colts-week-16-clash-with-bengals"
+  },
+  {
+   "label": "Vikings and Commanders final injury report (Vikings.com, Dec 24)",
+   "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+  },
+  {
+   "label": "Game preview, Cousins record, Daniels scrambles (Yahoo Sports, Dec 26)",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html"
+  },
+  {
+   "label": "Usage and pressure numbers (Sharp Football Analysis, Dec 22)",
+   "url": "https://www.sharpfootballanalysis.com/fantasy/commanders-vikings-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/amp/"
+  }
+ ],
+ "games": {
+  "CIN_IND": {
+   "lines": [],
+   "weather": "Indoors. Lucas Oil Stadium has a retractable roof; no announcement for this game was found, so it is treated as closed for a late-December game. No weather adjustment.",
+   "wx_tag": "Roof",
+   "news": [
+    "Bengals: RB Chase Brown (left ankle sprain from Week 15) is questionable after upgrading to a full practice Thursday; Zac Taylor and Brown were optimistic, while Ian Rapoport earlier reported real doubt. If he is limited, Samaje Perine is the volume back (Perine had 19 snaps to Brown's 45 in Week 15). WR Colbie Young (ribs) is questionable. S Kyle Dugger, LB Swayze Bozeman and DE Cedric Johnson are out.",
+    "Joe Burrow (ribs) was limited all week but plays; Taylor called him sore, not hurt. He leads the NFL in passing yards but has averaged 230 yards and under one touchdown pass over his last four games.",
+    "Colts: Anthony Richardson Sr. makes his 19th NFL start. WR Alec Pierce, TEs Will Mallory and Mo Alie-Cox and CB Sauce Gardner are on injured reserve, and CB Justin Walley is in the concussion protocol. Jonathan Taylor had 16 rushing yards in the Week 15 loss at Tennessee; Seth McGowan broke a 57-yard touchdown run.",
+    "Market: bet365 has Cincinnati -7.5 and 53.5 (moneyline -410), DraftKings -8.5; the line opened near Bengals -1.5 and has moved six points or more."
+   ],
+   "status": [
+    {
+     "player": "Chase Brown",
+     "status": "Questionable: full practice Thursday, trending toward playing; inactives at about 3 PM ET"
+    }
+   ]
+  },
+  "WAS_MIN": {
+   "lines": [
+    {
+     "player": "Justin Jefferson",
+     "stat": "receptions",
+     "line": 6.5,
+     "side": "over",
+     "price": -141,
+     "book": "DraftKings (Dec 26, via SI)"
+    },
+    {
+     "player": "Antonio Williams",
+     "stat": "receptions",
+     "line": 3.5,
+     "side": "over",
+     "price": -155,
+     "book": "DraftKings (Dec 26, via SI)"
+    }
+   ],
+   "weather": "Indoors (U.S. Bank Stadium, fixed roof). No weather adjustment.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Starting quarterbacks: Kirk Cousins for Minnesota (4-2 since arriving by midseason trade, nine turnovers in those six games, sacked seven times by Detroit last week) and Jayden Daniels for Washington (left elbow and right finger, full practice all week, no designation).",
+    "Commanders: WR Treylon Burks (quad), S Quan Martin and DE Charles Omenihu are out; LB Frankie Luvu is questionable. WR Stefon Diggs (knee, foot) was limited but has no designation. Antonio Williams returned in Week 15 (4 catches, 46 yards, a touchdown) and should run more routes with Burks out.",
+    "Vikings: OLB Kyle Van Noy (hamstring) and TE Josh Oliver are out, Andrew Van Ginkel is on injured reserve, CB James Pierre is questionable. T.J. Hockenson (chest) and Aaron Jones (knee) practised fully. Jones had 61% of snaps to Jordan Mason's 25% last week.",
+    "Minnesota's defense leads the league in pressure rate (44.8%) and blitz rate, and Daniels averages 4.5 yards per attempt under pressure, last among qualifiers (Sharp). Daniels leads the league in scramble yards (427), while Minnesota has allowed 69 scramble yards all season (ESPN Research via Yahoo).",
+    "Jefferson has double-digit targets in five of six games with Cousins and a 35.6% target share in that stretch. A Minnesota win clinches a playoff spot."
+   ],
+   "status": []
+  }
+ }
+}

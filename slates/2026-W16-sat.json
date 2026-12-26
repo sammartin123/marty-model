@@ -1,0 +1,315 @@
+{
+ "label": "NFL Week 16 · Saturday Dec 26, 2026",
+ "week": 16,
+ "season": 2026,
+ "date": "2026-12-26",
+ "td_note": "Anytime TD prices are from named US sportsbooks only: Fanatics (Dec 26, via OddsShopper) and DraftKings (Dec 26, via SI) on game day, and bet365 (Dec 24, via bet365 News) for Commanders-Vikings, which show as Old price. Prediction markets and exchanges (DraftKings Predictions, Kalshi) are not used, so most Bengals and Colts players have no price. Prices move: confirm the price in your own book first. Game lines are bet365 (Dec 25, via VegasInsider), Sam's preferred book.",
+ "games": {
+  "CIN_IND": {
+   "market": {
+    "spread_home": 7.5,
+    "total": 53.5,
+    "ml_home": 325,
+    "ml_away": -410,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 25, via VegasInsider)",
+      "spread_home": 8.5,
+      "total": 53.5,
+      "ml_home": 319,
+      "ml_away": -404
+     },
+     {
+      "book": "FanDuel (Dec 25, via VegasInsider)",
+      "spread_home": 7.5,
+      "total": 53.5,
+      "ml_home": 330,
+      "ml_away": -420
+     },
+     {
+      "book": "BetMGM (Dec 25, via VegasInsider)",
+      "spread_home": 8,
+      "total": 54.0,
+      "ml_home": 333,
+      "ml_away": -425
+     },
+     {
+      "book": "Caesars (Dec 25, via VegasInsider)",
+      "spread_home": 7.5,
+      "total": 54.0,
+      "ml_home": 290,
+      "ml_away": -380
+     }
+    ]
+   },
+   "td_odds": {
+    "Anthony Richardson": {
+     "price": 155,
+     "book": "Fanatics",
+     "all": [
+      [
+       "Fanatics",
+       155,
+       "2026-12-26"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Indoors (retractable roof)",
+    "precip": null,
+    "wind": null,
+    "rain_flag": false,
+    "note": "Lucas Oil Stadium has a retractable roof. No roof announcement for this game was found; treated as closed for a late-December game, as in earlier Colts home games on this sheet.",
+    "effect": "No weather adjustment."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Starting quarterbacks: Joe Burrow for Cincinnati (ribs, limited all week, Zac Taylor says sore not hurt; he plays) and Anthony Richardson Sr. for Indianapolis (his 19th NFL start).",
+    "Bengals: RB Chase Brown (ankle) is questionable after a full practice Thursday and is trending toward playing; Samaje Perine is the next back. WR Colbie Young (ribs) is questionable. S Kyle Dugger, LB Swayze Bozeman and DE Cedric Johnson are out.",
+    "Colts: WR Alec Pierce, TEs Will Mallory and Mo Alie-Cox and CB Sauce Gardner are on injured reserve; CB Justin Walley is in the concussion protocol."
+   ],
+   "sources": [
+    {
+     "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Bengals at Colts, VegasInsider, Dec 25)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/bengals-vs-colts/"
+    },
+    {
+     "label": "Fanatics Richardson anytime TD price (OddsShopper, Dec 26)",
+     "url": "https://www.oddsshopper.com/articles/expert-picks/cincinnati-bengals-vs-indianapolis-colts-anytime-td-picks-2026-12-26"
+    },
+    {
+     "label": "Chase Brown full practice, questionable (NBC Sports, Dec 24)",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable"
+    },
+    {
+     "label": "Bengals final injury report (A to Z Sports, Dec 24)",
+     "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-thursday-injury-report-at-colts-nfl-week-16-joe-burrow-boye-mafe-chase-brown/"
+    },
+    {
+     "label": "Richardson start preview (Colts.com, Dec 24)",
+     "url": "https://www.colts.com/news/colts-vs-bengals-preview-how-anthony-richardson-sr-s-steady-demeanor-can-help-qb-bounce-back-in-week-16/"
+    },
+    {
+     "label": "Colts Week 16 depth chart (Colts.com, Dec 22)",
+     "url": "https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-16-v-bengals"
+    },
+    {
+     "label": "Colts injuries, game preview (AP via Fox Sports, Dec 24)",
+     "url": "https://www.foxsports.com/articles/nfl/bengals-see-week-16-matchup-against-colts-as-the-start-of-their-playoff-drive"
+    }
+   ]
+  },
+  "WAS_MIN": {
+   "market": {
+    "spread_home": -6.5,
+    "total": 42.5,
+    "ml_home": -330,
+    "ml_away": 265,
+    "book": "bet365 (Dec 25, via VegasInsider)",
+    "others": [
+     {
+      "book": "DraftKings (Dec 25, via VegasInsider)",
+      "spread_home": -7,
+      "total": 42.5,
+      "ml_home": -328,
+      "ml_away": 265
+     },
+     {
+      "book": "FanDuel (Dec 25, via VegasInsider)",
+      "spread_home": -7,
+      "total": 42.5,
+      "ml_home": -335,
+      "ml_away": 270
+     },
+     {
+      "book": "BetMGM (Dec 25, via VegasInsider)",
+      "spread_home": -7,
+      "total": 43.0,
+      "ml_home": -325,
+      "ml_away": 270
+     },
+     {
+      "book": "Caesars (Dec 25, via VegasInsider)",
+      "spread_home": -7,
+      "total": 43.0,
+      "ml_home": -325,
+      "ml_away": 265
+     }
+    ]
+   },
+   "td_odds": {
+    "Justin Jefferson": {
+     "price": -125,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       -125,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Jacory Croskey-Merritt": {
+     "price": 115,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       115,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Aaron Jones": {
+     "price": 150,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       150,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Jordan Mason": {
+     "price": 150,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       150,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Jordan Addison": {
+     "price": 190,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       190,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "T.J. Hockenson": {
+     "price": 190,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       190,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Stefon Diggs": {
+     "price": 290,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       290,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Antonio Williams": {
+     "price": 375,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       375,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Jayden Daniels": {
+     "price": 390,
+     "book": "DraftKings",
+     "all": [
+      [
+       "DraftKings",
+       390,
+       "2026-12-26"
+      ],
+      [
+       "bet365",
+       375,
+       "2026-12-24"
+      ]
+     ]
+    },
+    "Chig Okonkwo": {
+     "price": 400,
+     "book": "bet365",
+     "all": [
+      [
+       "bet365",
+       400,
+       "2026-12-24"
+      ]
+     ]
+    }
+   },
+   "weather": {
+    "summary": "Indoors (dome)",
+    "precip": null,
+    "wind": null,
+    "rain_flag": false,
+    "note": "U.S. Bank Stadium has a fixed roof.",
+    "effect": "No weather adjustment."
+   },
+   "wx_model": {
+    "pass_mult": 1.0,
+    "cr_mult": 1.0,
+    "td_shift": 0.0,
+    "fg_shift": 0.0
+   },
+   "notes": [
+    "Starting quarterbacks: Kirk Cousins for Minnesota (six starts since arriving by midseason trade; Carson Wentz is listed with a back issue but no designation) and Jayden Daniels for Washington (left elbow, right finger, full practice all week).",
+    "Commanders: WR Treylon Burks (quad), S Quan Martin and DE Charles Omenihu are out; LB Frankie Luvu is questionable; WR Stefon Diggs (knee, foot) was limited but has no designation. Antonio Williams returned in Week 15 after two missed games and should see more routes with Burks out.",
+    "Vikings: OLB Kyle Van Noy and TE Josh Oliver are out, Andrew Van Ginkel is on injured reserve; CB James Pierre is questionable. T.J. Hockenson (chest) and Aaron Jones (knee) practised fully and have no designation."
+   ],
+   "sources": [
+    {
+     "label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines and opener (Commanders at Vikings, VegasInsider, Dec 25)",
+     "url": "https://www.vegasinsider.com/nfl/matchups/commanders-vs-vikings/"
+    },
+    {
+     "label": "bet365 anytime TD prices (bet365 News, Dec 24)",
+     "url": "https://news.bet365.com/en-us/article/touchdown-scorer-odds-for-commanders-vs-vikings-anytime-first-multiple-passing/2026122317125571342"
+    },
+    {
+     "label": "DraftKings Daniels TD, Williams and Jefferson reception lines (SI, Dec 26)",
+     "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-for-commanders-vs-vikings-on-saturday-night-in-nfl-week-16-bet-the-under-2026"
+    },
+    {
+     "label": "Vikings and Commanders final injury report (Vikings.com, Dec 24)",
+     "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+    },
+    {
+     "label": "Commanders injury report (Commanders.com, Dec 22)",
+     "url": "https://www.commanders.com/news/commanders-vs-vikings-week-16-injury-report-2026"
+    },
+    {
+     "label": "Game preview, Cousins record, Daniels scrambles (Yahoo Sports, Dec 26)",
+     "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html"
+    },
+    {
+     "label": "Usage and matchup worksheet (Sharp Football Analysis, Dec 22)",
+     "url": "https://www.sharpfootballanalysis.com/fantasy/commanders-vikings-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/amp/"
+    }
+   ]
+  }
+ }
+}

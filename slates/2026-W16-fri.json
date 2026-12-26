@@ -725,25 +725,26 @@
     }
    },
    "weather": {
-    "summary": "Mostly cloudy and cool, slight chance of rain",
-    "precip": 20,
-    "wind": "S around 7 to 10 mph, gusts to 20 in the day",
-    "rain_flag": false,
-    "temp_f": 45,
-    "note": "Seattle (Lumen Field, outdoors). NWS Seattle (issued Dec 23, 3 PM PST): Christmas Day rain mainly before 10 AM, high near 47, south wind around 10 mph with gusts to 20; Christmas night mostly cloudy with a slight chance of rain before 10 PM (game window 5:15 to about 8:30 PM PT), low around 41, rain likely after 4 AM. Sportsbook Review (via NFLWeather, Tuesday): 45F, 14% rain, S wind 7 mph. No game-day hourly forecast was found, so check the sky before betting yardage.",
-    "effect": "The sim applies the measured rain effect weighted at 20%, matching the slight chance in the forecast. Under the 30% line, so no rain warning; wind under 15 mph and temperatures above 40F."
+    "summary": "Light drizzle, chilly",
+    "precip": 80,
+    "wind": "S around 5 mph (one line in the same source says gusts over 20)",
+    "rain_flag": true,
+    "temp_f": 42,
+    "note": "Seattle (Lumen Field, outdoors). Sports Betting Dime's game-day update (Dec 25, 6:15 PM ET): light drizzle, 42F, 95% humidity, south wind about 5 mph; the same article also cites an 80% rain chance with gusts over 20 mph, so the wind figure is uncertain. The National Weather Service forecast issued Wednesday had only a slight chance of rain in the evening; the game-day update is used.",
+    "effect": "Rain is a real factor: steer away from receiving-yard overs, especially secondary targets, and toward rushing volume, receptions or unders. The sim applies the measured rain effect weighted at 80%. Temperatures stay above 40F and sustained wind looks under 15 mph, so no cold or wind effect."
    },
    "wx_model": {
-    "pass_mult": 0.988,
-    "cr_mult": 0.968,
-    "td_shift": -0.08,
-    "fg_shift": -0.05
+    "pass_mult": 0.952,
+    "cr_mult": 0.872,
+    "td_shift": -0.32,
+    "fg_shift": -0.2
    },
    "notes": [
     "Starting quarterbacks: Matthew Stafford for the Rams (right elbow, full practice, no designation) and Sam Darnold for Seattle.",
     "Seahawks: RB Zach Charbonnet (concussion), CB Josh Jobe (knee) and CB Julian Neal (hamstring) are out; WR Irvin Charles (ribs) is questionable. Emanuel Wilson leads the backfield, as he did in Weeks 4 to 7 when Charbonnet and Jadarian Price were both out (at least 58% of backfield touches every game).",
     "Rams: WR Davante Adams (hamstring) is out despite returning to practice from injured reserve; Puka Nacua, TEs Terrance Ferguson and Davis Allen remain on injured reserve, leaving Konata Mumpfield, Tutu Atwell and the tight ends as Stafford's main targets. LB Omar Speights is out and LB Myles Garrett (knee) is questionable.",
-    "Joe Mixon is reported to be elevated from the practice squad and start (NBC Sports and Pro Football Talk via Field Level Media and Yahoo, Dec 25 morning); Mike Florio says Seattle could rotate him with Emanuel Wilson. Mixon, 30, has not played since January 2025 and joined the practice squad on Dec 9. The sim has no Seattle games for him, so it still gives Wilson the lead role: Wilson's projection is too high if Mixon starts, and his calls are held."
+    "Joe Mixon was elevated from the practice squad and is expected to start (NFL Network via Fox Sports, Dec 25 3:37 PM ET); Emanuel Wilson is still expected to have a significant workload. Mixon, 30, has not played since January 2025. The sim has no Seattle games for him, so it still gives Wilson the lead role: Wilson's projection is too high, and his calls are held. CB Michael Dansby was also elevated.",
+    "Inactives (6:57 PM ET): Seahawks QB Nick Mullens (emergency third QB), RB Zach Charbonnet, CB Josh Jobe, WR Irvin Charles, T Bobby Hart, T Chase Lundt, DT Deven Eastern. Rams LB Omar Speights, QB Ty Simpson, DE Larrell Murchison, OLB Desjuan Johnson, S Maximus Pulley, WR Brennan Presley. LB Myles Garrett is not on the list."
    ],
    "sources": [
     {
@@ -793,11 +794,37 @@
     {
      "label": "Florio: Seattle could rotate Mixon and Wilson (The Big Lead via Yahoo, Dec 25)",
      "url": "https://sports.yahoo.com/nfl/articles/surprising-joe-mixon-news-emerges-150631738.html"
+    },
+    {
+     "label": "Mixon elevated, expected to start (Fox Sports, Dec 25 3:37 PM ET)",
+     "url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-los-angeles-rams-christmas-game"
+    },
+    {
+     "label": "Mixon and Dansby elevated (Seahawks Wire via Yahoo, Dec 25)",
+     "url": "https://sports.yahoo.com/nfl/articles/seahawks-elevate-joe-mixon-michael-221412973.html"
+    },
+    {
+     "label": "Inactives, both teams (Seahawks Wire live blog via Yahoo, Dec 25 6:57 PM ET)",
+     "url": "https://sports.yahoo.com/nfl/articles/seahawks-v-rams-live-updates-235007699.html"
+    },
+    {
+     "label": "Game-day weather (Sports Betting Dime, Dec 25 6:15 PM ET)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/expert-picks-closing-odds-weather-for-rams-vs-seahawks-on-xmas/"
+    },
+    {
+     "label": "DraftKings line and total move (SI, Dec 24)",
+     "url": "https://www.si.com/betting/rams-vs-seahawks-odds-total-dropping-ahead-of-nfc-west-clash-on-christmas-day-in-nfl-week-16-2026"
     }
    ],
    "hold_players": {
-    "Emanuel Wilson": "Joe Mixon is reported to start; the sim has no Seattle games for Mixon and gives Wilson the whole lead-back role."
-   }
+    "Emanuel Wilson": "Joe Mixon was elevated and is expected to start; the sim has no Seattle games for Mixon and gives Wilson the whole lead-back role."
+   },
+   "out_names": [
+    [
+     "Irvin Charles",
+     "SEA"
+    ]
+   ]
   }
  }
 }

@@ -1,15 +1,15 @@
 {
  "date": "2026-12-25",
  "headline": "Green Bay's receivers get the best matchup of the Christmas slate: the Bears rank 31st in wide receiver yards allowed over the last four games and are missing starting corners Kyler Gordon and Clark Phillips III, but a 20 mph wind and 29F at Soldier Field cap how far Christian Watson and Matthew Golden can stretch it.",
- "dek": "Chicago's backs have the other soft spot in the opener: Green Bay ranks 29th in running back rushing yards allowed and last over the last four, good for D'Andre Swift and Kyle Monangai in the wind. In Denver, Buffalo has allowed the most fantasy points to quarterbacks over the last four and ranks 27th in passing yards allowed, an opening for Bo Nix, while Denver has allowed the third-fewest wide receiver yards (second-fewest over the last four), a tough draw for DJ Moore and Khalil Shakir; the Broncos backs rank third in receiving yards and the Bills 27th against them, a fit for RJ Harvey and Jonah Coleman. At night, Joe Mixon reportedly starts for Seattle off the practice squad, and Seattle's defense ranks second against running backs and first in wide receiver yards allowed, against a Rams quarterback and receiver group that ranks last in fantasy points over the last four without Puka Nacua and Davante Adams.",
+ "dek": "Chicago's backs have the other soft spot in the opener: Green Bay ranks 29th in running back rushing yards allowed and last over the last four, good for D'Andre Swift and Kyle Monangai in the wind. In Denver, Buffalo has allowed the most fantasy points to quarterbacks over the last four and ranks 27th in passing yards allowed, an opening for Bo Nix, while Denver has allowed the third-fewest wide receiver yards (second-fewest over the last four), a tough draw for DJ Moore and Khalil Shakir; the Broncos backs rank third in receiving yards and the Bills 27th against them, a fit for RJ Harvey and Jonah Coleman. At night in drizzle, Joe Mixon starts for Seattle off the practice squad, and Seattle's defense ranks second against running backs and first in wide receiver yards allowed, against a Rams quarterback and receiver group that ranks last in fantasy points over the last four without Puka Nacua and Davante Adams.",
  "notes": [
   "Everything on the sheet is this regular season only (games through Thursday Dec 24): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
   "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
-  "Late changes run into the projections: Packers RB Kaleb Johnson and Bears RB Salvon Ahmed are inactive, Bears RB Zavier Scott was downgraded to out, and Seahawks RB Zach Charbonnet and Rams WR Davante Adams are out. Role-change flags: MarShawn Lloyd (GB), now the second back, and Emanuel Wilson (SEA), whose lead role is clouded by Joe Mixon's reported start. Mixon has no Seattle games this season, so he has no card and the model cannot split the work.",
+  "Late changes run into the projections: Packers RB Kaleb Johnson and Bears RB Salvon Ahmed are inactive, Bears RB Zavier Scott was downgraded to out, and Seahawks RB Zach Charbonnet, WR Irvin Charles (inactive) and Rams WR Davante Adams are out. Role-change flags: MarShawn Lloyd (GB), now the second back, and Emanuel Wilson (SEA), whose lead role is cut into by Joe Mixon, elevated and expected to start. Mixon has no Seattle games this season, so he has no card and the model cannot split the work.",
   "Read the Bears-Packers cards with the weather in mind: wind near 20 mph for most of the game and temperatures around 30F. The model's projections include the full wind and cold effects (Caleb Williams about 201 passing yards, Jordan Love about 233), so they sit well under both quarterbacks' recent averages. Luther Burden III is projected for 47 receiving yards against a bet365 line of 51.5.",
   "Lines are the latest found with the book and quote date. Yardage lines and passing touchdown lines are bet365 (Dec 24, via bet365 News); only two yardage lines (Luther Burden III and Dalton Kincaid) were found from a named book. Anytime TD prices are the best found from a named US sportsbook on Dec 24 or 25 (bet365, BetMGM, DraftKings, Fanatics, BetRivers); the Rams and Seahawks bet365 prices are from Dec 23 and show as Old price. Prediction markets, exchanges and offshore books are not used. Game lines: bet365 Dec 24 (Bears -3.5, 48.5; Bills -3.5, 52.5; Seahawks -3.5, 39.5); DraftKings, FanDuel and Caesars have Buffalo -3.",
-  "Refreshed at about 12:20 PM ET Friday with the Packers-Bears inactives and the Joe Mixon report. Inactives for Bills-Broncos come out about 3 PM ET and for Rams-Seahawks about 6:45 PM ET: check Greg Rousseau (BUF), Irvin Charles (SEA) and whether Seattle confirms Mixon. Starting quarterbacks match the depth charts and no one is flagged low confidence. Game lines, prices and the Denver and Seattle forecasts were not rechecked in this refresh.",
-  "Weather: Chicago is from MySportsWeather via The Big Lead (Dec 25 morning). No game-day hourly forecast was found for Denver (Sports Betting Dime, Thursday night) or Seattle (National Weather Service, issued Wednesday); both look dry or close to it."
+  "Refreshed at about 8 PM ET Friday for Rams-Seahawks: inactives, Joe Mixon's elevation and the game-day rain forecast. Packers-Bears and Bills-Broncos had already been played or were finishing; their sections are as of the 12:20 PM refresh. Starting quarterbacks match the depth charts and no one is flagged low confidence. The only newer Rams-Seahawks line found was from Novig, an exchange the sheet does not use, so the bet365 line from Dec 24 stays (DraftKings had Seattle -3.5, 40.5 on Dec 24; the total has been falling all week).",
+  "Weather: Chicago is from MySportsWeather via The Big Lead (Dec 25 morning); Seattle is Sports Betting Dime's game-day update (6:15 PM ET), which calls for drizzle; Denver is Sports Betting Dime (Thursday night)."
  ],
  "sources": [
   {
@@ -159,6 +159,26 @@
   {
    "label": "Florio: Seattle could rotate Mixon and Wilson (The Big Lead via Yahoo, Dec 25)",
    "url": "https://sports.yahoo.com/nfl/articles/surprising-joe-mixon-news-emerges-150631738.html"
+  },
+  {
+   "label": "Mixon elevated, expected to start (Fox Sports, Dec 25 3:37 PM ET)",
+   "url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-los-angeles-rams-christmas-game"
+  },
+  {
+   "label": "Mixon and Dansby elevated (Seahawks Wire via Yahoo, Dec 25)",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-elevate-joe-mixon-michael-221412973.html"
+  },
+  {
+   "label": "Inactives, both teams (Seahawks Wire live blog via Yahoo, Dec 25 6:57 PM ET)",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-v-rams-live-updates-235007699.html"
+  },
+  {
+   "label": "Game-day weather (Sports Betting Dime, Dec 25 6:15 PM ET)",
+   "url": "https://www.sportsbettingdime.com/news/nfl/expert-picks-closing-odds-weather-for-rams-vs-seahawks-on-xmas/"
+  },
+  {
+   "label": "DraftKings line and total move (SI, Dec 24)",
+   "url": "https://www.si.com/betting/rams-vs-seahawks-odds-total-dropping-ahead-of-nfc-west-clash-on-christmas-day-in-nfl-week-16-2026"
   }
  ],
  "games": {
@@ -235,10 +255,11 @@
   },
   "LA_SEA": {
    "lines": [],
-   "weather": "No game-day hourly forecast was found. National Weather Service Seattle (issued Wed Dec 23): morning rain clearing, then a mostly cloudy night with a slight chance of rain before 10 PM (the game runs 5:15 to about 8:30 PM PT), about 45F falling toward 41, south wind around 10 mph. Sportsbook Review had 45F, 14% rain and a 7 mph wind. The sim weights the rain effect at 20%; under the 30% line, so no rain warning.",
-   "wx_tag": "Dry",
+   "weather": "Read Fri Dec 25, 6:15 PM ET (Sports Betting Dime): light drizzle, 42F, south wind about 5 mph, with an 80% rain chance in the same update (which also mentions gusts over 20 mph, so treat the wind as uncertain). That is wetter than Wednesday's NWS forecast. The sim now applies the rain effect at 80% (about 5% off passing yards and a third of a touchdown per team). Lean toward rushing volume and catches, away from receiving-yard overs, including Jaxon Smith-Njigba's.",
+   "wx_tag": "Rain",
    "news": [
-    "Joe Mixon is reported to be elevated from the practice squad and start tonight (NBC Sports and Pro Football Talk, Dec 25 morning; not yet confirmed by the team). Mike Florio says Seattle could rotate him with Emanuel Wilson. Mixon, 30, has not played since January 2025 (missed 2025 with a foot injury) and joined the practice squad on Dec 9; Mike Macdonald says he looks confident but has had a light workload.",
+    "Joe Mixon was elevated from the practice squad and is expected to start (NFL Network via Fox Sports, 3:37 PM ET), his first game in about two years; Emanuel Wilson is still expected to get a significant workload. CB Michael Dansby was also elevated.",
+    "Inactives (6:57 PM ET). Seahawks: RB Zach Charbonnet, CB Josh Jobe, WR Irvin Charles, emergency third QB Nick Mullens, T Bobby Hart, T Chase Lundt, DT Deven Eastern. Rams: LB Omar Speights, QB Ty Simpson, DE Larrell Murchison, OLB Desjuan Johnson, S Maximus Pulley, WR Brennan Presley. Rams LB Myles Garrett (questionable) is not on the list.",
     "Seahawks: RB Zach Charbonnet (concussion) and CBs Josh Jobe (knee) and Julian Neal (hamstring) are out; WR Irvin Charles (ribs) is questionable. Emanuel Wilson leads the backfield; when Charbonnet and Jadarian Price were both out in Weeks 4 to 7 he had at least 58% of backfield touches every game and scored in three of four.",
     "Rams: WR Davante Adams (hamstring) is out despite having his practice window opened this week; Puka Nacua and TEs Terrance Ferguson and Davis Allen remain on injured reserve. That leaves Konata Mumpfield (11 catches over the last two games), Tutu Atwell and tight ends Colby Parkinson and Tyler Higbee. LB Omar Speights is out and LB Myles Garrett (knee) is questionable. RT Warren McClendon Jr. is lost for the season.",
     "Matthew Stafford (right elbow) practiced fully and starts; Sam Darnold starts for Seattle after a 25-17 win at Philadelphia. Blake Corum ran 27 times for 149 yards against Dallas last week and leads the Rams backfield over Kyren Williams.",
@@ -247,13 +268,13 @@
    "status": [
     {
      "player": "Emanuel Wilson",
-     "status": "Active: Mixon reportedly starts, so his share may shrink"
+     "status": "Active: Joe Mixon expected to start, Wilson still in for a big share"
     }
    ],
    "role": [
     {
      "player": "Emanuel Wilson",
-     "note": "Role change, two ways: Zach Charbonnet is out, but Joe Mixon is reported to start. The model has no Seattle games for Mixon and still gives Wilson the lead role (about 85 rushing yards), so treat his projection and TD chance as a ceiling; his calls are held. Seattle-Rams is the lowest total of the day against a Rams defense fourth against backs."
+     "note": "Role change: Zach Charbonnet is out, but Joe Mixon was elevated and is expected to start, with Wilson still getting a significant workload. The model has no Seattle games for Mixon and still gives Wilson the lead role, so treat his projection and TD chance as a ceiling; his calls are held."
     }
    ]
   }

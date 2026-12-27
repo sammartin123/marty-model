@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-27",
+ "headline": "George Kittle draws the best matchup on the Sunday slate: Kansas City allows the fewest fantasy points to wide receivers but ranks 28th against tight ends (65 receiving yards a game), and with Mike Evans and Deebo Samuel out the model has Kittle at 69 yards against a 54-yard season average.",
+ "dek": "Jaguars at Cowboys has the biggest total (54.5), and Dallas has allowed the most rushing yards to running backs all season and over the last four games (120 a game) and ranks 30th against wide receivers; going the other way, Jacksonville is 29th in receiving yards to wide receivers, and the model has CeeDee Lamb at 92. In Las Vegas, Tennessee has allowed the most passing yards to quarterbacks and the most receiving yards to wide receivers, while the Raiders rank 31st in rushing yards to backs, where the model has Tony Pollard at 103 yards and the best touchdown chance on the board. New Orleans gives up the most fantasy points to running backs, a lane for Tyler Allgeier (74 rushing yards a game over his last four), and Carolina is last over the last four in receiving yards to wide receivers, though Pittsburgh's Will Howard makes his first start. Sean Tucker and Brian Robinson lead their backfields with Bucky Irving and Bijan Robinson out. Every outdoor game is dry with light wind.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Saturday Dec 26): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Built at about 9 AM ET Sunday, before any inactives: early-game lists come out about 11:30 AM ET, late games about 2:30 PM ET and Jaguars-Cowboys about 6:50 PM ET. No Saturday night or Sunday morning downgrade was found for these games, so statuses are the final Friday reports plus Saturday's moves (Pat Freiermuth and Isaac Guerendo out). Still questionable: Rhamondre Stevenson and Tommy DeVito (NE, DeVito expected to start), David Njoku and Kimani Vidal (LAC), Jalen Coker (CAR), Travis Hunter (JAX) and Tyler Goodson (DAL). Darren Waller (CAR) is doubtful.",
+  "Low-confidence quarterbacks, all confirmed starters: Daniel Jones (ATL, first start for the Falcons), Carson Beck (ARI, about 40 passes this season) and Will Howard (PIT, first NFL start). Read those teams' cards with care. Role-change flags: Sean Tucker (TB) and Brian Robinson (ATL); their season averages come from backup roles.",
+  "The model and the market disagree most on Patriots-Jets (model New England 61%, bet365 about 42%, game lines held on the main page with DeVito banged up and Stevenson uncertain) and Panthers-Steelers (model Carolina 73% with Howard starting, bet365 about 59%). Chargers-Dolphins is the other wide one: the model makes it close (Miami 48%) against bet365's Chargers -4.5.",
+  "Lines are the latest found with the book and quote date. Game lines are bet365 (Dec 25 to 26, via VegasInsider and Fox Sports); Fox's Dec 26 bet365 update has the Jets moneyline at -146 and BetMGM (Dec 26, via RotoWire) has the Bucs -3, Chargers -3.5 and Raiders -3 with a 52.5 total. Anytime TD prices and the McCaffrey receiving line are Saturday quotes from named books carried from the slate. No new Sunday player line from a named sportsbook was found; the prop lines published Sunday morning named no book and are left off.",
+  "Weather is the National Weather Service forecast for the kickoff window as read by FF Beacon at 8:45 AM ET Sunday, cross-checked with FootballDB (Saturday 8:20 PM ET). All five outdoor games are dry with wind under 10 mph. The Atlanta and Dallas roof positions were not announced; it is cool with a chance of drizzle outside in Atlanta and clear in Arlington. The Superdome and Allegiant Stadium are indoors."
+ ],
+ "sources": [
+  {"label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 26)", "url": "https://github.com/nflverse/nflverse-data"},
+  {"label": "NWS kickoff-window forecasts (FF Beacon, read Dec 27 8:45 AM ET)", "url": "https://ffbeacon.com/season/weather"},
+  {"label": "Game-time forecasts and roof notes (FootballDB, updated Dec 26 8:20 PM ET)", "url": "https://www.footballdb.com/games/weather.html"},
+  {"label": "bet365 lines for all games (Fox Sports, Dec 26 10:52 AM ET)", "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"},
+  {"label": "BetMGM lines and line moves (RotoWire, Dec 26)", "url": "https://www.rotowire.com/football/article/nfl-week-16-odds-biggest-line-moves-betting-splits-and-key-injuries-153882"},
+  {"label": "Week 16 final injury report, all games (NFL.com)", "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"},
+  {"label": "Week 16 inactives and injury tracker (CBS Sports, Dec 27 7 AM ET)", "url": "https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/"},
+  {"label": "Patriots-Jets injury report (Bleacher Nation, Dec 26)", "url": "https://www.bleachernation.com/stats-and-news/2026/12/26/jets-vs-patriots-injury-report-inactives-week-16/"},
+  {"label": "Stevenson questionable, limited Friday (RotoWire, Dec 25)", "url": "https://www.rotowire.com/football/headlines/rhamondre-stevenson-injury-listed-questionable-for-sunday-647507"},
+  {"label": "DeVito questionable but expected to start (Fantasy Footballers)", "url": "https://www.thefantasyfootballers.com/news/655171/tommy-devito-questionable-but-expected-to-start-sunday/"},
+  {"label": "Travis Hunter questionable, limited Friday (Yardbarker via Dallas Sports Journal, Dec 25)", "url": "https://www.yardbarker.com/nfl/articles/jaguars_land_important_travis_hunter_update_before_cowboys_game/s1_17810_44760496"},
+  {"label": "Njoku foot injury, limited (Fantasy Footballers, Dec 23)", "url": "https://www.thefantasyfootballers.com/news/654927/david-njoku-managing-foot-injury/"}
+ ],
+ "games": {
+  "TB_ATL": {
+   "lines": [],
+   "weather": "Retractable roof, position not announced (FF Beacon treats it as closed). Outside it is about 42F with a 50% chance of drizzle (FootballDB, Sat 8:20 PM ET). No weather adjustment.",
+   "wx_tag": "Roof",
+   "news": [
+    "Daniel Jones starts for Atlanta (team announcement Dec 22) with Michael Penix Jr. on injured reserve; it is his first start for the Falcons, so their numbers are low confidence.",
+    "Falcons RB Bijan Robinson (knee) and WR Drake London (concussion) are out, so Brian Robinson leads the backfield and Jahan Dotson, Kyle Pitts and Zachariah Branch absorb London's 8 targets a game (11 a game in the four before he was hurt). Bucs RB Bucky Irving (ankle) is out again; Sean Tucker had 21 carries in his place last week. Bucs S Antoine Winfield Jr. is out.",
+    "Market: bet365 has Tampa Bay -3.5 (moneyline -174) and 41.5 (Fox Sports' Dec 26 update lists Bucs -2.5); BetMGM Bucs -3, 41."
+   ],
+   "status": [],
+   "role": [
+    {"player": "Sean Tucker", "note": "Role change: lead back with Bucky Irving out. He had 21 carries and 41 snaps last week after about 5 carries a game before, so his season and last-4 averages come from a backup job; the model's 90 rushing yards gives him Irving's share."},
+    {"player": "Brian Robinson", "note": "Role change: lead back with Bijan Robinson out. His season averages come from a backup role (about 9 carries a game); the model's 58 rushing yards gives him the bigger share."}
+   ]
+  },
+  "CLE_BAL": {
+   "lines": [],
+   "weather": "NWS for the kickoff window (FF Beacon, Sun 8:45 AM ET): 45F, cloudy, east wind 3 mph (gusts 8), 5% chance of rain. No weather adjustment.",
+   "wx_tag": "Dry",
+   "news": [
+    "Quarterbacks: Jacoby Brissett for Baltimore (Lamar Jackson on injured reserve) and Shedeur Sanders for Cleveland. No skill player on either team carries a game status.",
+    "Ravens secondary is thin: CB Nate Wiggins and S Jaylinn Hawkins were downgraded to out Saturday, and CBs Marlon Humphrey and Keyon Martin and S Kyle Hamilton are questionable. Browns CB Tyson Campbell is out.",
+    "Market: bet365 Baltimore -3.5 (moneyline -162), 41.5; BetMGM Ravens -2.5."
+   ],
+   "status": [],
+   "role": []
+  },
+  "LAC_MIA": {
+   "lines": [],
+   "weather": "NWS for the kickoff window (FF Beacon, Sun 8:45 AM ET): 78F, partly sunny, southeast wind 2 mph (gusts 7), 13% chance of rain. No weather adjustment.",
+   "wx_tag": "Dry",
+   "news": [
+    "Malik Willis starts for Miami despite a lingering groin injury (Jeff Hafley, Dec 23). Chargers WR Tre Harris (back) is out; TE David Njoku (foot, limited all week) and RB Kimani Vidal (knee) are questionable with no Sunday update yet. Dolphins WR Jalen Reagor is out.",
+    "Los Angeles has allowed the most fantasy points to running backs over the last four games and ranks 29th in touchdowns to backs, a good draw for Ollie Gordon II.",
+    "Market: bet365 Chargers -4.5 (moneyline -230), 41.5; BetMGM -3.5."
+   ],
+   "status": [],
+   "role": []
+  },
+  "ARI_NO": {
+   "lines": [],
+   "weather": "Indoors (Caesars Superdome, fixed roof). No weather adjustment.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Carson Beck starts for Arizona with Kedon Slovis out (chest); Spencer Rattler starts again for New Orleans with Tyler Shough out (shoulder). Beck has about 40 passes this season, so Arizona's numbers are low confidence.",
+    "Jeremiyah Love is back from injured reserve on a pitch count, sharing with Tyler Allgeier against the defense that allows the most fantasy points to running backs. Saints WR Barion Brown is out; Cardinals WR Ke'Shawn Williams is questionable.",
+    "Market: bet365 New Orleans -6.5 (moneyline -280), 44.5; BetMGM -6, 45.5."
+   ],
+   "status": [],
+   "role": []
+  },
+  "NE_NYJ": {
+   "lines": [],
+   "weather": "NWS for the kickoff window (FF Beacon, Sun 8:45 AM ET): 47F, cloudy, south wind 2 mph (gusts 6), 2% chance of rain. No weather adjustment.",
+   "wx_tag": "Dry",
+   "news": [
+    "Tommy DeVito (questionable, chest/wrist, limited all week) is expected to start with Drake Maye out (fractured fibula). Rhamondre Stevenson (knee) is questionable with no Sunday update yet, and TreVeyon Henderson (illness) and FB Reggie Gilliam are out, so the Patriots backfield is thin if Stevenson sits.",
+    "Jets TE Jeremy Ruckert is questionable; Geno Smith starts.",
+    "Market: bet365 Jets -2.5 (moneyline -146 on Dec 26), 40.5. The model leans New England by about 4 points, far from the market, and the main page holds its game-line calls."
+   ],
+   "status": [],
+   "role": []
+  },
+  "CAR_PIT": {
+   "lines": [],
+   "weather": "NWS for the kickoff window (FF Beacon, Sun 8:45 AM ET): 42F (feels 45), mostly cloudy, southeast wind 5 mph (gusts 10), 0% chance of rain. No weather adjustment.",
+   "wx_tag": "Dry",
+   "news": [
+    "Will Howard makes his first NFL start for Pittsburgh with Mason Rudolph out (hamstring); Cooper Rush was signed to the active roster Saturday. Steelers TE Pat Freiermuth was downgraded to out, leaving Darnell Washington as the main tight end.",
+    "Panthers TE Darren Waller (knee) is doubtful and WR Jalen Coker (quad) questionable; Tommy Tremble has had 7 targets in each of the last two games.",
+    "Market: bet365 Carolina -2.5 (moneyline -157), 42.5; BetMGM the same."
+   ],
+   "status": [],
+   "role": []
+  },
+  "TEN_LV": {
+   "lines": [],
+   "weather": "Indoors (Allegiant Stadium, fixed roof). No weather adjustment.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Titans WR Carnell Tate (ankle) is out, which pushes targets to Elic Ayomanor and Xavier Restrepo. Raiders TE Michael Mayer and S Jeremy Chinn are out and DE Maxx Crosby is questionable; Brock Bowers has no designation.",
+    "Quarterbacks Cam Ward and Fernando Mendoza, no change.",
+    "Market: bet365 Las Vegas -2.5 (moneyline -156), 51.5; BetMGM -3, 52.5."
+   ],
+   "status": [],
+   "role": []
+  },
+  "SF_KC": {
+   "lines": [],
+   "weather": "NWS for the kickoff window (FF Beacon, Sun 8:45 AM ET): 47F, mostly sunny, calm (gusts 4 mph), 0% chance of rain. No weather adjustment.",
+   "wx_tag": "Dry",
+   "news": [
+    "49ers WRs Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) are out and RB Isaac Guerendo was downgraded to out Saturday, so the passing game runs through George Kittle, Christian McCaffrey and Keenan Allen. Kansas City ranks first in fewest fantasy points to wide receivers but 28th against tight ends.",
+    "Chiefs C Creed Humphrey is questionable. Quarterbacks Brock Purdy and Patrick Mahomes, no change.",
+    "Market: bet365 San Francisco -2.5 (moneyline -158), 47.5; BetMGM 46.5."
+   ],
+   "status": [],
+   "role": []
+  },
+  "JAX_DAL": {
+   "lines": [],
+   "weather": "Retractable roof, position not announced (FF Beacon treats it as closed). Outside it is about 48F to 51F and clear with light wind at kickoff. No weather adjustment.",
+   "wx_tag": "Roof",
+   "news": [
+    "Trevor Lawrence cleared the concussion protocol and starts. WR Travis Hunter (thumb) is questionable after missing Wednesday and Thursday and practising in a limited way Friday; the next update is expected before kickoff. Jaguars RB LeQuint Allen is out.",
+    "Cowboys RB Tyler Goodson was activated from injured reserve Saturday and is questionable (knee); WR Camden Brown is out. Jacksonville allows the fewest fantasy points to running backs, while Dallas allows the most rushing yards to them.",
+    "Market: bet365 Jacksonville -3.5 (moneyline -210), 54.5; BetMGM the same."
+   ],
+   "status": [],
+   "role": []
+  }
+ }
+}

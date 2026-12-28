@@ -1,0 +1,69 @@
+{
+ "label": "NFL Week 16 \u00b7 Monday Dec 28, 2026",
+ "week": 16,
+ "season": 2026,
+ "date": "2026-12-28",
+ "td_note": "Anytime TD prices are from named US sportsbooks on game day (Mon Dec 28): BetMGM via SI, PointsBet and DraftKings via OddsShopper's best-book table, and FanDuel via Action Network (as relayed by Blasterpost). Exchange and prediction-market prices (Novig, ProphetX, DraftKings Predictions) are not used. Amon-Ra St. Brown's books were pricing around his questionable tag. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game lines are bet365 (VegasInsider, updated Dec 27 to 28). Yardage lines are DraftKings (via SI) and bet365 (via Action Network) on Dec 28, and are projections only.",
+ "games": {
+  "NYG_DET": {
+   "market": {
+    "spread_home": -6.5,
+    "total": 50.5,
+    "ml_home": -310,
+    "ml_away": 250,
+    "book": "bet365 (Dec 28, via VegasInsider)",
+    "others": [
+     {"book": "DraftKings (Dec 28, via VegasInsider and ESPN)", "spread_home": -6.5, "total": 50.5, "ml_home": -323, "ml_away": 261},
+     {"book": "FanDuel (Dec 28, via VegasInsider)", "spread_home": -6.5, "total": 50.5, "ml_home": -320, "ml_away": 260},
+     {"book": "BetMGM (Dec 28, via VegasInsider)", "spread_home": -6.5, "total": 50.5, "ml_home": -300, "ml_away": 250},
+     {"book": "Caesars (Dec 28, via VegasInsider)", "spread_home": -6.5, "total": 50.5, "ml_home": -310, "ml_away": 240}
+    ]
+   },
+   "td_odds": {
+    "Jameson Williams": {"price": 150, "book": "PointsBet", "all": [["PointsBet", 150, "2026-12-28"], ["BetMGM", 115, "2026-12-28"]]},
+    "Malik Nabers": {"price": 170, "book": "BetMGM", "all": [["BetMGM", 170, "2026-12-28"]]},
+    "Cam Skattebo": {"price": 170, "book": "PointsBet", "all": [["PointsBet", 170, "2026-12-28"]]},
+    "Isaiah Likely": {"price": 160, "book": "DraftKings", "all": [["DraftKings", 160, "2026-12-28"], ["FanDuel", 160, "2026-12-28"]]},
+    "Tyrone Tracy Jr.": {"price": 380, "book": "BetMGM", "all": [["BetMGM", 380, "2026-12-28"]]},
+    "Jahmyr Gibbs": {"price": -325, "book": "PointsBet", "all": [["PointsBet", -325, "2026-12-28"]]}
+   },
+   "yard_lines": {
+    "Malik Nabers": [
+     {"stat": "rec", "line": 63.5, "over": -112, "book": "DraftKings (12-28)"},
+     {"stat": "recs", "line": 5.5, "over": -105, "book": "DraftKings (12-28)"}
+    ],
+    "Sam LaPorta": [
+     {"stat": "rec", "line": 44.5, "over": -115, "book": "bet365 (12-28)"}
+    ]
+   },
+   "weather": {
+    "summary": "Indoors (dome)",
+    "precip": 0,
+    "wind": "None (indoors)",
+    "rain_flag": false,
+    "note": "Detroit (Ford Field) is a fixed-roof dome, so weather plays no part.",
+    "effect": "None: dome."
+   },
+   "notes": [
+    "J.J. McCarthy starts for New York and Jared Goff for Detroit. Amon-Ra St. Brown (broken rib, questionable; DNP Thursday, limited Friday and Saturday) says he will play if he can tolerate the pain; Adam Schefter said Sunday the Lions still do not know and the call likely goes into Monday. If he sits, Isaac TeSlaa and Sam LaPorta pick up targets.",
+    "Giants WR Darnell Mooney (knee) is out, along with CBs Paulson Adebo and Deonte Banks, which leaves New York thin at corner against Jameson Williams. Cam Skattebo (illness) practised fully all week and carries no designation. Lions RB Isiah Pacheco (ankle) is questionable after three limited practices.",
+    "Detroit ruled out tackles Blake Miller and Giovanni Manu and safety Thomas Harper. The line moved from Detroit -5.5 and 48.5 at open to -6.5 and 50.5."
+   ],
+   "sources": [
+    {"label": "Game lines by book incl. bet365 (VegasInsider, updated Dec 27 to 28)", "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"},
+    {"label": "DraftKings game lines (ESPN)", "url": "https://www.espn.com/nfl/odds/_/gameId/401873155"},
+    {"label": "BetMGM anytime TD prices (SI, Dec 28)", "url": "https://www.si.com/betting/giants-vs-lions-best-anytime-touchdown-scorer-picks-for-monday-night-football-in-nfl-week-16-2026"},
+    {"label": "Best-book anytime TD table (OddsShopper, Dec 28)", "url": "https://www.oddsshopper.com/articles/expert-picks/new-york-giants-vs-detroit-lions-anytime-td-picks-2026-12-28"},
+    {"label": "DraftKings Nabers and Goff props (SI, Dec 28)", "url": "https://www.si.com/betting/giants-vs-lions-best-nfl-prop-bets-for-monday-night-football-in-week-16-target-malik-nabers-jahmyr-gibbs-2026"},
+    {"label": "FanDuel Likely TD, DraftKings Nabers receptions, bet365 LaPorta yards (Action Network via Blasterpost, Dec 28)", "url": "https://blasterpost.com/a/isaiah-likely-giants-lions-player-props"},
+    {"label": "Giants final injury report: 4 ruled out (Giants Wire, Dec 26)", "url": "https://sports.yahoo.com/nfl/articles/giants-injury-report-4-ruled-214216834.html"},
+    {"label": "Lions final injury report: 3 out, 5 questionable (Dec 26)", "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-rule-3-5-205254780.html"},
+    {"label": "Both teams' practice tables (Detroit Lions Podcast, Dec 26 to 27)", "url": "https://www.detroitlionspodcast.com/dlp-beat-bot/2026/12/26/lions-injury-status-week-16/"},
+    {"label": "St. Brown status still TBD (RotoWire, Dec 27)", "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-mnf-status-tdb-655404"},
+    {"label": "Schefter on St. Brown, decision into Monday (Yardbarker, Dec 27)", "url": "https://www.yardbarker.com/nfl/articles/detroit_lions_get_ominous_amon_ra_st_brown_injury_update/s1_17355_44766528"},
+    {"label": "St. Brown status fluid (Giants Wire, Dec 28)", "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-browns-status-125529407.html"},
+    {"label": "Giants players to watch: McCarthy, Nabers, Likely, line (Giants.com, Dec 24)", "url": "https://www.giants.com/news/week-16-mnf-malik-nabers-isaiah-likely-offensive-line-john-michael-schmitz-abdul-carter-arvell-reese-micah-mcfadden"}
+   ]
+  }
+ }
+}

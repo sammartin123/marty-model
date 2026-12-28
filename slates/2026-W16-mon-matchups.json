@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-28",
+ "headline": "Detroit has allowed the most fantasy points, catches and targets to tight ends this season, so New York's opening is Isaiah Likely, who leads a Giants tight end group ranked sixth in production.",
+ "dek": "The Lions are also last in completions allowed to quarterbacks and 31st in passing yards, but stingy on the ground: third fewest rushing yards to running backs, a tough draw for Cam Skattebo. Going the other way, Detroit's backfield ranks first in fantasy points with Jahmyr Gibbs averaging 113 rushing yards, and the Giants rank 16th in rushing yards allowed to running backs on the season but 27th over the last four. New York has allowed the fourth most passing touchdowns and is without corners Paulson Adebo and Deonte Banks, while Amon-Ra St. Brown (broken rib) is a game-time call.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Sunday Dec 27): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play. The free fantasy sites either publish only their own ratings or put the full table behind a paywall.",
+  "Positions come from nflverse. A player who moves around (a slot receiver listed as a running back, a move tight end) is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. CBS (SportsLine) also listed Goff passing yards 260.5, McCarthy 223.5, Gibbs rushing yards 103.5 and Nabers receiving yards 71.5 to 74.5, and OddsShopper had Goff over 258.5 passing yards at Sleeper, but none of those came with a named sportsbook, so they are left off. Books had no St. Brown props up while his status is open.",
+  "Starting quarterbacks, injury statuses and model projections come from the slate run this morning (Mon Dec 28), with Monday news layered on top. Inactives are not out yet: they come about 90 minutes before the 8:15 PM ET kickoff, and Amon-Ra St. Brown and Isiah Pacheco are the ones to watch."
+ ],
+ "sources": [
+  {"label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 27)", "url": "https://github.com/nflverse/nflverse-data"},
+  {"label": "Game lines by book incl. bet365 (VegasInsider, updated Dec 27 to 28)", "url": "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"},
+  {"label": "DraftKings game lines (ESPN)", "url": "https://www.espn.com/nfl/odds/_/gameId/401873155"},
+  {"label": "BetMGM anytime TD prices, Tracy snap share (SI, Dec 28)", "url": "https://www.si.com/betting/giants-vs-lions-best-anytime-touchdown-scorer-picks-for-monday-night-football-in-nfl-week-16-2026"},
+  {"label": "Best-book anytime TD table (OddsShopper, Dec 28)", "url": "https://www.oddsshopper.com/articles/expert-picks/new-york-giants-vs-detroit-lions-anytime-td-picks-2026-12-28"},
+  {"label": "DraftKings Goff, Nabers and Gibbs props (SI, Dec 28)", "url": "https://www.si.com/betting/giants-vs-lions-best-nfl-prop-bets-for-monday-night-football-in-week-16-target-malik-nabers-jahmyr-gibbs-2026"},
+  {"label": "FanDuel Likely TD, DraftKings Nabers receptions, bet365 LaPorta yards (Action Network via Blasterpost, Dec 28)", "url": "https://blasterpost.com/a/isaiah-likely-giants-lions-player-props"},
+  {"label": "Player prop numbers without a named book (CBS Sports, Dec 28)", "url": "https://www.cbssports.com/betting/news/lions-giants-props-monday-night-football-same-game-parlay-picks-best-bets/"},
+  {"label": "Giants final injury report: 4 ruled out (Giants Wire, Dec 26)", "url": "https://sports.yahoo.com/nfl/articles/giants-injury-report-4-ruled-214216834.html"},
+  {"label": "Lions final injury report: 3 out, 5 questionable (Dec 26)", "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-rule-3-5-205254780.html"},
+  {"label": "Both teams' practice tables (Detroit Lions Podcast, Dec 26 to 27)", "url": "https://www.detroitlionspodcast.com/dlp-beat-bot/2026/12/26/lions-injury-status-week-16/"},
+  {"label": "St. Brown status still TBD (RotoWire, Dec 27)", "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-mnf-status-tdb-655404"},
+  {"label": "Schefter on St. Brown, decision into Monday (Yardbarker, Dec 27)", "url": "https://www.yardbarker.com/nfl/articles/detroit_lions_get_ominous_amon_ra_st_brown_injury_update/s1_17355_44766528"},
+  {"label": "St. Brown status fluid (Giants Wire, Dec 28)", "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-browns-status-125529407.html"},
+  {"label": "Skattebo has no designation (El-Balad, Dec 28)", "url": "https://el-balad.com/17080382"},
+  {"label": "Giants players to watch: McCarthy, Nabers, Likely, line (Giants.com, Dec 24)", "url": "https://www.giants.com/news/week-16-mnf-malik-nabers-isaiah-likely-offensive-line-john-michael-schmitz-abdul-carter-arvell-reese-micah-mcfadden"}
+ ],
+ "games": {
+  "NYG_DET": {
+   "lines": [
+    {"player": "Jared Goff", "stat": "completions", "line": 22.5, "side": "under", "price": -114, "book": "DraftKings (Dec 28, via SI)"},
+    {"player": "Jahmyr Gibbs", "stat": "rush attempts", "line": 19.5, "side": "over", "price": -140, "book": "DraftKings (Dec 28, via SI; listed as 20+)"}
+   ],
+   "weather": "Ford Field is a fixed-roof dome, so weather plays no part.",
+   "wx_tag": "Indoors",
+   "news": [
+    "Amon-Ra St. Brown broke a rib in the Week 15 win at Minnesota. He did not practise Thursday, was limited Friday and Saturday, and is questionable. He says he will play if he can tolerate the pain; Adam Schefter reported Sunday that the Lions still do not know and the decision likely goes into Monday, and a Monday Giants Wire report says Detroit is not yet confident. If he sits, Isaac TeSlaa, Jameson Williams and Sam LaPorta absorb the targets.",
+    "J.J. McCarthy starts for New York; Jared Goff for Detroit. The Giants ruled out WR Darnell Mooney (knee), CBs Paulson Adebo (shoulder) and Deonte Banks (concussion) and LG Jon Runyan Jr. (knee), leaving Nic Jones and Colton Hood the likely outside corners against Williams.",
+    "Cam Skattebo (illness) practised fully all week and has no designation; he ran for 117 yards on 18 carries in Week 15. Tyrone Tracy Jr. has played 41 to 45% of snaps since returning from injury and has scored in three of his last four games.",
+    "Jahmyr Gibbs returned from his ankle injury in Week 15 and played 86% of snaps with 26 carries. Isiah Pacheco (ankle) is questionable after three limited practices; Sione Vaki (concussion) was cleared from the report.",
+    "Detroit ruled out tackles Blake Miller and Giovanni Manu and safety Thomas Harper. The line has moved from Detroit -5.5 and 48.5 at open to -6.5 and 50.5 at every major book."
+   ],
+   "status": [
+    {"player": "Amon-Ra St. Brown", "status": "Questionable (broken rib), decision expected Monday"},
+    {"player": "Isiah Pacheco", "status": "Questionable (ankle)"}
+   ],
+   "role": [
+    {"player": "Tyrone Tracy Jr.", "note": "Role change: back from injury and now the clear number two behind Skattebo at 41 to 45% of snaps, with a touchdown in three of his last four games. His season average includes games in a smaller role; lean on the last-4 column."}
+   ]
+  }
+ }
+}

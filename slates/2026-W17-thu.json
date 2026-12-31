@@ -1,0 +1,68 @@
+{
+ "label": "NFL Week 17 · Thursday Dec 31, 2026 (New Year's Eve)",
+ "week": 17,
+ "season": 2026,
+ "date": "2026-12-31",
+ "td_note": "Anytime TD prices are the best found from a named US sportsbook on game day (Thu Dec 31: bet365 via bet365 News, DraftKings via BettingPros) or the day before (Wed Dec 30: Caesars and FanDuel via Yahoo Sports). Prediction markets and exchanges (Novig, Polymarket) are not used. Prices move: confirm the price in your own book first; a call only holds at the price shown or longer. Game line is bet365 (Dec 30, via VegasInsider), Sam's preferred book; on game day morning DraftKings had Cincinnati -11.5, total 51.5. Yardage lines are FanDuel (Dec 30, via Yahoo Sports) and are projections only.",
+ "games": {
+  "BAL_CIN": {
+   "market": {
+    "spread_home": -10.5,
+    "total": 51.5,
+    "ml_home": -550,
+    "ml_away": 400,
+    "book": "bet365 (Dec 30, via VegasInsider)",
+    "others": [
+     {"book": "DraftKings (Dec 31 morning, via SI)", "spread_home": -11.5, "total": 51.5, "ml_home": -596, "ml_away": 444},
+     {"book": "DraftKings (Dec 30, via VegasInsider)", "spread_home": -10.5, "total": 51.5, "ml_home": -527, "ml_away": 400},
+     {"book": "FanDuel (Dec 30, via VegasInsider)", "spread_home": -10.5, "total": 51.5, "ml_home": -670, "ml_away": 490},
+     {"book": "BetMGM (Dec 30, via VegasInsider)", "spread_home": -10.5, "total": 52, "ml_home": -550, "ml_away": 425},
+     {"book": "Caesars (Dec 30, via VegasInsider)", "spread_home": -10.5, "total": 51.5, "ml_home": -530, "ml_away": 390}
+    ]
+   },
+   "td_odds": {
+    "Ja'Marr Chase": {"price": -150, "book": "bet365", "all": [["bet365", -150, "2026-12-31"]]},
+    "Chase Brown": {"price": -120, "book": "bet365", "all": [["bet365", -120, "2026-12-31"]]},
+    "Derrick Henry": {"price": -105, "book": "bet365", "all": [["bet365", -105, "2026-12-31"]]},
+    "Tee Higgins": {"price": 105, "book": "bet365", "all": [["bet365", 105, "2026-12-31"], ["Caesars", 103, "2026-12-30"]]},
+    "Samaje Perine": {"price": 125, "book": "bet365", "all": [["bet365", 125, "2026-12-31"]]},
+    "Zay Flowers": {"price": 185, "book": "DraftKings", "all": [["DraftKings", 185, "2026-12-31"], ["bet365", 170, "2026-12-31"]]},
+    "Mike Gesicki": {"price": 245, "book": "bet365", "all": [["bet365", 245, "2026-12-31"]]},
+    "Ja'Kobi Lane": {"price": 310, "book": "FanDuel", "all": [["FanDuel", 310, "2026-12-30"]]},
+    "Elijah Sarratt": {"price": 800, "book": "FanDuel", "all": [["FanDuel", 800, "2026-12-30"]]}
+   },
+   "yard_lines": {
+    "Justice Hill": [{"stat": "rush", "line": 37.5, "over": -114, "book": "FanDuel (12-30)"}],
+    "Tee Higgins": [{"stat": "rec", "line": 67.5, "over": -114, "book": "FanDuel (12-30)"}]
+   },
+   "weather": {
+    "summary": "Dry, cloudy and below freezing, light wind",
+    "precip": 0,
+    "wind": "SE to E 1 to 4 mph, gusts 5 to 6",
+    "rain_flag": false,
+    "temp_f": 29,
+    "note": "Cincinnati (Paycor Stadium, open air). OverUnderWeather by quarter for the 8:15 PM ET kickoff: 29F at kickoff, 28F through the fourth quarter, cloudy, rain 0%, wind SE 4 mph (gusts 6) easing to 1 mph, all quarters below caution levels for snow, mix or ice. Covers (Dec 28 extended outlook) also had clear skies, temperatures around freezing and light winds.",
+    "effect": "Temperatures stay under 40F all game, so the sim applies the full measured cold effect (about 4% off passing yards and 3% off touchdowns). Wind is light and there is no rain or snow, so no other weather effect."
+   },
+   "wx_model": {"pass_mult": 0.976, "cr_mult": 0.936, "td_shift": -0.086, "fg_shift": -0.054},
+   "notes": [
+    "Jacoby Brissett starts again for Baltimore: Lamar Jackson is on injured reserve after right-thumb surgery, and Jesse Minter said Monday he is out for the last two games. Joe Burrow (ribs) practiced fully all week and starts for Cincinnati.",
+    "Ravens: S Kyle Hamilton (groin), CBs Marlon Humphrey (stinger) and Chidobe Awuzie (neck) and LT Ronnie Stanley (ankle) are out; S Jaylinn Hawkins went to injured reserve. CB Nate Wiggins is cleared from his concussion. WR Rashod Bateman is on the exempt list for a second straight week and WR Devontez Walker is on injured reserve.",
+    "Bengals: CB Dax Hill (concussion), G Dalton Risner (illness), DEs Shemar Stewart and Cedric Johnson and LB Swayze Bozeman are out. RB Chase Brown (ankle) and WR Colbie Young (ribs) return after missing Week 16 and practiced fully; Samaje Perine (knee) is also expected to play.",
+    "The line opened Cincinnati -7 on Sunday night and climbed to -8.5 Monday, -10.5 Wednesday and -11.5 at DraftKings Thursday morning as Baltimore's secondary injuries piled up; the Ravens (5-9-1) are out of the playoffs and the Bengals (10-5) can clinch the AFC North."
+   ],
+   "sources": [
+    {"label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines (VegasInsider, Dec 30)", "url": "https://www.vegasinsider.com/nfl/matchups/bengals-vs-ravens/"},
+    {"label": "DraftKings line Thursday morning and line history (SI, Dec 31)", "url": "https://www.si.com/betting/ravens-vs-bengals-odds-continue-massive-shift-ahead-of-thursday-night-football-in-nfl-week-17-01mb64jtqtjq"},
+    {"label": "bet365 anytime TD prices and Burrow passing TD price (bet365 News, Dec 31)", "url": "https://news.bet365.com/en-us/article/tnf-ravens-vs-bengals-predictions-player-props-best-bets/2026123108172588834"},
+    {"label": "Caesars and FanDuel TD prices, FanDuel yardage props (Yahoo Sports, Dec 30)", "url": "https://sports.yahoo.com/nfl/betting/article/ravens-at-bengals-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-163017904.html"},
+    {"label": "DraftKings Zay Flowers TD price (BettingPros, Dec 31)", "url": "https://www.bettingpros.com/articles/ravens-vs-bengals-nfl-thursday-night-football-td-scorer-picks-week-17-2026/"},
+    {"label": "Lamar Jackson out for the last two games, Brissett to start (RG, Dec 29)", "url": "https://rg.org/news/football/ravens-vs-bengals-odds-new-years-eve-tnf-spread-total-picks"},
+    {"label": "Ravens final injury report (baltimoreravens.com, Dec 30)", "url": "https://baltimoreravens.com/news/injury-report-ravens-bengals-kyle-hamilton-marlon-humphrey-2026"},
+    {"label": "Both teams' final injury reports, Chase Brown and Perine to play (WLWT, Dec 30)", "url": "https://www.wlwt.com/article/bengals-ravens-final-injury-reports-new-years-eve-game/74819524"},
+    {"label": "Kickoff forecast by quarter (OverUnderWeather)", "url": "https://overunderweather.com/nfl/thursday-night-football-weather"},
+    {"label": "Opener and extended forecast (Covers, Dec 28)", "url": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026"}
+   ]
+  }
+ }
+}

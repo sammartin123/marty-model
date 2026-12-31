@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-31",
+ "headline": "Ja'Marr Chase and Tee Higgins get a Baltimore secondary missing Kyle Hamilton, Marlon Humphrey and Chidobe Awuzie: the Ravens already ranked 26th in wide receiver yards allowed and 29th against quarterbacks over the last four, and Higgins had 148 yards against them in October.",
+ "dek": "Cincinnati's receivers rank third in yards and fourth in targets on the season, and Baltimore has allowed the most completions to quarterbacks over the last four, but Joe Burrow is managing a rib injury and has averaged 224 passing yards over his last four, with a 29F night shaving a little more. Baltimore's best opening is at tight end: the Bengals have allowed the most tight end receiving yards this season and over the last four, which points to Mark Andrews. The Ravens' run defense is the tough spot, fourth in running back rushing yards allowed and first in running back touchdowns allowed over the last four, a caution for Chase Brown and Samaje Perine. Cincinnati is a 10.5 to 11.5 point favorite.",
+ "notes": [
+  "Everything on the sheet is this regular season only (games through Monday Dec 28): offense ranks are what each team produced per game at the position, defense ranks what each defense allowed, from nflverse play-by-play.",
+  "Baltimore's defense ranks were built with Kyle Hamilton, Marlon Humphrey and Chidobe Awuzie mostly on the field. All three are out tonight with Jaylinn Hawkins on injured reserve, so the Ravens' pass defense is likely weaker than its ranks say.",
+  "Baltimore's quarterback rows are mostly Jacoby Brissett, who has started since Lamar Jackson went down on Nov. 1. Cincinnati ranks 32nd in quarterback rushing yards allowed, but Brissett averages under 8 rushing yards a game.",
+  "Joe Burrow's last-4 line (224 passing yards, 1.5 touchdowns) is well under his season line (276 and 2.4), and he has been on the injury report with sore ribs this week. The model's 238 includes the cold.",
+  "Positions come from nflverse. A player who moves around is compared with his listed position's row.",
+  "Lines are the latest found with the book and quote date. Tee Higgins's receiving line and Justice Hill's rushing line are FanDuel (Dec 30, via Yahoo Sports); Joe Burrow's 3+ passing touchdowns price is bet365 (Dec 31). VSiN listed Zay Flowers over 71.5 receiving yards without naming a book, so it is left off. Anytime TD prices are bet365 (Dec 31, via bet365 News), DraftKings for Zay Flowers (Dec 31, via BettingPros), and FanDuel for Ja'Kobi Lane and Elijah Sarratt (Dec 30). Novig and Polymarket prices are not used. Game line: bet365 Cincinnati -10.5, total 51.5, moneyline -550 / +400 (Dec 30); DraftKings had -11.5, 51.5, -596 / +444 on Thursday morning.",
+  "Built Thursday morning (Dec 31) from the final injury reports. Inactives come about 90 minutes before the 8:15 PM ET kickoff."
+ ],
+ "sources": [
+  {"label": "Play-by-play, rosters, snap counts and injury reports (nflverse, through Dec 28)", "url": "https://github.com/nflverse/nflverse-data"},
+  {"label": "bet365, DraftKings, FanDuel, BetMGM, Caesars lines (VegasInsider, Dec 30)", "url": "https://www.vegasinsider.com/nfl/matchups/bengals-vs-ravens/"},
+  {"label": "DraftKings line Thursday morning and line history (SI, Dec 31)", "url": "https://www.si.com/betting/ravens-vs-bengals-odds-continue-massive-shift-ahead-of-thursday-night-football-in-nfl-week-17-01mb64jtqtjq"},
+  {"label": "bet365 anytime TD prices and Burrow passing TD price (bet365 News, Dec 31)", "url": "https://news.bet365.com/en-us/article/tnf-ravens-vs-bengals-predictions-player-props-best-bets/2026123108172588834"},
+  {"label": "Caesars and FanDuel TD prices, FanDuel yardage props (Yahoo Sports, Dec 30)", "url": "https://sports.yahoo.com/nfl/betting/article/ravens-at-bengals-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-163017904.html"},
+  {"label": "DraftKings Zay Flowers TD price (BettingPros, Dec 31)", "url": "https://www.bettingpros.com/articles/ravens-vs-bengals-nfl-thursday-night-football-td-scorer-picks-week-17-2026/"},
+  {"label": "Lamar Jackson out for the last two games, Brissett to start (RG, Dec 29)", "url": "https://rg.org/news/football/ravens-vs-bengals-odds-new-years-eve-tnf-spread-total-picks"},
+  {"label": "Ravens final injury report (baltimoreravens.com, Dec 30)", "url": "https://baltimoreravens.com/news/injury-report-ravens-bengals-kyle-hamilton-marlon-humphrey-2026"},
+  {"label": "Ravens secondary after the final report (EbonyBird, Dec 30)", "url": "https://ebonybird.com/ravens-final-injury-report-secondary-in-dire-spot-vs-bengals-with-kyle-hamilton-out"},
+  {"label": "Both teams' final injury reports, Chase Brown and Perine to play (WLWT, Dec 30)", "url": "https://www.wlwt.com/article/bengals-ravens-final-injury-reports-new-years-eve-game/74819524"},
+  {"label": "Bengals Monday practice report (A to Z Sports, Dec 28)", "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/"},
+  {"label": "Kickoff forecast by quarter (OverUnderWeather)", "url": "https://overunderweather.com/nfl/thursday-night-football-weather"},
+  {"label": "Opener and extended forecast (Covers, Dec 28)", "url": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026"}
+ ],
+ "games": {
+  "BAL_CIN": {
+   "lines": [
+    {"player": "Joe Burrow", "stat": "passing tds", "line": 2.5, "side": "over", "price": 105, "book": "bet365 (Dec 31, via bet365 News; 3+ passing TDs)"}
+   ],
+   "weather": "Read Thu Dec 31 morning: dry and cold at Paycor Stadium (open air). OverUnderWeather by quarter has 29F at the 8:15 PM ET kickoff and 28F through the fourth quarter, cloudy, 0% rain, wind SE about 4 mph (gusts 6) easing to 1 mph, and nothing near caution levels for snow or ice. The sim applies the full measured cold effect (about 4% off passing yards and 3% off touchdowns); no wind or rain effect.",
+   "wx_tag": "Cold",
+   "news": [
+    "Jacoby Brissett starts for Baltimore. Lamar Jackson is on injured reserve after right-thumb surgery, and Jesse Minter said Monday he will miss the last two games. Joe Burrow (ribs) practiced fully all week and starts for Cincinnati.",
+    "Ravens out: S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), CB Chidobe Awuzie (neck) and LT Ronnie Stanley (ankle, second straight game). S Jaylinn Hawkins (back) went to injured reserve. CB Nate Wiggins is cleared from his concussion, T.J. Tampa likely starts opposite him, and Carson Vinson starts at left tackle.",
+    "Ravens receivers: Rashod Bateman is on the exempt list for a second straight week and Devontez Walker is on injured reserve, which leaves Zay Flowers, Ja'Kobi Lane and Elijah Sarratt as the top three.",
+    "Bengals out: CB Dax Hill (concussion), G Dalton Risner (illness), DEs Shemar Stewart and Cedric Johnson and LB Swayze Bozeman. RB Chase Brown (ankle) and WR Colbie Young (ribs) missed Week 16 and practiced fully all week; Samaje Perine (knee) is also expected to play.",
+    "The line opened Cincinnati -7 on Sunday night and has climbed to -10.5 at bet365 and -11.5 at DraftKings as the Ravens' secondary injuries piled up. The total is steady at 51.5. Baltimore (5-9-1) is out of the playoffs; Cincinnati (10-5) can clinch the AFC North."
+   ],
+   "status": [
+    {"player": "Chase Brown", "status": "No designation (ankle): full practice all week, returns after missing Week 16"},
+    {"player": "Samaje Perine", "status": "No designation (knee): expected to play"},
+    {"player": "Joe Burrow", "status": "No designation (ribs): full practice all week"}
+   ],
+   "role": [
+    {"player": "Samaje Perine", "note": "Role change: he started Week 16 with Chase Brown out, and that game lifts his last-4 numbers. With Brown back he returns to the No. 2 job; use his season averages and the model's projection, not the last 4."},
+    {"player": "Ja'Kobi Lane", "note": "Role change: with Rashod Bateman on the exempt list and Devontez Walker on injured reserve, the rookie is Baltimore's No. 2 receiver (68% of snaps). His season averages come mostly from a smaller job; his last 4 (3 catches, 55 yards) is the better guide."}
+   ]
+  }
+ }
+}
